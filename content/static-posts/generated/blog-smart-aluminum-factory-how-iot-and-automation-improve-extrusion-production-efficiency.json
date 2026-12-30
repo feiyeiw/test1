@@ -64,31 +64,33 @@
   ],
   "relatedProjects": [
     {
-      "title": "Aluminum Profile Extrusion Production Line Case Study",
-      "href": "Fully Automated Smart Manufacturing System for Industrial Aluminum Processing"
+      "title": "Aluminum Profile Extrusion Production Line Case Study | Fully Automated Smart Manufacturing System for Industrial Aluminum Processing",
+      "href": "/case/aluminum-profile-extrusion-production-line-case-study-fully-automated-smart-manufacturing-system-for-industrial-aluminum-processing/"
     },
     {
-      "title": "Mega ASRS Warehouse Case Study",
-      "href": "/case/mega-asrs-warehouse-case-study-12-000-system-with-50-000-storage-locations-1-000-tasks-hour/"
+      "title": "Automated Waste Sorting Plant: Smart Recycling Solutions for Household, Construction, Electronic, Mineral, and Kitchen Waste",
+      "href": "/case/automated-waste-sorting-plant-smart-recycling-solutions-for-household-construction-electro/"
+    },
+    {
+      "title": "Heavy-Duty ASRS for Chemical Drums: How Stacker Cranes Handle Extreme Loads",
+      "href": "/case/heavy-duty-asrs-for-chemical-drums-how-stacker-cranes-handle-extreme-loads/"
     }
   ],
   "relatedSolutions": [
     {
-      "title": "Manual vs Automated Aluminum Extrusion Line: Which One Is More Efficient and Profitable?",
-      "href": "blog/manual-vs-automated-aluminum-extrusion-line-which-one-is-more-efficient-and-profitable/"
+      "title": "What Machines Are Needed in an Aluminum Extrusion Production Line? Complete Equipment Breakdown",
+      "href": "/blog/what-machines-are-needed-in-an-aluminum-extrusion-production-line-complete-equipment-breakdown/"
     },
     {
       "title": "How to Design a High-Efficiency Aluminum Profile Extrusion Factory Layout? (Industry Guide 2026)",
-      "href": "blog/how-to-design-a-high-efficiency-aluminum-profile-extrusion-factory-layout-industry-guide-2026/"
+      "href": "/blog/how-to-design-a-high-efficiency-aluminum-profile-extrusion-factory-layout-industry-guide-2026/"
     },
     {
-      "title": "What Machines Are Needed in an Aluminum Extrusion Production Line? Complete Equipment Breakdown",
-      "href": "blog/what-machines-are-needed-in-an-aluminum-extrusion-production-line-complete-equipment-breakdown/"
-    },
-    {
-      "title": "How Aluminum Extrusion Technology Improves Product Strength and Precision? (Engineering Explained)",
-      "href": "blog/how-aluminum-extrusion-technology-improves-product-strength-and-precision-engineering-explained/"
+      "title": "Energy Saving in Aluminum Production: How Modern Extrusion Lines Reduce Power Consumption by 30%",
+      "href": "/blog/energy-saving-in-aluminum-production-how-modern-extrusion-lines-reduce-power-consumption-by-30/"
     }
   ],
-  "contentHtml": "<h2>Project Overview</h2>\n<p>A smart aluminum factory represents the next stage of industrial evolution, where IoT and automation technologies are integrated into every stage of aluminum extrusion production.</p>\n<p>This transformation enables factories to operate with higher efficiency, transparency, and intelligence.</p>\n<h2>Key Points</h2>\n<ul>\n  <li>IoT enables real-time production visibility</li>\n  <li>Automation reduces manual intervention</li>\n  <li>AI improves production efficiency continuously</li>\n  <li>Predictive maintenance reduces downtime</li>\n  <li>Data-driven decision-making improves accuracy</li>\n  <li>Smart factories increase scalability</li>\n  <li>Digital systems improve long-term competitiveness</li>\n</ul>\n<h2>Implementation & Workflow</h2>\n<p>Smart factory implementation includes:</p>\n<p>Factory digitalization assessment<br>IoT sensor deployment planning<br>Automation system integration (PLC/MES)<br>Data architecture design<br>AI analytics system setup<br>Production line connectivity configuration<br>System testing and optimization<br>Full smart factory deployment</p>\n<h2>Customer Value & Results</h2>\n<p>This smart factory system delivers:</p>\n<p>Higher production efficiency<br>Reduced operational cost<br>Real-time production visibility<br>Lower downtime and maintenance cost<br>Improved decision-making speed<br>Better resource allocation<br>Scalable manufacturing infrastructure<br>Long-term competitive advantage</p>\n<h2>Conclusion</h2>\n<p>Smart aluminum factories powered by IoT and automation are redefining modern manufacturing standards.</p>\n<p>Factories that adopt digital transformation early gain significant advantages in efficiency, cost control, and scalability.</p>\n<p>If you are planning a smart factory upgrade, we can support you with:</p>\n<p>Industrial IoT system design<br>Automation integration planning<br>Production optimization strategies<br>Cost and ROI analysis<br>Full project implementation support</p>"
+  "contentHtml": "<h2>Project Overview</h2>\n<p>A smart aluminum factory represents the next stage of industrial evolution, where IoT and automation technologies are integrated into every stage of aluminum extrusion production.</p>\n<p>This transformation enables factories to operate with higher efficiency, transparency, and intelligence.</p>\n<h2>Key Points</h2>\n<ul>\n  <li>IoT enables real-time production visibility</li>\n  <li>Automation reduces manual intervention</li>\n  <li>AI improves production efficiency continuously</li>\n  <li>Predictive maintenance reduces downtime</li>\n  <li>Data-driven decision-making improves accuracy</li>\n  <li>Smart factories increase scalability</li>\n  <li>Digital systems improve long-term competitiveness</li>\n</ul>\n<h2>Implementation & Workflow</h2>\n<p>Smart factory implementation includes:</p>\n<p>Factory digitalization assessment<br>IoT sensor deployment planning<br>Automation system integration (PLC/MES)<br>Data architecture design<br>AI analytics system setup<br>Production line connectivity configuration<br>System testing and optimization<br>Full smart factory deployment</p>\n<h2>Customer Value & Results</h2>\n<p>This smart factory system delivers:</p>\n<p>Higher production efficiency<br>Reduced operational cost<br>Real-time production visibility<br>Lower downtime and maintenance cost<br>Improved decision-making speed<br>Better resource allocation<br>Scalable manufacturing infrastructure<br>Long-term competitive advantage</p>\n<h2>Conclusion</h2>\n<p>Smart aluminum factories powered by IoT and automation are redefining modern manufacturing standards.</p>\n<p>Factories that adopt digital transformation early gain significant advantages in efficiency, cost control, and scalability.</p>\n<p>If you are planning a smart factory upgrade, we can support you with:</p>\n<p>Industrial IoT system design<br>Automation integration planning<br>Production optimization strategies<br>Cost and ROI analysis<br>Full project implementation support</p>",
+  "coverLinkTarget": "/case/aluminum-profile-extrusion-production-line-case-study-fully-automated-smart-manufacturing-system-for-industrial-aluminum-processing/",
+  "coverLinkAlt": "Aluminum profile extrusion production line equipment"
 }

@@ -79,35 +79,33 @@
   ],
   "relatedProjects": [
     {
-      "title": "Can 108 AMRs + 46 ACRs Replace Manual Picking? High-Density ASRS Automation Case Study",
-      "href": "case/can-108-amrs-46-acrs-replace-manual-picking-high-density-asrs-automation-case-study/"
+      "title": "Complete ASRS Workflow Case Study | AMR + RGV + Stacker Crane Integrated Warehouse Automation System",
+      "href": "/case/complete-asrs-workflow-case-study-amr-rgv-stacker-crane-integrated-warehouse-automation-system/"
     },
     {
-      "title": "ASRS Warehouse Industry Applications Case Study",
-      "href": "How Manufacturing, E-commerce, Pharma & Food Industries Benefit from Automated Storage Systems"
+      "title": "Automatic Truck Loading System: 3-Minute Full Truck Unloading with AGV & Conveyor",
+      "href": "/case/automatic-truck-loading-system-3-minute-full-truck-unloading-with-agv-conveyor/"
     },
     {
-      "title": "536 Bins/Hour Mega Warehouse Automation Case",
-      "href": "33 ACR + 18 AMR Intelligent ASRS System"
+      "title": "Automated Waste Sorting Plant: Smart Recycling Solutions for Household, Construction, Electronic, Mineral, and Kitchen Waste",
+      "href": "/case/automated-waste-sorting-plant-smart-recycling-solutions-for-household-construction-electro/"
     }
   ],
   "relatedSolutions": [
     {
-      "title": "How Much Does a 33 ACR + 18 AMR Automated Warehouse Cost in 2026?",
-      "href": "blog/how-much-does-a-33-acr-18-amr-automated-warehouse-cost-in-2026/"
-    },
-    {
-      "title": "How to Design a High-Throughput ASRS Warehouse with ACR and AMR Robots",
-      "href": "blog/how-to-design-a-high-throughput-asrs-warehouse-with-acr-and-amr-robots/"
-    },
-    {
       "title": "ACR vs AMR vs Stacker Crane: Which Warehouse Automation System Is Best?",
-      "href": "blog/acr-vs-amr-vs-stacker-crane-which-warehouse-automation-system-is-best/"
+      "href": "/blog/acr-vs-amr-vs-stacker-crane-which-warehouse-automation-system-is-best/"
     },
     {
-      "title": "How 536 Bins/Hour Warehouse Automation Improves Fulfillment Efficiency by 300%",
-      "href": "blog/how-536-bins-hour-warehouse-automation-improves-fulfillment-efficiency-by-300/"
+      "title": "AMR Fleet Management System: How 108 Robots Are Coordinated in Real-Time",
+      "href": "/blog/amr-fleet-management-system-how-108-robots-are-coordinated-in-real-time/"
+    },
+    {
+      "title": "AMR vs ACR in ASRS Systems: Which Robot Type Improves Warehouse Efficiency More?",
+      "href": "/blog/amr-vs-acr-in-asrs-systems-which-robot-type-improves-warehouse-efficiency-more/"
     }
   ],
-  "contentHtml": "<h2>Project Overview</h2>\n<p>This warehouse system demonstrates how modern logistics operations are no longer driven by manual execution, but by real-time digital coordination systems.</p>\n<p>Instead of isolated machines performing individual tasks, the warehouse functions as a single intelligent organism.</p>\n<p>Every movement—from inbound to outbound—is optimized, tracked, and controlled through software intelligence.</p>\n<h2>Key Points</h2>\n<ul>\n  <li>1️⃣ Full Inbound → Outbound Integration</li>\n  <li>The system connects all warehouse stages:</li>\n  <li>Inbound → Storage → Picking → Sorting → Outbound</li>\n  <li>No manual transfer delays between stages.</li>\n  <li>2️⃣ Robot Coordination Logic</li>\n  <li>ACR handles vertical storage operations</li>\n  <li>AMR handles horizontal transport tasks</li>\n  <li>WMS assigns tasks dynamically</li>\n  <li>WCS executes real-time control</li>\n  <li>This separation ensures maximum efficiency.</li>\n  <li>3️⃣ Role of WMS/WCS</li>\n  <li>WMS (Warehouse Management System):</li>\n  <li>Inventory management</li>\n  <li>Order processing</li>\n  <li>Task scheduling</li>\n  <li>WCS (Warehouse Control System):</li>\n  <li>Robot coordination</li>\n  <li>Real-time execution control</li>\n  <li>System optimization</li>\n  <li>Together, they form the warehouse “brain system.”</li>\n  <li>4️⃣ SCADA Visualization System</li>\n  <li>The 3D SCADA system provides:</li>\n  <li>Real-time warehouse visualization</li>\n  <li>Robot movement tracking</li>\n  <li>Performance monitoring</li>\n  <li>System diagnostics</li>\n  <li>This improves operational transparency and decision-making.</li>\n  <li>5️⃣ Throughput Optimization Logic</li>\n  <li>System throughput is achieved through:</li>\n  <li>Parallel robot execution</li>\n  <li>Multi-zone workflow design</li>\n  <li>Dynamic scheduling algorithms</li>\n  <li>Continuous task streaming</li>\n  <li>This enables stable high-speed operation.</li>\n</ul>\n<h2>Implementation & Workflow</h2>\n<p>Phase 1: Requirement Analysis (2–3 weeks)<br>SKU structure analysis<br>Throughput target definition</p>\n<p>Phase 2: System Design (2–4 weeks)<br>Warehouse layout design<br>Robot allocation strategy</p>\n<p>Phase 3: Engineering &amp; Integration (4–8 weeks)<br>Hardware configuration<br>Software architecture setup</p>\n<p>Phase 4: Installation (2–4 weeks)<br>System deployment<br>Robot installation</p>\n<p>Phase 5: Commissioning (1–2 weeks)<br>Testing<br>Optimization<br>Full operation launch</p>\n<h2>Customer Value & Results</h2>\n<p>Operational Value:<br>Fully automated warehouse workflow<br>Stable 24/7 operations<br>High throughput efficiency<br>Reduced manual dependency</p>\n<p>Strategic Value:<br>Scalable warehouse architecture<br>Digital transformation of logistics operations<br>Future-ready automation system</p>\n<p>Financial Value:<br>Lower long-term operational costs<br>Higher warehouse ROI efficiency<br>Reduced error-related losses</p>\n<h2>Conclusion</h2>\n<p>A 33 ACR + 18 AMR warehouse system operates as a fully integrated automation ecosystem where every process—from inbound to outbound—is synchronized in real time.</p>\n<p>The key success factors include:</p>\n<p>✓ Clear robot role separation<br>✓ WMS/WCS coordination logic<br>✓ Multi-zone workflow architecture<br>✓ Real-time SCADA visibility<br>✓ Scalable system design</p>\n<p>If you are planning a smart warehouse or ASRS automation project, we can help design the full system workflow, simulate performance, and optimize your warehouse architecture before implementation.</p>"
+  "contentHtml": "<h2>Project Overview</h2>\n<p>This warehouse system demonstrates how modern logistics operations are no longer driven by manual execution, but by real-time digital coordination systems.</p>\n<p>Instead of isolated machines performing individual tasks, the warehouse functions as a single intelligent organism.</p>\n<p>Every movement—from inbound to outbound—is optimized, tracked, and controlled through software intelligence.</p>\n<h2>Key Points</h2>\n<ul>\n  <li>1️⃣ Full Inbound → Outbound Integration</li>\n  <li>The system connects all warehouse stages:</li>\n  <li>Inbound → Storage → Picking → Sorting → Outbound</li>\n  <li>No manual transfer delays between stages.</li>\n  <li>2️⃣ Robot Coordination Logic</li>\n  <li>ACR handles vertical storage operations</li>\n  <li>AMR handles horizontal transport tasks</li>\n  <li>WMS assigns tasks dynamically</li>\n  <li>WCS executes real-time control</li>\n  <li>This separation ensures maximum efficiency.</li>\n  <li>3️⃣ Role of WMS/WCS</li>\n  <li>WMS (Warehouse Management System):</li>\n  <li>Inventory management</li>\n  <li>Order processing</li>\n  <li>Task scheduling</li>\n  <li>WCS (Warehouse Control System):</li>\n  <li>Robot coordination</li>\n  <li>Real-time execution control</li>\n  <li>System optimization</li>\n  <li>Together, they form the warehouse “brain system.”</li>\n  <li>4️⃣ SCADA Visualization System</li>\n  <li>The 3D SCADA system provides:</li>\n  <li>Real-time warehouse visualization</li>\n  <li>Robot movement tracking</li>\n  <li>Performance monitoring</li>\n  <li>System diagnostics</li>\n  <li>This improves operational transparency and decision-making.</li>\n  <li>5️⃣ Throughput Optimization Logic</li>\n  <li>System throughput is achieved through:</li>\n  <li>Parallel robot execution</li>\n  <li>Multi-zone workflow design</li>\n  <li>Dynamic scheduling algorithms</li>\n  <li>Continuous task streaming</li>\n  <li>This enables stable high-speed operation.</li>\n</ul>\n<h2>Implementation & Workflow</h2>\n<p>Phase 1: Requirement Analysis (2–3 weeks)<br>SKU structure analysis<br>Throughput target definition</p>\n<p>Phase 2: System Design (2–4 weeks)<br>Warehouse layout design<br>Robot allocation strategy</p>\n<p>Phase 3: Engineering &amp; Integration (4–8 weeks)<br>Hardware configuration<br>Software architecture setup</p>\n<p>Phase 4: Installation (2–4 weeks)<br>System deployment<br>Robot installation</p>\n<p>Phase 5: Commissioning (1–2 weeks)<br>Testing<br>Optimization<br>Full operation launch</p>\n<h2>Customer Value & Results</h2>\n<p>Operational Value:<br>Fully automated warehouse workflow<br>Stable 24/7 operations<br>High throughput efficiency<br>Reduced manual dependency</p>\n<p>Strategic Value:<br>Scalable warehouse architecture<br>Digital transformation of logistics operations<br>Future-ready automation system</p>\n<p>Financial Value:<br>Lower long-term operational costs<br>Higher warehouse ROI efficiency<br>Reduced error-related losses</p>\n<h2>Conclusion</h2>\n<p>A 33 ACR + 18 AMR warehouse system operates as a fully integrated automation ecosystem where every process—from inbound to outbound—is synchronized in real time.</p>\n<p>The key success factors include:</p>\n<p>✓ Clear robot role separation<br>✓ WMS/WCS coordination logic<br>✓ Multi-zone workflow architecture<br>✓ Real-time SCADA visibility<br>✓ Scalable system design</p>\n<p>If you are planning a smart warehouse or ASRS automation project, we can help design the full system workflow, simulate performance, and optimize your warehouse architecture before implementation.</p>",
+  "coverLinkTarget": "/case/complete-asrs-workflow-case-study-amr-rgv-stacker-crane-integrated-warehouse-automation-system/",
+  "coverLinkAlt": "Integrated ASRS warehouse with AMR, RGV and stacker cranes"
 }

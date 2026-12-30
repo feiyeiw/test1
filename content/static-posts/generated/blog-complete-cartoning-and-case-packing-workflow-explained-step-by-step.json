@@ -75,39 +75,33 @@
   ],
   "relatedProjects": [
     {
-      "title": "Tomato Paste & Canned Tomato Production Line",
-      "href": "Fully Automated Food Processing, Filling, Packaging & ASRS System"
-    },
-    {
-      "title": "ASRS Warehouse Industry Applications Case Study",
-      "href": "How Manufacturing, E-commerce, Pharma & Food Industries Benefit from Automated Storage Systems"
-    },
-    {
       "title": "Complete Cartoning & Case Packing Line for Pharmaceutical, Beauty, Health & Daily Care Industries",
-      "href": "case/complete-cartoning-case-packing-line-for-pharmaceutical-beauty-health-daily-care-industries/"
+      "href": "/case/complete-cartoning-case-packing-line-for-pharmaceutical-beauty-health-daily-care-industries/"
+    },
+    {
+      "title": "Automated Waste Sorting Plant: Smart Recycling Solutions for Household, Construction, Electronic, Mineral, and Kitchen Waste",
+      "href": "/case/automated-waste-sorting-plant-smart-recycling-solutions-for-household-construction-electro/"
+    },
+    {
+      "title": "Complete Kraft Paper Valve Bag Making Production Line | Printing, Tubing & Bottom Pasting",
+      "href": "/case/complete-kraft-paper-valve-bag-making-production-line-printing-tubing-bottom-pasting/"
     }
   ],
   "relatedSolutions": [
     {
-      "title": "AMR vs ACR in ASRS Systems: Which Robot Type Improves Warehouse Efficiency More?",
-      "href": "blog/amr-vs-acr-in-asrs-systems-which-robot-type-improves-warehouse-efficiency-more/"
-    },
-    {
-      "title": "How Much Does a Complete Cartoning and Case Packing Line Cost in 2026?",
-      "href": "blog/how-much-does-a-complete-cartoning-and-case-packing-line-cost-in-2026/"
-    },
-    {
-      "title": "How to Design a Complete Packaging Line for Pharmaceutical Products",
-      "href": "blog/how-to-design-a-complete-packaging-line-for-pharmaceutical-products/"
+      "title": "Can an Automatic Cartoning Line Reduce Labor Costs by 50%?",
+      "href": "/blog/can-an-automatic-cartoning-line-reduce-labor-costs-by-50/"
     },
     {
       "title": "Manual Packaging vs Automated Cartoning Systems: Which Saves More Money?",
-      "href": "blog/manual-packaging-vs-automated-cartoning-systems-which-saves-more-money/"
+      "href": "/blog/manual-packaging-vs-automated-cartoning-systems-which-saves-more-money/"
     },
     {
-      "title": "Can an Automatic Cartoning Line Reduce Labor Costs by 50%?",
-      "href": "blog/can-an-automatic-cartoning-line-reduce-labor-costs-by-50/"
+      "title": "5 Common Packaging Problems Pharmaceutical Companies Face and How Automation Solves Them",
+      "href": "/blog/5-common-packaging-problems-pharmaceutical-companies-face-and-how-automation-solves-them/"
     }
   ],
-  "contentHtml": "<h2>Project Overview</h2>\n<p>Packaging automation has evolved beyond standalone machines.</p>\n<p>Modern manufacturing increasingly requires integrated systems that improve production efficiency while reducing labor costs and operational risk.</p>\n<p>Understanding workflow structure becomes essential before investing in packaging equipment.</p>\n<h2>Key Points</h2>\n<ul>\n  <li>Complete Packaging Workflow Summary</li>\n  <li>Product Feeding</li>\n  <li>↓</li>\n  <li>Carton Forming</li>\n  <li>↓</li>\n  <li>Product Insertion</li>\n  <li>↓</li>\n  <li>Carton Closing</li>\n  <li>↓</li>\n  <li>Inspection</li>\n  <li>↓</li>\n  <li>Product Grouping</li>\n  <li>↓</li>\n  <li>Case Packing</li>\n  <li>↓</li>\n  <li>Case Sealing</li>\n  <li>↓</li>\n  <li>Finished Product Output</li>\n  <li>Typical production capacity:</li>\n  <li>Low speed:</li>\n  <li>30–60 cartons/min</li>\n  <li>Medium speed:</li>\n  <li>80–150 cartons/min</li>\n  <li>High speed:</li>\n  <li>200–400+ cartons/min</li>\n  <li>Applications:</li>\n  <li>Pharmaceuticals</li>\n  <li>Cosmetics</li>\n  <li>Healthcare products</li>\n  <li>Daily care products</li>\n  <li>Consumer goods</li>\n</ul>\n<h2>Implementation & Workflow</h2>\n<p>Typical project process:</p>\n<p>Phase 1</p>\n<p>Requirement analysis</p>\n<p>Duration:</p>\n<p>1–2 weeks</p>\n<p>Phase 2</p>\n<p>Workflow design</p>\n<p>Duration:</p>\n<p>2–3 weeks</p>\n<p>Phase 3</p>\n<p>Equipment manufacturing</p>\n<p>Duration:</p>\n<p>4–8 weeks</p>\n<p>Phase 4</p>\n<p>Factory testing</p>\n<p>Duration:</p>\n<p>1 week</p>\n<p>Phase 5</p>\n<p>Installation and commissioning</p>\n<p>Duration:</p>\n<p>2–4 weeks</p>\n<p>Estimated complete delivery cycle:</p>\n<p>8–16 weeks</p>\n<h2>Customer Value & Results</h2>\n<p>Operational benefits:</p>\n<p>Higher production speed<br>Lower labor costs<br>Reduced product handling errors<br>Better packaging consistency<br>Improved line stability</p>\n<p>Strategic benefits:</p>\n<p>Easier future expansion<br>Lower operational risk<br>Better production planning<br>Higher manufacturing flexibility</p>\n<p>Financial benefits:</p>\n<p>Lower cost per product<br>Faster ROI<br>Increased output capability</p>\n<h2>Conclusion</h2>\n<p>Understanding the complete cartoning and case packing workflow helps manufacturers make better investment decisions.</p>\n<p>Rather than selecting equipment individually, companies should focus on designing integrated production systems.</p>\n<p>Before selecting a packaging solution, manufacturers should evaluate:</p>\n<p>✓ Product type</p>\n<p>✓ Production capacity</p>\n<p>✓ Factory layout</p>\n<p>✓ Automation level</p>\n<p>✓ Future growth plans</p>\n<p>✓ Expected ROI</p>\n<p>If you are planning a packaging automation project, we can help design a complete packaging workflow tailored to your production requirements.</p>"
+  "contentHtml": "<h2>Project Overview</h2>\n<p>Packaging automation has evolved beyond standalone machines.</p>\n<p>Modern manufacturing increasingly requires integrated systems that improve production efficiency while reducing labor costs and operational risk.</p>\n<p>Understanding workflow structure becomes essential before investing in packaging equipment.</p>\n<h2>Key Points</h2>\n<ul>\n  <li>Complete Packaging Workflow Summary</li>\n  <li>Product Feeding</li>\n  <li>↓</li>\n  <li>Carton Forming</li>\n  <li>↓</li>\n  <li>Product Insertion</li>\n  <li>↓</li>\n  <li>Carton Closing</li>\n  <li>↓</li>\n  <li>Inspection</li>\n  <li>↓</li>\n  <li>Product Grouping</li>\n  <li>↓</li>\n  <li>Case Packing</li>\n  <li>↓</li>\n  <li>Case Sealing</li>\n  <li>↓</li>\n  <li>Finished Product Output</li>\n  <li>Typical production capacity:</li>\n  <li>Low speed:</li>\n  <li>30–60 cartons/min</li>\n  <li>Medium speed:</li>\n  <li>80–150 cartons/min</li>\n  <li>High speed:</li>\n  <li>200–400+ cartons/min</li>\n  <li>Applications:</li>\n  <li>Pharmaceuticals</li>\n  <li>Cosmetics</li>\n  <li>Healthcare products</li>\n  <li>Daily care products</li>\n  <li>Consumer goods</li>\n</ul>\n<h2>Implementation & Workflow</h2>\n<p>Typical project process:</p>\n<p>Phase 1</p>\n<p>Requirement analysis</p>\n<p>Duration:</p>\n<p>1–2 weeks</p>\n<p>Phase 2</p>\n<p>Workflow design</p>\n<p>Duration:</p>\n<p>2–3 weeks</p>\n<p>Phase 3</p>\n<p>Equipment manufacturing</p>\n<p>Duration:</p>\n<p>4–8 weeks</p>\n<p>Phase 4</p>\n<p>Factory testing</p>\n<p>Duration:</p>\n<p>1 week</p>\n<p>Phase 5</p>\n<p>Installation and commissioning</p>\n<p>Duration:</p>\n<p>2–4 weeks</p>\n<p>Estimated complete delivery cycle:</p>\n<p>8–16 weeks</p>\n<h2>Customer Value & Results</h2>\n<p>Operational benefits:</p>\n<p>Higher production speed<br>Lower labor costs<br>Reduced product handling errors<br>Better packaging consistency<br>Improved line stability</p>\n<p>Strategic benefits:</p>\n<p>Easier future expansion<br>Lower operational risk<br>Better production planning<br>Higher manufacturing flexibility</p>\n<p>Financial benefits:</p>\n<p>Lower cost per product<br>Faster ROI<br>Increased output capability</p>\n<h2>Conclusion</h2>\n<p>Understanding the complete cartoning and case packing workflow helps manufacturers make better investment decisions.</p>\n<p>Rather than selecting equipment individually, companies should focus on designing integrated production systems.</p>\n<p>Before selecting a packaging solution, manufacturers should evaluate:</p>\n<p>✓ Product type</p>\n<p>✓ Production capacity</p>\n<p>✓ Factory layout</p>\n<p>✓ Automation level</p>\n<p>✓ Future growth plans</p>\n<p>✓ Expected ROI</p>\n<p>If you are planning a packaging automation project, we can help design a complete packaging workflow tailored to your production requirements.</p>",
+  "coverLinkTarget": "/case/complete-cartoning-case-packing-line-for-pharmaceutical-beauty-health-daily-care-industries/",
+  "coverLinkAlt": "Automatic cartoning and case packing line"
 }

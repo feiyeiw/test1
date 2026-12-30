@@ -81,23 +81,25 @@
   ],
   "relatedProjects": [
     {
-      "title": "ASRS Warehouse Industry Applications Case Study",
-      "href": "How Manufacturing, E-commerce, Pharma & Food Industries Benefit from Automated Storage Systems"
+      "title": "Cold Storage ASRS Upgrade Case Study: 7,000 Pallet Positions at -25°C Automated Warehouse",
+      "href": "/case/cold-storage-asrs-upgrade-case-study-7-000-pallet-positions-at-25-c-automated-warehouse/"
+    },
+    {
+      "title": "Freeze-Dried Food Processing Plant Project: Reducing Product Loss Between Loading, Vacuum Drying and Packaging",
+      "href": "/case/freeze-dried-food-processing-plant-project-reducing-product-loss-between-loading-vacuum-dr/"
+    },
+    {
+      "title": "Industrial Bioreactor System Case Study: Automated Fermentation Engineering for Food, Biotechnology, and Pharmaceutical Production",
+      "href": "/case/industrial-bioreactor-system-case-study-automated-fermentation-engineering-for-food-biotec/"
     }
   ],
   "relatedSolutions": [
     {
-      "title": "How ASRS Warehouse Systems Improve Manufacturing Efficiency in Automotive and Electronics Factories",
-      "href": "blog/how-asrs-warehouse-systems-improve-manufacturing-efficiency-in-automotive-and-electronics-factories/"
-    },
-    {
-      "title": "E-commerce Fulfillment Automation: How ASRS Systems Enable Fast Order Processing and High-Volume Warehousing",
-      "href": "blog/e-commerce-fulfillment-automation-how-asrs-systems-enable-fast-order-processing-and-high-volume-warehousing/"
-    },
-    {
-      "title": "Pharmaceutical Warehouse Automation with ASRS: Ensuring 99.9% Inventory Accuracy and Full Traceability",
-      "href": "blog/pharmaceutical-warehouse-automation-with-asrs-ensuring-99-9-inventory-accuracy-and-full-traceability/"
+      "title": "How to Build an Automated Cold Storage Warehouse? Shuttle ASRS Cold Warehouse Project Guide",
+      "href": "/blog/how-to-build-an-automated-cold-storage-warehouse-shuttle-asrs-cold-warehouse-project-guide/"
     }
   ],
-  "contentHtml": "<h2>Project Overview</h2>\n<p>Food and beverage supply chains require strict control over temperature, timing, and product freshness.</p>\n<p>ASRS cold storage automation systems provide a fully integrated solution that ensures perishable goods are handled efficiently, safely, and with minimal human intervention.</p>\n<p>This case study explores how ASRS improves food logistics efficiency while reducing spoilage and operational costs.</p>\n<h2>Key Points</h2>\n<ul>\n  <li>Cold chain automation is essential for modern food logistics</li>\n  <li>ASRS reduces human exposure to low-temperature environments</li>\n  <li>FEFO logic ensures product freshness and reduces waste</li>\n  <li>Multi-zone temperature design increases system flexibility</li>\n  <li>Automation improves throughput and reduces handling delays</li>\n  <li>Real-time monitoring ensures compliance and safety</li>\n</ul>\n<h2>Implementation & Workflow</h2>\n<p>Implementation process includes:</p>\n<p>Food Industry Requirement Analysis<br>Temperature zones and throughput requirements</p>\n<p>System Design Phase<br>Cold storage layout planning</p>\n<p>Equipment Manufacturing<br>Stacker cranes, conveyors, AGVs</p>\n<p>Software Integration<br>WMS + ERP + refrigeration systems</p>\n<p>Installation &amp; Testing<br>Temperature and system validation</p>\n<p>Full Operation Launch<br>Automated cold storage warehouse goes live</p>\n<h2>Customer Value & Results</h2>\n<p>Food &amp; beverage companies benefit from:</p>\n<p>Reduced product spoilage and waste<br>Improved cold chain efficiency<br>Lower labor costs in cold environments<br>Faster order processing and dispatch<br>Better inventory accuracy and traceability<br>Higher warehouse operational stability</p>\n<h2>Conclusion</h2>\n<p>ASRS cold storage automation is becoming a critical infrastructure for food and beverage logistics worldwide.</p>\n<p>By combining temperature control, intelligent inventory management, and fully automated material handling, companies can significantly improve efficiency while reducing spoilage risk.</p>\n<p>If you are planning to build or upgrade a cold storage warehouse, ASRS provides a scalable and future-ready automation solution.</p>"
+  "contentHtml": "<h2>Project Overview</h2>\n<p>Food and beverage supply chains require strict control over temperature, timing, and product freshness.</p>\n<p>ASRS cold storage automation systems provide a fully integrated solution that ensures perishable goods are handled efficiently, safely, and with minimal human intervention.</p>\n<p>This case study explores how ASRS improves food logistics efficiency while reducing spoilage and operational costs.</p>\n<h2>Key Points</h2>\n<ul>\n  <li>Cold chain automation is essential for modern food logistics</li>\n  <li>ASRS reduces human exposure to low-temperature environments</li>\n  <li>FEFO logic ensures product freshness and reduces waste</li>\n  <li>Multi-zone temperature design increases system flexibility</li>\n  <li>Automation improves throughput and reduces handling delays</li>\n  <li>Real-time monitoring ensures compliance and safety</li>\n</ul>\n<h2>Implementation & Workflow</h2>\n<p>Implementation process includes:</p>\n<p>Food Industry Requirement Analysis<br>Temperature zones and throughput requirements</p>\n<p>System Design Phase<br>Cold storage layout planning</p>\n<p>Equipment Manufacturing<br>Stacker cranes, conveyors, AGVs</p>\n<p>Software Integration<br>WMS + ERP + refrigeration systems</p>\n<p>Installation &amp; Testing<br>Temperature and system validation</p>\n<p>Full Operation Launch<br>Automated cold storage warehouse goes live</p>\n<h2>Customer Value & Results</h2>\n<p>Food &amp; beverage companies benefit from:</p>\n<p>Reduced product spoilage and waste<br>Improved cold chain efficiency<br>Lower labor costs in cold environments<br>Faster order processing and dispatch<br>Better inventory accuracy and traceability<br>Higher warehouse operational stability</p>\n<h2>Conclusion</h2>\n<p>ASRS cold storage automation is becoming a critical infrastructure for food and beverage logistics worldwide.</p>\n<p>By combining temperature control, intelligent inventory management, and fully automated material handling, companies can significantly improve efficiency while reducing spoilage risk.</p>\n<p>If you are planning to build or upgrade a cold storage warehouse, ASRS provides a scalable and future-ready automation solution.</p>",
+  "coverLinkTarget": "/case/cold-storage-asrs-upgrade-case-study-7-000-pallet-positions-at-25-c-automated-warehouse/",
+  "coverLinkAlt": "Automated cold storage warehouse with shuttle ASRS racking"
 }

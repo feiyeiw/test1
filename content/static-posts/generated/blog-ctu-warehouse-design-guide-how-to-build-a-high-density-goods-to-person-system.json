@@ -96,42 +96,32 @@
   "relatedProjects": [
     {
       "title": "Goods-to-Person CTU Warehouse: Replace Manual Picking Completely?",
-      "href": "case/goods-to-person-ctu-warehouse-replace-manual-picking-completely/"
+      "href": "/case/goods-to-person-ctu-warehouse-replace-manual-picking-completely/"
     },
     {
-      "title": "ASRS Warehouse Industry Applications Case Study",
-      "href": "How Manufacturing, E-commerce, Pharma & Food Industries Benefit from Automated Storage Systems"
+      "title": "ASRS Warehouse Industry Applications Case Study | How Manufacturing, E-commerce, Pharma & Food Industries Benefit from Automated Storage Systems",
+      "href": "/case/asrs-warehouse-industry-applications-case-study-how-manufacturing-e-commerce-pharma-food-industries-benefit-from-automated-storage-systems/"
     },
     {
-      "title": "Mega ASRS Warehouse Case Study",
-      "href": "/case/mega-asrs-warehouse-case-study-12-000-system-with-50-000-storage-locations-1-000-tasks-hour/"
+      "title": "Complete ASRS Workflow Case Study | AMR + RGV + Stacker Crane Integrated Warehouse Automation System",
+      "href": "/case/complete-asrs-workflow-case-study-amr-rgv-stacker-crane-integrated-warehouse-automation-system/"
     }
   ],
   "relatedSolutions": [
     {
-      "title": "How Much Does a CTU Goods-to-Person Warehouse Cost in 2026?",
-      "href": "blog/how-much-does-a-ctu-goods-to-person-warehouse-cost-in-2026/"
+      "title": "Warehouse Automation Architecture Explained: How WMS, WCS, AMR, RGV and ASRS Work Together",
+      "href": "/blog/warehouse-automation-architecture-explained-how-wms-wcs-amr-rgv-and-asrs-work-together/"
     },
     {
-      "title": "CTU vs AMR vs ASRS: Which Goods-to-Person System Is Best for Warehouses?",
-      "href": "blog/ctu-vs-amr-vs-asrs-which-goods-to-person-system-is-best-for-warehouses/"
+      "title": "What Is a Mega ASRS Warehouse? System Structure, Cost & Real Project Breakdown (50,000 Storage Locations Explained)",
+      "href": "/blog/what-is-a-mega-asrs-warehouse-system-structure-cost-real-project-breakdown-50-000-storage-locations-explained/"
     },
     {
-      "title": "How Much Does a 33 ACR + 18 AMR Automated Warehouse Cost in 2026?",
-      "href": "blog/how-much-does-a-33-acr-18-amr-automated-warehouse-cost-in-2026/"
-    },
-    {
-      "title": "How to Design a High-Throughput ASRS Warehouse with ACR and AMR Robots",
-      "href": "blog/how-to-design-a-high-throughput-asrs-warehouse-with-acr-and-amr-robots/"
-    },
-    {
-      "title": "How Goods-to-Person Systems Increase Picking Efficiency by 300% in E-commerce Warehouses?",
-      "href": "blog/how-goods-to-person-systems-increase-picking-efficiency-by-300-in-e-commerce-warehouses/"
-    },
-    {
-      "title": "Can CTU Systems Replace 100% Manual Picking in Modern Warehouses?",
-      "href": "blog/can-ctu-systems-replace-100-manual-picking-in-modern-warehouses/"
+      "title": "Goods-to-Person Picking System Explained: How Automated Warehouses Improve Order Efficiency",
+      "href": "/blog/goods-to-person-picking-system-explained-how-automated-warehouses-improve-order-efficiency/"
     }
   ],
-  "contentHtml": "<h2>Project Overview</h2>\n<p>A CTU warehouse is not simply an automation upgrade—it is a fully engineered logistics ecosystem where storage, robotics, and software work as a unified system.</p>\n<p>The goal is to eliminate inefficiencies in traditional warehouse design and replace them with a high-density, goods-to-person operational model.</p>\n<h2>Key Points</h2>\n<ul>\n  <li>1️⃣ High-Density Design Principle</li>\n  <li>Key principle:</li>\n  <li>👉 maximize storage while preserving robot mobility efficiency</li>\n  <li>2️⃣ Zonal Architecture Design</li>\n  <li>A CTU warehouse is divided into:</li>\n  <li>Inbound zone</li>\n  <li>Storage zone</li>\n  <li>Picking zone</li>\n  <li>Outbound zone</li>\n  <li>3️⃣ Robot Traffic Optimization</li>\n  <li>Efficiency depends on:</li>\n  <li>Route planning</li>\n  <li>Task allocation logic</li>\n  <li>Congestion avoidance</li>\n  <li>4️⃣ Picking Station Design</li>\n  <li>Critica factors:</li>\n  <li>Ergonomics</li>\n  <li>Speed of verification</li>\n  <li>Parallel workstation scaling</li>\n  <li>5️⃣ Software Coordination Layer</li>\n  <li>WMS/WCS ensures:</li>\n  <li>Task scheduling</li>\n  <li>Inventory accuracy</li>\n  <li>System-wide optimization</li>\n</ul>\n<h2>Implementation & Workflow</h2>\n<p>Phase 1: Requirement Analysis (2–3 weeks)<br>SKU analysis<br>Throughput forecasting<br>Storage density targets</p>\n<p>Phase 2: System Layout Design (2–4 weeks)<br>Zoning architecture<br>Rack and robot configuration</p>\n<p>Phase 3: Engineering Integration (4–8 weeks)<br>Hardware installation<br>Software deployment (WMS/WCS/SCADA)</p>\n<p>Phase 4: System Deployment (2–4 weeks)<br>Commissioning<br>Testing and calibration</p>\n<p>Phase 5: Optimization (1–2 weeks)<br>Throughput tuning<br>Bottleneck elimination</p>\n<h2>Customer Value & Results</h2>\n<p>Operational Value:<br>High-density warehouse utilization<br>Stable goods-to-person workflow<br>Reduced manual handling dependency</p>\n<p>Financial Value:<br>Lower long-term labor cost<br>Improved ROI efficiency<br>Predictable operational scaling</p>\n<p>Strategic Value:<br>Future-proof warehouse architecture<br>Scalable automation framework<br>Competitive logistics advantage</p>\n<h2>Conclusion</h2>\n<p>A well-designed CTU warehouse is the foundation of high-performance Goods-to-Person automation.</p>\n<p>Success depends not just on robots, but on system-level design: layout, workflow, software coordination, and scalability planning.</p>\n<p>When properly engineered, CTU systems deliver:</p>\n<p>✓ Maximum storage density<br>✓ High-speed picking performance<br>✓ Scalable expansion capability<br>✓ Strong ROI within 18–36 months</p>\n<p>If you are planning a CTU warehouse project, we can design a full system layout and simulation model based on your SKU structure, order volume, and growth strategy.</p>"
+  "contentHtml": "<h2>Project Overview</h2>\n<p>A CTU warehouse is not simply an automation upgrade—it is a fully engineered logistics ecosystem where storage, robotics, and software work as a unified system.</p>\n<p>The goal is to eliminate inefficiencies in traditional warehouse design and replace them with a high-density, goods-to-person operational model.</p>\n<h2>Key Points</h2>\n<ul>\n  <li>1️⃣ High-Density Design Principle</li>\n  <li>Key principle:</li>\n  <li>👉 maximize storage while preserving robot mobility efficiency</li>\n  <li>2️⃣ Zonal Architecture Design</li>\n  <li>A CTU warehouse is divided into:</li>\n  <li>Inbound zone</li>\n  <li>Storage zone</li>\n  <li>Picking zone</li>\n  <li>Outbound zone</li>\n  <li>3️⃣ Robot Traffic Optimization</li>\n  <li>Efficiency depends on:</li>\n  <li>Route planning</li>\n  <li>Task allocation logic</li>\n  <li>Congestion avoidance</li>\n  <li>4️⃣ Picking Station Design</li>\n  <li>Critica factors:</li>\n  <li>Ergonomics</li>\n  <li>Speed of verification</li>\n  <li>Parallel workstation scaling</li>\n  <li>5️⃣ Software Coordination Layer</li>\n  <li>WMS/WCS ensures:</li>\n  <li>Task scheduling</li>\n  <li>Inventory accuracy</li>\n  <li>System-wide optimization</li>\n</ul>\n<h2>Implementation & Workflow</h2>\n<p>Phase 1: Requirement Analysis (2–3 weeks)<br>SKU analysis<br>Throughput forecasting<br>Storage density targets</p>\n<p>Phase 2: System Layout Design (2–4 weeks)<br>Zoning architecture<br>Rack and robot configuration</p>\n<p>Phase 3: Engineering Integration (4–8 weeks)<br>Hardware installation<br>Software deployment (WMS/WCS/SCADA)</p>\n<p>Phase 4: System Deployment (2–4 weeks)<br>Commissioning<br>Testing and calibration</p>\n<p>Phase 5: Optimization (1–2 weeks)<br>Throughput tuning<br>Bottleneck elimination</p>\n<h2>Customer Value & Results</h2>\n<p>Operational Value:<br>High-density warehouse utilization<br>Stable goods-to-person workflow<br>Reduced manual handling dependency</p>\n<p>Financial Value:<br>Lower long-term labor cost<br>Improved ROI efficiency<br>Predictable operational scaling</p>\n<p>Strategic Value:<br>Future-proof warehouse architecture<br>Scalable automation framework<br>Competitive logistics advantage</p>\n<h2>Conclusion</h2>\n<p>A well-designed CTU warehouse is the foundation of high-performance Goods-to-Person automation.</p>\n<p>Success depends not just on robots, but on system-level design: layout, workflow, software coordination, and scalability planning.</p>\n<p>When properly engineered, CTU systems deliver:</p>\n<p>✓ Maximum storage density<br>✓ High-speed picking performance<br>✓ Scalable expansion capability<br>✓ Strong ROI within 18–36 months</p>\n<p>If you are planning a CTU warehouse project, we can design a full system layout and simulation model based on your SKU structure, order volume, and growth strategy.</p>",
+  "coverLinkTarget": "/case/goods-to-person-ctu-warehouse-replace-manual-picking-completely/",
+  "coverLinkAlt": "Goods-to-person picking station with CTU warehouse system"
 }

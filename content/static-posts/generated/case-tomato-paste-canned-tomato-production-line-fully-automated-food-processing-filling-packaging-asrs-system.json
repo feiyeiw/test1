@@ -68,10 +68,33 @@
   ],
   "relatedProjects": [
     {
-      "title": "ASRS Warehouse Industry Applications Case Study",
-      "href": "How Manufacturing, E-commerce, Pharma & Food Industries Benefit from Automated Storage Systems"
+      "title": "Freeze-Dried Food Processing Plant Project: Reducing Product Loss Between Loading, Vacuum Drying and Packaging",
+      "href": "/case/freeze-dried-food-processing-plant-project-reducing-product-loss-between-loading-vacuum-dr/"
+    },
+    {
+      "title": "Cold Storage ASRS Upgrade Case Study: 7,000 Pallet Positions at -25°C Automated Warehouse",
+      "href": "/case/cold-storage-asrs-upgrade-case-study-7-000-pallet-positions-at-25-c-automated-warehouse/"
+    },
+    {
+      "title": "Fully Automatic Reel & Tray Vacuum Packaging Line | MES Integrated Aluminum Bag Packing System with Labeling & Traceability",
+      "href": "/case/fully-automatic-reel-tray-vacuum-packaging-line-with-mes-integration-and-smart-traceability-system/"
     }
   ],
-  "relatedSolutions": [],
-  "contentHtml": "<h2>Project Overview</h2>\n<p>This project demonstrates a fully integrated tomato processing and packaging production line designed for high-efficiency food manufacturing.</p>\n<p>The system combines food processing technology, automation control, and intelligent logistics to achieve end-to-end production automation.</p>\n<h2>Key Points</h2>\n<ul>\n  <li>Full-process automation from raw material to warehouse</li>\n  <li>Strict hygiene and food safety control design</li>\n  <li>Continuous production with stable temperature management</li>\n  <li>Integrated packaging and labeling automation</li>\n  <li>Robotics-based palletizing system</li>\n  <li>Seamless ASRS warehouse integration</li>\n  <li>High scalability for large food factories</li>\n</ul>\n<h2>Implementation & Workflow</h2>\n<p>Implementation includes:</p>\n<p>Production capacity and product specification analysis<br>Process flow design (washing to warehouse)<br>Equipment selection and system configuration<br>Hygiene and safety compliance design<br>Automation integration (PLC/MES/SCADA)<br>Packaging and logistics system setup<br>ASRS warehouse integration<br>System testing and commissioning</p>\n<h2>Customer Value & Results</h2>\n<p>This system delivers strong industrial and commercial value:</p>\n<p>Higher production efficiency and throughput<br>Lower labor dependency<br>Improved food safety compliance<br>Stable product quality across batches<br>Reduced operational cost<br>Fully automated logistics and warehousing<br>Scalable food manufacturing system<br>Strong ROI for large-scale food factories</p>\n<h2>Conclusion</h2>\n<p>Fully automated tomato processing lines represent the future of industrial food manufacturing, integrating production, packaging, and warehouse automation into a single intelligent system.</p>\n<p>If you are planning a food processing factory or upgrading an existing production line, we can support you with:</p>\n<p>Turnkey food production line design<br>Automation system integration<br>Packaging and filling line planning<br>ASRS warehouse integration<br>Cost and ROI analysis<br>Full project execution support</p>"
+  "relatedSolutions": [
+    {
+      "title": "How Automated Packaging and Palletizing Systems Reduce Labor in Food Manufacturing",
+      "href": "/blog/how-automated-packaging-and-palletizing-systems-reduce-labor-in-food-manufacturing/"
+    },
+    {
+      "title": "Smart Food Factory: How IoT and Automation Improve Tomato Processing Efficiency",
+      "href": "/blog/smart-food-factory-how-iot-and-automation-improve-tomato-processing-efficiency/"
+    },
+    {
+      "title": "Tomato Paste, Juice, Sauce, and Canned Food Production Lines: Which Processing System Fits Your Factory?",
+      "href": "/blog/tomato-paste-juice-sauce-and-canned-food-production-lines-which-processing-system-fits-your-factory/"
+    }
+  ],
+  "contentHtml": "<h2>Project Overview</h2>\n<p>This project demonstrates a fully integrated tomato processing and packaging production line designed for high-efficiency food manufacturing.</p>\n<p>The system combines food processing technology, automation control, and intelligent logistics to achieve end-to-end production automation.</p>\n<h2>Key Points</h2>\n<ul>\n  <li>Full-process automation from raw material to warehouse</li>\n  <li>Strict hygiene and food safety control design</li>\n  <li>Continuous production with stable temperature management</li>\n  <li>Integrated packaging and labeling automation</li>\n  <li>Robotics-based palletizing system</li>\n  <li>Seamless ASRS warehouse integration</li>\n  <li>High scalability for large food factories</li>\n</ul>\n<h2>Implementation & Workflow</h2>\n<p>Implementation includes:</p>\n<p>Production capacity and product specification analysis<br>Process flow design (washing to warehouse)<br>Equipment selection and system configuration<br>Hygiene and safety compliance design<br>Automation integration (PLC/MES/SCADA)<br>Packaging and logistics system setup<br>ASRS warehouse integration<br>System testing and commissioning</p>\n<h2>Customer Value & Results</h2>\n<p>This system delivers strong industrial and commercial value:</p>\n<p>Higher production efficiency and throughput<br>Lower labor dependency<br>Improved food safety compliance<br>Stable product quality across batches<br>Reduced operational cost<br>Fully automated logistics and warehousing<br>Scalable food manufacturing system<br>Strong ROI for large-scale food factories</p>\n<h2>Conclusion</h2>\n<p>Fully automated tomato processing lines represent the future of industrial food manufacturing, integrating production, packaging, and warehouse automation into a single intelligent system.</p>\n<p>If you are planning a food processing factory or upgrading an existing production line, we can support you with:</p>\n<p>Turnkey food production line design<br>Automation system integration<br>Packaging and filling line planning<br>ASRS warehouse integration<br>Cost and ROI analysis<br>Full project execution support</p>",
+  "coverLinkTarget": "/case/freeze-dried-food-processing-plant-project-reducing-product-loss-between-loading-vacuum-dr/",
+  "coverLinkAlt": "Tomato paste and canned food processing production line"
 }

@@ -75,35 +75,33 @@
   ],
   "relatedProjects": [
     {
-      "title": "Can 108 AMRs + 46 ACRs Replace Manual Picking? High-Density ASRS Automation Case Study",
-      "href": "case/can-108-amrs-46-acrs-replace-manual-picking-high-density-asrs-automation-case-study/"
-    },
-    {
-      "title": "ASRS Warehouse Industry Applications Case Study",
-      "href": "How Manufacturing, E-commerce, Pharma & Food Industries Benefit from Automated Storage Systems"
-    },
-    {
-      "title": "Mega ASRS Warehouse Case Study",
+      "title": "Mega ASRS Warehouse Case Study | 12,000㎡ System with 50,000 Storage Locations & 1,000 Tasks/Hour",
       "href": "/case/mega-asrs-warehouse-case-study-12-000-system-with-50-000-storage-locations-1-000-tasks-hour/"
+    },
+    {
+      "title": "Complete Kraft Paper Valve Bag Making Production Line | Printing, Tubing & Bottom Pasting",
+      "href": "/case/complete-kraft-paper-valve-bag-making-production-line-printing-tubing-bottom-pasting/"
+    },
+    {
+      "title": "4-Aisle Mini Load ASRS Warehouse | High SKU Automated Storage and Goods-to-Person Picking Solution",
+      "href": "/case/4-aisle-mini-load-asrs-warehouse-high-sku-automated-storage-and-goods-to-person-picking-solution/"
     }
   ],
   "relatedSolutions": [
     {
-      "title": "AMR vs ACR in ASRS Systems: Which Robot Type Improves Warehouse Efficiency More?",
-      "href": "blog/amr-vs-acr-in-asrs-systems-which-robot-type-improves-warehouse-efficiency-more/"
+      "title": "How Does a 12,000㎡ Automated Warehouse Handle 50,000 Storage Locations? Full ASRS System Explained",
+      "href": "/blog/how-does-a-12-000-automated-warehouse-handle-50-000-storage-locations-full-asrs-system-explained/"
     },
     {
-      "title": "ASRS Warehouse Cost Breakdown: How Much Does a 108 AMR + 46 ACR System Really Cost?",
-      "href": "blog/asrs-warehouse-cost-breakdown-how-much-does-a-108-amr-46-acr-system-really-cost/"
+      "title": "Smart Warehouse Case Study: How 129,000 Storage Locations Transform Supply Chain Efficiency",
+      "href": "/blog/smart-warehouse-case-study-how-129-000-storage-locations-transform-supply-chain-efficiency/"
     },
     {
-      "title": "ASRS Warehouse Design Guide 2026: How AI Scheduling Systems Improve 1,000+ Operations Per Hour Efficiency",
-      "href": "blog/asrs-warehouse-design-guide-2026-how-ai-scheduling-systems-improve-1-000-operations-per-hour-efficiency/"
-    },
-    {
-      "title": "ASRS Warehouse ROI Analysis: Why Automation Pays Back Faster Than Traditional Warehousing",
-      "href": "blog/asrs-warehouse-roi-analysis-why-automation-pays-back-faster-than-traditional-warehousing/"
+      "title": "Warehouse Automation Case Study: How a Mega ASRS System Reduced Labor and Increased Efficiency by 65%",
+      "href": "/blog/warehouse-automation-case-study-how-a-mega-asrs-system-reduced-labor-and-increased-efficiency-by-65/"
     }
   ],
-  "contentHtml": "<h2>Project Overview</h2>\n<p>This project represents a new generation of intelligent warehouse automation systems.</p>\n<p>Unlike traditional ASRS systems that focus only on storage density, this solution integrates robotic mobility, dynamic scheduling, and real-time warehouse intelligence to maximize both efficiency and scalability.</p>\n<p>It is designed for high-demand logistics environments where speed, accuracy, and flexibility are equally important.</p>\n<h2>Key Points</h2>\n<ul>\n  <li>1️⃣ High Throughput Performance</li>\n  <li>The system achieves 536 bins/hour, enabling fast order processing for large-scale operations.</li>\n  <li>2️⃣ Hybrid Robot Architecture</li>\n  <li>ACR handles vertical + rack storage</li>\n  <li>AMR handles horizontal transportation</li>\n  <li>This separation improves efficiency and reduces system bottlenecks.</li>\n  <li>3️⃣ High Storage Density</li>\n  <li>46,000 bin capacity</li>\n  <li>Dual-deep rack design increases density by 15%</li>\n  <li>4️⃣ Smart Warehouse Intelligence</li>\n  <li>3D SCADA system enables:</li>\n  <li>Real-time monitoring</li>\n  <li>System visualization</li>\n  <li>Predictive scheduling</li>\n  <li>5️⃣ 24/7 Autonomous Operation</li>\n  <li>With automatic charging systems, robots operate continuously without downtime.</li>\n</ul>\n<h2>Implementation & Workflow</h2>\n<p>Phase 1: System Design (2–4 weeks)<br>Warehouse layout + robot allocation planning</p>\n<p>Phase 2: Manufacturing (6–10 weeks)<br>Racking system + robot production</p>\n<p>Phase 3: Software Integration (3–6 weeks)<br>WMS + WCS + SCADA system integration</p>\n<p>Phase 4: Installation (2–4 weeks)<br>On-site assembly and system setup</p>\n<p>Phase 5: Commissioning (1–2 weeks)<br>Testing, optimization, and go-live support</p>\n<h2>Customer Value & Results</h2>\n<p>Operational Value:<br>Higher warehouse throughput<br>Reduced human labor dependency<br>Faster order fulfillment<br>Improved accuracy and traceability<br>Continuous 24/7 operation capability</p>\n<p>Strategic Value:<br>Scalable warehouse architecture<br>Future-ready automation system<br>Multi-warehouse coordination capability<br>Reduced operational risk</p>\n<p>Financial Value:<br>Lower long-term labor cost<br>Higher warehouse utilization efficiency<br>Faster ROI through throughput optimization</p>\n<h2>Conclusion</h2>\n<p>This 33 ACR + 18 AMR mega warehouse system demonstrates how modern logistics operations can achieve high throughput, high density, and full automation simultaneously.</p>\n<p>It is especially suitable for:</p>\n<p>E-commerce fulfillment centers<br>Third-party logistics (3PL)<br>Large distribution hubs<br>High SKU complexity warehouses</p>\n<p>Before designing a similar system, key factors must be evaluated:</p>\n<p>✓ Warehouse size and structure<br>✓ SKU quantity and turnover rate<br>✓ Throughput requirement<br>✓ Automation level<br>✓ Expansion strategy</p>\n<p>If you are planning a smart warehouse or ASRS automation project, we can help you design the system, simulate throughput, and estimate total investment.</p>"
+  "contentHtml": "<h2>Project Overview</h2>\n<p>This project represents a new generation of intelligent warehouse automation systems.</p>\n<p>Unlike traditional ASRS systems that focus only on storage density, this solution integrates robotic mobility, dynamic scheduling, and real-time warehouse intelligence to maximize both efficiency and scalability.</p>\n<p>It is designed for high-demand logistics environments where speed, accuracy, and flexibility are equally important.</p>\n<h2>Key Points</h2>\n<ul>\n  <li>1️⃣ High Throughput Performance</li>\n  <li>The system achieves 536 bins/hour, enabling fast order processing for large-scale operations.</li>\n  <li>2️⃣ Hybrid Robot Architecture</li>\n  <li>ACR handles vertical + rack storage</li>\n  <li>AMR handles horizontal transportation</li>\n  <li>This separation improves efficiency and reduces system bottlenecks.</li>\n  <li>3️⃣ High Storage Density</li>\n  <li>46,000 bin capacity</li>\n  <li>Dual-deep rack design increases density by 15%</li>\n  <li>4️⃣ Smart Warehouse Intelligence</li>\n  <li>3D SCADA system enables:</li>\n  <li>Real-time monitoring</li>\n  <li>System visualization</li>\n  <li>Predictive scheduling</li>\n  <li>5️⃣ 24/7 Autonomous Operation</li>\n  <li>With automatic charging systems, robots operate continuously without downtime.</li>\n</ul>\n<h2>Implementation & Workflow</h2>\n<p>Phase 1: System Design (2–4 weeks)<br>Warehouse layout + robot allocation planning</p>\n<p>Phase 2: Manufacturing (6–10 weeks)<br>Racking system + robot production</p>\n<p>Phase 3: Software Integration (3–6 weeks)<br>WMS + WCS + SCADA system integration</p>\n<p>Phase 4: Installation (2–4 weeks)<br>On-site assembly and system setup</p>\n<p>Phase 5: Commissioning (1–2 weeks)<br>Testing, optimization, and go-live support</p>\n<h2>Customer Value & Results</h2>\n<p>Operational Value:<br>Higher warehouse throughput<br>Reduced human labor dependency<br>Faster order fulfillment<br>Improved accuracy and traceability<br>Continuous 24/7 operation capability</p>\n<p>Strategic Value:<br>Scalable warehouse architecture<br>Future-ready automation system<br>Multi-warehouse coordination capability<br>Reduced operational risk</p>\n<p>Financial Value:<br>Lower long-term labor cost<br>Higher warehouse utilization efficiency<br>Faster ROI through throughput optimization</p>\n<h2>Conclusion</h2>\n<p>This 33 ACR + 18 AMR mega warehouse system demonstrates how modern logistics operations can achieve high throughput, high density, and full automation simultaneously.</p>\n<p>It is especially suitable for:</p>\n<p>E-commerce fulfillment centers<br>Third-party logistics (3PL)<br>Large distribution hubs<br>High SKU complexity warehouses</p>\n<p>Before designing a similar system, key factors must be evaluated:</p>\n<p>✓ Warehouse size and structure<br>✓ SKU quantity and turnover rate<br>✓ Throughput requirement<br>✓ Automation level<br>✓ Expansion strategy</p>\n<p>If you are planning a smart warehouse or ASRS automation project, we can help you design the system, simulate throughput, and estimate total investment.</p>",
+  "coverLinkTarget": "/case/mega-asrs-warehouse-case-study-12-000-system-with-50-000-storage-locations-1-000-tasks-hour/",
+  "coverLinkAlt": "High-density mega ASRS warehouse with high-bay racking"
 }

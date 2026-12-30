@@ -75,35 +75,33 @@
   ],
   "relatedProjects": [
     {
-      "title": "ASRS Warehouse Industry Applications Case Study",
-      "href": "How Manufacturing, E-commerce, Pharma & Food Industries Benefit from Automated Storage Systems"
+      "title": "Mega ASRS Warehouse Case Study | 12,000㎡ System with 50,000 Storage Locations & 1,000 Tasks/Hour",
+      "href": "/case/mega-asrs-warehouse-case-study-12-000-system-with-50-000-storage-locations-1-000-tasks-hour/"
     },
     {
-      "title": "Mega ASRS Warehouse Case Study",
-      "href": "/case/mega-asrs-warehouse-case-study-12-000-system-with-50-000-storage-locations-1-000-tasks-hour/"
+      "title": "Complete ASRS Workflow Case Study | AMR + RGV + Stacker Crane Integrated Warehouse Automation System",
+      "href": "/case/complete-asrs-workflow-case-study-amr-rgv-stacker-crane-integrated-warehouse-automation-system/"
+    },
+    {
+      "title": "536 Bins/Hour Mega Warehouse Automation Case | 33 ACR + 18 AMR Intelligent ASRS System",
+      "href": "/case/536-bins-hour-mega-warehouse-automation-case-33-acr-18-amr-intelligent-asrs-system/"
     }
   ],
   "relatedSolutions": [
     {
       "title": "What Is a Mega ASRS Warehouse? System Structure, Cost & Real Project Breakdown (50,000 Storage Locations Explained)",
-      "href": "blog/what-is-a-mega-asrs-warehouse-system-structure-cost-real-project-breakdown-50-000-storage-locations-explained/"
+      "href": "/blog/what-is-a-mega-asrs-warehouse-system-structure-cost-real-project-breakdown-50-000-storage-locations-explained/"
     },
     {
-      "title": "ASRS Warehouse Design Guide 2026: How AI Scheduling Systems Improve 1,000+ Operations Per Hour Efficiency",
-      "href": "blog/asrs-warehouse-design-guide-2026-how-ai-scheduling-systems-improve-1-000-operations-per-hour-efficiency/"
+      "title": "High-Density Warehouse Design: How 8.6m Racking Systems Double Storage Capacity",
+      "href": "/blog/high-density-warehouse-design-how-8-6m-racking-systems-double-storage-capacity/"
     },
     {
-      "title": "Warehouse Automation Case Study: How a Mega ASRS System Reduced Labor and Increased Efficiency by 65%",
-      "href": "blog/warehouse-automation-case-study-how-a-mega-asrs-system-reduced-labor-and-increased-efficiency-by-65/"
-    },
-    {
-      "title": "High-Density ASRS Storage System Explained: How to Store 45,000+ SKUs in One Intelligent Warehouse",
-      "href": "blog/high-density-asrs-storage-system-explained-how-to-store-45-000-skus-in-one-intelligent-warehouse/"
-    },
-    {
-      "title": "Smart Logistics System Design: How AI and ASRS Integration Create Zero-Delay Warehouse Operations",
-      "href": "blog/smart-logistics-system-design-how-ai-and-asrs-integration-create-zero-delay-warehouse-operations/"
+      "title": "Smart Warehouse Case Study: How 129,000 Storage Locations Transform Supply Chain Efficiency",
+      "href": "/blog/smart-warehouse-case-study-how-129-000-storage-locations-transform-supply-chain-efficiency/"
     }
   ],
-  "contentHtml": "<h2>Project Overview</h2>\n<p>A 12,000㎡ automated warehouse represents a mid-to-large scale intelligent logistics facility designed for high SKU complexity.</p>\n<p>It integrates ASRS automation, AI scheduling, and multi-zone storage design to eliminate traditional warehouse inefficiencies and enable continuous, high-speed logistics operations.</p>\n<h2>Key Points</h2>\n<ul>\n  <li>12,000㎡ large-scale warehouse architecture</li>\n  <li>50,000+ storage locations supported</li>\n  <li>AI-driven logistics optimization system</li>\n  <li>Multi-zone distributed storage strategy</li>\n  <li>Fully automated inbound and outbound flow</li>\n  <li>High throughput (1,000 tasks/hour level)</li>\n  <li>Seamless system integration (WMS/WES/ERP)</li>\n  <li>Designed for high-SKU complexity environments</li>\n</ul>\n<h2>Implementation & Workflow</h2>\n<p>Implementation process includes:</p>\n<p>Warehouse requirement analysis &amp; SKU classificationLayout design (vertical + zoning optimization)ASRS system selection and configurationAI scheduling system deploymentSoftware integration (WMS/WES/ERP)Hardware installation and calibrationSystem simulation and stress testingFull commissioning and optimization tuning</p>\n<h2>Customer Value & Results</h2>\n<p>This system delivers strong industrial value:</p>\n<p>Enables large-scale SKU management without congestionReduces operational labor requirements significantlyIncreases warehouse throughput and efficiencyImproves inventory accuracy and traceabilityEnhances supply chain responsivenessMaximizes warehouse space utilizationSupports scalable logistics expansion</p>\n<h2>Conclusion</h2>\n<p>A 12,000㎡ ASRS warehouse is not just storage infrastructure—it is a fully intelligent logistics engine powered by AI and automation.</p>\n<p>It enables enterprises to transition from manual warehouse operations to fully autonomous logistics systems.</p>\n<p>If you are planning a similar ASRS warehouse project, we can support you with:</p>\n<p>System designLayout planningCost estimationFull project execution</p>"
+  "contentHtml": "<h2>Project Overview</h2>\n<p>A 12,000㎡ automated warehouse represents a mid-to-large scale intelligent logistics facility designed for high SKU complexity.</p>\n<p>It integrates ASRS automation, AI scheduling, and multi-zone storage design to eliminate traditional warehouse inefficiencies and enable continuous, high-speed logistics operations.</p>\n<h2>Key Points</h2>\n<ul>\n  <li>12,000㎡ large-scale warehouse architecture</li>\n  <li>50,000+ storage locations supported</li>\n  <li>AI-driven logistics optimization system</li>\n  <li>Multi-zone distributed storage strategy</li>\n  <li>Fully automated inbound and outbound flow</li>\n  <li>High throughput (1,000 tasks/hour level)</li>\n  <li>Seamless system integration (WMS/WES/ERP)</li>\n  <li>Designed for high-SKU complexity environments</li>\n</ul>\n<h2>Implementation & Workflow</h2>\n<p>Implementation process includes:</p>\n<p>Warehouse requirement analysis &amp; SKU classificationLayout design (vertical + zoning optimization)ASRS system selection and configurationAI scheduling system deploymentSoftware integration (WMS/WES/ERP)Hardware installation and calibrationSystem simulation and stress testingFull commissioning and optimization tuning</p>\n<h2>Customer Value & Results</h2>\n<p>This system delivers strong industrial value:</p>\n<p>Enables large-scale SKU management without congestionReduces operational labor requirements significantlyIncreases warehouse throughput and efficiencyImproves inventory accuracy and traceabilityEnhances supply chain responsivenessMaximizes warehouse space utilizationSupports scalable logistics expansion</p>\n<h2>Conclusion</h2>\n<p>A 12,000㎡ ASRS warehouse is not just storage infrastructure—it is a fully intelligent logistics engine powered by AI and automation.</p>\n<p>It enables enterprises to transition from manual warehouse operations to fully autonomous logistics systems.</p>\n<p>If you are planning a similar ASRS warehouse project, we can support you with:</p>\n<p>System designLayout planningCost estimationFull project execution</p>",
+  "coverLinkTarget": "/case/mega-asrs-warehouse-case-study-12-000-system-with-50-000-storage-locations-1-000-tasks-hour/",
+  "coverLinkAlt": "High-density mega ASRS warehouse with high-bay racking"
 }

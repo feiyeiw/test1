@@ -41,68 +41,54 @@
   "solutionDetail": "ASRS automation improves ROI through:\n\n8.1 Labor cost elimination via robotic systems\n8.2 Space optimization using high-density storage\n8.3 Faster throughput with AI-driven logistics\n8.4 Reduced operational errors and losses\n8.5 Scalable automation architecture\n8.6 Real-time inventory visibility\n8.7 Optimized warehouse workflow design\n8.8 System-wide efficiency integration",
   "layoutWorkflow": "9.1 Labor savings from reduced manual picking\n9.2 Space savings from vertical storage optimization\n9.3 Speed gains from AMR + ACR automation\n9.4 Reduced error cost from automated tracking\n9.5 Lower energy and operational overhead\n9.6 Improved order fulfillment cycle time\n9.7 Increased throughput per square meter\n9.8 Combined effect leads to accelerated payback period",
   "results": [
-    "10.1 Typical payback period: 18–36 months",
-    "10.2 Labor cost reduced by 50–85%",
-    "10.3 Warehouse efficiency increased by 200–400%",
-    "10.4 Storage capacity increased by 2–5x",
-    "10.5 Order accuracy improved to 99.9%",
-    "10.6 Operational downtime significantly reduced",
-    "10.7 Higher scalability with same footprint",
-    "10.8 Long-term ROI significantly higher than manual systems"
+    "1 Typical payback period: 18–36 months",
+    "2 Labor cost reduced by 50–85%",
+    "3 Warehouse efficiency increased by 200–400%",
+    "4 Storage capacity increased by 2–5x",
+    "5 Order accuracy improved to 99.9%",
+    "6 Operational downtime significantly reduced",
+    "7 Higher scalability with same footprint",
+    "8 Long-term ROI significantly higher than manual systems"
   ],
   "equipmentList": [
-    "11.1 Labor cost reduction (largest savings factor)",
-    "11.2 Space optimization savings (land + facility cost)",
-    "11.3 Efficiency gain (throughput increase)",
-    "11.4 Error reduction savings (inventory + damage loss)",
-    "11.5 Energy optimization via automation systems",
-    "11.6 Maintenance cost vs manual labor cost comparison",
-    "11.7 Software + system amortization",
-    "11.8 Long-term scalability value"
+    "1 Labor cost reduction (largest savings factor)",
+    "2 Space optimization savings (land + facility cost)",
+    "3 Efficiency gain (throughput increase)",
+    "4 Error reduction savings (inventory + damage loss)",
+    "5 Energy optimization via automation systems",
+    "6 Maintenance cost vs manual labor cost comparison",
+    "7 Software + system amortization",
+    "8 Long-term scalability value"
   ],
   "relatedProjects": [
     {
       "title": "Can 108 AMRs + 46 ACRs Replace Manual Picking? High-Density ASRS Automation Case Study",
-      "href": "case/can-108-amrs-46-acrs-replace-manual-picking-high-density-asrs-automation-case-study/"
+      "href": "/case/can-108-amrs-46-acrs-replace-manual-picking-high-density-asrs-automation-case-study/"
     },
     {
-      "title": "Mega ASRS Warehouse Case Study",
-      "href": "/case/mega-asrs-warehouse-case-study-12-000-system-with-50-000-storage-locations-1-000-tasks-hour/"
+      "title": "Heavy-Duty ASRS for Chemical Drums: How Stacker Cranes Handle Extreme Loads",
+      "href": "/case/heavy-duty-asrs-for-chemical-drums-how-stacker-cranes-handle-extreme-loads/"
     },
     {
-      "title": "ASRS Warehouse Industry Applications Case Study",
-      "href": "How Manufacturing, E-commerce, Pharma & Food Industries Benefit from Automated Storage Systems"
+      "title": "Cold Storage ASRS Upgrade Case Study: 7,000 Pallet Positions at -25°C Automated Warehouse",
+      "href": "/case/cold-storage-asrs-upgrade-case-study-7-000-pallet-positions-at-25-c-automated-warehouse/"
     }
   ],
   "relatedSolutions": [
     {
-      "title": "AMR vs ACR in ASRS Systems: Which Robot Type Improves Warehouse Efficiency More?",
-      "href": "blog/amr-vs-acr-in-asrs-systems-which-robot-type-improves-warehouse-efficiency-more/"
+      "title": "How Much Does a 33 ACR + 18 AMR Automated Warehouse Cost in 2026?",
+      "href": "/blog/how-much-does-a-33-acr-18-amr-automated-warehouse-cost-in-2026/"
     },
     {
-      "title": "How a 129,000 Storage Location ASRS Warehouse Is Designed: Layout & Engineering Explained",
-      "href": "blog/how-a-129-000-storage-location-asrs-warehouse-is-designed-layout-engineering-explained/"
+      "title": "How Much Does a Complete ASRS Warehouse System Cost ?",
+      "href": "/blog/how-much-does-a-complete-asrs-warehouse-system-cost/"
     },
     {
-      "title": "ASRS Warehouse Cost Breakdown: How Much Does a 108 AMR + 46 ACR System Really Cost?",
-      "href": "blog/asrs-warehouse-cost-breakdown-how-much-does-a-108-amr-46-acr-system-really-cost/"
-    },
-    {
-      "title": "Goods-to-Person System Explained: Why Manual Picking Is No Longer Competitive",
-      "href": "blog/goods-to-person-system-explained-why-manual-picking-is-no-longer-competitive/"
-    },
-    {
-      "title": "How WMS + MES Integration Powers Real-Time Smart Warehouse Operations",
-      "href": "blog/how-wms-mes-integration-powers-real-time-smart-warehouse-operations/"
-    },
-    {
-      "title": "High-Density Warehouse Design: How 8.6m Racking Systems Double Storage Capacity",
-      "href": "blog/high-density-warehouse-design-how-8-6m-racking-systems-double-storage-capacity/"
-    },
-    {
-      "title": "AMR Fleet Management System: How 108 Robots Are Coordinated in Real-Time",
-      "href": "blog/amr-fleet-management-system-how-108-robots-are-coordinated-in-real-time/"
+      "title": "Is a Fully Automated ASRS Warehouse Worth the Investment? ROI, Cost & Long-Term Benefits",
+      "href": "/blog/is-a-fully-automated-asrs-warehouse-worth-the-investment-roi-cost-long-term-benefits/"
     }
   ],
-  "contentHtml": "<h2>Project Overview</h2>\n<p>12.1 ROI is the most important factor in ASRS investment decisions<br>12.2 Automation must be evaluated beyond equipment cost<br>12.3 True value comes from system-level optimization<br>12.4 ASRS provides multi-dimensional financial benefits</p>\n<h2>Key Points</h2>\n<ul>\n  <li>13.1 AMR fleet system = central brain of warehouse robotics</li>\n  <li>13.2 AI path planning prevents collisions and delays</li>\n  <li>13.3 Congestion control ensures smooth traffic flow</li>\n  <li>13.4 Task allocation is dynamic and real-time</li>\n  <li>13.5 Multi-robot coordination improves scalability</li>\n  <li>13.6 WMS + FMS integration is essential</li>\n  <li>13.7 System adapts to changing warehouse conditions</li>\n</ul>\n<h2>Implementation & Workflow</h2>\n<p>14.1 Warehouse baseline cost analysis<br>14.2 Labor structure evaluation<br>14.3 Space utilization assessment<br>14.4 ASRS system design simulation<br>14.5 AMR + ACR configuration planning<br>14.6 ROI modeling and scenario simulation<br>14.7 Investment optimization planning<br>14.8 Final system deployment strategy</p>\n<h2>Customer Value & Results</h2>\n<p>15.1 Faster ROI compared to traditional warehouses<br>15.2 Significant reduction in operational cost<br>15.3 Increased warehouse productivity and output<br>15.4 Better capital efficiency for investors<br>15.5 Reduced long-term labor dependency<br>15.6 Higher warehouse scalability<br>15.7 Improved business competitiveness<br>15.8 Stable long-term financial returns</p>\n<h2>Conclusion</h2>\n<p>16.1 ASRS systems deliver measurable and predictable ROI advantages<br>16.2 Automation is no longer a cost, but a productivity investment</p>\n<p>If you are planning a warehouse automation project, we can support you with:</p>\n<p>16.3 ROI analysis and investment feasibility study<br>16.4 ASRS system design and engineering planning<br>16.5 AMR + ACR configuration optimization<br>16.6 Warehouse layout and throughput simulation<br>16.7 Cost-benefit modeling for automation projects<br>16.8 Turnkey ASRS implementation solutions</p>"
+  "contentHtml": "<h2>Project Overview</h2>\n<p>12.1 ROI is the most important factor in ASRS investment decisions<br>12.2 Automation must be evaluated beyond equipment cost<br>12.3 True value comes from system-level optimization<br>12.4 ASRS provides multi-dimensional financial benefits</p>\n<h2>Key Points</h2>\n<ul>\n  <li>13.1 AMR fleet system = central brain of warehouse robotics</li>\n  <li>13.2 AI path planning prevents collisions and delays</li>\n  <li>13.3 Congestion control ensures smooth traffic flow</li>\n  <li>13.4 Task allocation is dynamic and real-time</li>\n  <li>13.5 Multi-robot coordination improves scalability</li>\n  <li>13.6 WMS + FMS integration is essential</li>\n  <li>13.7 System adapts to changing warehouse conditions</li>\n</ul>\n<h2>Implementation & Workflow</h2>\n<p>14.1 Warehouse baseline cost analysis<br>14.2 Labor structure evaluation<br>14.3 Space utilization assessment<br>14.4 ASRS system design simulation<br>14.5 AMR + ACR configuration planning<br>14.6 ROI modeling and scenario simulation<br>14.7 Investment optimization planning<br>14.8 Final system deployment strategy</p>\n<h2>Customer Value & Results</h2>\n<p>15.1 Faster ROI compared to traditional warehouses<br>15.2 Significant reduction in operational cost<br>15.3 Increased warehouse productivity and output<br>15.4 Better capital efficiency for investors<br>15.5 Reduced long-term labor dependency<br>15.6 Higher warehouse scalability<br>15.7 Improved business competitiveness<br>15.8 Stable long-term financial returns</p>\n<h2>Conclusion</h2>\n<p>16.1 ASRS systems deliver measurable and predictable ROI advantages<br>16.2 Automation is no longer a cost, but a productivity investment</p>\n<p>If you are planning a warehouse automation project, we can support you with:</p>\n<p>16.3 ROI analysis and investment feasibility study<br>16.4 ASRS system design and engineering planning<br>16.5 AMR + ACR configuration optimization<br>16.6 Warehouse layout and throughput simulation<br>16.7 Cost-benefit modeling for automation projects<br>16.8 Turnkey ASRS implementation solutions</p>",
+  "coverLinkTarget": "/case/can-108-amrs-46-acrs-replace-manual-picking-high-density-asrs-automation-case-study/",
+  "coverLinkAlt": "Automated ASRS warehouse system with stacker cranes and conveyors"
 }

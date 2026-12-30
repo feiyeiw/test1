@@ -41,41 +41,56 @@
   "solutionDetail": "The hybrid AMR + ACR ASRS architecture solves these issues:\n\n8.1 AMRs handle horizontal transportation between warehouse zones\n8.2 ACR robots manage vertical storage and retrieval operations\n8.3 System enables true goods-to-person workflow\n8.4 WMS dynamically assigns tasks between AMR and ACR layers\n8.5 AI scheduling prevents congestion and delays\n8.6 Multi-layer rack system maximizes storage density\n8.7 Real-time synchronization of inventory and operations\n8.8 Fully automated picking with minimal human intervention",
   "layoutWorkflow": "9.1 Goods enter warehouse and are scanned into WMS system\n9.2 ACR robots store items into high-density vertical racks\n9.3 AMRs transport goods between storage zones and picking stations\n9.4 System assigns retrieval tasks based on order priority\n9.5 ACR retrieves goods from storage racks\n9.6 AMR delivers goods to picking or packing stations\n9.7 Workers perform confirmation at goods-to-person stations\n9.8 System updates inventory in real time",
   "results": [
-    "10.1 Picking efficiency improved by 200–400%",
-    "10.2 Labor cost reduced by 50–80%",
-    "10.3 Warehouse space utilization significantly increased",
-    "10.4 Order accuracy improved to near 99.9%",
-    "10.5 Faster inbound and outbound logistics cycles",
-    "10.6 Reduced congestion in warehouse operations",
-    "10.7 Higher scalability for large SKUs and high throughput",
-    "10.8 Strong ROI within 18–36 months depending on scale"
+    "1 Picking efficiency improved by 200–400%",
+    "2 Labor cost reduced by 50–80%",
+    "3 Warehouse space utilization significantly increased",
+    "4 Order accuracy improved to near 99.9%",
+    "5 Faster inbound and outbound logistics cycles",
+    "6 Reduced congestion in warehouse operations",
+    "7 Higher scalability for large SKUs and high throughput",
+    "8 Strong ROI within 18–36 months depending on scale"
   ],
   "equipmentList": [
-    "11.1 AMR fleet system (horizontal transport robots)",
-    "11.2 ACR robotic storage system (vertical handling robots)",
-    "11.3 High-density storage rack structure (8.6m+)",
-    "11.4 WMS warehouse management system",
-    "11.5 AI task scheduling engine",
-    "11.6 IoT warehouse monitoring system",
-    "11.7 Conveyor and transfer stations",
-    "11.8 Picking workstation system",
-    "11.9 Safety and collision avoidance system",
-    "11.10 Central control server system"
+    "1 AMR fleet system (horizontal transport robots)",
+    "2 ACR robotic storage system (vertical handling robots)",
+    "3 High-density storage rack structure (8.6m+)",
+    "4 WMS warehouse management system",
+    "5 AI task scheduling engine",
+    "6 IoT warehouse monitoring system",
+    "7 Conveyor and transfer stations",
+    "8 Picking workstation system",
+    "9 Safety and collision avoidance system",
+    "10 Central control server system"
   ],
   "relatedProjects": [
     {
-      "title": "Can 108 AMRs + 46 ACRs Replace Manual Picking? High-Density ASRS Automation Case Study",
-      "href": "case/can-108-amrs-46-acrs-replace-manual-picking-high-density-asrs-automation-case-study/"
+      "title": "Complete ASRS Workflow Case Study | AMR + RGV + Stacker Crane Integrated Warehouse Automation System",
+      "href": "/case/complete-asrs-workflow-case-study-amr-rgv-stacker-crane-integrated-warehouse-automation-system/"
     },
     {
-      "title": "Mega ASRS Warehouse Case Study",
-      "href": "/case/mega-asrs-warehouse-case-study-12-000-system-with-50-000-storage-locations-1-000-tasks-hour/"
+      "title": "ASRS Warehouse Industry Applications Case Study | How Manufacturing, E-commerce, Pharma & Food Industries Benefit from Automated Storage Systems",
+      "href": "/case/asrs-warehouse-industry-applications-case-study-how-manufacturing-e-commerce-pharma-food-industries-benefit-from-automated-storage-systems/"
     },
     {
-      "title": "ASRS Warehouse Industry Applications Case Study",
-      "href": "How Manufacturing, E-commerce, Pharma & Food Industries Benefit from Automated Storage Systems"
+      "title": "Automatic Truck Loading System: 3-Minute Full Truck Unloading with AGV & Conveyor",
+      "href": "/case/automatic-truck-loading-system-3-minute-full-truck-unloading-with-agv-conveyor/"
     }
   ],
-  "relatedSolutions": [],
-  "contentHtml": "<h2>Project Overview</h2>\n<p>12.1 Modern ASRS systems require hybrid robot architecture<br>12.2 AMR and ACR serve different but complementary roles<br>12.3 Large-scale warehouses cannot rely on single automation models<br>12.4 Hybrid systems enable true intelligent logistics transformation</p>\n<h2>Key Points</h2>\n<ul>\n  <li>13.1 AMR = horizontal logistics movement</li>\n  <li>13.2 ACR = vertical storage and retrieval</li>\n  <li>13.3 Hybrid system eliminates warehouse bottlenecks</li>\n  <li>13.4 System improves space utilization and speed simultaneously</li>\n  <li>13.5 WMS ensures coordination between all robotic layers</li>\n  <li>13.6 AI scheduling prevents traffic congestion</li>\n  <li>13.7 Goods-to-person model replaces manual picking</li>\n</ul>\n<h2>Implementation & Workflow</h2>\n<p>14.1 Warehouse capacity and SKU analysis<br>14.2 AMR + ACR system architecture design<br>14.3 Rack structure engineering and layout planning<br>14.4 WMS system integration and configuration<br>14.5 Robot fleet deployment and calibration<br>14.6 AI scheduling system optimization<br>14.7 Simulation testing and logistics flow validation<br>14.8 Full system commissioning and tuning</p>\n<h2>Customer Value & Results</h2>\n<p>15.1 Significant reduction in manual labor dependency<br>15.2 Dramatic improvement in warehouse efficiency<br>15.3 Higher storage density and space utilization<br>15.4 Improved order accuracy and traceability<br>15.5 Scalable system architecture for future expansion<br>15.6 Lower long-term operational costs<br>15.7 More stable and predictable warehouse performance<br>15.8 Strong ROI for large-scale automation investment</p>\n<h2>Conclusion</h2>\n<p>16.1 AMR + ACR hybrid systems represent the future of ASRS warehouse automation<br>16.2 They combine flexibility, density, and speed in one integrated system</p>\n<p>If you are planning a warehouse automation project, we can support you with:</p>\n<p>16.3 ASRS system design and engineering consultation<br>16.4 AMR + ACR integration planning<br>16.5 Warehouse layout optimization and simulation<br>16.6 Investment cost estimation and ROI analysis<br>16.7 Full turnkey project execution support<br>16.8 Smart warehouse transformation strategy</p>"
+  "relatedSolutions": [
+    {
+      "title": "How 536 Bins/Hour Warehouse Automation Improves Fulfillment Efficiency by 300%",
+      "href": "/blog/how-536-bins-hour-warehouse-automation-improves-fulfillment-efficiency-by-300/"
+    },
+    {
+      "title": "How a 33 ACR + 18 AMR Warehouse System Works Step by Step",
+      "href": "/blog/how-a-33-acr-18-amr-warehouse-system-works-step-by-step/"
+    },
+    {
+      "title": "How to Design a High-Throughput ASRS Warehouse with ACR and AMR Robots",
+      "href": "/blog/how-to-design-a-high-throughput-asrs-warehouse-with-acr-and-amr-robots/"
+    }
+  ],
+  "contentHtml": "<h2>Project Overview</h2>\n<p>12.1 Modern ASRS systems require hybrid robot architecture<br>12.2 AMR and ACR serve different but complementary roles<br>12.3 Large-scale warehouses cannot rely on single automation models<br>12.4 Hybrid systems enable true intelligent logistics transformation</p>\n<h2>Key Points</h2>\n<ul>\n  <li>13.1 AMR = horizontal logistics movement</li>\n  <li>13.2 ACR = vertical storage and retrieval</li>\n  <li>13.3 Hybrid system eliminates warehouse bottlenecks</li>\n  <li>13.4 System improves space utilization and speed simultaneously</li>\n  <li>13.5 WMS ensures coordination between all robotic layers</li>\n  <li>13.6 AI scheduling prevents traffic congestion</li>\n  <li>13.7 Goods-to-person model replaces manual picking</li>\n</ul>\n<h2>Implementation & Workflow</h2>\n<p>14.1 Warehouse capacity and SKU analysis<br>14.2 AMR + ACR system architecture design<br>14.3 Rack structure engineering and layout planning<br>14.4 WMS system integration and configuration<br>14.5 Robot fleet deployment and calibration<br>14.6 AI scheduling system optimization<br>14.7 Simulation testing and logistics flow validation<br>14.8 Full system commissioning and tuning</p>\n<h2>Customer Value & Results</h2>\n<p>15.1 Significant reduction in manual labor dependency<br>15.2 Dramatic improvement in warehouse efficiency<br>15.3 Higher storage density and space utilization<br>15.4 Improved order accuracy and traceability<br>15.5 Scalable system architecture for future expansion<br>15.6 Lower long-term operational costs<br>15.7 More stable and predictable warehouse performance<br>15.8 Strong ROI for large-scale automation investment</p>\n<h2>Conclusion</h2>\n<p>16.1 AMR + ACR hybrid systems represent the future of ASRS warehouse automation<br>16.2 They combine flexibility, density, and speed in one integrated system</p>\n<p>If you are planning a warehouse automation project, we can support you with:</p>\n<p>16.3 ASRS system design and engineering consultation<br>16.4 AMR + ACR integration planning<br>16.5 Warehouse layout optimization and simulation<br>16.6 Investment cost estimation and ROI analysis<br>16.7 Full turnkey project execution support<br>16.8 Smart warehouse transformation strategy</p>",
+  "coverLinkTarget": "/case/complete-asrs-workflow-case-study-amr-rgv-stacker-crane-integrated-warehouse-automation-system/",
+  "coverLinkAlt": "Integrated ASRS warehouse with AMR, RGV and stacker cranes"
 }

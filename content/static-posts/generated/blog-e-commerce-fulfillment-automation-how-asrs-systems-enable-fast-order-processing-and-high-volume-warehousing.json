@@ -81,15 +81,33 @@
   ],
   "relatedProjects": [
     {
-      "title": "ASRS Warehouse Industry Applications Case Study",
-      "href": "How Manufacturing, E-commerce, Pharma & Food Industries Benefit from Automated Storage Systems"
+      "title": "4-Aisle Mini Load ASRS Warehouse | High SKU Automated Storage and Goods-to-Person Picking Solution",
+      "href": "/case/4-aisle-mini-load-asrs-warehouse-high-sku-automated-storage-and-goods-to-person-picking-solution/"
+    },
+    {
+      "title": "Fully Automatic Paper Cup Production Line | Intelligent Cup Forming, Inspection, Sterilization and Packaging System",
+      "href": "/case/fully-automatic-paper-cup-production-line-intelligent-cup-forming-inspection-sterilization-and-packaging-system/"
+    },
+    {
+      "title": "Automated Conveyor System for Beverage Production Line | Smart Factory Material Handling Solution",
+      "href": "/case/automated-conveyor-system-for-beverage-production-line-smart-factory-material-handling-solution/"
     }
   ],
   "relatedSolutions": [
     {
-      "title": "How ASRS Warehouse Systems Improve Manufacturing Efficiency in Automotive and Electronics Factories",
-      "href": "blog/how-asrs-warehouse-systems-improve-manufacturing-efficiency-in-automotive-and-electronics-factories/"
+      "title": "How Much Does a Mini Load ASRS Cost? Complete Investment Guide for Automated Bin Storage Systems",
+      "href": "/blog/how-much-does-a-mini-load-asrs-cost-complete-investment-guide-for-automated-bin-storage-systems/"
+    },
+    {
+      "title": "Mini Load ASRS vs Traditional Warehouse: Why High SKU Warehouses Are Moving Toward Automation",
+      "href": "/blog/mini-load-asrs-vs-traditional-warehouse-why-high-sku-warehouses-are-moving-toward-automation/"
+    },
+    {
+      "title": "Best ASRS Warehouse Solution for E-commerce and High SKU Distribution Centers",
+      "href": "/blog/best-asrs-warehouse-solution-for-e-commerce-and-high-sku-distribution-centers/"
     }
   ],
-  "contentHtml": "<h2>Project Overview</h2>\n<p>The explosive growth of e-commerce has fundamentally changed warehouse logistics requirements.</p>\n<p>Modern fulfillment centers must handle thousands of orders per hour while maintaining accuracy, speed, and scalability.</p>\n<p>ASRS technology provides a fully automated infrastructure that connects inventory storage, order processing, and outbound logistics into a unified intelligent system.</p>\n<h2>Key Points</h2>\n<ul>\n  <li>E-commerce warehouses require high-speed automation, not manual labor</li>\n  <li>ASRS enables scalable order fulfillment without adding labor cost</li>\n  <li>WMS + OMS integration is critical for real-time processing</li>\n  <li>Bin-based storage is ideal for high SKU environments</li>\n  <li>Conveyor and AGV systems extend automation across the warehouse</li>\n  <li>Peak season scalability is a key advantage of ASRS</li>\n</ul>\n<h2>Implementation & Workflow</h2>\n<p>Typical implementation steps include:</p>\n<p>E-commerce Business Analysis<br>SKU count, order volume, peak demand</p>\n<p>System Design Phase<br>Storage layout and automation level planning</p>\n<p>Equipment Manufacturing<br>Stacker cranes, conveyors, AGVs</p>\n<p>Software Integration<br>WMS + OMS + ERP synchronization</p>\n<p>Installation &amp; Testing<br>System calibration and throughput validation</p>\n<p>Go-Live Operation<br>Full automation deployment for order fulfillment</p>\n<h2>Customer Value & Results</h2>\n<p>E-commerce operators gain significant advantages:</p>\n<p>Faster order processing and shipping speed<br>Reduced dependency on warehouse labor<br>Improved order accuracy and reduced returns<br>Scalable system for peak season demand<br>Real-time inventory visibility across all SKUs<br>Lower operational cost per order</p>\n<h2>Conclusion</h2>\n<p>ASRS has become the backbone of modern e-commerce logistics infrastructure.</p>\n<p>As order volumes continue to grow globally, companies that adopt automation early gain significant advantages in speed, scalability, and cost efficiency.</p>\n<p>If you are planning to build or upgrade an e-commerce fulfillment center, ASRS provides a proven, scalable, and future-ready automation solution.</p>"
+  "contentHtml": "<h2>Project Overview</h2>\n<p>The explosive growth of e-commerce has fundamentally changed warehouse logistics requirements.</p>\n<p>Modern fulfillment centers must handle thousands of orders per hour while maintaining accuracy, speed, and scalability.</p>\n<p>ASRS technology provides a fully automated infrastructure that connects inventory storage, order processing, and outbound logistics into a unified intelligent system.</p>\n<h2>Key Points</h2>\n<ul>\n  <li>E-commerce warehouses require high-speed automation, not manual labor</li>\n  <li>ASRS enables scalable order fulfillment without adding labor cost</li>\n  <li>WMS + OMS integration is critical for real-time processing</li>\n  <li>Bin-based storage is ideal for high SKU environments</li>\n  <li>Conveyor and AGV systems extend automation across the warehouse</li>\n  <li>Peak season scalability is a key advantage of ASRS</li>\n</ul>\n<h2>Implementation & Workflow</h2>\n<p>Typical implementation steps include:</p>\n<p>E-commerce Business Analysis<br>SKU count, order volume, peak demand</p>\n<p>System Design Phase<br>Storage layout and automation level planning</p>\n<p>Equipment Manufacturing<br>Stacker cranes, conveyors, AGVs</p>\n<p>Software Integration<br>WMS + OMS + ERP synchronization</p>\n<p>Installation &amp; Testing<br>System calibration and throughput validation</p>\n<p>Go-Live Operation<br>Full automation deployment for order fulfillment</p>\n<h2>Customer Value & Results</h2>\n<p>E-commerce operators gain significant advantages:</p>\n<p>Faster order processing and shipping speed<br>Reduced dependency on warehouse labor<br>Improved order accuracy and reduced returns<br>Scalable system for peak season demand<br>Real-time inventory visibility across all SKUs<br>Lower operational cost per order</p>\n<h2>Conclusion</h2>\n<p>ASRS has become the backbone of modern e-commerce logistics infrastructure.</p>\n<p>As order volumes continue to grow globally, companies that adopt automation early gain significant advantages in speed, scalability, and cost efficiency.</p>\n<p>If you are planning to build or upgrade an e-commerce fulfillment center, ASRS provides a proven, scalable, and future-ready automation solution.</p>",
+  "coverLinkTarget": "/case/4-aisle-mini-load-asrs-warehouse-high-sku-automated-storage-and-goods-to-person-picking-solution/",
+  "coverLinkAlt": "Mini load ASRS warehouse with automated bin storage"
 }

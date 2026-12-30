@@ -73,39 +73,33 @@
   ],
   "relatedProjects": [
     {
-      "title": "Tomato Paste & Canned Tomato Production Line",
-      "href": "Fully Automated Food Processing, Filling, Packaging & ASRS System"
-    },
-    {
-      "title": "ASRS Warehouse Industry Applications Case Study",
-      "href": "How Manufacturing, E-commerce, Pharma & Food Industries Benefit from Automated Storage Systems"
-    },
-    {
       "title": "Complete Cartoning & Case Packing Line for Pharmaceutical, Beauty, Health & Daily Care Industries",
-      "href": "case/complete-cartoning-case-packing-line-for-pharmaceutical-beauty-health-daily-care-industries/"
+      "href": "/case/complete-cartoning-case-packing-line-for-pharmaceutical-beauty-health-daily-care-industries/"
+    },
+    {
+      "title": "Freeze-Dried Food Processing Plant Project: Reducing Product Loss Between Loading, Vacuum Drying and Packaging",
+      "href": "/case/freeze-dried-food-processing-plant-project-reducing-product-loss-between-loading-vacuum-dr/"
+    },
+    {
+      "title": "Industrial Bioreactor System Case Study: Automated Fermentation Engineering for Food, Biotechnology, and Pharmaceutical Production",
+      "href": "/case/industrial-bioreactor-system-case-study-automated-fermentation-engineering-for-food-biotec/"
     }
   ],
   "relatedSolutions": [
     {
-      "title": "AMR vs ACR in ASRS Systems: Which Robot Type Improves Warehouse Efficiency More?",
-      "href": "blog/amr-vs-acr-in-asrs-systems-which-robot-type-improves-warehouse-efficiency-more/"
-    },
-    {
-      "title": "Food & Beverage Cold Storage Automation: How ASRS Systems Handle Perishable Goods Efficiently",
-      "href": "blog/food-beverage-cold-storage-automation-how-asrs-systems-handle-perishable-goods-efficiently/"
+      "title": "Complete Cartoning and Case Packing Workflow Explained Step by Step",
+      "href": "/blog/complete-cartoning-and-case-packing-workflow-explained-step-by-step/"
     },
     {
       "title": "How Much Does a Complete Cartoning and Case Packing Line Cost in 2026?",
-      "href": "blog/how-much-does-a-complete-cartoning-and-case-packing-line-cost-in-2026/"
-    },
-    {
-      "title": "How to Design a Complete Packaging Line for Pharmaceutical Products",
-      "href": "blog/how-to-design-a-complete-packaging-line-for-pharmaceutical-products/"
+      "href": "/blog/how-much-does-a-complete-cartoning-and-case-packing-line-cost-in-2026/"
     },
     {
       "title": "Manual Packaging vs Automated Cartoning Systems: Which Saves More Money?",
-      "href": "blog/manual-packaging-vs-automated-cartoning-systems-which-saves-more-money/"
+      "href": "/blog/manual-packaging-vs-automated-cartoning-systems-which-saves-more-money/"
     }
   ],
-  "contentHtml": "<h2>Project Overview</h2>\n<p>For many manufacturers, labor expenses are becoming one of the largest operating costs.</p>\n<p>Packaging automation is increasingly viewed not simply as equipment investment, but as a long-term cost reduction strategy.</p>\n<p>The question is no longer:</p>\n<p>&quot;Should we automate?&quot;</p>\n<p>More companies are asking:</p>\n<p>&quot;When should we automate?&quot;</p>\n<h2>Key Points</h2>\n<ul>\n  <li>Example Labor Comparison</li>\n  <li>Manual Packaging Line:</li>\n  <li>Operators required:</li>\n  <li>10–15 workers</li>\n  <li>Annual labor cost:</li>\n  <li>USD 150,000–300,000</li>\n  <li>Automatic Cartoning Line:</li>\n  <li>Operators required:</li>\n  <li>2–4 workers</li>\n  <li>Annual labor cost:</li>\n  <li>USD 40,000–100,000</li>\n  <li>Estimated annual labor savings:</li>\n  <li>USD 80,000–200,000+</li>\n  <li>Factors Affecting Savings</li>\n  <li>Production volume</li>\n  <li>Higher volume generally creates faster ROI.</li>\n  <li>Local labor cost</li>\n  <li>Markets with higher labor expenses usually see stronger savings.</li>\n  <li>Product complexity</li>\n  <li>Complex packaging often benefits more from automation.</li>\n  <li>Production schedule</li>\n  <li>Multiple shifts increase labor reduction benefits.</li>\n</ul>\n<h2>Implementation & Workflow</h2>\n<p>Typical project implementation process:</p>\n<p>Phase 1</p>\n<p>Production analysis</p>\n<p>1–2 weeks</p>\n<p>Phase 2</p>\n<p>System design</p>\n<p>1–3 weeks</p>\n<p>Phase 3</p>\n<p>Equipment manufacturing</p>\n<p>4–8 weeks</p>\n<p>Phase 4</p>\n<p>Factory testing</p>\n<p>1 week</p>\n<p>Phase 5</p>\n<p>Installation and commissioning</p>\n<p>2–4 weeks</p>\n<p>Estimated complete cycle:</p>\n<p>8–16 weeks</p>\n<h2>Customer Value & Results</h2>\n<p>Financial benefits:</p>\n<p>Reduced labor expenses<br>Lower packaging cost per unit<br>Faster investment recovery<br>Lower overtime expenses</p>\n<p>Operational benefits:</p>\n<p>Increased production output<br>Stable packaging quality<br>Reduced human errors<br>Better production planning</p>\n<p>Strategic benefits:</p>\n<p>Easier future scaling<br>Reduced dependence on labor availability<br>Improved manufacturing competitiveness</p>\n<h2>Conclusion</h2>\n<p>Can automatic cartoning lines reduce labor costs by 50%?</p>\n<p>For many manufacturers, the answer is yes—and sometimes significantly more.</p>\n<p>However, actual results depend on:</p>\n<p>✓ Production volume</p>\n<p>✓ Labor costs</p>\n<p>✓ Product type</p>\n<p>✓ Packaging complexity</p>\n<p>✓ Automation level</p>\n<p>✓ Long-term business goals</p>\n<p>The right automation strategy focuses not only on labor savings, but also on improving productivity and future growth capacity.</p>\n<p>If you are planning a packaging automation project, we can help estimate your expected labor savings and ROI.</p>"
+  "contentHtml": "<h2>Project Overview</h2>\n<p>For many manufacturers, labor expenses are becoming one of the largest operating costs.</p>\n<p>Packaging automation is increasingly viewed not simply as equipment investment, but as a long-term cost reduction strategy.</p>\n<p>The question is no longer:</p>\n<p>&quot;Should we automate?&quot;</p>\n<p>More companies are asking:</p>\n<p>&quot;When should we automate?&quot;</p>\n<h2>Key Points</h2>\n<ul>\n  <li>Example Labor Comparison</li>\n  <li>Manual Packaging Line:</li>\n  <li>Operators required:</li>\n  <li>10–15 workers</li>\n  <li>Annual labor cost:</li>\n  <li>USD 150,000–300,000</li>\n  <li>Automatic Cartoning Line:</li>\n  <li>Operators required:</li>\n  <li>2–4 workers</li>\n  <li>Annual labor cost:</li>\n  <li>USD 40,000–100,000</li>\n  <li>Estimated annual labor savings:</li>\n  <li>USD 80,000–200,000+</li>\n  <li>Factors Affecting Savings</li>\n  <li>Production volume</li>\n  <li>Higher volume generally creates faster ROI.</li>\n  <li>Local labor cost</li>\n  <li>Markets with higher labor expenses usually see stronger savings.</li>\n  <li>Product complexity</li>\n  <li>Complex packaging often benefits more from automation.</li>\n  <li>Production schedule</li>\n  <li>Multiple shifts increase labor reduction benefits.</li>\n</ul>\n<h2>Implementation & Workflow</h2>\n<p>Typical project implementation process:</p>\n<p>Phase 1</p>\n<p>Production analysis</p>\n<p>1–2 weeks</p>\n<p>Phase 2</p>\n<p>System design</p>\n<p>1–3 weeks</p>\n<p>Phase 3</p>\n<p>Equipment manufacturing</p>\n<p>4–8 weeks</p>\n<p>Phase 4</p>\n<p>Factory testing</p>\n<p>1 week</p>\n<p>Phase 5</p>\n<p>Installation and commissioning</p>\n<p>2–4 weeks</p>\n<p>Estimated complete cycle:</p>\n<p>8–16 weeks</p>\n<h2>Customer Value & Results</h2>\n<p>Financial benefits:</p>\n<p>Reduced labor expenses<br>Lower packaging cost per unit<br>Faster investment recovery<br>Lower overtime expenses</p>\n<p>Operational benefits:</p>\n<p>Increased production output<br>Stable packaging quality<br>Reduced human errors<br>Better production planning</p>\n<p>Strategic benefits:</p>\n<p>Easier future scaling<br>Reduced dependence on labor availability<br>Improved manufacturing competitiveness</p>\n<h2>Conclusion</h2>\n<p>Can automatic cartoning lines reduce labor costs by 50%?</p>\n<p>For many manufacturers, the answer is yes—and sometimes significantly more.</p>\n<p>However, actual results depend on:</p>\n<p>✓ Production volume</p>\n<p>✓ Labor costs</p>\n<p>✓ Product type</p>\n<p>✓ Packaging complexity</p>\n<p>✓ Automation level</p>\n<p>✓ Long-term business goals</p>\n<p>The right automation strategy focuses not only on labor savings, but also on improving productivity and future growth capacity.</p>\n<p>If you are planning a packaging automation project, we can help estimate your expected labor savings and ROI.</p>",
+  "coverLinkTarget": "/case/complete-cartoning-case-packing-line-for-pharmaceutical-beauty-health-daily-care-industries/",
+  "coverLinkAlt": "Automatic cartoning and case packing line"
 }

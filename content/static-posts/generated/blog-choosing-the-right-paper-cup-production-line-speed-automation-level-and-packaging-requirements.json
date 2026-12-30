@@ -84,31 +84,33 @@
   ],
   "relatedProjects": [
     {
-      "title": "Fully Automatic Paper Cup Production Line",
-      "href": "Intelligent Cup Forming, Inspection, Sterilization and Packaging System"
+      "title": "Fully Automatic Paper Cup Production Line | Intelligent Cup Forming, Inspection, Sterilization and Packaging System",
+      "href": "/case/fully-automatic-paper-cup-production-line-intelligent-cup-forming-inspection-sterilization-and-packaging-system/"
+    },
+    {
+      "title": "Can 108 AMRs + 46 ACRs Replace Manual Picking? High-Density ASRS Automation Case Study",
+      "href": "/case/can-108-amrs-46-acrs-replace-manual-picking-high-density-asrs-automation-case-study/"
+    },
+    {
+      "title": "ASRS Warehouse Industry Applications Case Study | How Manufacturing, E-commerce, Pharma & Food Industries Benefit from Automated Storage Systems",
+      "href": "/case/asrs-warehouse-industry-applications-case-study-how-manufacturing-e-commerce-pharma-food-industries-benefit-from-automated-storage-systems/"
     }
   ],
   "relatedSolutions": [
     {
-      "title": "How Fully Automatic Paper Cup Production Lines Improve Manufacturing Efficiency",
-      "href": "blog/how-fully-automatic-paper-cup-production-lines-improve-manufacturing-efficiency/"
+      "title": "Vision Inspection Systems in Paper Cup Manufacturing: How Defect Detection Improves Product Quality",
+      "href": "/blog/vision-inspection-systems-in-paper-cup-manufacturing-how-defect-detection-improves-product-quality/"
     },
     {
       "title": "Paper Cup Manufacturing Process Explained: From Paper Roll to Finished Cup",
-      "href": "blog/paper-cup-manufacturing-process-explained-from-paper-roll-to-finished-cup/"
-    },
-    {
-      "title": "Vision Inspection Systems in Paper Cup Manufacturing: How Defect Detection Improves Product Quality",
-      "href": "blog/vision-inspection-systems-in-paper-cup-manufacturing-how-defect-detection-improves-product-quality/"
-    },
-    {
-      "title": "UV Sterilization in Paper Cup Production: Why Hygiene Matters in Food Packaging",
-      "href": "blog/uv-sterilization-in-paper-cup-production-why-hygiene-matters-in-food-packaging/"
+      "href": "/blog/paper-cup-manufacturing-process-explained-from-paper-roll-to-finished-cup/"
     },
     {
       "title": "Paper Cup Machine Cost Guide: Investment, ROI and Factory Planning",
-      "href": "blog/paper-cup-machine-cost-guide-investment-roi-and-factory-planning/"
+      "href": "/blog/paper-cup-machine-cost-guide-investment-roi-and-factory-planning/"
     }
   ],
-  "contentHtml": "<h2>Project Overview</h2>\n<p>Choosing a paper cup production line is not simply about buying a machine—it is about designing a complete manufacturing system.</p>\n<p>Different production requirements such as speed, automation level, packaging integration, and data control systems will significantly affect overall factory performance.</p>\n<p>Manufacturers must evaluate not only machine price, but also long-term operational efficiency, labor cost structure, and scalability before making investment decisions.</p>\n<h2>Key Points</h2>\n<ul>\n  <li>1. Production Speed Standard</li>\n  <li>Most industrial lines operate at:</li>\n  <li>80 cups/min (standard)</li>\n  <li>100 cups/min (high efficiency)</li>\n  <li>120 cups/min (high-speed system)</li>\n  <li>2. Single Machine vs Full Line</li>\n  <li>Single machine:</li>\n  <li>Lower cost</li>\n  <li>Limited automation</li>\n  <li>Full line:</li>\n  <li>Higher efficiency</li>\n  <li>Integrated workflow</li>\n  <li>3. Automation Level Differences</li>\n  <li>Three levels:</li>\n  <li>Semi-automatic</li>\n  <li>Fully automatic</li>\n  <li>Smart factory integrated system</li>\n  <li>4. Packaging Integration Importance</li>\n  <li>Automatic packaging improves:</li>\n  <li>Labor reduction</li>\n  <li>Efficiency</li>\n  <li>Consistency</li>\n  <li>5. PLC vs MES Control</li>\n  <li>PLC:</li>\n  <li>Machine-level control</li>\n  <li>MES:</li>\n  <li>Factory-level production management</li>\n  <li>6. Changeover Capability</li>\n  <li>Important for multi-size cup production:</li>\n  <li>Faster changeover = higher flexibility</li>\n</ul>\n<h2>Implementation & Workflow</h2>\n<p>Typical selection and implementation process:</p>\n<p>Phase 1<br>Production requirement definition</p>\n<p>Phase 2<br>Capacity and speed planning</p>\n<p>Phase 3<br>Automation level selection</p>\n<p>Phase 4<br>System configuration design</p>\n<p>Phase 5<br>Factory layout planning</p>\n<p>Phase 6<br>Equipment manufacturing</p>\n<p>Phase 7<br>Installation and commissioning</p>\n<p>Phase 8<br>Operator training and production launch</p>\n<h2>Customer Value & Results</h2>\n<p>Correct system selection delivers:</p>\n<p>Optimized Investment Cost:<br>Avoid overbuying or underbuying equipment.</p>\n<p>Higher Production Efficiency:<br>Balanced system improves throughput.</p>\n<p>Lower Labor Dependency:<br>Automation reduces workforce needs.</p>\n<p>Better Scalability:<br>Modular systems allow future upgrades.</p>\n<p>Improved Quality Stability:<br>Integrated control reduces variation.</p>\n<p>Stronger ROI Performance:<br>Faster payback period.</p>\n<h2>Conclusion</h2>\n<p>Selecting the right paper cup production line is a strategic decision that directly impacts manufacturing efficiency, cost structure, and long-term competitiveness.</p>\n<p>Understanding production speed, automation levels, packaging requirements, and control system integration is essential before making any investment.</p>\n<p>A well-designed system can significantly improve productivity while reducing labor dependency and operational costs.</p>\n<p>If you are planning a paper cup manufacturing project, our engineering team can help you design a customized production line based on your capacity, budget, and factory layout requirements.</p>"
+  "contentHtml": "<h2>Project Overview</h2>\n<p>Choosing a paper cup production line is not simply about buying a machine—it is about designing a complete manufacturing system.</p>\n<p>Different production requirements such as speed, automation level, packaging integration, and data control systems will significantly affect overall factory performance.</p>\n<p>Manufacturers must evaluate not only machine price, but also long-term operational efficiency, labor cost structure, and scalability before making investment decisions.</p>\n<h2>Key Points</h2>\n<ul>\n  <li>1. Production Speed Standard</li>\n  <li>Most industrial lines operate at:</li>\n  <li>80 cups/min (standard)</li>\n  <li>100 cups/min (high efficiency)</li>\n  <li>120 cups/min (high-speed system)</li>\n  <li>2. Single Machine vs Full Line</li>\n  <li>Single machine:</li>\n  <li>Lower cost</li>\n  <li>Limited automation</li>\n  <li>Full line:</li>\n  <li>Higher efficiency</li>\n  <li>Integrated workflow</li>\n  <li>3. Automation Level Differences</li>\n  <li>Three levels:</li>\n  <li>Semi-automatic</li>\n  <li>Fully automatic</li>\n  <li>Smart factory integrated system</li>\n  <li>4. Packaging Integration Importance</li>\n  <li>Automatic packaging improves:</li>\n  <li>Labor reduction</li>\n  <li>Efficiency</li>\n  <li>Consistency</li>\n  <li>5. PLC vs MES Control</li>\n  <li>PLC:</li>\n  <li>Machine-level control</li>\n  <li>MES:</li>\n  <li>Factory-level production management</li>\n  <li>6. Changeover Capability</li>\n  <li>Important for multi-size cup production:</li>\n  <li>Faster changeover = higher flexibility</li>\n</ul>\n<h2>Implementation & Workflow</h2>\n<p>Typical selection and implementation process:</p>\n<p>Phase 1<br>Production requirement definition</p>\n<p>Phase 2<br>Capacity and speed planning</p>\n<p>Phase 3<br>Automation level selection</p>\n<p>Phase 4<br>System configuration design</p>\n<p>Phase 5<br>Factory layout planning</p>\n<p>Phase 6<br>Equipment manufacturing</p>\n<p>Phase 7<br>Installation and commissioning</p>\n<p>Phase 8<br>Operator training and production launch</p>\n<h2>Customer Value & Results</h2>\n<p>Correct system selection delivers:</p>\n<p>Optimized Investment Cost:<br>Avoid overbuying or underbuying equipment.</p>\n<p>Higher Production Efficiency:<br>Balanced system improves throughput.</p>\n<p>Lower Labor Dependency:<br>Automation reduces workforce needs.</p>\n<p>Better Scalability:<br>Modular systems allow future upgrades.</p>\n<p>Improved Quality Stability:<br>Integrated control reduces variation.</p>\n<p>Stronger ROI Performance:<br>Faster payback period.</p>\n<h2>Conclusion</h2>\n<p>Selecting the right paper cup production line is a strategic decision that directly impacts manufacturing efficiency, cost structure, and long-term competitiveness.</p>\n<p>Understanding production speed, automation levels, packaging requirements, and control system integration is essential before making any investment.</p>\n<p>A well-designed system can significantly improve productivity while reducing labor dependency and operational costs.</p>\n<p>If you are planning a paper cup manufacturing project, our engineering team can help you design a customized production line based on your capacity, budget, and factory layout requirements.</p>",
+  "coverLinkTarget": "/case/fully-automatic-paper-cup-production-line-intelligent-cup-forming-inspection-sterilization-and-packaging-system/",
+  "coverLinkAlt": "Fully automatic paper cup production line"
 }

@@ -42,8 +42,7 @@
   "layoutWorkflow": "Step 1: Order Input\nOrders are processed in WMS\nSystem breaks orders into optimized picking tasks\n\nStep 2: Task Scheduling\nWCS assigns tasks to CTU robots\nSystem balances workload across multiple robots\n\nStep 3: Parallel Robot Retrieval\nMultiple CTU units operate simultaneously\nEach robot retrieves bins independently\nCollision-free routing ensures continuous flow\n\nStep 4: Goods-to-Person Delivery\nItems are delivered to picking stations\nOperators remain stationary for continuous picking\nSystem verifies each item automatically\n\nStep 5: Order Completion Flow\nCompleted orders move to packing/outbound\nInventory updates in real time",
   "results": [
     "1️⃣ CTU Throughput Performance",
-    "CTU system speed depends on configuration",
-    "but typical benchmarks include:",
+    "CTU system speed depends on configuration, but typical benchmarks include:",
     "Small system: 100–300 bins/hour",
     "Medium system: 300–800 bins/hour",
     "Large system: 800–2",
@@ -93,46 +92,32 @@
   "relatedProjects": [
     {
       "title": "Goods-to-Person CTU Warehouse: Replace Manual Picking Completely?",
-      "href": "case/goods-to-person-ctu-warehouse-replace-manual-picking-completely/"
+      "href": "/case/goods-to-person-ctu-warehouse-replace-manual-picking-completely/"
     },
     {
-      "title": "ASRS Warehouse Industry Applications Case Study",
-      "href": "How Manufacturing, E-commerce, Pharma & Food Industries Benefit from Automated Storage Systems"
+      "title": "Complete EV Battery Production Line | Turnkey Lithium Battery Smart Factory Automation Solution",
+      "href": "/case/complete-ev-battery-production-line-turnkey-lithium-battery-smart-factory-automation-solution/"
     },
     {
-      "title": "Mega ASRS Warehouse Case Study",
-      "href": "/case/mega-asrs-warehouse-case-study-12-000-system-with-50-000-storage-locations-1-000-tasks-hour/"
+      "title": "High Frequency Transformer Automated Production Line | Multi-Axis Smart Manufacturing Solution",
+      "href": "/case/high-frequency-transformer-automated-production-line-multi-axis-smart-manufacturing-solution/"
     }
   ],
   "relatedSolutions": [
     {
-      "title": "How Much Does a CTU Goods-to-Person Warehouse Cost in 2026?",
-      "href": "blog/how-much-does-a-ctu-goods-to-person-warehouse-cost-in-2026/"
-    },
-    {
-      "title": "CTU vs AMR vs ASRS: Which Goods-to-Person System Is Best for Warehouses?",
-      "href": "blog/ctu-vs-amr-vs-asrs-which-goods-to-person-system-is-best-for-warehouses/"
-    },
-    {
-      "title": "How to Design a High-Throughput ASRS Warehouse with ACR and AMR Robots",
-      "href": "blog/how-to-design-a-high-throughput-asrs-warehouse-with-acr-and-amr-robots/"
-    },
-    {
-      "title": "How Goods-to-Person Systems Increase Picking Efficiency by 300% in E-commerce Warehouses?",
-      "href": "blog/how-goods-to-person-systems-increase-picking-efficiency-by-300-in-e-commerce-warehouses/"
-    },
-    {
-      "title": "Can CTU Systems Replace 100% Manual Picking in Modern Warehouses?",
-      "href": "blog/can-ctu-systems-replace-100-manual-picking-in-modern-warehouses/"
-    },
-    {
       "title": "CTU Warehouse Design Guide: How to Build a High-Density Goods-to-Person System？",
-      "href": "blog/ctu-warehouse-design-guide-how-to-build-a-high-density-goods-to-person-system/"
+      "href": "/blog/ctu-warehouse-design-guide-how-to-build-a-high-density-goods-to-person-system/"
     },
     {
-      "title": "Top 5 Warehouse Problems Solved by CTU Goods-to-Person Automation",
-      "href": "blog/top-5-warehouse-problems-solved-by-ctu-goods-to-person-automation/"
+      "title": "CTU Warehouse Workflow Explained: From Storage to Picking to Dispatch",
+      "href": "/blog/ctu-warehouse-workflow-explained-from-storage-to-picking-to-dispatch/"
+    },
+    {
+      "title": "How ASRS Warehouse Systems Improve Manufacturing Efficiency in Automotive and Electronics Factories",
+      "href": "/blog/how-asrs-warehouse-systems-improve-manufacturing-efficiency-in-automotive-and-electronics-factories/"
     }
   ],
-  "contentHtml": "<h2>Project Overview</h2>\n<p>CTU Goods-to-Person systems redefine warehouse speed by shifting from human-based movement to fully automated robotic retrieval.</p>\n<p>Instead of workers moving through aisles, CTU systems ensure that:</p>\n<p>👉 goods move to workers instantly and continuously</p>\n<p>This architectural shift is the core reason behind significant throughput improvements.</p>\n<h2>Key Points</h2>\n<ul>\n  <li>1️⃣ Speed Is System-Based, Not Robot-Based</li>\n  <li>CTU performance depends on:</li>\n  <li>System design</li>\n  <li>Robot coordination</li>\n  <li>Software scheduling</li>\n  <li>Not just individual robot speed.</li>\n  <li>2️⃣ Parallel Execution Advantage</li>\n  <li>CTU systems operate multiple workflows simultaneously:</li>\n  <li>Retrieval</li>\n  <li>Transport</li>\n  <li>Picking</li>\n  <li>Packing</li>\n  <li>3️⃣ Elimination of Non-Value Time</li>\n  <li>CTU removes:</li>\n  <li>Walking time</li>\n  <li>Searching time</li>\n  <li>Manual coordination delays</li>\n  <li>4️⃣ Bottleneck-Free Architecture</li>\n  <li>Speed is maintained even under high load due to:</li>\n  <li>Multi-station design</li>\n  <li>Distributed robot fleet</li>\n  <li>Dynamic task allocation</li>\n  <li>5️⃣ Scalability = Speed Growth</li>\n  <li>Unlike traditional systems:</li>\n  <li>👉 more demand = more robots = more speed</li>\n</ul>\n<h2>Implementation & Workflow</h2>\n<p>Phase 1: Performance Requirement Analysis (2–3 weeks)<br>Throughput target definition<br>SKU complexity evaluation</p>\n<p>Phase 2: System Design (2–4 weeks)<br>Robot quantity planning<br>Layout optimization</p>\n<p>Phase 3: Engineering Integration (4–8 weeks)<br>Hardware installation<br>WMS/WCS integration</p>\n<p>Phase 4: Deployment (2–4 weeks)<br>System testing<br>Performance calibration</p>\n<p>Phase 5: Optimization (1–2 weeks)<br>Throughput tuning<br>Workflow balancing</p>\n<h2>Customer Value & Results</h2>\n<p>Operational Value:<br>High-speed order fulfillment<br>Stable 24/7 performance<br>Reduced labor dependency</p>\n<p>Financial Value:<br>Lower cost per order<br>Reduced peak season labor pressure<br>Improved ROI efficiency</p>\n<p>Strategic Value:<br>Scalable warehouse architecture<br>Competitive fulfillment speed advantage<br>Future-ready logistics system</p>\n<h2>Conclusion</h2>\n<p>CTU systems achieve high throughput not by increasing human effort, but by redesigning warehouse flow into a fully automated, parallel execution system.</p>\n<p>Key takeaway:</p>\n<p>✓ CTU speed scales with system design, not labor<br>✓ Throughput increases through robot + station expansion<br>✓ Bottlenecks are eliminated at architectural level</p>\n<p>For modern logistics operations, CTU systems represent a scalable and predictable path toward high-speed fulfillment.</p>\n<p>If you are evaluating warehouse performance upgrades, we can simulate your expected CTU throughput based on SKU structure, order volume, and warehouse layout design.</p>"
+  "contentHtml": "<h2>Project Overview</h2>\n<p>CTU Goods-to-Person systems redefine warehouse speed by shifting from human-based movement to fully automated robotic retrieval.</p>\n<p>Instead of workers moving through aisles, CTU systems ensure that:</p>\n<p>👉 goods move to workers instantly and continuously</p>\n<p>This architectural shift is the core reason behind significant throughput improvements.</p>\n<h2>Key Points</h2>\n<ul>\n  <li>1️⃣ Speed Is System-Based, Not Robot-Based</li>\n  <li>CTU performance depends on:</li>\n  <li>System design</li>\n  <li>Robot coordination</li>\n  <li>Software scheduling</li>\n  <li>Not just individual robot speed.</li>\n  <li>2️⃣ Parallel Execution Advantage</li>\n  <li>CTU systems operate multiple workflows simultaneously:</li>\n  <li>Retrieval</li>\n  <li>Transport</li>\n  <li>Picking</li>\n  <li>Packing</li>\n  <li>3️⃣ Elimination of Non-Value Time</li>\n  <li>CTU removes:</li>\n  <li>Walking time</li>\n  <li>Searching time</li>\n  <li>Manual coordination delays</li>\n  <li>4️⃣ Bottleneck-Free Architecture</li>\n  <li>Speed is maintained even under high load due to:</li>\n  <li>Multi-station design</li>\n  <li>Distributed robot fleet</li>\n  <li>Dynamic task allocation</li>\n  <li>5️⃣ Scalability = Speed Growth</li>\n  <li>Unlike traditional systems:</li>\n  <li>👉 more demand = more robots = more speed</li>\n</ul>\n<h2>Implementation & Workflow</h2>\n<p>Phase 1: Performance Requirement Analysis (2–3 weeks)<br>Throughput target definition<br>SKU complexity evaluation</p>\n<p>Phase 2: System Design (2–4 weeks)<br>Robot quantity planning<br>Layout optimization</p>\n<p>Phase 3: Engineering Integration (4–8 weeks)<br>Hardware installation<br>WMS/WCS integration</p>\n<p>Phase 4: Deployment (2–4 weeks)<br>System testing<br>Performance calibration</p>\n<p>Phase 5: Optimization (1–2 weeks)<br>Throughput tuning<br>Workflow balancing</p>\n<h2>Customer Value & Results</h2>\n<p>Operational Value:<br>High-speed order fulfillment<br>Stable 24/7 performance<br>Reduced labor dependency</p>\n<p>Financial Value:<br>Lower cost per order<br>Reduced peak season labor pressure<br>Improved ROI efficiency</p>\n<p>Strategic Value:<br>Scalable warehouse architecture<br>Competitive fulfillment speed advantage<br>Future-ready logistics system</p>\n<h2>Conclusion</h2>\n<p>CTU systems achieve high throughput not by increasing human effort, but by redesigning warehouse flow into a fully automated, parallel execution system.</p>\n<p>Key takeaway:</p>\n<p>✓ CTU speed scales with system design, not labor<br>✓ Throughput increases through robot + station expansion<br>✓ Bottlenecks are eliminated at architectural level</p>\n<p>For modern logistics operations, CTU systems represent a scalable and predictable path toward high-speed fulfillment.</p>\n<p>If you are evaluating warehouse performance upgrades, we can simulate your expected CTU throughput based on SKU structure, order volume, and warehouse layout design.</p>",
+  "coverLinkTarget": "/case/goods-to-person-ctu-warehouse-replace-manual-picking-completely/",
+  "coverLinkAlt": "Goods-to-person picking station with CTU warehouse system"
 }

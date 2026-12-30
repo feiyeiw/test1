@@ -84,34 +84,32 @@
   "relatedProjects": [
     {
       "title": "Heavy-Duty ASRS for Chemical Drums: How Stacker Cranes Handle Extreme Loads",
-      "href": "case/heavy-duty-asrs-for-chemical-drums-how-stacker-cranes-handle-extreme-loads/"
+      "href": "/case/heavy-duty-asrs-for-chemical-drums-how-stacker-cranes-handle-extreme-loads/"
     },
     {
-      "title": "Can 108 AMRs + 46 ACRs Replace Manual Picking? High-Density ASRS Automation Case Study",
-      "href": "case/can-108-amrs-46-acrs-replace-manual-picking-high-density-asrs-automation-case-study/"
+      "title": "Complete Kraft Paper Valve Bag Making Production Line | Printing, Tubing & Bottom Pasting",
+      "href": "/case/complete-kraft-paper-valve-bag-making-production-line-printing-tubing-bottom-pasting/"
     },
     {
-      "title": "Mega ASRS Warehouse Case Study",
-      "href": "/case/mega-asrs-warehouse-case-study-12-000-system-with-50-000-storage-locations-1-000-tasks-hour/"
+      "title": "4-Aisle Mini Load ASRS Warehouse | High SKU Automated Storage and Goods-to-Person Picking Solution",
+      "href": "/case/4-aisle-mini-load-asrs-warehouse-high-sku-automated-storage-and-goods-to-person-picking-solution/"
     }
   ],
   "relatedSolutions": [
     {
-      "title": "How Much Does a Chemical Drum ASRS Warehouse Cost ?",
-      "href": "blog/how-much-does-a-chemical-drum-asrs-warehouse-cost/"
+      "title": "Why Stacker Crane ASRS Is the Best Solution for Hazardous Material Storage",
+      "href": "/blog/why-stacker-crane-asrs-is-the-best-solution-for-hazardous-material-storage/"
     },
     {
       "title": "How to Design a Safe Chemical Storage Warehouse with Stacker Crane ASRS System",
-      "href": "blog/how-to-design-a-safe-chemical-storage-warehouse-with-stacker-crane-asrs-system/"
+      "href": "/blog/how-to-design-a-safe-chemical-storage-warehouse-with-stacker-crane-asrs-system/"
     },
     {
-      "title": "Stacker Crane vs Forklift: Which Is Safer for Chemical Drum Handling?",
-      "href": "blog/stacker-crane-vs-forklift-which-is-safer-for-chemical-drum-handling/"
-    },
-    {
-      "title": "Can ASRS Reduce Labor Risk in Chemical Warehouses by 70%?",
-      "href": "blog/can-asrs-reduce-labor-risk-in-chemical-warehouses-by-70/"
+      "title": "How Much Does a Chemical Drum ASRS Warehouse Cost ?",
+      "href": "/blog/how-much-does-a-chemical-drum-asrs-warehouse-cost/"
     }
   ],
-  "contentHtml": "<h2>Project Overview</h2>\n<p>Chemical drum warehouse automation is not a single-machine solution—it is a fully integrated system architecture combining robotics, software intelligence, and industrial safety engineering.</p>\n<p>The workflow is designed to ensure:</p>\n<p>Maximum safety<br>Minimum human intervention<br>High operational efficiency<br>Full traceability of hazardous materials</p>\n<h2>Key Points</h2>\n<ul>\n  <li>1️⃣ Inbound → Storage → Retrieval → Outbound Flow</li>\n  <li>The entire system follows a continuous loop:</li>\n  <li>Inbound receiving</li>\n  <li>Automated storage</li>\n  <li>System-driven retrieval</li>\n  <li>Controlled outbound dispatch</li>\n  <li>2️⃣ Stacker Crane Workflow Logic</li>\n  <li>The stacker crane operates on:</li>\n  <li>Predefined rail paths</li>\n  <li>WMS/WCS task allocation</li>\n  <li>Load stability control systems</li>\n  <li>3️⃣ WMS/WCS Control Process</li>\n  <li>WMS: decision-making and inventory logic</li>\n  <li>WCS: execution control and robot coordination</li>\n  <li>4️⃣ SCADA Monitoring System</li>\n  <li>SCADA provides:</li>\n  <li>Real-time visualization</li>\n  <li>System health monitoring</li>\n  <li>Alarm and exception management</li>\n  <li>5️⃣ Drum Handling Automation Cycle</li>\n  <li>The full cycle ensures:</li>\n  <li>No manual forklift handling in hazardous zones</li>\n  <li>Stable and repeatable operations</li>\n  <li>Continuous optimization of material flow</li>\n</ul>\n<h2>Implementation & Workflow</h2>\n<p>Phase 1: System Requirement Analysis (2–3 weeks)<br>Chemical classification<br>Workflow mapping<br>Capacity planning</p>\n<p>Phase 2: System Design (2–4 weeks)<br>Warehouse layout design<br>ASRS configuration planning<br>Safety zoning</p>\n<p>Phase 3: Engineering Integration (4–8 weeks)<br>Hardware installation<br>Software integration (WMS/WCS/SCADA)<br>Safety system deployment</p>\n<p>Phase 4: Installation (2–4 weeks)<br>Equipment setup<br>System calibration<br>Functional testing</p>\n<p>Phase 5: Commissioning (1–2 weeks)<br>Full workflow simulation<br>Load testing<br>Final acceptance</p>\n<h2>Customer Value & Results</h2>\n<p>Operational Value:<br>Fully automated warehouse workflow<br>Stable and predictable operations<br>Reduced human dependency</p>\n<p>Safety Value:<br>Reduced chemical handling risk<br>Improved operational control<br>Compliance with industrial safety standards</p>\n<p>Financial Value:<br>Lower long-term labor cost<br>Reduced accident-related losses<br>Improved efficiency ROI</p>\n<h2>Conclusion</h2>\n<p>Chemical drum warehouse automation is best understood as a continuous, system-driven workflow rather than isolated equipment functions.</p>\n<p>A stacker crane ASRS system integrated with WMS, WCS, and SCADA enables:</p>\n<p>✓ End-to-end automation<br>✓ High safety standards<br>✓ Stable throughput performance<br>✓ Full traceability of operations</p>\n<p>If you are planning a chemical warehouse automation project, we can help design a complete workflow system tailored to your safety, capacity</p>"
+  "contentHtml": "<h2>Project Overview</h2>\n<p>Chemical drum warehouse automation is not a single-machine solution—it is a fully integrated system architecture combining robotics, software intelligence, and industrial safety engineering.</p>\n<p>The workflow is designed to ensure:</p>\n<p>Maximum safety<br>Minimum human intervention<br>High operational efficiency<br>Full traceability of hazardous materials</p>\n<h2>Key Points</h2>\n<ul>\n  <li>1️⃣ Inbound → Storage → Retrieval → Outbound Flow</li>\n  <li>The entire system follows a continuous loop:</li>\n  <li>Inbound receiving</li>\n  <li>Automated storage</li>\n  <li>System-driven retrieval</li>\n  <li>Controlled outbound dispatch</li>\n  <li>2️⃣ Stacker Crane Workflow Logic</li>\n  <li>The stacker crane operates on:</li>\n  <li>Predefined rail paths</li>\n  <li>WMS/WCS task allocation</li>\n  <li>Load stability control systems</li>\n  <li>3️⃣ WMS/WCS Control Process</li>\n  <li>WMS: decision-making and inventory logic</li>\n  <li>WCS: execution control and robot coordination</li>\n  <li>4️⃣ SCADA Monitoring System</li>\n  <li>SCADA provides:</li>\n  <li>Real-time visualization</li>\n  <li>System health monitoring</li>\n  <li>Alarm and exception management</li>\n  <li>5️⃣ Drum Handling Automation Cycle</li>\n  <li>The full cycle ensures:</li>\n  <li>No manual forklift handling in hazardous zones</li>\n  <li>Stable and repeatable operations</li>\n  <li>Continuous optimization of material flow</li>\n</ul>\n<h2>Implementation & Workflow</h2>\n<p>Phase 1: System Requirement Analysis (2–3 weeks)<br>Chemical classification<br>Workflow mapping<br>Capacity planning</p>\n<p>Phase 2: System Design (2–4 weeks)<br>Warehouse layout design<br>ASRS configuration planning<br>Safety zoning</p>\n<p>Phase 3: Engineering Integration (4–8 weeks)<br>Hardware installation<br>Software integration (WMS/WCS/SCADA)<br>Safety system deployment</p>\n<p>Phase 4: Installation (2–4 weeks)<br>Equipment setup<br>System calibration<br>Functional testing</p>\n<p>Phase 5: Commissioning (1–2 weeks)<br>Full workflow simulation<br>Load testing<br>Final acceptance</p>\n<h2>Customer Value & Results</h2>\n<p>Operational Value:<br>Fully automated warehouse workflow<br>Stable and predictable operations<br>Reduced human dependency</p>\n<p>Safety Value:<br>Reduced chemical handling risk<br>Improved operational control<br>Compliance with industrial safety standards</p>\n<p>Financial Value:<br>Lower long-term labor cost<br>Reduced accident-related losses<br>Improved efficiency ROI</p>\n<h2>Conclusion</h2>\n<p>Chemical drum warehouse automation is best understood as a continuous, system-driven workflow rather than isolated equipment functions.</p>\n<p>A stacker crane ASRS system integrated with WMS, WCS, and SCADA enables:</p>\n<p>✓ End-to-end automation<br>✓ High safety standards<br>✓ Stable throughput performance<br>✓ Full traceability of operations</p>\n<p>If you are planning a chemical warehouse automation project, we can help design a complete workflow system tailored to your safety, capacity</p>",
+  "coverLinkTarget": "/case/heavy-duty-asrs-for-chemical-drums-how-stacker-cranes-handle-extreme-loads/",
+  "coverLinkAlt": "Chemical drum ASRS warehouse with stacker crane storage"
 }

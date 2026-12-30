@@ -81,31 +81,29 @@
   ],
   "relatedProjects": [
     {
-      "title": "Can 108 AMRs + 46 ACRs Replace Manual Picking? High-Density ASRS Automation Case Study",
-      "href": "case/can-108-amrs-46-acrs-replace-manual-picking-high-density-asrs-automation-case-study/"
+      "title": "Aluminum Profile Extrusion Production Line Case Study | Fully Automated Smart Manufacturing System for Industrial Aluminum Processing",
+      "href": "/case/aluminum-profile-extrusion-production-line-case-study-fully-automated-smart-manufacturing-system-for-industrial-aluminum-processing/"
     },
     {
-      "title": "Mega ASRS Warehouse Case Study",
-      "href": "/case/mega-asrs-warehouse-case-study-12-000-system-with-50-000-storage-locations-1-000-tasks-hour/"
-    },
-    {
-      "title": "ASRS Warehouse Industry Applications Case Study",
-      "href": "How Manufacturing, E-commerce, Pharma & Food Industries Benefit from Automated Storage Systems"
+      "title": "Fully Automated Motor Assembly Line – Complete Industrial Case Study",
+      "href": "/case/fully-automated-motor-assembly-line-complete-industrial-case-study/"
     }
   ],
   "relatedSolutions": [
     {
-      "title": "How Much Does a 33 ACR + 18 AMR Automated Warehouse Cost in 2026?",
-      "href": "blog/how-much-does-a-33-acr-18-amr-automated-warehouse-cost-in-2026/"
+      "title": "CTU vs AMR vs ASRS: Which Goods-to-Person System Is Best for Warehouses?",
+      "href": "/blog/ctu-vs-amr-vs-asrs-which-goods-to-person-system-is-best-for-warehouses/"
     },
     {
-      "title": "How a 129,000 Storage Location ASRS Warehouse Is Designed: Layout & Engineering Explained",
-      "href": "blog/how-a-129-000-storage-location-asrs-warehouse-is-designed-layout-engineering-explained/"
+      "title": "AMR vs RGV vs Stacker Crane: What Does Each Robot Actually Do in an Automated Warehouse?",
+      "href": "/blog/amr-vs-rgv-vs-stacker-crane-what-does-each-robot-actually-do-in-an-automated-warehouse/"
     },
     {
-      "title": "5 Major Warehouse Problems That ASRS Automation Solves in Large Logistics Centers",
-      "href": "blog/5-major-warehouse-problems-that-asrs-automation-solves-in-large-logistics-centers/"
+      "title": "Best Warehouse Automation Solution for Manufacturing: AMR, RGV & ASRS Integration",
+      "href": "/blog/best-warehouse-automation-solution-for-manufacturing-amr-rgv-asrs-integration/"
     }
   ],
-  "contentHtml": "<h2>Project Overview</h2>\n<p>Goods-to-Person CTU systems redefine warehouse picking by eliminating manual walking entirely.</p>\n<p>Instead of humans searching for goods, intelligent robots bring goods directly to operators, fundamentally changing warehouse efficiency, ergonomics, and scalability.</p>\n<p>This system is widely used in e-commerce, retail distribution, pharmaceutical fulfillment, and high-SKU logistics environments.</p>\n<h2>Key Points</h2>\n<ul>\n  <li>1️⃣ Manual Picking Replacement</li>\n  <li>CTU systems completely remove:</li>\n  <li>Walking between aisles</li>\n  <li>Manual SKU searching</li>\n  <li>Physical transport burden</li>\n  <li>2️⃣ Robot-to-Person Logistics Logic</li>\n  <li>Core transformation:</li>\n  <li>👉 Goods move to operators, not operators to goods</li>\n  <li>3️⃣ Efficiency vs Manual Operation</li>\n  <li>CTU systems provide:</li>\n  <li>Faster throughput</li>\n  <li>Lower labor intensity</li>\n  <li>Higher system consistency</li>\n  <li>4️⃣ High SKU Handling Capability</li>\n  <li>System is optimized for:</li>\n  <li>Large SKU variety</li>\n  <li>Fast order segmentation</li>\n  <li>Dynamic storage management</li>\n  <li>5️⃣ Scalability Advantage</li>\n  <li>CTU systems scale by:</li>\n  <li>Adding more robots</li>\n  <li>Expanding rack density</li>\n  <li>Increasing workstations</li>\n</ul>\n<h2>Implementation & Workflow</h2>\n<p>Phase 1: Operational Analysis (2–3 weeks)<br>SKU structure analysis<br>Order flow evaluation</p>\n<p>Phase 2: System Design (2–4 weeks)<br>Layout planning<br>CTU routing strategy</p>\n<p>Phase 3: Engineering Integration (4–8 weeks)<br>Hardware installation<br>Software integration (WMS/WCS/SCADA)</p>\n<p>Phase 4: Deployment (2–4 weeks)<br>System calibration<br>Functional testing</p>\n<p>Phase 5: Optimization (1–2 weeks)<br>Performance tuning<br>Throughput balancing</p>\n<h2>Customer Value & Results</h2>\n<p>Operational Value:<br>Fully automated picking workflow<br>Higher throughput capacity<br>Reduced labor dependency</p>\n<p>Safety Value:<br>Reduced worker movement risk<br>Lower fatigue-related incidents<br>Improved ergonomic working conditions</p>\n<p>Financial Value:<br>Lower long-term labor cost<br>Improved order accuracy reduces returns<br>Strong ROI within 18–36 months</p>\n<h2>Conclusion</h2>\n<p>CTU Goods-to-Person systems represent a fundamental shift in warehouse logistics—from manual picking to fully robotic fulfillment.</p>\n<p>They provide:</p>\n<p>✓ Complete elimination of manual walking<br>✓ High-speed order fulfillment<br>✓ Scalable warehouse architecture<br>✓ Strong ROI and operational stability</p>\n<p>For high-SKU and high-throughput operations, CTU automation is not just an upgrade—it is a core competitive advantage in modern logistics.</p>\n<p>If you are planning a warehouse automation project, we can design a CTU-based Goods-to-Person system tailored to your SKU structure, order volume, and operational goals.</p>"
+  "contentHtml": "<h2>Project Overview</h2>\n<p>Goods-to-Person CTU systems redefine warehouse picking by eliminating manual walking entirely.</p>\n<p>Instead of humans searching for goods, intelligent robots bring goods directly to operators, fundamentally changing warehouse efficiency, ergonomics, and scalability.</p>\n<p>This system is widely used in e-commerce, retail distribution, pharmaceutical fulfillment, and high-SKU logistics environments.</p>\n<h2>Key Points</h2>\n<ul>\n  <li>1️⃣ Manual Picking Replacement</li>\n  <li>CTU systems completely remove:</li>\n  <li>Walking between aisles</li>\n  <li>Manual SKU searching</li>\n  <li>Physical transport burden</li>\n  <li>2️⃣ Robot-to-Person Logistics Logic</li>\n  <li>Core transformation:</li>\n  <li>👉 Goods move to operators, not operators to goods</li>\n  <li>3️⃣ Efficiency vs Manual Operation</li>\n  <li>CTU systems provide:</li>\n  <li>Faster throughput</li>\n  <li>Lower labor intensity</li>\n  <li>Higher system consistency</li>\n  <li>4️⃣ High SKU Handling Capability</li>\n  <li>System is optimized for:</li>\n  <li>Large SKU variety</li>\n  <li>Fast order segmentation</li>\n  <li>Dynamic storage management</li>\n  <li>5️⃣ Scalability Advantage</li>\n  <li>CTU systems scale by:</li>\n  <li>Adding more robots</li>\n  <li>Expanding rack density</li>\n  <li>Increasing workstations</li>\n</ul>\n<h2>Implementation & Workflow</h2>\n<p>Phase 1: Operational Analysis (2–3 weeks)<br>SKU structure analysis<br>Order flow evaluation</p>\n<p>Phase 2: System Design (2–4 weeks)<br>Layout planning<br>CTU routing strategy</p>\n<p>Phase 3: Engineering Integration (4–8 weeks)<br>Hardware installation<br>Software integration (WMS/WCS/SCADA)</p>\n<p>Phase 4: Deployment (2–4 weeks)<br>System calibration<br>Functional testing</p>\n<p>Phase 5: Optimization (1–2 weeks)<br>Performance tuning<br>Throughput balancing</p>\n<h2>Customer Value & Results</h2>\n<p>Operational Value:<br>Fully automated picking workflow<br>Higher throughput capacity<br>Reduced labor dependency</p>\n<p>Safety Value:<br>Reduced worker movement risk<br>Lower fatigue-related incidents<br>Improved ergonomic working conditions</p>\n<p>Financial Value:<br>Lower long-term labor cost<br>Improved order accuracy reduces returns<br>Strong ROI within 18–36 months</p>\n<h2>Conclusion</h2>\n<p>CTU Goods-to-Person systems represent a fundamental shift in warehouse logistics—from manual picking to fully robotic fulfillment.</p>\n<p>They provide:</p>\n<p>✓ Complete elimination of manual walking<br>✓ High-speed order fulfillment<br>✓ Scalable warehouse architecture<br>✓ Strong ROI and operational stability</p>\n<p>For high-SKU and high-throughput operations, CTU automation is not just an upgrade—it is a core competitive advantage in modern logistics.</p>\n<p>If you are planning a warehouse automation project, we can design a CTU-based Goods-to-Person system tailored to your SKU structure, order volume, and operational goals.</p>",
+  "coverLinkTarget": "/case/aluminum-profile-extrusion-production-line-case-study-fully-automated-smart-manufacturing-system-for-industrial-aluminum-processing/",
+  "coverLinkAlt": "Goods-to-person picking station with CTU warehouse system"
 }

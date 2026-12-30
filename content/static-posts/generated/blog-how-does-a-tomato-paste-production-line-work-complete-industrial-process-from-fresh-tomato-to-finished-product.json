@@ -67,14 +67,33 @@
   ],
   "relatedProjects": [
     {
-      "title": "ASRS Warehouse Industry Applications Case Study",
-      "href": "How Manufacturing, E-commerce, Pharma & Food Industries Benefit from Automated Storage Systems"
+      "title": "Tomato Paste & Canned Tomato Production Line | Fully Automated Food Processing, Filling, Packaging & ASRS System",
+      "href": "/case/tomato-paste-canned-tomato-production-line-fully-automated-food-processing-filling-packaging-asrs-system/"
     },
     {
-      "title": "Tomato Paste & Canned Tomato Production Line",
-      "href": "Fully Automated Food Processing, Filling, Packaging & ASRS System"
+      "title": "4-Aisle Mini Load ASRS Warehouse | High SKU Automated Storage and Goods-to-Person Picking Solution",
+      "href": "/case/4-aisle-mini-load-asrs-warehouse-high-sku-automated-storage-and-goods-to-person-picking-solution/"
+    },
+    {
+      "title": "4-Aisle Mini Load ASRS Warehouse Automation System for High SKU Storage and Fast Picking",
+      "href": "/case/4-aisle-mini-load-asrs-warehouse-automation-system-for-high-sku-storage-and-fast-picking/"
     }
   ],
-  "relatedSolutions": [],
-  "contentHtml": "<h2>Project Overview</h2>\n<p>A tomato paste production line is a fully integrated industrial food manufacturing system that transforms fresh tomatoes into finished packaged products through continuous automated processing.</p>\n<p>This system combines food engineering, automation technology, and smart logistics to achieve high-efficiency industrial production.</p>\n<h2>Key Points</h2>\n<ul>\n  <li>Full-process automation from raw material to warehouse</li>\n  <li>Strict hygiene and food safety control design</li>\n  <li>Continuous production with stable output</li>\n  <li>Integrated sterilization and aseptic filling system</li>\n  <li>High scalability for large food factories</li>\n  <li>Reduced labor dependency across production stages</li>\n  <li>Seamless integration with ASRS warehouse systems</li>\n</ul>\n<h2>Implementation & Workflow</h2>\n<p>Implementation of a tomato processing plant includes:</p>\n<p>Production capacity and product planning<br>Process flow design (end-to-end system mapping)<br>Equipment selection and configuration<br>Food safety and hygiene compliance design<br>Automation system integration (PLC/MES/SCADA)<br>Packaging and labeling system setup<br>Warehouse (ASRS) integration planning<br>System testing and commissioning</p>\n<h2>Customer Value & Results</h2>\n<p>This system delivers strong commercial and industrial value:</p>\n<p>Higher production capacity with stable output<br>Lower operational and labor costs<br>Improved food safety and compliance<br>Scalable industrial production system<br>Reduced waste and production losses<br>Fully automated packaging and logistics<br>Strong ROI for food manufacturing investment<br>Long-term competitiveness in global food markets</p>\n<h2>Conclusion</h2>\n<p>A modern tomato paste production line is not just a processing line—it is a fully integrated food manufacturing ecosystem combining production, packaging, and intelligent warehouse logistics.</p>\n<p>If you are planning a food factory project or upgrading an existing plant, we can support you with:</p>\n<p>Turnkey food production line design<br>Automation system engineering<br>ASRS warehouse integration<br>Cost estimation and ROI analysis<br>Full project execution support</p>"
+  "relatedSolutions": [
+    {
+      "title": "How Aseptic Filling Systems Improve Food Safety and Shelf Life in Tomato Processing",
+      "href": "/blog/how-aseptic-filling-systems-improve-food-safety-and-shelf-life-in-tomato-processing/"
+    },
+    {
+      "title": "How ASRS Automated Warehouses Improve Food Factory Logistics and Inventory Management",
+      "href": "/blog/how-asrs-automated-warehouses-improve-food-factory-logistics-and-inventory-management/"
+    },
+    {
+      "title": "How Automated Packaging and Palletizing Systems Reduce Labor in Food Manufacturing",
+      "href": "/blog/how-automated-packaging-and-palletizing-systems-reduce-labor-in-food-manufacturing/"
+    }
+  ],
+  "contentHtml": "<h2>Project Overview</h2>\n<p>A tomato paste production line is a fully integrated industrial food manufacturing system that transforms fresh tomatoes into finished packaged products through continuous automated processing.</p>\n<p>This system combines food engineering, automation technology, and smart logistics to achieve high-efficiency industrial production.</p>\n<h2>Key Points</h2>\n<ul>\n  <li>Full-process automation from raw material to warehouse</li>\n  <li>Strict hygiene and food safety control design</li>\n  <li>Continuous production with stable output</li>\n  <li>Integrated sterilization and aseptic filling system</li>\n  <li>High scalability for large food factories</li>\n  <li>Reduced labor dependency across production stages</li>\n  <li>Seamless integration with ASRS warehouse systems</li>\n</ul>\n<h2>Implementation & Workflow</h2>\n<p>Implementation of a tomato processing plant includes:</p>\n<p>Production capacity and product planning<br>Process flow design (end-to-end system mapping)<br>Equipment selection and configuration<br>Food safety and hygiene compliance design<br>Automation system integration (PLC/MES/SCADA)<br>Packaging and labeling system setup<br>Warehouse (ASRS) integration planning<br>System testing and commissioning</p>\n<h2>Customer Value & Results</h2>\n<p>This system delivers strong commercial and industrial value:</p>\n<p>Higher production capacity with stable output<br>Lower operational and labor costs<br>Improved food safety and compliance<br>Scalable industrial production system<br>Reduced waste and production losses<br>Fully automated packaging and logistics<br>Strong ROI for food manufacturing investment<br>Long-term competitiveness in global food markets</p>\n<h2>Conclusion</h2>\n<p>A modern tomato paste production line is not just a processing line—it is a fully integrated food manufacturing ecosystem combining production, packaging, and intelligent warehouse logistics.</p>\n<p>If you are planning a food factory project or upgrading an existing plant, we can support you with:</p>\n<p>Turnkey food production line design<br>Automation system engineering<br>ASRS warehouse integration<br>Cost estimation and ROI analysis<br>Full project execution support</p>",
+  "coverLinkTarget": "/case/tomato-paste-canned-tomato-production-line-fully-automated-food-processing-filling-packaging-asrs-system/",
+  "coverLinkAlt": "Tomato paste and canned food processing production line"
 }

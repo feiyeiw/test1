@@ -93,27 +93,33 @@
   ],
   "relatedProjects": [
     {
-      "title": "ASRS Warehouse Industry Applications Case Study",
-      "href": "How Manufacturing, E-commerce, Pharma & Food Industries Benefit from Automated Storage Systems"
+      "title": "Can 108 AMRs + 46 ACRs Replace Manual Picking? High-Density ASRS Automation Case Study",
+      "href": "/case/can-108-amrs-46-acrs-replace-manual-picking-high-density-asrs-automation-case-study/"
+    },
+    {
+      "title": "Complete Cartoning & Case Packing Line for Pharmaceutical, Beauty, Health & Daily Care Industries",
+      "href": "/case/complete-cartoning-case-packing-line-for-pharmaceutical-beauty-health-daily-care-industries/"
+    },
+    {
+      "title": "Complete Kraft Paper Valve Bag Making Production Line | Printing, Tubing & Bottom Pasting",
+      "href": "/case/complete-kraft-paper-valve-bag-making-production-line-printing-tubing-bottom-pasting/"
     }
   ],
   "relatedSolutions": [
     {
-      "title": "How ASRS Warehouse Systems Improve Manufacturing Efficiency in Automotive and Electronics Factories",
-      "href": "blog/how-asrs-warehouse-systems-improve-manufacturing-efficiency-in-automotive-and-electronics-factories/"
+      "title": "ASRS Warehouse ROI Analysis: Why Automation Pays Back Faster Than Traditional Warehousing",
+      "href": "/blog/asrs-warehouse-roi-analysis-why-automation-pays-back-faster-than-traditional-warehousing/"
     },
     {
-      "title": "E-commerce Fulfillment Automation: How ASRS Systems Enable Fast Order Processing and High-Volume Warehousing",
-      "href": "blog/e-commerce-fulfillment-automation-how-asrs-systems-enable-fast-order-processing-and-high-volume-warehousing/"
+      "title": "How Much Does a 33 ACR + 18 AMR Automated Warehouse Cost in 2026?",
+      "href": "/blog/how-much-does-a-33-acr-18-amr-automated-warehouse-cost-in-2026/"
     },
     {
-      "title": "Pharmaceutical Warehouse Automation with ASRS: Ensuring 99.9% Inventory Accuracy and Full Traceability",
-      "href": "blog/pharmaceutical-warehouse-automation-with-asrs-ensuring-99-9-inventory-accuracy-and-full-traceability/"
-    },
-    {
-      "title": "Food & Beverage Cold Storage Automation: How ASRS Systems Handle Perishable Goods Efficiently",
-      "href": "blog/food-beverage-cold-storage-automation-how-asrs-systems-handle-perishable-goods-efficiently/"
+      "title": "How Much Does a Complete ASRS Warehouse System Cost ?",
+      "href": "/blog/how-much-does-a-complete-asrs-warehouse-system-cost/"
     }
   ],
-  "contentHtml": "<h2>Project Overview</h2>\n<p>Warehouse automation has become a strategic decision for industrial buyers facing rising labor costs and increasing supply chain complexity.</p>\n<p>While traditional warehouses rely on manual operations and static infrastructure, ASRS introduces a fully automated, intelligent, and scalable system designed for modern logistics demands.</p>\n<p>This case study compares both systems to help decision-makers understand the real operational and financial impact of warehouse automation.</p>\n<h2>Key Points</h2>\n<ul>\n  <li>ASRS replaces manual labor with automated systems</li>\n  <li>Warehouse performance is directly linked to storage density</li>\n  <li>WMS is the core intelligence layer in ASRS systems</li>\n  <li>Traditional warehouses are limited in scalability</li>\n  <li>ASRS delivers measurable ROI through efficiency gains</li>\n  <li>Automation reduces long-term operational risk</li>\n</ul>\n<h2>Implementation & Workflow</h2>\n<p>Implementation comparison:</p>\n<p>Traditional Warehouse:</p>\n<p>Basic layout planning<br>Rack installation<br>Forklift deployment<br>Manual training<br>Operation start</p>\n<p>ASRS Warehouse:</p>\n<p>Demand &amp; throughput analysis<br>System design &amp; simulation<br>Equipment manufacturing<br>Software integration (WMS/ERP)<br>Installation &amp; commissioning<br>Full automation deployment</p>\n<h2>Customer Value & Results</h2>\n<p>Industrial buyers gain the following value from ASRS adoption:</p>\n<p>Significant long-term labor cost reduction<br>Higher warehouse productivity and throughput<br>Improved inventory accuracy and traceability<br>Strong scalability for business growth<br>Reduced operational dependency on manual labor<br>Enhanced competitiveness in global supply chains</p>\n<h2>Conclusion</h2>\n<p>ASRS represents the next generation of warehouse infrastructure, offering significant advantages over traditional manual warehouse systems in cost efficiency, performance, and scalability.</p>\n<p>For industrial buyers planning long-term warehouse transformation, ASRS is not just an upgrade—it is a strategic shift toward intelligent logistics.</p>"
+  "contentHtml": "<h2>Project Overview</h2>\n<p>Warehouse automation has become a strategic decision for industrial buyers facing rising labor costs and increasing supply chain complexity.</p>\n<p>While traditional warehouses rely on manual operations and static infrastructure, ASRS introduces a fully automated, intelligent, and scalable system designed for modern logistics demands.</p>\n<p>This case study compares both systems to help decision-makers understand the real operational and financial impact of warehouse automation.</p>\n<h2>Key Points</h2>\n<ul>\n  <li>ASRS replaces manual labor with automated systems</li>\n  <li>Warehouse performance is directly linked to storage density</li>\n  <li>WMS is the core intelligence layer in ASRS systems</li>\n  <li>Traditional warehouses are limited in scalability</li>\n  <li>ASRS delivers measurable ROI through efficiency gains</li>\n  <li>Automation reduces long-term operational risk</li>\n</ul>\n<h2>Implementation & Workflow</h2>\n<p>Implementation comparison:</p>\n<p>Traditional Warehouse:</p>\n<p>Basic layout planning<br>Rack installation<br>Forklift deployment<br>Manual training<br>Operation start</p>\n<p>ASRS Warehouse:</p>\n<p>Demand &amp; throughput analysis<br>System design &amp; simulation<br>Equipment manufacturing<br>Software integration (WMS/ERP)<br>Installation &amp; commissioning<br>Full automation deployment</p>\n<h2>Customer Value & Results</h2>\n<p>Industrial buyers gain the following value from ASRS adoption:</p>\n<p>Significant long-term labor cost reduction<br>Higher warehouse productivity and throughput<br>Improved inventory accuracy and traceability<br>Strong scalability for business growth<br>Reduced operational dependency on manual labor<br>Enhanced competitiveness in global supply chains</p>\n<h2>Conclusion</h2>\n<p>ASRS represents the next generation of warehouse infrastructure, offering significant advantages over traditional manual warehouse systems in cost efficiency, performance, and scalability.</p>\n<p>For industrial buyers planning long-term warehouse transformation, ASRS is not just an upgrade—it is a strategic shift toward intelligent logistics.</p>",
+  "coverLinkTarget": "/case/can-108-amrs-46-acrs-replace-manual-picking-high-density-asrs-automation-case-study/",
+  "coverLinkAlt": "Automated ASRS warehouse system with stacker cranes and conveyors"
 }

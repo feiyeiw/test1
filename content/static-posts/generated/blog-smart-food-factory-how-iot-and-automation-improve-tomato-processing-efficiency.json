@@ -65,35 +65,33 @@
   ],
   "relatedProjects": [
     {
-      "title": "Tomato Paste & Canned Tomato Production Line",
-      "href": "Fully Automated Food Processing, Filling, Packaging & ASRS System"
+      "title": "Tomato Paste & Canned Tomato Production Line | Fully Automated Food Processing, Filling, Packaging & ASRS System",
+      "href": "/case/tomato-paste-canned-tomato-production-line-fully-automated-food-processing-filling-packaging-asrs-system/"
     },
     {
-      "title": "ASRS Warehouse Industry Applications Case Study",
-      "href": "How Manufacturing, E-commerce, Pharma & Food Industries Benefit from Automated Storage Systems"
+      "title": "4-Aisle Mini Load ASRS Warehouse | High SKU Automated Storage and Goods-to-Person Picking Solution",
+      "href": "/case/4-aisle-mini-load-asrs-warehouse-high-sku-automated-storage-and-goods-to-person-picking-solution/"
+    },
+    {
+      "title": "4-Aisle Mini Load ASRS Warehouse Automation System for High SKU Storage and Fast Picking",
+      "href": "/case/4-aisle-mini-load-asrs-warehouse-automation-system-for-high-sku-storage-and-fast-picking/"
     }
   ],
   "relatedSolutions": [
     {
-      "title": "How Does a Tomato Paste Production Line Work? Complete Industrial Process from Fresh Tomato to Finished Product",
-      "href": "blog/how-does-a-tomato-paste-production-line-work-complete-industrial-process-from-fresh-tomato-to-finished-product/"
-    },
-    {
-      "title": "Tomato Processing Plant Cost Guide 2026: How Much Does a Fully Automated Production Line Cost?",
-      "href": "blog/tomato-processing-plant-cost-guide-2026-how-much-does-a-fully-automated-production-line-cost/"
-    },
-    {
-      "title": "Manual vs Automated Tomato Processing Line: Which Production System Delivers Better ROI?",
-      "href": "blog/manual-vs-automated-tomato-processing-line-which-production-system-delivers-better-roi/"
-    },
-    {
-      "title": "What Machines Are Required in a Tomato Paste Production Line? Complete Equipment Breakdown",
-      "href": "blog/what-machines-are-required-in-a-tomato-paste-production-line-complete-equipment-breakdown/"
-    },
-    {
       "title": "How Aseptic Filling Systems Improve Food Safety and Shelf Life in Tomato Processing",
-      "href": "blog/how-aseptic-filling-systems-improve-food-safety-and-shelf-life-in-tomato-processing/"
+      "href": "/blog/how-aseptic-filling-systems-improve-food-safety-and-shelf-life-in-tomato-processing/"
+    },
+    {
+      "title": "How ASRS Automated Warehouses Improve Food Factory Logistics and Inventory Management",
+      "href": "/blog/how-asrs-automated-warehouses-improve-food-factory-logistics-and-inventory-management/"
+    },
+    {
+      "title": "How Automated Packaging and Palletizing Systems Reduce Labor in Food Manufacturing",
+      "href": "/blog/how-automated-packaging-and-palletizing-systems-reduce-labor-in-food-manufacturing/"
     }
   ],
-  "contentHtml": "<h2>Project Overview</h2>\n<p>A smart food factory integrates IoT, automation, and data systems into a unified production environment, enabling real-time control and optimization of tomato processing operations.</p>\n<p>This transformation is the foundation of modern food manufacturing competitiveness.</p>\n<h2>Key Points</h2>\n<ul>\n  <li>IoT enables full production transparency</li>\n  <li>Automation reduces manual intervention</li>\n  <li>Data improves production decision accuracy</li>\n  <li>Predictive maintenance reduces downtime</li>\n  <li>MES ensures coordinated production flow</li>\n  <li>Energy optimization reduces operational cost</li>\n  <li>Smart factories scale more efficiently</li>\n</ul>\n<h2>Implementation & Workflow</h2>\n<p>Factory digitalization assessment<br>IoT sensor deployment planning<br>Automation system integration (PLC + MES)<br>Data architecture design and setup<br>AI optimization system deployment<br>Equipment connectivity configuration<br>System testing and calibration<br>Full smart factory commissioning</p>\n<h2>Customer Value & Results</h2>\n<p>Higher production efficiency and output stability<br>Lower operational and labor cost<br>Real-time visibility of entire factory<br>Reduced downtime and maintenance cost<br>Improved resource allocation efficiency<br>Better scalability for future expansion<br>Stronger global market competitiveness<br>Higher return on factory investment</p>\n<h2>Conclusion</h2>\n<p>Smart food factories represent the next stage of industrial food manufacturing, combining IoT, automation, and data intelligence into a unified system.</p>\n<p>If you are planning to upgrade your tomato processing factory or build a smart food plant, we can support you with:</p>\n<p>Smart factory system design<br>IoT + automation integration planning<br>Production line optimization solutions<br>MES/SCADA system implementation<br>ROI and investment analysis<br>Turnkey project execution support</p>"
+  "contentHtml": "<h2>Project Overview</h2>\n<p>A smart food factory integrates IoT, automation, and data systems into a unified production environment, enabling real-time control and optimization of tomato processing operations.</p>\n<p>This transformation is the foundation of modern food manufacturing competitiveness.</p>\n<h2>Key Points</h2>\n<ul>\n  <li>IoT enables full production transparency</li>\n  <li>Automation reduces manual intervention</li>\n  <li>Data improves production decision accuracy</li>\n  <li>Predictive maintenance reduces downtime</li>\n  <li>MES ensures coordinated production flow</li>\n  <li>Energy optimization reduces operational cost</li>\n  <li>Smart factories scale more efficiently</li>\n</ul>\n<h2>Implementation & Workflow</h2>\n<p>Factory digitalization assessment<br>IoT sensor deployment planning<br>Automation system integration (PLC + MES)<br>Data architecture design and setup<br>AI optimization system deployment<br>Equipment connectivity configuration<br>System testing and calibration<br>Full smart factory commissioning</p>\n<h2>Customer Value & Results</h2>\n<p>Higher production efficiency and output stability<br>Lower operational and labor cost<br>Real-time visibility of entire factory<br>Reduced downtime and maintenance cost<br>Improved resource allocation efficiency<br>Better scalability for future expansion<br>Stronger global market competitiveness<br>Higher return on factory investment</p>\n<h2>Conclusion</h2>\n<p>Smart food factories represent the next stage of industrial food manufacturing, combining IoT, automation, and data intelligence into a unified system.</p>\n<p>If you are planning to upgrade your tomato processing factory or build a smart food plant, we can support you with:</p>\n<p>Smart factory system design<br>IoT + automation integration planning<br>Production line optimization solutions<br>MES/SCADA system implementation<br>ROI and investment analysis<br>Turnkey project execution support</p>",
+  "coverLinkTarget": "/case/tomato-paste-canned-tomato-production-line-fully-automated-food-processing-filling-packaging-asrs-system/",
+  "coverLinkAlt": "Tomato paste and canned food processing production line"
 }

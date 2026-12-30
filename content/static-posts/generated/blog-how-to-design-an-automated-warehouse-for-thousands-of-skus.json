@@ -52,39 +52,33 @@
   ],
   "relatedProjects": [
     {
-      "title": "ASRS Warehouse Industry Applications Case Study",
-      "href": "How Manufacturing, E-commerce, Pharma & Food Industries Benefit from Automated Storage Systems"
+      "title": "4-Aisle Mini Load ASRS Warehouse | High SKU Automated Storage and Goods-to-Person Picking Solution",
+      "href": "/case/4-aisle-mini-load-asrs-warehouse-high-sku-automated-storage-and-goods-to-person-picking-solution/"
     },
     {
-      "title": "4-Aisle Mini Load ASRS Warehouse",
-      "href": "High SKU Automated Storage and Goods-to-Person Picking Solution"
+      "title": "Cold Storage ASRS Upgrade Case Study: 7,000 Pallet Positions at -25°C Automated Warehouse",
+      "href": "/case/cold-storage-asrs-upgrade-case-study-7-000-pallet-positions-at-25-c-automated-warehouse/"
     },
     {
-      "title": "Mega ASRS Warehouse Case Study",
-      "href": "/case/mega-asrs-warehouse-case-study-12-000-system-with-50-000-storage-locations-1-000-tasks-hour/"
+      "title": "Fully Automatic Reel & Tray Vacuum Packaging Line | MES Integrated Aluminum Bag Packing System with Labeling & Traceability",
+      "href": "/case/fully-automatic-reel-tray-vacuum-packaging-line-with-mes-integration-and-smart-traceability-system/"
     }
   ],
   "relatedSolutions": [
     {
-      "title": "How Much Does a Complete ASRS Warehouse System Cost ?",
-      "href": "blog/how-much-does-a-complete-asrs-warehouse-system-cost/"
+      "title": "Mini Load ASRS vs Traditional Warehouse: Why High SKU Warehouses Are Moving Toward Automation",
+      "href": "/blog/mini-load-asrs-vs-traditional-warehouse-why-high-sku-warehouses-are-moving-toward-automation/"
     },
     {
-      "title": "How to Design a Complete ASRS Warehouse Workflow with AMR, RGV & Stacker Cranes",
-      "href": "blog/how-to-design-a-complete-asrs-warehouse-workflow-with-amr-rgv-stacker-cranes/"
+      "title": "Best ASRS Warehouse Solution for E-commerce and High SKU Distribution Centers",
+      "href": "/blog/best-asrs-warehouse-solution-for-e-commerce-and-high-sku-distribution-centers/"
     },
     {
-      "title": "ASRS Warehouse ROI Analysis: Why Automation Pays Back Faster Than Traditional Warehousing",
-      "href": "blog/asrs-warehouse-roi-analysis-why-automation-pays-back-faster-than-traditional-warehousing/"
-    },
-    {
-      "title": "How Much Does a Mini Load ASRS Warehouse Cost?",
-      "href": "Investment Guide for High SKU Warehouses"
-    },
-    {
-      "title": "How Much Does a 33 ACR + 18 AMR Automated Warehouse Cost in 2026?",
-      "href": "blog/how-much-does-a-33-acr-18-amr-automated-warehouse-cost-in-2026/"
+      "title": "E-commerce Fulfillment Automation: How ASRS Systems Enable Fast Order Processing and High-Volume Warehousing",
+      "href": "/blog/e-commerce-fulfillment-automation-how-asrs-systems-enable-fast-order-processing-and-high-volume-warehousing/"
     }
   ],
-  "contentHtml": "<h2>Project Overview</h2>\n<p>A warehouse is not just a storage building.</p>\n<p>It is a critical part of the supply chain.</p>\n<h2>Key Points</h2>\n<ul>\n  <li>Design before equipment selection</li>\n  <li>Consider future growth</li>\n  <li>Optimize workflow first</li>\n</ul>\n<h2>Implementation & Workflow</h2>\n<p>Requirement analysis → Simulation → Layout design → Equipment selection → Installation</p>\n<h2>Customer Value & Results</h2>\n<p>Better planning reduces:</p>\n<p>Investment waste<br>Operational problems<br>Future reconstruction costs</p>\n<h2>Conclusion</h2>\n<p>A well-designed automated warehouse creates long-term operational advantages.</p>"
+  "contentHtml": "<h2>Project Overview</h2>\n<p>A warehouse is not just a storage building.</p>\n<p>It is a critical part of the supply chain.</p>\n<h2>Key Points</h2>\n<ul>\n  <li>Design before equipment selection</li>\n  <li>Consider future growth</li>\n  <li>Optimize workflow first</li>\n</ul>\n<h2>Implementation & Workflow</h2>\n<p>Requirement analysis → Simulation → Layout design → Equipment selection → Installation</p>\n<h2>Customer Value & Results</h2>\n<p>Better planning reduces:</p>\n<p>Investment waste<br>Operational problems<br>Future reconstruction costs</p>\n<h2>Conclusion</h2>\n<p>A well-designed automated warehouse creates long-term operational advantages.</p>",
+  "coverLinkTarget": "/case/4-aisle-mini-load-asrs-warehouse-high-sku-automated-storage-and-goods-to-person-picking-solution/",
+  "coverLinkAlt": "Mini load ASRS warehouse with automated bin storage"
 }

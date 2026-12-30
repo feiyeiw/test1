@@ -49,12 +49,8 @@
     "Throughput: 300–600 bins/hour (system dependent)",
     "ROI Timeline:",
     "Most ASRS systems achieve ROI within:",
-    "18–36 months",
-    "depending on:",
-    "labor cost level",
-    "warehouse utilization rate",
-    "order volume",
-    "automation intensity"
+    "18–36 months, depending on:",
+    "labor cost level, warehouse utilization rate, order volume, automation intensity"
   ],
   "equipmentList": [
     "Core system equipment includes:",
@@ -72,30 +68,32 @@
   "relatedProjects": [
     {
       "title": "Can 108 AMRs + 46 ACRs Replace Manual Picking? High-Density ASRS Automation Case Study",
-      "href": "case/can-108-amrs-46-acrs-replace-manual-picking-high-density-asrs-automation-case-study/"
+      "href": "/case/can-108-amrs-46-acrs-replace-manual-picking-high-density-asrs-automation-case-study/"
     },
     {
-      "title": "ASRS Warehouse Industry Applications Case Study",
-      "href": "How Manufacturing, E-commerce, Pharma & Food Industries Benefit from Automated Storage Systems"
+      "title": "Complete Cartoning & Case Packing Line for Pharmaceutical, Beauty, Health & Daily Care Industries",
+      "href": "/case/complete-cartoning-case-packing-line-for-pharmaceutical-beauty-health-daily-care-industries/"
     },
     {
-      "title": "536 Bins/Hour Mega Warehouse Automation Case",
-      "href": "33 ACR + 18 AMR Intelligent ASRS System"
+      "title": "Complete Kraft Paper Valve Bag Making Production Line | Printing, Tubing & Bottom Pasting",
+      "href": "/case/complete-kraft-paper-valve-bag-making-production-line-printing-tubing-bottom-pasting/"
     }
   ],
   "relatedSolutions": [
     {
-      "title": "ASRS Warehouse Design Guide 2026: How AI Scheduling Systems Improve 1,000+ Operations Per Hour Efficiency",
-      "href": "blog/asrs-warehouse-design-guide-2026-how-ai-scheduling-systems-improve-1-000-operations-per-hour-efficiency/"
+      "title": "How Much Does a Complete ASRS Warehouse System Cost ?",
+      "href": "/blog/how-much-does-a-complete-asrs-warehouse-system-cost/"
+    },
+    {
+      "title": "Is a Fully Automated ASRS Warehouse Worth the Investment? ROI, Cost & Long-Term Benefits",
+      "href": "/blog/is-a-fully-automated-asrs-warehouse-worth-the-investment-roi-cost-long-term-benefits/"
     },
     {
       "title": "ASRS Warehouse ROI Analysis: Why Automation Pays Back Faster Than Traditional Warehousing",
-      "href": "blog/asrs-warehouse-roi-analysis-why-automation-pays-back-faster-than-traditional-warehousing/"
-    },
-    {
-      "title": "How a 129,000 Storage Location ASRS Warehouse Is Designed: Layout & Engineering Explained",
-      "href": "blog/how-a-129-000-storage-location-asrs-warehouse-is-designed-layout-engineering-explained/"
+      "href": "/blog/asrs-warehouse-roi-analysis-why-automation-pays-back-faster-than-traditional-warehousing/"
     }
   ],
-  "contentHtml": "<h2>Project Overview</h2>\n<p>The cost of warehouse automation is not defined by robots alone.</p>\n<p>It is defined by how well the entire system integrates storage, movement, intelligence, and fulfillment into a single operational flow.</p>\n<p>A 33 ACR + 18 AMR system is not just a warehouse upgrade—it is a complete operational transformation.</p>\n<h2>Key Points</h2>\n<ul>\n  <li>1. Cost Structure Breakdown</li>\n  <li>Typical ASRS investment distribution:</li>\n  <li>Hardware (robots + racking): 40–60%</li>\n  <li>Software systems: 10–20%</li>\n  <li>Integration &amp; engineering: 15–25%</li>\n  <li>Installation &amp; commissioning: 10–20%</li>\n  <li>2. Investment Range (2026 Market)</li>\n  <li>Small-scale ASRS:</li>\n  <li>USD 50,000 – 300,000</li>\n  <li>Mid-scale automation:</li>\n  <li>USD 300,000 – 1,500,000</li>\n  <li>Large-scale system (like this case):</li>\n  <li>USD 1,500,000 – 5,000,000+</li>\n  <li>3. Hidden Costs Often Ignored</li>\n  <li>System integration complexity</li>\n  <li>Warehouse layout redesign</li>\n  <li>IT infrastructure upgrades</li>\n  <li>Commissioning downtime</li>\n  <li>Operator training costs</li>\n  <li>Maintenance planning systems</li>\n  <li>These can account for 10–25% of total project cost.</li>\n  <li>4. Traditional Warehouse vs Automated Warehouse</li>\n  <li>Traditional Warehouse:</li>\n  <li>High labor dependency</li>\n  <li>Lower upfront cost</li>\n  <li>High long-term operational cost</li>\n  <li>Limited scalability</li>\n  <li>Automated Warehouse:</li>\n  <li>Higher initial investment</li>\n  <li>Lower operating cost</li>\n  <li>High scalability</li>\n  <li>High order accuracy</li>\n</ul>\n<h2>Implementation & Workflow</h2>\n<p>Phase 1: System Design (2–4 weeks)<br>Layout planning + simulation + capacity design</p>\n<p>Phase 2: Manufacturing (6–10 weeks)<br>Robot production + racking fabrication</p>\n<p>Phase 3: Software Integration (3–6 weeks)<br>WMS/WCS + system logic configuration</p>\n<p>Phase 4: Installation (2–4 weeks)<br>On-site assembly and system deployment</p>\n<p>Phase 5: Commissioning (1–2 weeks)<br>Testing, debugging, optimization</p>\n<h2>Customer Value & Results</h2>\n<p>Operational Value:<br>Faster order fulfillment<br>Reduced warehouse labor dependency<br>Higher accuracy and traceability<br>24/7 automated operation capability</p>\n<p>Financial Value:<br>Reduced long-term operating cost<br>Improved warehouse ROI efficiency<br>Better space utilization</p>\n<p>Strategic Value:<br>Scalable logistics infrastructure<br>Future-proof warehouse architecture<br>Multi-warehouse coordination capability</p>\n<h2>Conclusion</h2>\n<p>The cost of a 33 ACR + 18 AMR automated warehouse in 2026 typically ranges from USD 1.5M to 5M+, depending on system complexity and warehouse scale.</p>\n<p>However, the real decision is not only about cost—but about long-term operational efficiency and scalability.</p>\n<p>Before investing, companies should evaluate:<br>✓ Warehouse throughput requirements<br>✓ SKU complexity<br>✓ Labor cost structure<br>✓ Expansion strategy<br>✓ ROI expectations</p>\n<p>If you are planning a warehouse automation project, we can help design a tailored ASRS solution, simulate system performance, and provide a detailed investment breakdown.</p>"
+  "contentHtml": "<h2>Project Overview</h2>\n<p>The cost of warehouse automation is not defined by robots alone.</p>\n<p>It is defined by how well the entire system integrates storage, movement, intelligence, and fulfillment into a single operational flow.</p>\n<p>A 33 ACR + 18 AMR system is not just a warehouse upgrade—it is a complete operational transformation.</p>\n<h2>Key Points</h2>\n<ul>\n  <li>1. Cost Structure Breakdown</li>\n  <li>Typical ASRS investment distribution:</li>\n  <li>Hardware (robots + racking): 40–60%</li>\n  <li>Software systems: 10–20%</li>\n  <li>Integration &amp; engineering: 15–25%</li>\n  <li>Installation &amp; commissioning: 10–20%</li>\n  <li>2. Investment Range (2026 Market)</li>\n  <li>Small-scale ASRS:</li>\n  <li>USD 50,000 – 300,000</li>\n  <li>Mid-scale automation:</li>\n  <li>USD 300,000 – 1,500,000</li>\n  <li>Large-scale system (like this case):</li>\n  <li>USD 1,500,000 – 5,000,000+</li>\n  <li>3. Hidden Costs Often Ignored</li>\n  <li>System integration complexity</li>\n  <li>Warehouse layout redesign</li>\n  <li>IT infrastructure upgrades</li>\n  <li>Commissioning downtime</li>\n  <li>Operator training costs</li>\n  <li>Maintenance planning systems</li>\n  <li>These can account for 10–25% of total project cost.</li>\n  <li>4. Traditional Warehouse vs Automated Warehouse</li>\n  <li>Traditional Warehouse:</li>\n  <li>High labor dependency</li>\n  <li>Lower upfront cost</li>\n  <li>High long-term operational cost</li>\n  <li>Limited scalability</li>\n  <li>Automated Warehouse:</li>\n  <li>Higher initial investment</li>\n  <li>Lower operating cost</li>\n  <li>High scalability</li>\n  <li>High order accuracy</li>\n</ul>\n<h2>Implementation & Workflow</h2>\n<p>Phase 1: System Design (2–4 weeks)<br>Layout planning + simulation + capacity design</p>\n<p>Phase 2: Manufacturing (6–10 weeks)<br>Robot production + racking fabrication</p>\n<p>Phase 3: Software Integration (3–6 weeks)<br>WMS/WCS + system logic configuration</p>\n<p>Phase 4: Installation (2–4 weeks)<br>On-site assembly and system deployment</p>\n<p>Phase 5: Commissioning (1–2 weeks)<br>Testing, debugging, optimization</p>\n<h2>Customer Value & Results</h2>\n<p>Operational Value:<br>Faster order fulfillment<br>Reduced warehouse labor dependency<br>Higher accuracy and traceability<br>24/7 automated operation capability</p>\n<p>Financial Value:<br>Reduced long-term operating cost<br>Improved warehouse ROI efficiency<br>Better space utilization</p>\n<p>Strategic Value:<br>Scalable logistics infrastructure<br>Future-proof warehouse architecture<br>Multi-warehouse coordination capability</p>\n<h2>Conclusion</h2>\n<p>The cost of a 33 ACR + 18 AMR automated warehouse in 2026 typically ranges from USD 1.5M to 5M+, depending on system complexity and warehouse scale.</p>\n<p>However, the real decision is not only about cost—but about long-term operational efficiency and scalability.</p>\n<p>Before investing, companies should evaluate:<br>✓ Warehouse throughput requirements<br>✓ SKU complexity<br>✓ Labor cost structure<br>✓ Expansion strategy<br>✓ ROI expectations</p>\n<p>If you are planning a warehouse automation project, we can help design a tailored ASRS solution, simulate system performance, and provide a detailed investment breakdown.</p>",
+  "coverLinkTarget": "/case/can-108-amrs-46-acrs-replace-manual-picking-high-density-asrs-automation-case-study/",
+  "coverLinkAlt": "Automated ASRS warehouse system with stacker cranes and conveyors"
 }

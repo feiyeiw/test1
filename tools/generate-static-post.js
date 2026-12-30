@@ -257,7 +257,8 @@ function linkFirstTextOccurrence(html, anchor, target) {
     const phraseIndex = findPhraseIndex(token, escapedAnchor);
     if (phraseIndex === -1) continue;
     const matchedText = token.slice(phraseIndex, phraseIndex + escapedAnchor.length);
-    const linkHtml = `<a class="contextual-internal-link" data-internal-link="case" href="${escapeHtml(target)}">${matchedText}</a>`;
+    const linkKind = /^\/case\//i.test(target) ? 'case' : (/^\/blog\//i.test(target) ? 'blog' : 'site');
+    const linkHtml = `<a class="contextual-internal-link" data-internal-link="${linkKind}" href="${escapeHtml(target)}">${matchedText}</a>`;
     tokens[index] = token.slice(0, phraseIndex) + linkHtml + token.slice(phraseIndex + escapedAnchor.length);
     return { html: tokens.join(''), linked: true };
   }
@@ -663,16 +664,21 @@ function renderOrderedBodySections(contentHtml, prefix) {
     });
   }
 
+  const extras = [];
   sections.forEach((section, index) => {
     if (used.has(index)) return;
     const title = section.heading || 'Additional Details';
     const id = slugifyHeading(title, `additional-details-${index + 1}`);
-    rendered.push({
+    extras.push({
       id,
       title,
       html: renderHtmlSection(title, prefixHtmlRefs(section.body, prefix), id),
     });
   });
+
+  const conclusionIndex = rendered.findIndex(section => section.id === 'conclusion-next-step');
+  if (conclusionIndex === -1) rendered.push(...extras);
+  else rendered.splice(conclusionIndex, 0, ...extras);
 
   return rendered.filter(section => section.html);
 }
@@ -814,9 +820,12 @@ function renderStaticPost(post, relatedLookup, internalLinks) {
   const backLabel = isCase ? 'Back to Case Studies' : 'Back to Blog';
   const category = post.category || post.blogCategory || post.functionLabel || post.solutionLabel || (isCase ? 'Case Study' : 'Blog');
   const cover = getPostCover(post);
+  const coverLinkTarget = String(post.coverLinkTarget || '').trim();
+  const coverLinkAlt = String(post.coverLinkAlt || '').trim() || post.title;
+  const coverImgHtml = cover ? `<img class="blog-cover" src="${escapeHtml(prefixSitePath(cover, prefix))}" alt="${escapeHtml(coverLinkTarget ? coverLinkAlt : post.title)}">` : '';
   const coverHtml = cover ? `
                         <figure class="blog-cover-frame">
-                            <img class="blog-cover" src="${escapeHtml(prefixSitePath(cover, prefix))}" alt="${escapeHtml(post.title)}">
+                            ${coverLinkTarget ? `<a class="blog-cover-link" href="${escapeHtml(prefixSitePath(coverLinkTarget, prefix))}">${coverImgHtml}</a>` : coverImgHtml}
                         </figure>` : '';
   const videoHtml = renderVideoFrame(post.youtubeUrl || post.videoUrl, post.title, prefix);
   const facts = [

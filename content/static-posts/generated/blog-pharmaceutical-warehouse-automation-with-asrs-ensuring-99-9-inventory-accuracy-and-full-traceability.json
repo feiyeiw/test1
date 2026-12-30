@@ -81,19 +81,33 @@
   ],
   "relatedProjects": [
     {
-      "title": "ASRS Warehouse Industry Applications Case Study",
-      "href": "How Manufacturing, E-commerce, Pharma & Food Industries Benefit from Automated Storage Systems"
+      "title": "Complete ASRS Workflow Case Study | AMR + RGV + Stacker Crane Integrated Warehouse Automation System",
+      "href": "/case/complete-asrs-workflow-case-study-amr-rgv-stacker-crane-integrated-warehouse-automation-system/"
+    },
+    {
+      "title": "Freeze-Dried Food Processing Plant Project: Reducing Product Loss Between Loading, Vacuum Drying and Packaging",
+      "href": "/case/freeze-dried-food-processing-plant-project-reducing-product-loss-between-loading-vacuum-dr/"
+    },
+    {
+      "title": "Industrial Bioreactor System Case Study: Automated Fermentation Engineering for Food, Biotechnology, and Pharmaceutical Production",
+      "href": "/case/industrial-bioreactor-system-case-study-automated-fermentation-engineering-for-food-biotec/"
     }
   ],
   "relatedSolutions": [
     {
-      "title": "How ASRS Warehouse Systems Improve Manufacturing Efficiency in Automotive and Electronics Factories",
-      "href": "blog/how-asrs-warehouse-systems-improve-manufacturing-efficiency-in-automotive-and-electronics-factories/"
+      "title": "AMR Fleet Management System: How 108 Robots Are Coordinated in Real-Time",
+      "href": "/blog/amr-fleet-management-system-how-108-robots-are-coordinated-in-real-time/"
     },
     {
-      "title": "E-commerce Fulfillment Automation: How ASRS Systems Enable Fast Order Processing and High-Volume Warehousing",
-      "href": "blog/e-commerce-fulfillment-automation-how-asrs-systems-enable-fast-order-processing-and-high-volume-warehousing/"
+      "title": "AMR vs ACR in ASRS Systems: Which Robot Type Improves Warehouse Efficiency More?",
+      "href": "/blog/amr-vs-acr-in-asrs-systems-which-robot-type-improves-warehouse-efficiency-more/"
+    },
+    {
+      "title": "ASRS Warehouse Design Guide 2026: How AI Scheduling Systems Improve 1,000+ Operations Per Hour Efficiency",
+      "href": "/blog/asrs-warehouse-design-guide-2026-how-ai-scheduling-systems-improve-1-000-operations-per-hour-efficiency/"
     }
   ],
-  "contentHtml": "<h2>Project Overview</h2>\n<p>Pharmaceutical warehousing is one of the most strictly regulated logistics environments in the world.</p>\n<p>To meet compliance requirements and ensure patient safety, companies are increasingly adopting ASRS technology to achieve automated, traceable, and contamination-free warehouse operations.</p>\n<p>This case study demonstrates how ASRS enables pharmaceutical companies to reach near-perfect inventory accuracy and full regulatory compliance.</p>\n<h2>Key Points</h2>\n<ul>\n  <li>Pharmaceutical warehouses require 100% traceability</li>\n  <li>ASRS minimizes human intervention and compliance risk</li>\n  <li>Environmental control is critical for drug safety</li>\n  <li>WMS is the central compliance system</li>\n  <li>Batch and expiry tracking are mandatory functions</li>\n  <li>Automation improves audit readiness significantly</li>\n</ul>\n<h2>Implementation & Workflow</h2>\n<p>Implementation process includes:</p>\n<p>Pharmaceutical Requirement Analysis<br>Regulatory standards and storage conditions</p>\n<p>System Design Phase<br>Cold storage zones and ASRS layout planning</p>\n<p>Equipment Manufacturing<br>Stacker cranes and environmental control systems</p>\n<p>Software Integration<br>WMS + ERP + compliance modules</p>\n<p>Installation &amp; Validation<br>System testing under regulatory standards</p>\n<p>Production Operation Launch<br>Fully compliant automated warehouse system</p>\n<h2>Customer Value & Results</h2>\n<p>Pharmaceutical companies gain:</p>\n<p>Full regulatory compliance readiness<br>Improved inventory accuracy and reliability<br>Reduced risk of product contamination<br>Faster audit and inspection response<br>Improved batch tracking efficiency<br>Lower operational risk in sensitive environments</p>\n<h2>Conclusion</h2>\n<p>ASRS technology is becoming essential infrastructure for pharmaceutical warehouse automation.</p>\n<p>By combining high-precision automation with strict environmental control and traceability systems, pharmaceutical companies can achieve safer, more efficient, and fully compliant logistics operations.</p>\n<p>If you are planning to upgrade a pharmaceutical warehouse, ASRS provides a reliable, scalable, and compliance-ready solution for the future.</p>"
+  "contentHtml": "<h2>Project Overview</h2>\n<p>Pharmaceutical warehousing is one of the most strictly regulated logistics environments in the world.</p>\n<p>To meet compliance requirements and ensure patient safety, companies are increasingly adopting ASRS technology to achieve automated, traceable, and contamination-free warehouse operations.</p>\n<p>This case study demonstrates how ASRS enables pharmaceutical companies to reach near-perfect inventory accuracy and full regulatory compliance.</p>\n<h2>Key Points</h2>\n<ul>\n  <li>Pharmaceutical warehouses require 100% traceability</li>\n  <li>ASRS minimizes human intervention and compliance risk</li>\n  <li>Environmental control is critical for drug safety</li>\n  <li>WMS is the central compliance system</li>\n  <li>Batch and expiry tracking are mandatory functions</li>\n  <li>Automation improves audit readiness significantly</li>\n</ul>\n<h2>Implementation & Workflow</h2>\n<p>Implementation process includes:</p>\n<p>Pharmaceutical Requirement Analysis<br>Regulatory standards and storage conditions</p>\n<p>System Design Phase<br>Cold storage zones and ASRS layout planning</p>\n<p>Equipment Manufacturing<br>Stacker cranes and environmental control systems</p>\n<p>Software Integration<br>WMS + ERP + compliance modules</p>\n<p>Installation &amp; Validation<br>System testing under regulatory standards</p>\n<p>Production Operation Launch<br>Fully compliant automated warehouse system</p>\n<h2>Customer Value & Results</h2>\n<p>Pharmaceutical companies gain:</p>\n<p>Full regulatory compliance readiness<br>Improved inventory accuracy and reliability<br>Reduced risk of product contamination<br>Faster audit and inspection response<br>Improved batch tracking efficiency<br>Lower operational risk in sensitive environments</p>\n<h2>Conclusion</h2>\n<p>ASRS technology is becoming essential infrastructure for pharmaceutical warehouse automation.</p>\n<p>By combining high-precision automation with strict environmental control and traceability systems, pharmaceutical companies can achieve safer, more efficient, and fully compliant logistics operations.</p>\n<p>If you are planning to upgrade a pharmaceutical warehouse, ASRS provides a reliable, scalable, and compliance-ready solution for the future.</p>",
+  "coverLinkTarget": "/case/complete-asrs-workflow-case-study-amr-rgv-stacker-crane-integrated-warehouse-automation-system/",
+  "coverLinkAlt": "Integrated ASRS warehouse with AMR, RGV and stacker cranes"
 }
