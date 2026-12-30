@@ -1,8 +1,159 @@
+# 13asrs.com crawling policy
+#
+# Goal: stay fully discoverable in classic search AND be citable inside AI
+# answers (ChatGPT search, Perplexity, Claude, Gemini, Meta AI, Apple).
+# Bulk model-training and dataset harvesting are not permitted.
+#
+# Content usage preference: search yes, AI answers/reference yes, training no.
+
 User-agent: *
-Allow: /blog/
-Allow: /case/
-Allow: /images/
-Allow: /videos/
+Content-Signal: search=yes, ai-train=no, use=reference
 Allow: /
+
+# --- Classic search engines: never restrict ---------------------------------
+User-agent: Googlebot
+Allow: /
+
+User-agent: Google-InspectionTool
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: DuckDuckBot
+Allow: /
+
+User-agent: YandexBot
+Allow: /
+
+User-agent: Baiduspider
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+# --- AI answer engines: indexing for citations ------------------------------
+# Blocking any of these removes the site from that engine's answers.
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: meta-externalagent
+Allow: /
+
+User-agent: meta-externalfetcher
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
+
+User-agent: KimiBot
+Allow: /
+
+# Google-Extended governs Gemini grounding and generative training only.
+# It has no effect on Google Search inclusion or ranking.
+User-agent: Google-Extended
+Allow: /
+
+User-agent: GoogleOther
+Allow: /
+
+# --- Bulk training / dataset harvesting: not permitted ----------------------
+User-agent: GPTBot
+Disallow: /
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: anthropic-ai
+Disallow: /
+
+User-agent: Claude-Web
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
+
+User-agent: Bytespider
+Disallow: /
+
+User-agent: Applebot-Extended
+Disallow: /
+
+User-agent: cohere-ai
+Disallow: /
+
+User-agent: MistralAI-Training
+Disallow: /
+
+User-agent: Google-CloudVertexBot
+Disallow: /
+
+User-agent: Diffbot
+Disallow: /
+
+User-agent: omgili
+Disallow: /
+
+User-agent: omgilibot
+Disallow: /
+
+User-agent: PetalBot
+Disallow: /
+
+# --- Non-answer scrapers ----------------------------------------------------
+User-agent: AwarioSmartBot
+Disallow: /
+
+User-agent: AwarioRssBot
+Disallow: /
+
+User-agent: SemrushBot-SWA
+Disallow: /
+
+User-agent: magpie-crawler
+Disallow: /
+
+User-agent: QualifiedBot
+Disallow: /
+
+User-agent: Cotoyogi
+Disallow: /
+
+User-agent: ICC-Crawler
+Disallow: /
+
+User-agent: atlassian-bot
+Disallow: /
+
+User-agent: FishBot
+Disallow: /
+
+User-agent: BorderxBot
+Disallow: /
+
+User-agent: NavuBot
+Disallow: /
+
+User-agent: WARDBot
+Disallow: /
+
+User-agent: CitibotSiteCrawler
+Disallow: /
+
 Sitemap: https://13asrs.com/sitemap.xml
-Sitemap: https://13asrs.com/rss.xml

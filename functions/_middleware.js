@@ -28,9 +28,20 @@ const LEGACY_BLOG_DETAIL_TARGETS = new Map([
     ['1780988234958-85965296-5cfc-4fe2-9911-e3033ade26ba', '/case/tomato-paste-canned-tomato-production-line-fully-automated-food-processing-filling-packaging-asrs-system/'],
 ]);
 
+// Clean detail URLs that were retired. Their topic is covered by a live page,
+// so the authority is passed on instead of being dropped with a 404/410.
+const RETIRED_CLEAN_TARGETS = new Map([
+    ['/case/industrial-tomato-processing-production-line-full-system-case-study', '/case/tomato-paste-canned-tomato-production-line-fully-automated-food-processing-filling-packaging-asrs-system/'],
+]);
+
 function getLegacyRoute(pathname, searchParams = new URLSearchParams()) {
     const normalizedPath = pathname.replace(/\/{2,}/g, '/');
     const solutionValues = searchParams.getAll('solution');
+
+    const retiredTarget = RETIRED_CLEAN_TARGETS.get(normalizedPath.replace(/\/+$/, '').toLowerCase());
+    if (retiredTarget) {
+        return { status: 301, target: retiredTarget };
+    }
 
     if (/^\/case-studies(?:\.html)?\/?$/i.test(normalizedPath) &&
         solutionValues.length > 0 &&
@@ -82,8 +93,15 @@ function getLegacyRoute(pathname, searchParams = new URLSearchParams()) {
         return { status: 301, target: redirectTarget };
     }
 
-    // Current detail pages use /blog/<slug>/ and /case/<slug>/ only. Any
-    // remaining .html URL in those namespaces is an obsolete or malformed URL.
+    // Detail pages live at /blog/<slug>/ and /case/<slug>/. The historical
+    // .html form of the SAME article must forward its authority to the live
+    // page, so resolve it against the real asset before deciding. Only genuinely
+    // orphaned .html URLs are retired with 410.
+    const slug = fileName.replace(/\.html$/i, '');
+    if (segments.length === 2 && slug) {
+        return { status: 301, target: `/${segments[0]}/${slug}/`, verifyAsset: true };
+    }
+
     return { status: 410 };
 }
 
@@ -101,14 +119,38 @@ function legacyGoneResponse(request) {
 }
 
 export async function onRequest(context) {
-    const { request, next } = context;
+    const { request, next, env } = context;
 
     if (request.method === 'GET' || request.method === 'HEAD') {
         const url = new URL(request.url);
+
+        // Canonical host: everything on www goes to the apex domain.
+        if (url.hostname.toLowerCase() === 'www.13asrs.com') {
+            url.hostname = '13asrs.com';
+            url.protocol = 'https:';
+            url.port = '';
+            return Response.redirect(url.toString(), 301);
+        }
+
         const legacyRoute = getLegacyRoute(url.pathname, url.searchParams);
 
         if (legacyRoute?.target) {
-            return Response.redirect(new URL(legacyRoute.target, url.origin).toString(), legacyRoute.status);
+            const destination = new URL(legacyRoute.target, url.origin);
+
+            if (legacyRoute.verifyAsset) {
+                let live = false;
+                try {
+                    const probe = await env.ASSETS.fetch(new Request(destination.toString(), { method: 'GET' }));
+                    live = probe.status === 200;
+                } catch (err) {
+                    live = false;
+                }
+                if (!live) {
+                    return legacyGoneResponse(request);
+                }
+            }
+
+            return Response.redirect(destination.toString(), legacyRoute.status);
         }
         if (legacyRoute?.status === 410) {
             return legacyGoneResponse(request);
