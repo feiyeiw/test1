@@ -5826,6 +5826,744 @@
       "target": "/case/stacker-crane-four-way-shuttle-asrs-hybrid-high-density-pallet-warehouse/",
       "targetTitle": "Stacker Crane + Four-Way Shuttle ASRS | Hybrid High-Density Pallet Warehouse",
       "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "solar-industry-smart-warehouse-4-automated-logistics-projects-pv-manufacturing",
+      "sourceTitle": "Solar Industry Smart Warehouse | 4 Automated Logistics Projects for PV Manufacturing",
+      "section": "summary",
+      "anchor": "warehouse automation",
+      "target": "/blog/asrs-warehouse-design-guide-2026-how-ai-scheduling-systems-improve-1-000-operations-per-hour-efficiency/",
+      "targetTitle": "ASRS Warehouse Design Guide 2026: How AI Scheduling Systems Improve 1,000+ Operations Per Hour Efficiency",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "solar-industry-smart-warehouse-4-automated-logistics-projects-pv-manufacturing",
+      "sourceTitle": "Solar Industry Smart Warehouse | 4 Automated Logistics Projects for PV Manufacturing",
+      "section": "project-overview-opening",
+      "anchor": "rail-guided",
+      "target": "/case/complete-asrs-workflow-case-study-amr-rgv-stacker-crane-integrated-warehouse-automation-system/",
+      "targetTitle": "Complete ASRS Workflow Case Study | AMR + RGV + Stacker Crane Integrated Warehouse Automation System",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "solar-industry-smart-warehouse-4-automated-logistics-projects-pv-manufacturing",
+      "sourceTitle": "Solar Industry Smart Warehouse | 4 Automated Logistics Projects for PV Manufacturing",
+      "section": "frequently-asked-questions",
+      "anchor": "hybrid layouts",
+      "target": "/case/stacker-crane-four-way-shuttle-asrs-hybrid-high-density-pallet-warehouse/",
+      "targetTitle": "Stacker Crane + Four-Way Shuttle ASRS | Hybrid High-Density Pallet Warehouse",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "solar-industry-smart-warehouse-4-automated-logistics-projects-pv-manufacturing",
+      "sourceTitle": "Solar Industry Smart Warehouse | 4 Automated Logistics Projects for PV Manufacturing",
+      "section": "project-overview-opening",
+      "anchor": "automatic loading and unloading",
+      "target": "/case/automatic-truck-loading-system-3-minute-full-truck-unloading-with-agv-conveyor/",
+      "targetTitle": "Automatic Truck Loading System: 3-Minute Full Truck Unloading with AGV & Conveyor",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "solar-industry-smart-warehouse-4-automated-logistics-projects-pv-manufacturing",
+      "sourceTitle": "Solar Industry Smart Warehouse | 4 Automated Logistics Projects for PV Manufacturing",
+      "section": "project-overview-opening",
+      "anchor": "shuttle-served store",
+      "target": "/case/pallet-shuttle-asrs-cross-layer-lift-universal-high-density-warehouse-design/",
+      "targetTitle": "Pallet Shuttle ASRS with Cross-Layer Lift | The Universal High-Density Warehouse Design",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "solar-industry-smart-warehouse-4-automated-logistics-projects-pv-manufacturing",
+      "sourceTitle": "Solar Industry Smart Warehouse | 4 Automated Logistics Projects for PV Manufacturing",
+      "section": "summary",
+      "anchor": "stacker crane",
+      "target": "/case/heavy-duty-high-bay-asrs-high-speed-stacker-crane-cycle-time-throughput/",
+      "targetTitle": "Heavy-Duty High-Bay ASRS | High-Speed Stacker Crane Cycle Time and Throughput",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "solar-industry-smart-warehouse-4-automated-logistics-projects-pv-manufacturing",
+      "sourceTitle": "Solar Industry Smart Warehouse | 4 Automated Logistics Projects for PV Manufacturing",
+      "section": "summary",
+      "anchor": "material flow",
+      "target": "/blog/how-to-design-a-complete-asrs-warehouse-workflow-with-amr-rgv-stacker-cranes/",
+      "targetTitle": "How to Design a Complete ASRS Warehouse Workflow with AMR, RGV & Stacker Cranes",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "solar-industry-smart-warehouse-4-automated-logistics-projects-pv-manufacturing",
+      "sourceTitle": "Solar Industry Smart Warehouse | 4 Automated Logistics Projects for PV Manufacturing",
+      "section": "results-roi",
+      "anchor": "quotation",
+      "target": "/case/asrs-testing-laboratory-rack-stacker-crane-shuttle-robot-factory-acceptance-tests/",
+      "targetTitle": "Inside an ASRS Testing Laboratory | Rack, Stacker Crane and Shuttle Robot Validation",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "solar-industry-smart-warehouse-4-automated-logistics-projects-pv-manufacturing",
+      "sourceTitle": "Solar Industry Smart Warehouse | 4 Automated Logistics Projects for PV Manufacturing",
+      "section": "challenge",
+      "anchor": "manual",
+      "target": "/blog/asrs-vs-traditional-warehouse-systems-cost-roi-and-performance-comparison-for-industrial-buyers/",
+      "targetTitle": "ASRS vs Traditional Warehouse Systems: Cost, ROI, and Performance Comparison for Industrial Buyers",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "solar-industry-smart-warehouse-4-automated-logistics-projects-pv-manufacturing",
+      "sourceTitle": "Solar Industry Smart Warehouse | 4 Automated Logistics Projects for PV Manufacturing",
+      "section": "the-four-project-patterns-and-when-each-one-fits",
+      "anchor": "cost",
+      "target": "/blog/how-much-does-a-complete-asrs-warehouse-system-cost/",
+      "targetTitle": "How Much Does a Complete ASRS Warehouse System Cost ?",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "solar-industry-smart-warehouse-4-automated-logistics-projects-pv-manufacturing",
+      "sourceTitle": "Solar Industry Smart Warehouse | 4 Automated Logistics Projects for PV Manufacturing",
+      "section": "conclusion-next-step",
+      "anchor": "investment estimate",
+      "target": "/contact",
+      "targetTitle": "Contact 13ASRS",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "asrs-testing-laboratory-rack-stacker-crane-shuttle-robot-factory-acceptance-tests",
+      "sourceTitle": "Inside an ASRS Testing Laboratory | Rack, Stacker Crane and Shuttle Robot Validation",
+      "section": "project-overview-opening",
+      "anchor": "warehouse automation",
+      "target": "/blog/asrs-warehouse-design-guide-2026-how-ai-scheduling-systems-improve-1-000-operations-per-hour-efficiency/",
+      "targetTitle": "ASRS Warehouse Design Guide 2026: How AI Scheduling Systems Improve 1,000+ Operations Per Hour Efficiency",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "asrs-testing-laboratory-rack-stacker-crane-shuttle-robot-factory-acceptance-tests",
+      "sourceTitle": "Inside an ASRS Testing Laboratory | Rack, Stacker Crane and Shuttle Robot Validation",
+      "section": "project-overview-opening",
+      "anchor": "stacker crane",
+      "target": "/case/how-does-a-42-stacker-crane-asrs-warehouse-work-large-scale-automated-storage-and-retrieva/",
+      "targetTitle": "How Does a 42-Stacker Crane ASRS Warehouse Work? | Large-Scale Automated Storage and Retrieval System Case Study",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "asrs-testing-laboratory-rack-stacker-crane-shuttle-robot-factory-acceptance-tests",
+      "sourceTitle": "Inside an ASRS Testing Laboratory | Rack, Stacker Crane and Shuttle Robot Validation",
+      "section": "project-overview-opening",
+      "anchor": "shuttle",
+      "target": "/case/stacker-crane-four-way-shuttle-asrs-hybrid-high-density-pallet-warehouse/",
+      "targetTitle": "Stacker Crane + Four-Way Shuttle ASRS | Hybrid High-Density Pallet Warehouse",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "asrs-testing-laboratory-rack-stacker-crane-shuttle-robot-factory-acceptance-tests",
+      "sourceTitle": "Inside an ASRS Testing Laboratory | Rack, Stacker Crane and Shuttle Robot Validation",
+      "section": "summary",
+      "anchor": "load",
+      "target": "/case/heavy-duty-asrs-for-chemical-drums-how-stacker-cranes-handle-extreme-loads/",
+      "targetTitle": "Heavy-Duty ASRS for Chemical Drums: How Stacker Cranes Handle Extreme Loads",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "asrs-testing-laboratory-rack-stacker-crane-shuttle-robot-factory-acceptance-tests",
+      "sourceTitle": "Inside an ASRS Testing Laboratory | Rack, Stacker Crane and Shuttle Robot Validation",
+      "section": "summary",
+      "anchor": "positioning",
+      "target": "/case/heavy-duty-high-bay-asrs-high-speed-stacker-crane-cycle-time-throughput/",
+      "targetTitle": "Heavy-Duty High-Bay ASRS | High-Speed Stacker Crane Cycle Time and Throughput",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "asrs-testing-laboratory-rack-stacker-crane-shuttle-robot-factory-acceptance-tests",
+      "sourceTitle": "Inside an ASRS Testing Laboratory | Rack, Stacker Crane and Shuttle Robot Validation",
+      "section": "solution",
+      "anchor": "fleet",
+      "target": "/case/pallet-shuttle-asrs-cross-layer-lift-universal-high-density-warehouse-design/",
+      "targetTitle": "Pallet Shuttle ASRS with Cross-Layer Lift | The Universal High-Density Warehouse Design",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "asrs-testing-laboratory-rack-stacker-crane-shuttle-robot-factory-acceptance-tests",
+      "sourceTitle": "Inside an ASRS Testing Laboratory | Rack, Stacker Crane and Shuttle Robot Validation",
+      "section": "workflow-layout",
+      "anchor": "cold-store",
+      "target": "/case/automated-cold-storage-warehouse-four-way-shuttle-robots-cross-layer-lifts/",
+      "targetTitle": "Fully Automated Cold Storage Warehouse | Four-Way Shuttle Robots and Cross-Layer Lifts",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "asrs-testing-laboratory-rack-stacker-crane-shuttle-robot-factory-acceptance-tests",
+      "sourceTitle": "Inside an ASRS Testing Laboratory | Rack, Stacker Crane and Shuttle Robot Validation",
+      "section": "summary",
+      "anchor": "price",
+      "target": "/blog/how-much-does-a-complete-asrs-warehouse-system-cost/",
+      "targetTitle": "How Much Does a Complete ASRS Warehouse System Cost ?",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "asrs-testing-laboratory-rack-stacker-crane-shuttle-robot-factory-acceptance-tests",
+      "sourceTitle": "Inside an ASRS Testing Laboratory | Rack, Stacker Crane and Shuttle Robot Validation",
+      "section": "challenge",
+      "anchor": "supplier",
+      "target": "/blog/asrs-vs-traditional-warehouse-systems-cost-roi-and-performance-comparison-for-industrial-buyers/",
+      "targetTitle": "ASRS vs Traditional Warehouse Systems: Cost, ROI, and Performance Comparison for Industrial Buyers",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "asrs-testing-laboratory-rack-stacker-crane-shuttle-robot-factory-acceptance-tests",
+      "sourceTitle": "Inside an ASRS Testing Laboratory | Rack, Stacker Crane and Shuttle Robot Validation",
+      "section": "conclusion-next-step",
+      "anchor": "acceptance item list",
+      "target": "/contact",
+      "targetTitle": "Contact 13ASRS",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "miniload-asrs-bin-warehouse-how-automated-tote-logistics-works",
+      "sourceTitle": "Inside a Miniload ASRS Warehouse | How Automated Bin and Tote Logistics Works",
+      "section": "project-overview-opening",
+      "anchor": "miniload",
+      "target": "/blog/how-much-does-a-mini-load-asrs-cost-complete-investment-guide-for-automated-bin-storage-systems/",
+      "targetTitle": "How Much Does a Mini Load ASRS Cost? Complete Investment Guide for Automated Bin Storage Systems",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "miniload-asrs-bin-warehouse-how-automated-tote-logistics-works",
+      "sourceTitle": "Inside a Miniload ASRS Warehouse | How Automated Bin and Tote Logistics Works",
+      "section": "summary",
+      "anchor": "ACR",
+      "target": "/blog/what-is-the-difference-between-acr-amr-and-asrs-systems-in-modern-warehouses/",
+      "targetTitle": "What Is the Difference Between ACR, AMR, and ASRS Systems in Modern Warehouses?",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "miniload-asrs-bin-warehouse-how-automated-tote-logistics-works",
+      "sourceTitle": "Inside a Miniload ASRS Warehouse | How Automated Bin and Tote Logistics Works",
+      "section": "challenge",
+      "anchor": "goods-to-person",
+      "target": "/case/4-aisle-mini-load-asrs-warehouse-high-sku-automated-storage-and-goods-to-person-picking-solution/",
+      "targetTitle": "4-Aisle Mini Load ASRS Warehouse | High SKU Automated Storage and Goods-to-Person Picking Solution",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "miniload-asrs-bin-warehouse-how-automated-tote-logistics-works",
+      "sourceTitle": "Inside a Miniload ASRS Warehouse | How Automated Bin and Tote Logistics Works",
+      "section": "challenge",
+      "anchor": "robot-based bin system",
+      "target": "/case/goods-to-person-ctu-warehouse-replace-manual-picking-completely/",
+      "targetTitle": "Goods-to-Person CTU Warehouse: Replace Manual Picking Completely?",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "miniload-asrs-bin-warehouse-how-automated-tote-logistics-works",
+      "sourceTitle": "Inside a Miniload ASRS Warehouse | How Automated Bin and Tote Logistics Works",
+      "section": "summary",
+      "anchor": "manual picking",
+      "target": "/blog/mini-load-asrs-vs-traditional-warehouse-why-high-sku-warehouses-are-moving-toward-automation/",
+      "targetTitle": "Mini Load ASRS vs Traditional Warehouse: Why High SKU Warehouses Are Moving Toward Automation",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "miniload-asrs-bin-warehouse-how-automated-tote-logistics-works",
+      "sourceTitle": "Inside a Miniload ASRS Warehouse | How Automated Bin and Tote Logistics Works",
+      "section": "miniload-vs-pallet-asrs-vs-bin-shuttle-or-acr",
+      "anchor": "SKU count",
+      "target": "/blog/how-to-design-a-high-sku-automated-warehouse-with-mini-load-asrs/",
+      "targetTitle": "How to Design a High SKU Automated Warehouse with Mini Load ASRS",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "miniload-asrs-bin-warehouse-how-automated-tote-logistics-works",
+      "sourceTitle": "Inside a Miniload ASRS Warehouse | How Automated Bin and Tote Logistics Works",
+      "section": "summary",
+      "anchor": "pallet automation",
+      "target": "/blog/asrs-warehouse-design-guide-2026-how-ai-scheduling-systems-improve-1-000-operations-per-hour-efficiency/",
+      "targetTitle": "ASRS Warehouse Design Guide 2026: How AI Scheduling Systems Improve 1,000+ Operations Per Hour Efficiency",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "miniload-asrs-bin-warehouse-how-automated-tote-logistics-works",
+      "sourceTitle": "Inside a Miniload ASRS Warehouse | How Automated Bin and Tote Logistics Works",
+      "section": "technology",
+      "anchor": "pallet",
+      "target": "/case/stacker-crane-four-way-shuttle-asrs-hybrid-high-density-pallet-warehouse/",
+      "targetTitle": "Stacker Crane + Four-Way Shuttle ASRS | Hybrid High-Density Pallet Warehouse",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "miniload-asrs-bin-warehouse-how-automated-tote-logistics-works",
+      "sourceTitle": "Inside a Miniload ASRS Warehouse | How Automated Bin and Tote Logistics Works",
+      "section": "workflow-layout",
+      "anchor": "flow",
+      "target": "/blog/how-to-design-a-complete-asrs-warehouse-workflow-with-amr-rgv-stacker-cranes/",
+      "targetTitle": "How to Design a Complete ASRS Warehouse Workflow with AMR, RGV & Stacker Cranes",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "miniload-asrs-bin-warehouse-how-automated-tote-logistics-works",
+      "sourceTitle": "Inside a Miniload ASRS Warehouse | How Automated Bin and Tote Logistics Works",
+      "section": "conclusion-next-step",
+      "anchor": "investment estimate",
+      "target": "/contact",
+      "targetTitle": "Contact 13ASRS",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "automated-cold-storage-warehouse-four-way-shuttle-robots-cross-layer-lifts",
+      "sourceTitle": "Fully Automated Cold Storage Warehouse | Four-Way Shuttle Robots and Cross-Layer Lifts",
+      "section": "summary",
+      "anchor": "cold projects",
+      "target": "/blog/how-to-build-an-automated-cold-storage-warehouse-shuttle-asrs-cold-warehouse-project-guide/",
+      "targetTitle": "How to Build an Automated Cold Storage Warehouse? Shuttle ASRS Cold Warehouse Project Guide",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "automated-cold-storage-warehouse-four-way-shuttle-robots-cross-layer-lifts",
+      "sourceTitle": "Fully Automated Cold Storage Warehouse | Four-Way Shuttle Robots and Cross-Layer Lifts",
+      "section": "frequently-asked-questions",
+      "anchor": "Retrofit projects",
+      "target": "/case/cold-storage-asrs-upgrade-case-study-7-000-pallet-positions-at-25-c-automated-warehouse/",
+      "targetTitle": "Cold Storage ASRS Upgrade Case Study: 7,000 Pallet Positions at -25°C Automated Warehouse",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "automated-cold-storage-warehouse-four-way-shuttle-robots-cross-layer-lifts",
+      "sourceTitle": "Fully Automated Cold Storage Warehouse | Four-Way Shuttle Robots and Cross-Layer Lifts",
+      "section": "project-overview-opening",
+      "anchor": "frozen food",
+      "target": "/blog/food-beverage-cold-storage-automation-how-asrs-systems-handle-perishable-goods-efficiently/",
+      "targetTitle": "Food & Beverage Cold Storage Automation: How ASRS Systems Handle Perishable Goods Efficiently",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "automated-cold-storage-warehouse-four-way-shuttle-robots-cross-layer-lifts",
+      "sourceTitle": "Fully Automated Cold Storage Warehouse | Four-Way Shuttle Robots and Cross-Layer Lifts",
+      "section": "challenge",
+      "anchor": "deep-lane",
+      "target": "/case/stacker-crane-four-way-shuttle-asrs-hybrid-high-density-pallet-warehouse/",
+      "targetTitle": "Stacker Crane + Four-Way Shuttle ASRS | Hybrid High-Density Pallet Warehouse",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "automated-cold-storage-warehouse-four-way-shuttle-robots-cross-layer-lifts",
+      "sourceTitle": "Fully Automated Cold Storage Warehouse | Four-Way Shuttle Robots and Cross-Layer Lifts",
+      "section": "project-overview-opening",
+      "anchor": "shuttle",
+      "target": "/case/pallet-shuttle-asrs-cross-layer-lift-universal-high-density-warehouse-design/",
+      "targetTitle": "Pallet Shuttle ASRS with Cross-Layer Lift | The Universal High-Density Warehouse Design",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "automated-cold-storage-warehouse-four-way-shuttle-robots-cross-layer-lifts",
+      "sourceTitle": "Fully Automated Cold Storage Warehouse | Four-Way Shuttle Robots and Cross-Layer Lifts",
+      "section": "solution",
+      "anchor": "crane",
+      "target": "/case/heavy-duty-high-bay-asrs-high-speed-stacker-crane-cycle-time-throughput/",
+      "targetTitle": "Heavy-Duty High-Bay ASRS | High-Speed Stacker Crane Cycle Time and Throughput",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "automated-cold-storage-warehouse-four-way-shuttle-robots-cross-layer-lifts",
+      "sourceTitle": "Fully Automated Cold Storage Warehouse | Four-Way Shuttle Robots and Cross-Layer Lifts",
+      "section": "workflow-layout",
+      "anchor": "commissioning",
+      "target": "/case/asrs-testing-laboratory-rack-stacker-crane-shuttle-robot-factory-acceptance-tests/",
+      "targetTitle": "Inside an ASRS Testing Laboratory | Rack, Stacker Crane and Shuttle Robot Validation",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "automated-cold-storage-warehouse-four-way-shuttle-robots-cross-layer-lifts",
+      "sourceTitle": "Fully Automated Cold Storage Warehouse | Four-Way Shuttle Robots and Cross-Layer Lifts",
+      "section": "summary",
+      "anchor": "warehouse",
+      "target": "/blog/asrs-warehouse-design-guide-2026-how-ai-scheduling-systems-improve-1-000-operations-per-hour-efficiency/",
+      "targetTitle": "ASRS Warehouse Design Guide 2026: How AI Scheduling Systems Improve 1,000+ Operations Per Hour Efficiency",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "automated-cold-storage-warehouse-four-way-shuttle-robots-cross-layer-lifts",
+      "sourceTitle": "Fully Automated Cold Storage Warehouse | Four-Way Shuttle Robots and Cross-Layer Lifts",
+      "section": "summary",
+      "anchor": "cost",
+      "target": "/blog/how-much-does-a-complete-asrs-warehouse-system-cost/",
+      "targetTitle": "How Much Does a Complete ASRS Warehouse System Cost ?",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "automated-cold-storage-warehouse-four-way-shuttle-robots-cross-layer-lifts",
+      "sourceTitle": "Fully Automated Cold Storage Warehouse | Four-Way Shuttle Robots and Cross-Layer Lifts",
+      "section": "challenge",
+      "anchor": "dry store",
+      "target": "/blog/asrs-vs-traditional-warehouse-systems-cost-roi-and-performance-comparison-for-industrial-buyers/",
+      "targetTitle": "ASRS vs Traditional Warehouse Systems: Cost, ROI, and Performance Comparison for Industrial Buyers",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "automated-cold-storage-warehouse-four-way-shuttle-robots-cross-layer-lifts",
+      "sourceTitle": "Fully Automated Cold Storage Warehouse | Four-Way Shuttle Robots and Cross-Layer Lifts",
+      "section": "conclusion-next-step",
+      "anchor": "investment estimate",
+      "target": "/contact",
+      "targetTitle": "Contact 13ASRS",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "heavy-duty-high-bay-asrs-high-speed-stacker-crane-cycle-time-throughput",
+      "sourceTitle": "Heavy-Duty High-Bay ASRS | High-Speed Stacker Crane Cycle Time and Throughput",
+      "section": "summary",
+      "anchor": "forklift warehouses",
+      "target": "/blog/asrs-vs-traditional-warehouse-systems-cost-roi-and-performance-comparison-for-industrial-buyers/",
+      "targetTitle": "ASRS vs Traditional Warehouse Systems: Cost, ROI, and Performance Comparison for Industrial Buyers",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "heavy-duty-high-bay-asrs-high-speed-stacker-crane-cycle-time-throughput",
+      "sourceTitle": "Heavy-Duty High-Bay ASRS | High-Speed Stacker Crane Cycle Time and Throughput",
+      "section": "technology",
+      "anchor": "chemical drum",
+      "target": "/case/heavy-duty-asrs-for-chemical-drums-how-stacker-cranes-handle-extreme-loads/",
+      "targetTitle": "Heavy-Duty ASRS for Chemical Drums: How Stacker Cranes Handle Extreme Loads",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "heavy-duty-high-bay-asrs-high-speed-stacker-crane-cycle-time-throughput",
+      "sourceTitle": "Heavy-Duty High-Bay ASRS | High-Speed Stacker Crane Cycle Time and Throughput",
+      "section": "workflow-layout",
+      "anchor": "measured",
+      "target": "/case/asrs-testing-laboratory-rack-stacker-crane-shuttle-robot-factory-acceptance-tests/",
+      "targetTitle": "Inside an ASRS Testing Laboratory | Rack, Stacker Crane and Shuttle Robot Validation",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "heavy-duty-high-bay-asrs-high-speed-stacker-crane-cycle-time-throughput",
+      "sourceTitle": "Heavy-Duty High-Bay ASRS | High-Speed Stacker Crane Cycle Time and Throughput",
+      "section": "results-roi",
+      "anchor": "deep-lane",
+      "target": "/case/stacker-crane-four-way-shuttle-asrs-hybrid-high-density-pallet-warehouse/",
+      "targetTitle": "Stacker Crane + Four-Way Shuttle ASRS | Hybrid High-Density Pallet Warehouse",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "heavy-duty-high-bay-asrs-high-speed-stacker-crane-cycle-time-throughput",
+      "sourceTitle": "Heavy-Duty High-Bay ASRS | High-Speed Stacker Crane Cycle Time and Throughput",
+      "section": "project-overview-opening",
+      "anchor": "warehouse",
+      "target": "/blog/asrs-warehouse-design-guide-2026-how-ai-scheduling-systems-improve-1-000-operations-per-hour-efficiency/",
+      "targetTitle": "ASRS Warehouse Design Guide 2026: How AI Scheduling Systems Improve 1,000+ Operations Per Hour Efficiency",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "heavy-duty-high-bay-asrs-high-speed-stacker-crane-cycle-time-throughput",
+      "sourceTitle": "Heavy-Duty High-Bay ASRS | High-Speed Stacker Crane Cycle Time and Throughput",
+      "section": "summary",
+      "anchor": "quotation",
+      "target": "/blog/how-much-does-a-complete-asrs-warehouse-system-cost/",
+      "targetTitle": "How Much Does a Complete ASRS Warehouse System Cost ?",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "heavy-duty-high-bay-asrs-high-speed-stacker-crane-cycle-time-throughput",
+      "sourceTitle": "Heavy-Duty High-Bay ASRS | High-Speed Stacker Crane Cycle Time and Throughput",
+      "section": "challenge",
+      "anchor": "miniload",
+      "target": "/case/miniload-asrs-bin-warehouse-how-automated-tote-logistics-works/",
+      "targetTitle": "Inside a Miniload ASRS Warehouse | How Automated Bin and Tote Logistics Works",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "heavy-duty-high-bay-asrs-high-speed-stacker-crane-cycle-time-throughput",
+      "sourceTitle": "Heavy-Duty High-Bay ASRS | High-Speed Stacker Crane Cycle Time and Throughput",
+      "section": "solution",
+      "anchor": "station position",
+      "target": "/blog/how-to-design-a-complete-asrs-warehouse-workflow-with-amr-rgv-stacker-cranes/",
+      "targetTitle": "How to Design a Complete ASRS Warehouse Workflow with AMR, RGV & Stacker Cranes",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "heavy-duty-high-bay-asrs-high-speed-stacker-crane-cycle-time-throughput",
+      "sourceTitle": "Heavy-Duty High-Bay ASRS | High-Speed Stacker Crane Cycle Time and Throughput",
+      "section": "conclusion-next-step",
+      "anchor": "investment estimate",
+      "target": "/contact",
+      "targetTitle": "Contact 13ASRS",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "pallet-shuttle-asrs-cross-layer-lift-universal-high-density-warehouse-design",
+      "sourceTitle": "Pallet Shuttle ASRS with Cross-Layer Lift | The Universal High-Density Warehouse Design",
+      "section": "summary",
+      "anchor": "automated pallet",
+      "target": "/blog/asrs-warehouse-design-guide-2026-how-ai-scheduling-systems-improve-1-000-operations-per-hour-efficiency/",
+      "targetTitle": "ASRS Warehouse Design Guide 2026: How AI Scheduling Systems Improve 1,000+ Operations Per Hour Efficiency",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "pallet-shuttle-asrs-cross-layer-lift-universal-high-density-warehouse-design",
+      "sourceTitle": "Pallet Shuttle ASRS with Cross-Layer Lift | The Universal High-Density Warehouse Design",
+      "section": "summary",
+      "anchor": "hybrid",
+      "target": "/case/stacker-crane-four-way-shuttle-asrs-hybrid-high-density-pallet-warehouse/",
+      "targetTitle": "Stacker Crane + Four-Way Shuttle ASRS | Hybrid High-Density Pallet Warehouse",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "pallet-shuttle-asrs-cross-layer-lift-universal-high-density-warehouse-design",
+      "sourceTitle": "Pallet Shuttle ASRS with Cross-Layer Lift | The Universal High-Density Warehouse Design",
+      "section": "frequently-asked-questions",
+      "anchor": "freezer",
+      "target": "/case/automated-cold-storage-warehouse-four-way-shuttle-robots-cross-layer-lifts/",
+      "targetTitle": "Fully Automated Cold Storage Warehouse | Four-Way Shuttle Robots and Cross-Layer Lifts",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "pallet-shuttle-asrs-cross-layer-lift-universal-high-density-warehouse-design",
+      "sourceTitle": "Pallet Shuttle ASRS with Cross-Layer Lift | The Universal High-Density Warehouse Design",
+      "section": "summary",
+      "anchor": "stacker crane",
+      "target": "/case/heavy-duty-high-bay-asrs-high-speed-stacker-crane-cycle-time-throughput/",
+      "targetTitle": "Heavy-Duty High-Bay ASRS | High-Speed Stacker Crane Cycle Time and Throughput",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "pallet-shuttle-asrs-cross-layer-lift-universal-high-density-warehouse-design",
+      "sourceTitle": "Pallet Shuttle ASRS with Cross-Layer Lift | The Universal High-Density Warehouse Design",
+      "section": "challenge",
+      "anchor": "crane aisle",
+      "target": "/case/how-does-a-42-stacker-crane-asrs-warehouse-work-large-scale-automated-storage-and-retrieva/",
+      "targetTitle": "How Does a 42-Stacker Crane ASRS Warehouse Work? | Large-Scale Automated Storage and Retrieval System Case Study",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "pallet-shuttle-asrs-cross-layer-lift-universal-high-density-warehouse-design",
+      "sourceTitle": "Pallet Shuttle ASRS with Cross-Layer Lift | The Universal High-Density Warehouse Design",
+      "section": "project-overview-opening",
+      "anchor": "density",
+      "target": "/case/cold-storage-asrs-upgrade-case-study-7-000-pallet-positions-at-25-c-automated-warehouse/",
+      "targetTitle": "Cold Storage ASRS Upgrade Case Study: 7,000 Pallet Positions at -25°C Automated Warehouse",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "pallet-shuttle-asrs-cross-layer-lift-universal-high-density-warehouse-design",
+      "sourceTitle": "Pallet Shuttle ASRS with Cross-Layer Lift | The Universal High-Density Warehouse Design",
+      "section": "summary",
+      "anchor": "control",
+      "target": "/case/asrs-testing-laboratory-rack-stacker-crane-shuttle-robot-factory-acceptance-tests/",
+      "targetTitle": "Inside an ASRS Testing Laboratory | Rack, Stacker Crane and Shuttle Robot Validation",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "pallet-shuttle-asrs-cross-layer-lift-universal-high-density-warehouse-design",
+      "sourceTitle": "Pallet Shuttle ASRS with Cross-Layer Lift | The Universal High-Density Warehouse Design",
+      "section": "project-overview-opening",
+      "anchor": "pallet",
+      "target": "/case/miniload-asrs-bin-warehouse-how-automated-tote-logistics-works/",
+      "targetTitle": "Inside a Miniload ASRS Warehouse | How Automated Bin and Tote Logistics Works",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "pallet-shuttle-asrs-cross-layer-lift-universal-high-density-warehouse-design",
+      "sourceTitle": "Pallet Shuttle ASRS with Cross-Layer Lift | The Universal High-Density Warehouse Design",
+      "section": "challenge",
+      "anchor": "cost",
+      "target": "/blog/how-much-does-a-complete-asrs-warehouse-system-cost/",
+      "targetTitle": "How Much Does a Complete ASRS Warehouse System Cost ?",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "pallet-shuttle-asrs-cross-layer-lift-universal-high-density-warehouse-design",
+      "sourceTitle": "Pallet Shuttle ASRS with Cross-Layer Lift | The Universal High-Density Warehouse Design",
+      "section": "conclusion-next-step",
+      "anchor": "investment estimate",
+      "target": "/contact",
+      "targetTitle": "Contact 13ASRS",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "heavy-duty-asrs-for-chemical-drums-how-stacker-cranes-handle-extreme-loads",
+      "sourceTitle": "Heavy-Duty ASRS for Chemical Drums: How Stacker Cranes Handle Extreme Loads",
+      "section": "implementation-workflow",
+      "anchor": "commissioning",
+      "target": "/case/asrs-testing-laboratory-rack-stacker-crane-shuttle-robot-factory-acceptance-tests/",
+      "targetTitle": "Inside an ASRS Testing Laboratory | Rack, Stacker Crane and Shuttle Robot Validation",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "asrs-warehouse-design-guide-2026-how-ai-scheduling-systems-improve-1-000-operations-per-hour-efficiency",
+      "sourceTitle": "ASRS Warehouse Design Guide 2026: How AI Scheduling Systems Improve 1,000+ Operations Per Hour Efficiency",
+      "section": "implementation-workflow",
+      "anchor": "commissioning",
+      "target": "/case/asrs-testing-laboratory-rack-stacker-crane-shuttle-robot-factory-acceptance-tests/",
+      "targetTitle": "Inside an ASRS Testing Laboratory | Rack, Stacker Crane and Shuttle Robot Validation",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "how-much-does-a-mini-load-asrs-cost-complete-investment-guide-for-automated-bin-storage-systems",
+      "sourceTitle": "How Much Does a Mini Load ASRS Cost? Complete Investment Guide for Automated Bin Storage Systems",
+      "section": "project-overview-opening",
+      "anchor": "mini load",
+      "target": "/case/miniload-asrs-bin-warehouse-how-automated-tote-logistics-works/",
+      "targetTitle": "Inside a Miniload ASRS Warehouse | How Automated Bin and Tote Logistics Works",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "how-to-design-a-high-sku-automated-warehouse-with-mini-load-asrs",
+      "sourceTitle": "How to Design a High SKU Automated Warehouse with Mini Load ASRS",
+      "section": "project-overview-opening",
+      "anchor": "mini load",
+      "target": "/case/miniload-asrs-bin-warehouse-how-automated-tote-logistics-works/",
+      "targetTitle": "Inside a Miniload ASRS Warehouse | How Automated Bin and Tote Logistics Works",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "mini-load-asrs-vs-traditional-warehouse-why-high-sku-warehouses-are-moving-toward-automation",
+      "sourceTitle": "Mini Load ASRS vs Traditional Warehouse: Why High SKU Warehouses Are Moving Toward Automation",
+      "section": "project-overview-opening",
+      "anchor": "mini load",
+      "target": "/case/miniload-asrs-bin-warehouse-how-automated-tote-logistics-works/",
+      "targetTitle": "Inside a Miniload ASRS Warehouse | How Automated Bin and Tote Logistics Works",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "cold-storage-asrs-upgrade-case-study-7-000-pallet-positions-at-25-c-automated-warehouse",
+      "sourceTitle": "Cold Storage ASRS Upgrade Case Study: 7,000 Pallet Positions at -25°C Automated Warehouse",
+      "section": "project-overview-opening",
+      "anchor": "cold storage",
+      "target": "/case/automated-cold-storage-warehouse-four-way-shuttle-robots-cross-layer-lifts/",
+      "targetTitle": "Fully Automated Cold Storage Warehouse | Four-Way Shuttle Robots and Cross-Layer Lifts",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "how-to-build-an-automated-cold-storage-warehouse-shuttle-asrs-cold-warehouse-project-guide",
+      "sourceTitle": "How to Build an Automated Cold Storage Warehouse? Shuttle ASRS Cold Warehouse Project Guide",
+      "section": "summary",
+      "anchor": "cold storage",
+      "target": "/case/automated-cold-storage-warehouse-four-way-shuttle-robots-cross-layer-lifts/",
+      "targetTitle": "Fully Automated Cold Storage Warehouse | Four-Way Shuttle Robots and Cross-Layer Lifts",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "food-beverage-cold-storage-automation-how-asrs-systems-handle-perishable-goods-efficiently",
+      "sourceTitle": "Food & Beverage Cold Storage Automation: How ASRS Systems Handle Perishable Goods Efficiently",
+      "section": "project-overview-opening",
+      "anchor": "cold storage",
+      "target": "/case/automated-cold-storage-warehouse-four-way-shuttle-robots-cross-layer-lifts/",
+      "targetTitle": "Fully Automated Cold Storage Warehouse | Four-Way Shuttle Robots and Cross-Layer Lifts",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "heavy-duty-asrs-for-chemical-drums-how-stacker-cranes-handle-extreme-loads",
+      "sourceTitle": "Heavy-Duty ASRS for Chemical Drums: How Stacker Cranes Handle Extreme Loads",
+      "section": "project-overview-opening",
+      "anchor": "heavy-duty",
+      "target": "/case/heavy-duty-high-bay-asrs-high-speed-stacker-crane-cycle-time-throughput/",
+      "targetTitle": "Heavy-Duty High-Bay ASRS | High-Speed Stacker Crane Cycle Time and Throughput",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "how-does-a-42-stacker-crane-asrs-warehouse-work-large-scale-automated-storage-and-retrieva",
+      "sourceTitle": "How Does a 42-Stacker Crane ASRS Warehouse Work? | Large-Scale Automated Storage and Retrieval System Case Study",
+      "section": "project-overview-opening",
+      "anchor": "high-speed",
+      "target": "/case/heavy-duty-high-bay-asrs-high-speed-stacker-crane-cycle-time-throughput/",
+      "targetTitle": "Heavy-Duty High-Bay ASRS | High-Speed Stacker Crane Cycle Time and Throughput",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "stacker-crane-four-way-shuttle-asrs-hybrid-high-density-pallet-warehouse",
+      "sourceTitle": "Stacker Crane + Four-Way Shuttle ASRS | Hybrid High-Density Pallet Warehouse",
+      "section": "project-overview-opening",
+      "anchor": "four-way shuttle",
+      "target": "/case/pallet-shuttle-asrs-cross-layer-lift-universal-high-density-warehouse-design/",
+      "targetTitle": "Pallet Shuttle ASRS with Cross-Layer Lift | The Universal High-Density Warehouse Design",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "complete-asrs-workflow-case-study-amr-rgv-stacker-crane-integrated-warehouse-automation-system",
+      "sourceTitle": "Complete ASRS Workflow Case Study | AMR + RGV + Stacker Crane Integrated Warehouse Automation System",
+      "section": "summary",
+      "anchor": "RGV",
+      "target": "/case/solar-industry-smart-warehouse-4-automated-logistics-projects-pv-manufacturing/",
+      "targetTitle": "Solar Industry Smart Warehouse | 4 Automated Logistics Projects for PV Manufacturing",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "how-to-design-a-complete-asrs-warehouse-workflow-with-amr-rgv-stacker-cranes",
+      "sourceTitle": "How to Design a Complete ASRS Warehouse Workflow with AMR, RGV & Stacker Cranes",
+      "section": "project-overview-opening",
+      "anchor": "RGV",
+      "target": "/case/solar-industry-smart-warehouse-4-automated-logistics-projects-pv-manufacturing/",
+      "targetTitle": "Solar Industry Smart Warehouse | 4 Automated Logistics Projects for PV Manufacturing",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "automatic-truck-loading-system-3-minute-full-truck-unloading-with-agv-conveyor",
+      "sourceTitle": "Automatic Truck Loading System: 3-Minute Full Truck Unloading with AGV & Conveyor",
+      "section": "project-overview-opening",
+      "anchor": "AGV",
+      "target": "/case/solar-industry-smart-warehouse-4-automated-logistics-projects-pv-manufacturing/",
+      "targetTitle": "Solar Industry Smart Warehouse | 4 Automated Logistics Projects for PV Manufacturing",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "asrs-warehouse-industry-applications-case-study-how-manufacturing-e-commerce-pharma-food-industries-benefit-from-automated-storage-systems",
+      "sourceTitle": "ASRS Warehouse Industry Applications Case Study | How Manufacturing, E-commerce, Pharma & Food Industries Benefit from Automated Storage Systems",
+      "section": "solution",
+      "anchor": "AGV",
+      "target": "/case/solar-industry-smart-warehouse-4-automated-logistics-projects-pv-manufacturing/",
+      "targetTitle": "Solar Industry Smart Warehouse | 4 Automated Logistics Projects for PV Manufacturing",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "heavy-duty-high-bay-asrs-high-speed-stacker-crane-cycle-time-throughput",
+      "sourceTitle": "Heavy-Duty High-Bay ASRS | High-Speed Stacker Crane Cycle Time and Throughput",
+      "section": "summary",
+      "anchor": "large logistics centres",
+      "target": "/case/how-does-a-42-stacker-crane-asrs-warehouse-work-large-scale-automated-storage-and-retrieva/",
+      "targetTitle": "How Does a 42-Stacker Crane ASRS Warehouse Work? | Large-Scale Automated Storage and Retrieval System Case Study",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "heavy-duty-high-bay-asrs-high-speed-stacker-crane-cycle-time-throughput",
+      "sourceTitle": "Heavy-Duty High-Bay ASRS | High-Speed Stacker Crane Cycle Time and Throughput",
+      "section": "equipment-list",
+      "anchor": "Warehouse management and control software",
+      "target": "/case/complete-asrs-workflow-case-study-amr-rgv-stacker-crane-integrated-warehouse-automation-system/",
+      "targetTitle": "Complete ASRS Workflow Case Study | AMR + RGV + Stacker Crane Integrated Warehouse Automation System",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "miniload-asrs-bin-warehouse-how-automated-tote-logistics-works",
+      "sourceTitle": "Inside a Miniload ASRS Warehouse | How Automated Bin and Tote Logistics Works",
+      "section": "workflow-layout",
+      "anchor": "bin stacker crane",
+      "target": "/case/heavy-duty-high-bay-asrs-high-speed-stacker-crane-cycle-time-throughput/",
+      "targetTitle": "Heavy-Duty High-Bay ASRS | High-Speed Stacker Crane Cycle Time and Throughput",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "pallet-shuttle-asrs-cross-layer-lift-universal-high-density-warehouse-design",
+      "sourceTitle": "Pallet Shuttle ASRS with Cross-Layer Lift | The Universal High-Density Warehouse Design",
+      "section": "workflow-layout",
+      "anchor": "dispatch",
+      "target": "/case/automatic-truck-loading-system-3-minute-full-truck-unloading-with-agv-conveyor/",
+      "targetTitle": "Automatic Truck Loading System: 3-Minute Full Truck Unloading with AGV & Conveyor",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "pallet-shuttle-asrs-cross-layer-lift-universal-high-density-warehouse-design",
+      "sourceTitle": "Pallet Shuttle ASRS with Cross-Layer Lift | The Universal High-Density Warehouse Design",
+      "section": "challenge",
+      "anchor": "slow movers",
+      "target": "/blog/mini-load-asrs-vs-traditional-warehouse-why-high-sku-warehouses-are-moving-toward-automation/",
+      "targetTitle": "Mini Load ASRS vs Traditional Warehouse: Why High SKU Warehouses Are Moving Toward Automation",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "asrs-testing-laboratory-rack-stacker-crane-shuttle-robot-factory-acceptance-tests",
+      "sourceTitle": "Inside an ASRS Testing Laboratory | Rack, Stacker Crane and Shuttle Robot Validation",
+      "section": "frequently-asked-questions",
+      "anchor": "cold projects",
+      "target": "/case/cold-storage-asrs-upgrade-case-study-7-000-pallet-positions-at-25-c-automated-warehouse/",
+      "targetTitle": "Cold Storage ASRS Upgrade Case Study: 7,000 Pallet Positions at -25°C Automated Warehouse",
+      "origin": "topic-plan"
     }
   ]
 }

@@ -1,0 +1,105 @@
+{
+  "fileName": "automated-cold-storage-warehouse-four-way-shuttle-robots-cross-layer-lifts.html",
+  "urlSlug": "automated-cold-storage-warehouse-four-way-shuttle-robots-cross-layer-lifts",
+  "contentType": "case",
+  "title": "Fully Automated Cold Storage Warehouse | Four-Way Shuttle Robots and Cross-Layer Lifts",
+  "summary": "A Freezer Warehouse Built Around Shuttles and Lifts, Not Cranes\n\nAutomating a freezer is not the same engineering problem as automating a dry store. The cold changes what the equipment must tolerate, and the cost of refrigerated volume changes what the layout should optimise.\n\nThis video shows a fully automated intelligent cold storage warehouse. According to the publisher it combines four-way shuttle robots, automated logistics channels and cross-layer lifting systems to achieve low-temperature warehouse operation, with shuttle robots transporting pallets between storage locations and automated systems coordinating inbound and outbound movement without manual handling.\n\nThe footage shows a white shuttle robot carrying a shrink-wrapped carton pallet through a racking aisle, frost on the wall surfaces, ceiling-mounted evaporator units, and a temperature display reading minus 25 degrees Celsius. That temperature reading is what the video shows on screen, not a rated specification for every project.\n\nThe publisher lists frozen food, pharmaceutical cold-chain logistics and industrial low-temperature storage as target applications, and states that compared with traditional cold storage the approach provides higher storage density, better cold-chain efficiency and safer warehouse operation.\n\nThis page focuses on the architecture and on what the cold actually changes in the equipment specification, because that is where cold projects differ most from the dry-store quotations buyers usually compare them against.",
+  "coverImage": "images/uploads/automated-cold-storage-shuttle-lift-cover.jpg",
+  "country": "",
+  "countryLabel": "",
+  "industry": "cold-chain-frozen-food",
+  "industryLabel": "Cold Chain / Frozen Food",
+  "solution": "asrs",
+  "solutionLabel": "ASRS / Automated Storage & Retrieval Systems",
+  "category": "ASRS / Automated Storage & Retrieval Systems",
+  "youtubeUrl": "https://www.youtube.com/watch?v=jUkn6DCjuCE",
+  "author": "13ASRS",
+  "date": "2026-12-31",
+  "seoTitle": "Automated Cold Storage | Shuttle Robots and Lifts | 13ASRS",
+  "seoDescription": "A fully automated freezer warehouse using four-way shuttle robots and cross-layer lifts, plus what minus 25 C changes in the equipment and layout specification.",
+  "keywords": [
+    "automated cold storage warehouse",
+    "cold storage shuttle ASRS",
+    "four-way shuttle robot freezer",
+    "cross-layer lift pallet warehouse",
+    "minus 25 automated warehouse",
+    "freezer warehouse automation",
+    "cold chain ASRS design",
+    "low temperature warehouse robots",
+    "frozen food automated storage",
+    "pharmaceutical cold chain warehouse",
+    "high density cold storage",
+    "13ASRS"
+  ],
+  "technology": [
+    "Equipment Shown and Described in the Video",
+    "Four-way shuttle robots",
+    "A white shuttle car carries a shrink-wrapped carton pallet along the aisle. Because the car can change direction, it is not locked to a single lane.",
+    "Cross-layer lifting systems",
+    "Lifts connect storage levels so a shuttle can be repositioned between layers and pallets can enter and leave the block at different heights.",
+    "Automated logistics channels",
+    "The publisher describes automated channels coordinating inbound and outbound transport without manual handling inside the cold space.",
+    "High-density racking",
+    "Tall racking runs the length of the cold room, using height and deep lanes rather than wide aisles.",
+    "Refrigeration plant visible in the footage",
+    "Ceiling-mounted evaporator units and heavy frost on wall surfaces show the room is operating at low temperature, and a display reads minus 25 degrees Celsius.",
+    "Why density is a refrigeration decision",
+    "The same deep-lane principle is used in dry high-density pallet storage, but in a freezer the saving is measured in cooled volume rather than floor area."
+  ],
+  "challenge": "Why a Freezer Punishes Bad Warehouse Design\n\nCold storage invert several normal warehouse economics, and a layout that is merely acceptable in a dry store can be expensive in a freezer.\n\nRefrigerated volume is the dominant cost. In a dry warehouse you optimise floor area and labour. In a freezer you are also paying continuously to remove heat from every cubic metre you built, including the air in wide aisles. Storage density therefore reduces both construction cost and running cost, which is why deep-lane systems appear so often in cold projects.\n\nPeople are the weak link. At low temperature, manual work is slower, shift lengths are constrained, protective clothing reduces dexterity, and recruitment is harder. Every manual pallet move inside the cold room is both a labour cost and a quality risk.\n\nDoor openings are a physical cost. Every opening admits warm humid air, which becomes frost, ice on floors and coils, and extra refrigeration load. A layout that requires frequent traffic through doors pays for it in energy and in maintenance.\n\nThe cold attacks the equipment itself. Lubricants thicken, battery capacity drops, cables stiffen, steel toughness and condensation behaviour change, and sensors fog or ice. Equipment that is merely rated for a dry warehouse will not survive a freezer duty cycle.\n\nThermal movement matters. Structures and rails move with temperature, and a system commissioned warm can behave differently once it is at operating temperature.\n\nThese are the reasons a cold project should not be procured by taking a dry-store proposal and adding a refrigeration package.",
+  "solutionDetail": "How Shuttle Plus Lift Moves Pallets in the Cold\n\nThe architecture in this video separates horizontal depth from vertical movement, and does it without a stacker crane aisle.\n\nHorizontal movement inside a level is done by four-way shuttle robots. A pallet handed to a lane entrance is carried into the lane and set down; on retrieval the car brings it back out. Because the cars can change direction, they can be reassigned between lanes and levels rather than being fixed to one lane.\n\nVertical movement is done by cross-layer lifts. A lift takes a pallet from the inbound conveyor level to the storage level, or brings a stored pallet down to outbound. Lifts also reposition shuttle cars between layers, which is what allows a smaller fleet to serve a taller block.\n\nChannels and interfaces connect the two. The publisher describes automated logistics channels coordinating inbound and outbound without manual handling, and those interfaces are where buffer positions and door discipline are designed.\n\nWhy this suits a freezer particularly well:\n\nDensity without crane aisles. Deep lanes plus multiple levels give very high pallet density without dedicating a full aisle and a crane to each row. Less air volume per pallet stored means less refrigeration load.\n\nFewer cold-room interventions. Because cars can be reassigned and lifts move them between levels, maintenance and recovery can often be arranged at the accessible face rather than deep inside the cold block.\n\nScalable throughput. Throughput is tuned by adding cars and lift capacity rather than by building new crane aisles, which is valuable when a cold store's seasonal peak is much higher than its average.\n\nThe trade-off is lane discipline. Deep lanes reward large batches of identical pallets. If your frozen SKU mix is highly fragmented with small quantities per SKU, lane depth must be reduced and the density advantage shrinks. That calculation, not the equipment brochure, decides whether this architecture is right for your site.",
+  "layoutWorkflow": "Pallet Flow and Cold-Chain Discipline\n\nStep 1: Pallets arrive at the inbound interface, ideally through an airlock or tempered vestibule rather than an open door\n\nStep 2: Load and pallet condition are checked before entering the automated block, because a bad pallet deep in a freezer lane is expensive to recover\n\nStep 3: A cross-layer lift raises the pallet to the target storage level\n\nStep 4: A four-way shuttle carries the pallet into the lane and sets it down\n\nStep 5: On demand, the shuttle retrieves the pallet to the lane entrance\n\nStep 6: The lift lowers it to the outbound channel, which carries it to picking or dispatch\n\nStep 7: Pallets leave through the same disciplined interface, keeping door open time short\n\nLayout Considerations Specific to Cold Rooms\n\nDesign the envelope before the racking. Insulation, vapour barrier, floor heating and door strategy determine whether the room stays dry and safe. Frost and floor ice are envelope problems, not robot problems.\n\nSeparate temperature zones deliberately. Mixing chilled and frozen duty in one block complicates both control and equipment selection. Where possible, keep one block at one temperature.\n\nPlan warm-side maintenance. Charging, servicing and spares access should be reachable without long exposure inside the cold space, and cars should be able to be brought out to a warm area.\n\nAllow for thermal movement. Rail alignment, rack tolerances and clearances should be specified at operating temperature, and commissioning should include a cold-soak run rather than only a warm run.\n\nPlan defrost and recovery. Evaporator defrost cycles, door traffic and product inbound temperature all affect room conditions; the layout and control should account for them rather than treating them as exceptions.",
+  "results": [
+    "What This Architecture Delivers in a Cold Store",
+    "Deep lanes and multiple levels raise pallet density, which reduces the refrigerated volume that has to be built and cooled per pallet stored.",
+    "Manual pallet handling inside the cold room is removed; people work at the interface rather than driving or walking in the cold block.",
+    "Door open time is reduced because inbound and outbound run through defined automated channels instead of ad-hoc traffic.",
+    "Throughput can be scaled by adding shuttle cars and lift capacity rather than building additional crane aisles.",
+    "Shuttle reassignment between lanes and levels gives recovery options when a position or a car needs attention.",
+    "The publisher states higher storage density, better cold-chain efficiency and safer operation compared with traditional cold storage.",
+    "Note on Figures",
+    "This case describes the equipment and behaviour presented in the video. The minus 25 degrees Celsius reading is what the video displays on screen for this installation; it is not a rated limit for every project. Pallet position counts, throughput per hour, energy savings, staffing reduction and payback period are not stated here, because they depend on room envelope, SKU profile, lane depth and shift model, and are confirmed during engineering and quotation."
+  ],
+  "equipmentList": [
+    "Equipment Scope of an Automated Cold Store",
+    "High-density pallet racking with deep lanes, specified for low-temperature steel toughness",
+    "Four-way shuttle robots with low-temperature lubricants, batteries and cable specification",
+    "Cross-layer lifts for pallets and for repositioning shuttle cars between levels",
+    "Inbound and outbound conveyor channels with buffer positions at the rack face",
+    "Airlock or tempered vestibule with fast-acting doors at the cold-room interface",
+    "Refrigeration plant with evaporators, defrost strategy and condensate management",
+    "Insulated envelope with vapour barrier and floor frost protection",
+    "Temperature and humidity monitoring with alarms and trend recording",
+    "Cold-rated sensors, encoders and guarding, with condensation and icing provisions",
+    "Warm-side charging, maintenance and spares access for the shuttle fleet",
+    "Lane depth, car count, lift count and rack height are defined after SKU profile and peak flows are fixed."
+  ],
+  "relatedProjects": [
+    {
+      "title": "Cold Storage ASRS Upgrade Case Study: 7,000 Pallet Positions at -25°C Automated Warehouse",
+      "href": "/case/cold-storage-asrs-upgrade-case-study-7-000-pallet-positions-at-25-c-automated-warehouse/"
+    },
+    {
+      "title": "Stacker Crane + Four-Way Shuttle ASRS | Hybrid High-Density Pallet Warehouse",
+      "href": "/case/stacker-crane-four-way-shuttle-asrs-hybrid-high-density-pallet-warehouse/"
+    },
+    {
+      "title": "Freeze-Dried Food Processing Plant Project: Reducing Product Loss Between Loading, Vacuum Drying and Packaging",
+      "href": "/case/freeze-dried-food-processing-plant-project-reducing-product-loss-between-loading-vacuum-dr/"
+    }
+  ],
+  "relatedSolutions": [
+    {
+      "title": "How to Build an Automated Cold Storage Warehouse? Shuttle ASRS Cold Warehouse Project Guide",
+      "href": "/blog/how-to-build-an-automated-cold-storage-warehouse-shuttle-asrs-cold-warehouse-project-guide/"
+    },
+    {
+      "title": "Food & Beverage Cold Storage Automation: How ASRS Systems Handle Perishable Goods Efficiently",
+      "href": "/blog/food-beverage-cold-storage-automation-how-asrs-systems-handle-perishable-goods-efficiently/"
+    }
+  ],
+  "projectImages": [],
+  "contentHtml": "<h2>Project Overview</h2>\n<p>The video shows a fully automated cold storage warehouse in operation. The camera follows a white four-way shuttle robot carrying a shrink-wrapped carton pallet on a wooden pallet through an aisle between tall racking.</p>\n<p>The room is visibly at low temperature: frost covers wall surfaces, ceiling-mounted evaporator units are in view, and a wall display reads minus 25 degrees Celsius. That reading is what this installation shows on screen.</p>\n<p>According to the publisher, the project combines four-way shuttle robots, automated logistics channels and cross-layer lifting systems, with shuttle robots transporting pallets between storage locations and automated systems coordinating inbound and outbound transport without manual handling.</p>\n<p>The stated target applications are frozen food, pharmaceutical cold-chain logistics and industrial low-temperature storage.</p>\n<h2>How Shuttle and Lift Divide the Work</h2>\n<p>This architecture has no stacker crane aisle. Horizontal movement inside a storage level belongs to the shuttle cars; vertical movement belongs to the lifts.</p>\n<p>A pallet arriving on the inbound channel is taken by a lift to its storage level. A shuttle meets it at the lane entrance, carries it into the lane and sets it down. Retrieval reverses the chain. Because the cars can change direction, they can be reassigned across lanes, and lifts can move cars between levels.</p>\n<p>That reassignment ability is the practical reason this design appears so often in cold stores. It lets a modest fleet serve a tall, deep block, and it gives you a route to recover a fault without sending a person deep into the freezer.</p>\n<h2>What Minus 25 Degrees Changes in the Specification</h2>\n<p>The following points are general low-temperature engineering practice rather than claims about this particular installation. They are the items most often missing from a cold-store quotation that was adapted from a dry-store design.</p>\n<p>Lubrication. Greases and oils must be specified for the operating temperature, not for ambient. Thickened lubricant increases drive load and wear and can cause positioning faults.</p>\n<p>Batteries and charging. Usable battery capacity falls in the cold, and charging behaviour changes. Fleet sizing and charging strategy must be calculated at temperature, or the system will quietly lose throughput on long shifts.</p>\n<p>Cables and connectors. Standard cable jackets stiffen and crack with repeated flexing at low temperature. Cold-rated cable and strain relief are not optional on a moving car.</p>\n<p>Steel and structure. Material toughness at low temperature matters for racking and for load-bearing machine parts, and thermal movement must be allowed for in rail alignment and clearances.</p>\n<p>Condensation and icing. Equipment that crosses between warm and cold zones accumulates condensation, which then freezes. Sensors, encoders, lenses and contact surfaces need explicit provisions, and cars that stay inside the cold behave differently from cars that cycle out.</p>\n<p>Envelope and doors. Vapour barrier continuity, floor frost protection and fast-acting doors with airlocks determine whether the room stays dry and safe. Most ice and fog complaints trace back to the envelope and door discipline, not to the robots.</p>\n<p>Commissioning. A cold-soak run at operating temperature should be part of acceptance. A system aligned warm can behave differently once everything has contracted.</p>\n<h2>Why Density Matters More in a Freezer</h2>\n<p>In a dry warehouse, storage density saves floor area and travel. In a freezer it also saves energy, permanently, because every cubic metre of air you built has to be kept cold.</p>\n<p>Deep lanes and multiple levels reduce the air volume per stored pallet. That is the core economic argument for shuttle-based cold stores, and it is why lane depth is a financial parameter here rather than a purely technical one.</p>\n<p>The counterweight is accessibility. A pallet at the back of a deep lane can only be reached after the pallets in front of it move. If your frozen mix is many SKUs in small quantities, you pay a rehandling penalty that can cancel the density gain.</p>\n<p>The right lane depth therefore comes from pallets per SKU and your order profile. Ask for that calculation explicitly; a quotation that shows only an impressive pallet count has skipped the step that decides whether the design suits your business.</p>\n<h2>What to Check Before You Buy</h2>\n<p>Ask for the lane depth calculation with rehandling rate for your SKU mix, not just total pallet positions.</p>\n<p>Ask for the low-temperature specification list: lubricants, batteries, cables, steel grade, sensors, and the temperature each item is rated for.</p>\n<p>Ask how cars are charged and serviced, and whether a car can be brought to a warm area without dismantling racking.</p>\n<p>Ask for the door and airlock strategy with expected open time, and who is responsible for the envelope versus the automation.</p>\n<p>Ask for a cold-soak commissioning run and for peak sustained throughput measured at operating temperature with your pallet standard.</p>\n<h2>Frequently Asked Questions</h2>\n<p>Is shuttle plus lift better than a stacker crane cold store?<br>Neither is universally better. Shuttle plus lift usually wins on density and on incremental throughput scaling; crane aisles win when every pallet must be directly reachable. Fragmented SKU mixes favour direct access, large identical batches favour deep lanes.</p>\n<p>Can this be built as an upgrade to an existing freezer?<br>Often yes, but the envelope, floor condition and clear height govern what is possible. Retrofit projects usually spend more effort on the room and the interface than on the storage block itself.</p>\n<p>Does automation reduce energy use directly?<br>Indirectly and mainly through density and door discipline: less cooled volume per pallet and fewer warm-air intrusions. The refrigeration plant itself still has to be sized and controlled properly.</p>\n<p>What about pharmaceutical cold chain?<br>The same architecture applies, but qualification, temperature mapping, alarm handling and audit trail requirements become contractual deliverables and should be priced from the start.</p>\n<h2>Conclusion / Next Step</h2>\n<p>A cold store rewards density and punishes manual traffic, which is exactly why four-way shuttles with cross-layer lifts suit it. But the cold also raises the specification floor for every component, and that is where a cheap quotation usually turns out to be expensive.</p>\n<p>If you are planning a frozen or chilled automation project, evaluate the envelope and the low-temperature specification alongside the storage layout. Comparing only pallet counts and price will not reveal the differences that matter in year three.</p>\n<p>Send your operating temperature, pallet dimensions and weights, pallets per SKU, inbound and outbound peak rates and clear height, and 13ASRS can prepare a cold-store layout with a lane plan, equipment specification and investment estimate.</p>",
+  "coverLinkTarget": "/case-studies?industry=cold-chain-frozen-food#caseGrid",
+  "coverLinkAlt": "Browse more cold chain and frozen food automation case studies"
+}
