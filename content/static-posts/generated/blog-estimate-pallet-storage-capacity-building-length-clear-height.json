@@ -4,7 +4,7 @@
   "contentType": "blog",
   "title": "How to Estimate Pallet Storage Capacity from Building Length and Clear Height",
   "summary": "Building length and clear height are the first two numbers in any high-bay ASRS feasibility estimate, yet multiplying floor area by height produces meaningless rack counts. This guide gives a step-by-step geometric method for converting building length and clear height into rack rows, bays, levels and pallet positions, with a transparent illustrative reconstruction of a 55m by 11.5m, 1,280-position project.\n\nMethodology note: The reference building size (55m long, 11.5m high), crane count (2 single-deep stacker cranes) and position count (1,280) are publisher-reported. All clearances, bay pitches and rack geometries used in the reconstruction are explicitly labeled illustrative assumptions and are not confirmed as-built project dimensions.",
-  "coverImage": "images/uploads/blog-estimate-pallet-capacity-cover.jpg",
+  "coverImage": "images/uploads/blog-estimate-pallet-capacity-cover-v2.jpg",
   "country": "",
   "countryLabel": "",
   "industry": "all-industries",

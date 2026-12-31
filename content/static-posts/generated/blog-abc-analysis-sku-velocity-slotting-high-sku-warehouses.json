@@ -4,7 +4,7 @@
   "contentType": "blog",
   "title": "ABC Analysis and SKU Velocity Slotting for High-SKU Warehouses",
   "summary": "ABC analysis groups SKUs by their share of warehouse activity so storage and picking positions can be assigned by demand rather than habit. This guide explains how to calculate item velocity from order data, when unit volume and order-line counts disagree, how to set re-slotting rules without creating constant churn, and how ABC logic changes in AMR, CTU and automated storage environments.\n\nMethodology note: classification percentages and worked SKU numbers below are illustrative planning examples, not universal standards or performance guarantees from a specific warehouse.",
-  "coverImage": "images/uploads/blog-abc-velocity-slotting-cover.jpg",
+  "coverImage": "images/uploads/blog-abc-velocity-slotting-cover-v2.jpg",
   "country": "",
   "countryLabel": "",
   "industry": "all-industries",

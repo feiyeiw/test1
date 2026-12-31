@@ -4,7 +4,7 @@
   "contentType": "blog",
   "title": "Sliding Contact Power vs Battery Power for Warehouse Robots: 24/7 Duty Planning",
   "summary": "Continuous conductor-rail power through a sliding contact collector and onboard battery power solve different motion problems in warehouse automation. This guide compares both energy architectures for 24/7 duty cycles, fleet sizing math for charging time, electrical and maintenance demands and why fixed rail equipment and free-roaming floor AMRs often use different power supplies.\n\nScope note: This is an engineering comparison of power architectures. Reference case figures (24/7 operation enabled by sliding contact power, plus cooperative AGVs) come from the WALLBOT publisher description. All duty-cycle percentages and fleet calculations are explicitly labeled illustrative.",
-  "coverImage": "images/uploads/blog-sliding-contact-power-cover.jpg",
+  "coverImage": "images/uploads/blog-sliding-contact-power-cover-v2.jpg",
   "country": "",
   "countryLabel": "",
   "industry": "all-industries",

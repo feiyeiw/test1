@@ -4,7 +4,7 @@
   "contentType": "blog",
   "title": "Bin Pool Sizing and Real-Time WMS Bin Tracking for Large SKU Warehouses",
   "summary": "In a high-SKU bin warehouse, physical tote or bin pool size is not the same number as rack bin locations. This guide explains how to budget active pick bins, reserve stock, bins in robot transit, sorting and packing buffers, empty-bin returns and quarantine stock, and how real-time WMS bin tracking prevents lost or mis-bound inventory. All worked examples are labeled illustrative.\n\nReference case note: The case reference here disclosed 80,000 bin locations and 15,000+ SKUs. The source does not publish total physical plastic tote pool count, average SKUs per bin or replenishment bin policy, so none of those unpublished figures are asserted below.",
-  "coverImage": "images/uploads/blog-bin-pool-wms-tracking-cover.jpg",
+  "coverImage": "images/uploads/blog-bin-pool-wms-tracking-cover-v2.jpg",
   "country": "",
   "countryLabel": "",
   "industry": "all-industries",

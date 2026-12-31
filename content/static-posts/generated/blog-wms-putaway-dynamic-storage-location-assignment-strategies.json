@@ -4,7 +4,7 @@
   "contentType": "blog",
   "title": "WMS Putaway Strategies: How Dynamic Storage Location Assignment Works",
   "summary": "WMS putaway is the decision process that turns an inbound pallet or bin into a reserved storage location and a physical transport task. Based on the four assignment factors named in a smart warehouse video — inventory status, product category, throughput priority and storage strategy — this guide explains rule filtering, candidate scoring, reservation locks and conveyor, AGV and shuttle handovers.\n\nSource footage note: The original video title highlights AGV forklift transport from inbound to ASRS storage. On-screen captions and footage also show conveyor barcode scanning at inbound, continuous receiving positions and four-way shuttle storage operation. Both are described accurately below as different inbound interfaces feeding WMS-driven placement.",
-  "coverImage": "images/uploads/blog-wms-putaway-strategies-cover.jpg",
+  "coverImage": "images/uploads/blog-wms-putaway-strategies-cover-v2.jpg",
   "country": "",
   "countryLabel": "",
   "industry": "all-industries",

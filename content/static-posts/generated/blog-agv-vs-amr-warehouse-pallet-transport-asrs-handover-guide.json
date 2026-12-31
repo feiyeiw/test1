@@ -4,7 +4,7 @@
   "contentType": "blog",
   "title": "AGV vs AMR in Warehouses: Choosing Mobile Robots for Pallet Transport and ASRS",
   "summary": "AGVs (automated guided vehicles) and AMRs (autonomous mobile robots) both move pallets and bins without a driver, yet they differ in navigation infrastructure, route autonomy, obstacle behavior and fleet integration. This guide cuts through marketing overlap to show which robot type suits fixed high-repeat pallet runs versus flexible changing routes and ASRS handovers.\n\nNote on Figures: The source video title states Boost Efficiency & Accuracy by 35%, while its description and on-screen subtitles describe WMS route optimization, obstacle avoidance and real-time coordination. The source does not define the measurement formula behind 35%, so this article treats it strictly as a headline publisher claim and explains how buyers should interrogate similar numbers.",
-  "coverImage": "images/uploads/blog-agv-vs-amr-cover.jpg",
+  "coverImage": "images/uploads/blog-agv-vs-amr-cover-v2.jpg",
   "country": "",
   "countryLabel": "",
   "industry": "all-industries",

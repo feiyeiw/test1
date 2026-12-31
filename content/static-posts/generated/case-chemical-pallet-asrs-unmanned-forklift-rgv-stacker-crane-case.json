@@ -4,7 +4,7 @@
   "contentType": "case",
   "title": "Chemical Pallet ASRS Case: Unmanned Forklifts, RGV Transfer and Stacker Cranes",
   "summary": "A chemical industry pallet ASRS case study combining robotic palletizing, unmanned forklift transportation, rail-guided logistics robots (RGVs) and high-bay stacker crane storage. The original video focuses on bagged pallet loads moving through a multi-stage automated transfer chain before entering narrow high-bay aisles, and reports a 30% improvement in warehouse efficiency and a 210% increase in space utilization or storage density.\n\nNote on Figures: the 30% efficiency improvement and 210% space or density increase are figures published by the video publisher, not independently audited measurements. The source uses both space utilization and storage density wording for the 210% figure without stating the exact measurement baseline, so buyers should treat the number as a publisher claim to verify against a defined layout baseline rather than as a guaranteed result.",
-  "coverImage": "images/uploads/chemical-pallet-asrs-infeed-cover.jpg",
+  "coverImage": "images/uploads/chemical-pallet-asrs-infeed-cover-v2.jpg",
   "country": "",
   "countryLabel": "",
   "industry": "chemical-petrochemical",

@@ -4,7 +4,7 @@
   "contentType": "blog",
   "title": "Wall-Mounted Rail Bin Robots and Floor AMRs: How Hybrid Tote Automation Works",
   "summary": "Combining wall-mounted rail bin carriers with floor AMRs or AGVs splits tote logistics into a high-density fixed-track layer and a flexible mobile floor layer. This guide explains role division, double-deep storage sequencing, handover station design, fleet flow matching and WMS coordination between rail-mounted carriers and free-roaming mobile robots.\n\nReference note: Equipment ratings quoted from the source video (up to 180 bins per hour, up to 50 kg per bin, bi-directional travel and double-deep picking) are publisher-reported. Trip times, buffer counts and fleet calculations in examples are illustrative assumptions.",
-  "coverImage": "images/uploads/blog-wall-rail-plus-floor-amr-cover.jpg",
+  "coverImage": "images/uploads/blog-wall-rail-plus-floor-amr-cover-v2.jpg",
   "country": "",
   "countryLabel": "",
   "industry": "all-industries",

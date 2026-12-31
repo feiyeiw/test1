@@ -4,7 +4,7 @@
   "contentType": "blog",
   "title": "Two-Way vs Four-Way Pallet Shuttles: ASRS Layout, Density and Throughput",
   "summary": "Two-way pallet shuttles and four-way pallet shuttles both automate storage inside dense rack lanes, but they differ fundamentally in whether a vehicle is confined to one lane or can move sideways across a rail network to serve multiple aisles and lifts. This guide explains terminology, track layouts, lift dependencies, congestion points and SKU fit.\n\nSource context note: This comparison is a buyer engineering guide inspired by a general overview video on four-way shuttle ASRS warehouses. The source video presents system-level benefits qualitatively and does not publish specific project pallet counts or percentage uplift metrics.",
-  "coverImage": "images/uploads/blog-two-way-four-way-shuttle-cover.jpg",
+  "coverImage": "images/uploads/blog-two-way-four-way-shuttle-cover-v2.jpg",
   "country": "",
   "countryLabel": "",
   "industry": "all-industries",

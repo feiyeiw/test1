@@ -4,7 +4,7 @@
   "contentType": "blog",
   "title": "How to Calculate Sorting and Packing Workstation Capacity in an Automated Warehouse",
   "summary": "Goods-to-person robots can bring bins to workstations at high speed, yet order output still depends on how fast sorting and packing stations process those bins. This guide shows how to convert hourly bin targets into per-station cycle times, account for utilization and breaks, size buffers with Little's Law and check packing bench ratios. All worked numbers are explicitly labeled illustrative.\n\nReference case note: The example uses publisher-disclosed figures from a bin warehouse reporting 1,500 outbound bins per hour, 16 sorting workstations and 2 packing areas, alongside 180+ bin robots and 80,000 bin locations. Those reference figures are publisher-reported, while cycle seconds and utilization rates used in calculations are illustrative assumptions.",
-  "coverImage": "images/uploads/blog-sorting-workstation-capacity-cover.jpg",
+  "coverImage": "images/uploads/blog-sorting-workstation-capacity-cover-v2.jpg",
   "country": "",
   "countryLabel": "",
   "industry": "all-industries",
