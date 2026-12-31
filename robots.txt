@@ -65,6 +65,9 @@ Allow: /
 User-agent: KimiBot
 Allow: /
 
+User-agent: MistralAI-User
+Allow: /
+
 # Google-Extended governs Gemini grounding and generative training only.
 # It has no effect on Google Search inclusion or ranking.
 User-agent: Google-Extended
@@ -156,4 +159,5 @@ Disallow: /
 User-agent: CitibotSiteCrawler
 Disallow: /
 
+# LLM-friendly site index: https://13asrs.com/llms.txt
 Sitemap: https://13asrs.com/sitemap.xml

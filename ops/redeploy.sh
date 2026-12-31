@@ -37,24 +37,32 @@ export CI=true
 cleanup() { rm -rf "$STAGE"; }
 trap cleanup EXIT
 
-echo "==> 1/4 Build site"
+echo "==> 1/5 Build site (auto-generates sitemap.xml, rss.xml and llms.txt)"
 cd "$ROOT"
 if [ ! -d node_modules ]; then npm install; fi
 npm run build
 
-echo "==> 2/4 Stage Functions in an isolated directory"
+echo "==> 2/5 Stage Functions in an isolated directory"
 mkdir -p "$STAGE"
 rm -rf "$STAGE/functions"
 cp -r "$ROOT/functions" "$STAGE/functions"
 
-echo "==> 3/4 Deploy to Cloudflare Pages (project: 13asrs, branch: main)"
+echo "==> 3/5 Deploy to Cloudflare Pages (project: 13asrs, branch: main)"
 cd "$STAGE"
 npx --yes "wrangler@$WRANGLER_VERSION" pages deploy "$ROOT/dist" \
   --project-name 13asrs --branch main --commit-dirty=true \
   --cwd "$STAGE"
 
-echo "==> 4/4 Smoke test"
-for p in / /api/health /blog /case-studies /robots.txt; do
+echo "==> 4/5 Smoke test"
+for p in / /api/health /blog /case-studies /robots.txt /sitemap.xml /llms.txt; do
   printf '%s  %s\n' "$(curl -s -o /dev/null -w '%{http_code}' --max-time 30 "https://13asrs.com$p")" "$p"
 done
+
+echo "==> 5/5 Search & IndexNow notification (non-blocking)"
+# Auto-pushes only URLs new since last notification / HEAD sitemap.
+# Optional: pass extra args via NOTIFY_ARGS (e.g. NOTIFY_ARGS="--all" bash ops/redeploy.sh)
+# shellcheck disable=SC2086
+node "$ROOT/ops/notify-search.mjs" ${NOTIFY_ARGS:-} \
+  || echo "WARNING: notification failed, but deployment is live. Re-run: node ops/notify-search.mjs" >&2
+
 echo "Done. https://13asrs.com"

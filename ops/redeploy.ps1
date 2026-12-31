@@ -25,7 +25,7 @@ $env:CI = "true"
 $WranglerVersion = if ($env:WRANGLER_VERSION) { $env:WRANGLER_VERSION } else { "4" }
 
 try {
-    Write-Host "==> 1/4 Build site"
+    Write-Host "==> 1/5 Build site (auto-generates sitemap.xml, rss.xml and llms.txt)"
     Push-Location $Root
     try {
         if (-not (Test-Path -LiteralPath (Join-Path $Root "node_modules"))) {
@@ -36,13 +36,13 @@ try {
         if ($LASTEXITCODE -ne 0) { throw "npm run build failed" }
     } finally { Pop-Location }
 
-    Write-Host "==> 2/4 Stage Functions in an isolated directory"
+    Write-Host "==> 2/5 Stage Functions in an isolated directory"
     New-Item -ItemType Directory -Force -Path $Stage | Out-Null
     $StageFunctions = Join-Path $Stage "functions"
     if (Test-Path -LiteralPath $StageFunctions) { Remove-Item -LiteralPath $StageFunctions -Recurse -Force }
     Copy-Item -LiteralPath (Join-Path $Root "functions") -Destination $StageFunctions -Recurse
 
-    Write-Host "==> 3/4 Deploy to Cloudflare Pages (project: 13asrs, branch: main)"
+    Write-Host "==> 3/5 Deploy to Cloudflare Pages (project: 13asrs, branch: main)"
     Push-Location $Stage
     try {
         & npx --yes "wrangler@$WranglerVersion" pages deploy (Join-Path $Root "dist") `
@@ -50,8 +50,8 @@ try {
         if ($LASTEXITCODE -ne 0) { throw "wrangler deploy failed" }
     } finally { Pop-Location }
 
-    Write-Host "==> 4/4 Smoke test"
-    foreach ($p in @("/", "/api/health", "/blog", "/case-studies", "/robots.txt")) {
+    Write-Host "==> 4/5 Smoke test"
+    foreach ($p in @("/", "/api/health", "/blog", "/case-studies", "/robots.txt", "/sitemap.xml", "/llms.txt")) {
         try {
             $r = Invoke-WebRequest -Uri ("https://13asrs.com" + $p) -UseBasicParsing -TimeoutSec 30
             Write-Host ("{0}  {1}" -f $r.StatusCode, $p)
@@ -59,6 +59,17 @@ try {
             Write-Host ("ERR  {0}" -f $p)
         }
     }
+
+    Write-Host "==> 5/5 Search & IndexNow notification (non-blocking)"
+    try {
+        & node (Join-Path $Root "ops/notify-search.mjs")
+        if ($LASTEXITCODE -ne 0) {
+            Write-Host "WARNING: notification failed, but deployment is live. Re-run: node ops/notify-search.mjs"
+        }
+    } catch {
+        Write-Host ("WARNING: notification skipped: " + $_.Exception.Message)
+    }
+
     Write-Host "Done. https://13asrs.com"
 } finally {
     if (Test-Path -LiteralPath $Stage) { Remove-Item -LiteralPath $Stage -Recurse -Force -ErrorAction SilentlyContinue }

@@ -17,7 +17,9 @@
     "studio:posts": "node tools/static-post-studio.js",
     "deploy": "bash ops/redeploy.sh",
     "ops:backup-kv": "node ops/backup-kv.mjs",
-    "ops:restore-kv": "node ops/restore-kv.mjs"
+    "ops:restore-kv": "node ops/restore-kv.mjs",
+    "generate:llms": "node tools/generate-llms.js",
+    "notify:search": "node ops/notify-search.mjs"
   },
   "devDependencies": {
     "clean-css": "^5.3.3",

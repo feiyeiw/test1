@@ -5,6 +5,7 @@ const Terser = require('terser');
 const CleanCSS = require('clean-css');
 const { generateSitemap } = require('./tools/generate-sitemap');
 const { generateRss } = require('./tools/generate-rss');
+const { generateLlms } = require('./tools/generate-llms');
 
 console.log('Starting build process...');
 
@@ -353,6 +354,7 @@ function verifyStaticPostAssets(distDir) {
   // Keep robots/sitemap/RSS aligned with newly generated static blog and case pages.
   generateSitemap();
   generateRss();
+  generateLlms();
 
   // Copy files from current directory to dist
   console.log('Copying static files...');

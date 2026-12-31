@@ -185,3 +185,51 @@ node ops/restore-kv.mjs           # 正式恢复缺失记录（恢复页面原�
 | `backup-kv.mjs` | 通过后台接口备份 KV 全部文章/案例（含草稿）与页面模块到 `ops/backups/kv-backup-latest.json` |
 | `restore-kv.mjs` | 从备份恢复 KV（默认只补缺，`--dry` 预演，`--overwrite` 覆盖） |
 | `backups/kv-backup-latest.json` | 最近一次提交的 KV 备份快照 |
+| `notify-search.mjs` | 发布后自动向 Bing/IndexNow 网络推送新 URL、验证 IndexNow 密钥、推送 RSS 源更新；支持可选 Bing WMT / 百度接口 |
+| `../tools/generate-llms.js` | 每次 `npm run build` 自动生成根目录 `llms.txt`（供大模型和 AI 检索工具读取的站点结构化索引） |
+
+---
+
+## 9. 发布后自动推送与 AI 收录（IndexNow / 搜索引擎 / 大模型）
+
+### 9.1 自动生效，无需每次手动操作
+每次用 `ops/redeploy.sh` 或 `ops/redeploy.ps1` 部署上线后，脚本会自动做第 5 步：
+1. 找到本次相对上次推送（或当前 `HEAD` 的 `sitemap.xml`）**新增的 URL**；
+2. 先在线检查 `https://13asrs.com/<IndexNow密钥>.txt` 是否返回正确密钥（最多重试 60 秒，防止 Pages CDN 还没生效就去推送导致 422）；
+3. 把新 URL POST 到官方 IndexNow 接口 `https://api.indexnow.org/indexnow`（一次推送，自动分发给 **Bing、Yandex、Seznam、Naver、Yep** 等参与引擎）；失败时自动改投 `https://www.bing.com/indexnow`；
+4. 推送结果写入本地状态 `ops/.notified-urls.json`（已被 `.gitignore` 忽略，不入库）。如果通知环节失败，**不影响已经上线的网站**，只会打印 WARNING。（原公共 RSS 订阅中心 pubsubhubbub.appspot.com 已基本停运、返回 503，已移除；搜索引擎直接读 `sitemap.xml` 和 `rss.xml` 即可。）
+
+IndexNow 密钥文件 `826e3f7c3dfb9b21596546b6f5a47024.txt` 在仓库根目录，**这是 IndexNow 协议要求公开可访问的归属验证文件，不是密码，可以正常提交 Git**。
+
+### 9.2 手动补推（换电脑、补推历史页面、单独重推某一页时）
+```bash
+# 推全站 sitemap 里的全部 URL（首次接入已跑过一次，平时不需要）
+node ops/notify-search.mjs --all
+
+# 只推指定几个 URL
+node ops/notify-search.mjs --urls=https://13asrs.com/blog/某篇文章/,https://13asrs.com/case/某个案例/
+
+# 预演看看会自动挑出哪些新 URL（不发送）
+node ops/notify-search.mjs --dry
+```
+
+### 9.3 各搜索引擎的真实推送通道（没有虚假的“一键推遍全球”）
+- **Bing / Copilot**：IndexNow（已全自动接入）+ Bingbot 自然抓取（`robots.txt` 已放行）。Bing 收录快，而 Copilot 的联网答案主要基于 Bing 索引。
+- **Google / Gemini / Google AI Overviews**：Google 官方早在 **2024 年 1 月就关闭**了匿名 sitemap ping 接口（`google.com/ping?sitemap=...` 已废弃，脚本不会调用它）；Google Indexing API **只给招聘和直播活动**开放，文章用了也无效。Google 的真正正规收录通道是：
+  1. `sitemap.xml` 自动更新（`build.js` 每次构建自动生成，且不会乱改老文章的 `<lastmod>`）；
+  2. 每篇新页配 2–4 条站内老文章入链（爬虫顺着老页抓过来）；
+  3. 重要页面可在 Google Search Console → **网址检查（URL Inspection）→ 请求编入索引**手动点一下（每天有用量额度，足够日更 1–3 篇用）。**这一步只能在 GSC 网页里点，Google 没开放自动请求接口。**
+- **百度（可选，仅当你在国内做了百度搜索资源平台验证）**：登录 `ziyuan.baidu.com` 拿到站点推送 token 后，设环境变量 `BAIDU_PUSH_TOKEN=<你的token>` 再跑部署，`notify-search.mjs` 会自动追加推送给百度。不做海外以外市场可以忽略。
+- **Bing Webmaster API（可选增强）**：如果以后在 Bing Webmaster Tools 拿到 API Key，设 `BING_WEBMASTER_API_KEY=<key>` 即可在 IndexNow 之外额外调用 `SubmitUrlbatch`（非必需，IndexNow 已覆盖）。
+
+### 9.4 大模型“答案池”怎么进：已做什么 + 边界是什么
+已经落地并验证的机制：
+- **AI 答案检索爬虫已放行**：`robots.txt` 明确 `Allow: /` 放行了 ChatGPT 搜索（`OAI-SearchBot`）、用户实时读取（`ChatGPT-User`）、Perplexity（`PerplexityBot` / `Perplexity-User`）、Claude 搜索（`Claude-SearchBot` / `Claude-User`）、Meta、Amazon、Kimi、Google-Extended、Applebot 等，并补了 `MistralAI-User`。实测这些 UA 访问线上页面 Cloudflare 全部返回 200（没有被 WAF/Bot Fight Mode 拦截）。
+- **纯训练爬虫保持屏蔽**：你原站已设 `GPTBot`、`ClaudeBot`、`CCBot`、`Bytespider` 等 `Disallow: /` 和 `Content-Signal: search=yes, ai-train=no, use=reference`。这代表“允许联网检索和引用答案、不允许白拿去做离线训练”，对品牌引用很合理，本次保留未改。如果你以后想连**字节豆包的 Bytespider** 或离线训练也放开，改 `robots.txt` 对应段为 `Allow: /` 即可。
+- **`llms.txt` 已上线**：`https://13asrs.com/llms.txt` 汇总了公司定位、核心商业页和全部案例/文章的标题、摘要和链接，每次构建自动更新。它是给 LLM 工具和爬虫看的“精选目录”（属于行业新兴约定，主流大模型不保证 100% 读取，但成本为零、结构干净）。
+- **文章结构化数据**：页面本身已带 `BlogPosting` + `BreadcrumbList` JSON-LD，AI 和 Google 解析正文、日期、作者更容易。
+
+**必须理解的边界（不夸大效果）**：
+1. **联网答案池（RAG 检索）≠ 模型长期记忆**：ChatGPT 搜索、Perplexity、Copilot、Gemini 是实时去 Bing/Google 索引或自己爬虫那里查资料再生成答案。所以“发新页 → IndexNow 推给 Bing → AI 爬虫能正常抓取 → 内容被答案引用”这条链路，快则几天内就能看到引用；**Google AI Overviews 取决于 Google 收录**。
+2. **训练进模型权重**是另一回事：取决于 GPTBot / ClaudeBot / CCBot 等是否放行以及下一轮模型训练周期（通常数月），无法“今天发文今天就让模型背下来”。
+3. **大模型最爱引用的内容特征**：直接回答问题的 H2 小标题、首段先给结论、对比表格、明确标准引用（如 FEM 9.851）、清晰品牌实体名（统一写 13ASRS / 1³ASRS），以及站外（YouTube、LinkedIn、行业目录）出现同一品牌和链接——这些比任何“推送工具”都更能提升 AI 引用率。

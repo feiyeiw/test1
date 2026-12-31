@@ -52,3 +52,4 @@ hero-contact-automation.webp
 # ops deploy staging and local credentials
 .deploy-staging/
 ops/.ops-credentials.json
+ops/.notified-urls.json
