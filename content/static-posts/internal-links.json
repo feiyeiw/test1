@@ -5691,6 +5691,141 @@
       "target": "/case/how-does-a-42-stacker-crane-asrs-warehouse-work-large-scale-automated-storage-and-retrieva/",
       "targetTitle": "How Does a 42-Stacker Crane ASRS Warehouse Work? | Large-Scale Automated Storage and Retrieval System Case Study",
       "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "stacker-crane-four-way-shuttle-asrs-hybrid-high-density-pallet-warehouse",
+      "sourceTitle": "Stacker Crane + Four-Way Shuttle ASRS | Hybrid High-Density Pallet Warehouse",
+      "section": "summary",
+      "anchor": "stacker crane aisle",
+      "target": "/case/how-does-a-42-stacker-crane-asrs-warehouse-work-large-scale-automated-storage-and-retrieva/",
+      "targetTitle": "How Does a 42-Stacker Crane ASRS Warehouse Work? | Large-Scale Automated Storage and Retrieval System Case Study",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "stacker-crane-four-way-shuttle-asrs-hybrid-high-density-pallet-warehouse",
+      "sourceTitle": "Stacker Crane + Four-Way Shuttle ASRS | Hybrid High-Density Pallet Warehouse",
+      "section": "technology",
+      "anchor": "shuttle ASRS",
+      "target": "/blog/how-to-build-an-automated-cold-storage-warehouse-shuttle-asrs-cold-warehouse-project-guide/",
+      "targetTitle": "How to Build an Automated Cold Storage Warehouse? Shuttle ASRS Cold Warehouse Project Guide",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "stacker-crane-four-way-shuttle-asrs-hybrid-high-density-pallet-warehouse",
+      "sourceTitle": "Stacker Crane + Four-Way Shuttle ASRS | Hybrid High-Density Pallet Warehouse",
+      "section": "challenge",
+      "anchor": "pallet automation",
+      "target": "/blog/asrs-warehouse-design-guide-2026-how-ai-scheduling-systems-improve-1-000-operations-per-hour-efficiency/",
+      "targetTitle": "ASRS Warehouse Design Guide 2026: How AI Scheduling Systems Improve 1,000+ Operations Per Hour Efficiency",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "stacker-crane-four-way-shuttle-asrs-hybrid-high-density-pallet-warehouse",
+      "sourceTitle": "Stacker Crane + Four-Way Shuttle ASRS | Hybrid High-Density Pallet Warehouse",
+      "section": "workflow-layout",
+      "anchor": "Pallet Flow",
+      "target": "/blog/how-to-design-a-complete-asrs-warehouse-workflow-with-amr-rgv-stacker-cranes/",
+      "targetTitle": "How to Design a Complete ASRS Warehouse Workflow with AMR, RGV & Stacker Cranes",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "stacker-crane-four-way-shuttle-asrs-hybrid-high-density-pallet-warehouse",
+      "sourceTitle": "Stacker Crane + Four-Way Shuttle ASRS | Hybrid High-Density Pallet Warehouse",
+      "section": "results-roi",
+      "anchor": "payback period",
+      "target": "/blog/how-much-does-a-complete-asrs-warehouse-system-cost/",
+      "targetTitle": "How Much Does a Complete ASRS Warehouse System Cost ?",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "stacker-crane-four-way-shuttle-asrs-hybrid-high-density-pallet-warehouse",
+      "sourceTitle": "Stacker Crane + Four-Way Shuttle ASRS | Hybrid High-Density Pallet Warehouse",
+      "section": "equipment-list",
+      "anchor": "Warehouse control and scheduling software",
+      "target": "/case/complete-asrs-workflow-case-study-amr-rgv-stacker-crane-integrated-warehouse-automation-system/",
+      "targetTitle": "Complete ASRS Workflow Case Study | AMR + RGV + Stacker Crane Integrated Warehouse Automation System",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "stacker-crane-four-way-shuttle-asrs-hybrid-high-density-pallet-warehouse",
+      "sourceTitle": "Stacker Crane + Four-Way Shuttle ASRS | Hybrid High-Density Pallet Warehouse",
+      "section": "which-industries-fit-this-warehouse",
+      "anchor": "Cold storage projects",
+      "target": "/case/cold-storage-asrs-upgrade-case-study-7-000-pallet-positions-at-25-c-automated-warehouse/",
+      "targetTitle": "Cold Storage ASRS Upgrade Case Study: 7,000 Pallet Positions at -25°C Automated Warehouse",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "mini-load-asrs-vs-traditional-warehouse-why-high-sku-warehouses-are-moving-toward-automation",
+      "sourceTitle": "Mini Load ASRS vs Traditional Warehouse: Why High SKU Warehouses Are Moving Toward Automation",
+      "section": "mini-load-asrs-vs-shuttle-system-which-fits-high-sku-warehouses",
+      "anchor": "shuttle system",
+      "target": "/case/stacker-crane-four-way-shuttle-asrs-hybrid-high-density-pallet-warehouse/",
+      "targetTitle": "Stacker Crane + Four-Way Shuttle ASRS | Hybrid High-Density Pallet Warehouse",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "how-to-design-a-complete-asrs-warehouse-workflow-with-amr-rgv-stacker-cranes",
+      "sourceTitle": "How to Design a Complete ASRS Warehouse Workflow with AMR, RGV & Stacker Cranes",
+      "section": "workflow-layout",
+      "anchor": "shuttle",
+      "target": "/case/stacker-crane-four-way-shuttle-asrs-hybrid-high-density-pallet-warehouse/",
+      "targetTitle": "Stacker Crane + Four-Way Shuttle ASRS | Hybrid High-Density Pallet Warehouse",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "stacker-crane-four-way-shuttle-asrs-hybrid-high-density-pallet-warehouse",
+      "sourceTitle": "Stacker Crane + Four-Way Shuttle ASRS | Hybrid High-Density Pallet Warehouse",
+      "section": "conclusion-next-step",
+      "anchor": "investment estimate",
+      "target": "/contact",
+      "targetTitle": "Contact 13ASRS",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "asrs-warehouse-design-guide-2026-how-ai-scheduling-systems-improve-1-000-operations-per-hour-efficiency",
+      "sourceTitle": "ASRS Warehouse Design Guide 2026: How AI Scheduling Systems Improve 1,000+ Operations Per Hour Efficiency",
+      "section": "technology",
+      "anchor": "shuttle",
+      "target": "/case/stacker-crane-four-way-shuttle-asrs-hybrid-high-density-pallet-warehouse/",
+      "targetTitle": "Stacker Crane + Four-Way Shuttle ASRS | Hybrid High-Density Pallet Warehouse",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "what-is-a-mega-asrs-warehouse-system-structure-cost-real-project-breakdown-50-000-storage-locations-explained",
+      "sourceTitle": "What Is a Mega ASRS Warehouse? System Structure, Cost & Real Project Breakdown (50,000 Storage Locations Explained)",
+      "section": "technology",
+      "anchor": "shuttle",
+      "target": "/case/stacker-crane-four-way-shuttle-asrs-hybrid-high-density-pallet-warehouse/",
+      "targetTitle": "Stacker Crane + Four-Way Shuttle ASRS | Hybrid High-Density Pallet Warehouse",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "how-does-a-42-stacker-crane-asrs-warehouse-work-large-scale-automated-storage-and-retrieva",
+      "sourceTitle": "How Does a 42-Stacker Crane ASRS Warehouse Work? | Large-Scale Automated Storage and Retrieval System Case Study",
+      "section": "tags",
+      "anchor": "high density",
+      "target": "/case/stacker-crane-four-way-shuttle-asrs-hybrid-high-density-pallet-warehouse/",
+      "targetTitle": "Stacker Crane + Four-Way Shuttle ASRS | Hybrid High-Density Pallet Warehouse",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "how-to-build-an-automated-cold-storage-warehouse-shuttle-asrs-cold-warehouse-project-guide",
+      "sourceTitle": "How to Build an Automated Cold Storage Warehouse? Shuttle ASRS Cold Warehouse Project Guide",
+      "section": "summary",
+      "anchor": "shuttle ASRS",
+      "target": "/case/stacker-crane-four-way-shuttle-asrs-hybrid-high-density-pallet-warehouse/",
+      "targetTitle": "Stacker Crane + Four-Way Shuttle ASRS | Hybrid High-Density Pallet Warehouse",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "asrs-vs-traditional-warehouse-systems-cost-roi-and-performance-comparison-for-industrial-buyers",
+      "sourceTitle": "ASRS vs Traditional Warehouse Systems: Cost, ROI, and Performance Comparison for Industrial Buyers",
+      "section": "workflow-layout",
+      "anchor": "stacker crane",
+      "target": "/case/stacker-crane-four-way-shuttle-asrs-hybrid-high-density-pallet-warehouse/",
+      "targetTitle": "Stacker Crane + Four-Way Shuttle ASRS | Hybrid High-Density Pallet Warehouse",
+      "origin": "topic-plan"
     }
   ]
 }
