@@ -1,0 +1,96 @@
+{
+  "fileName": "how-to-calculate-asrs-throughput-stacker-crane-cycle-time-and-dual-command.html",
+  "contentType": "blog",
+  "country": "",
+  "countryLabel": "",
+  "industry": "all-industries",
+  "industryLabel": "All Industries",
+  "solution": "asrs",
+  "solutionLabel": "ASRS / Automated Storage & Retrieval Systems",
+  "functionCategory": "warehouse-automation",
+  "functionLabel": "Warehouse Automation",
+  "application": "warehouse-storage",
+  "applicationLabel": "Warehouse & Storage",
+  "category": "Design Guides",
+  "youtubeUrl": "",
+  "author": "13ASRS",
+  "date": "2026-12-31",
+  "projectImages": [],
+  "keywords": [],
+  "urlSlug": "how-to-calculate-asrs-throughput-stacker-crane-cycle-time-and-dual-command",
+  "title": "How to Calculate ASRS Throughput: Stacker Crane Cycle Time and Dual Command",
+  "blogCategory": "design-guides",
+  "blogCategoryLabel": "Design Guides",
+  "coverImage": "images/uploads/heavy-duty-high-bay-stacker-crane-cover.jpg",
+  "seoTitle": "How to Calculate ASRS Throughput and Cycle Time | 13ASRS",
+  "seoDescription": "Turn crane travel and hoist speeds into pallets per hour: cycle components, the governing axis, dual command gains and a worked example with assumed inputs.",
+  "summary": "Speed Tables Do Not Tell You Pallets Per Hour\n\nEvery stacker crane quotation lists travel speed and hoist speed. Very few explain how those numbers become pallets per hour at your dispatch station, which is the only figure your operation actually feels.\n\nThe conversion is not complicated, but it has four traps. Travel and hoist run simultaneously, so the slower axis governs. Acceleration dominates short moves, so rated speed is often never reached. Settling time is paid on every cycle and is invisible in a speed table. And load handling with a heavy pallet takes real seconds that no drive upgrade can remove.\n\nThis guide names the components of a crane cycle, shows how single-command and dual-command operation differ, and works through an illustrative calculation so you can ask a supplier to populate the same model with your geometry and your load.\n\nThe arithmetic here uses assumed inputs and is a method demonstration, not a performance claim for any project. Real figures come from a recognised cycle-time method applied to your building, your load and your duty mix.",
+  "technology": [
+    "The Components of a Crane Cycle",
+    "Load handling at the station",
+    "Picking up or setting down, including identification or checking. A fixed cost per operation that drives cannot reduce.",
+    "Combined travel and hoist",
+    "Both axes move together, so the time to reach a location is the longer of the two, not the sum.",
+    "Acceleration and deceleration",
+    "Over short moves the machine may never reach rated speed, so the accel profile matters more than the headline figure.",
+    "Positioning and settling",
+    "Fine positioning plus the wait for residual mast sway to fall within tolerance before a load may be placed.",
+    "Load handling at the location",
+    "Extraction or deposit. For heavy or long loads this is slower than for light bins.",
+    "Interleave move in dual command",
+    "The short hop from a storage location to a nearby retrieval location, replacing an empty return with useful work."
+  ],
+  "challenge": "Four Reasons Speed Comparisons Mislead Buyers\n\nThe slow axis governs. In a tall store the hoist is usually slower than the travel. Buying more travel speed while the hoist remains the constraint changes nothing at all, yet travel speed is often the number quoted most prominently.\n\nAcceleration matters more than top speed. If most tasks are near the station, the machine spends its life accelerating and decelerating. Two cranes with identical rated speeds can differ materially in achieved cycle time because of their accel profiles and jerk limiting.\n\nSettling time is paid thousands of times a day. A loaded mast sways after a fast move. The control must wait until movement is within tolerance. That wait is not in any speed table, and it is often the largest single reducible component of the cycle.\n\nLoad handling is not free. Extracting and depositing a heavy pallet takes seconds, and in heavy-duty storage those seconds are a larger share of the cycle than in a light miniload system.\n\nHeavy duty compounds all four. More mass means more inertia, more sway, more structure deflection and more conservative acceleration. A heavy-duty crane is not a light crane with a bigger motor, and its cycle must be modelled with the actual load rather than a nominal one.",
+  "solutionDetail": "Single Command, Dual Command, and Why Pairing Is Free Throughput\n\nA single-command cycle performs one operation. The crane picks up at the station, travels and hoists to the location, places the load, and returns empty. Half of that trip carries nothing.\n\nA dual-command cycle performs two operations. The crane stores a pallet, then moves to a nearby retrieval location, collects a second pallet and returns with it. The empty return leg is replaced by useful work.\n\nThis is the largest productivity lever available without changing hardware, and it is a software capability. It requires a control system that can pair a store with a nearby retrieve, and a task stream that actually contains both.\n\nThat second condition is where projects get caught. A warehouse that receives all morning and ships all afternoon has few pairable tasks, so the dual-command benefit shrinks. A warehouse with interleaved inbound and outbound can capture most of it.\n\nTwo design consequences follow. Station position matters: placing inbound and outbound near the centre of the work distribution shortens the average combined move. And task pairing matters: the ability to pair intelligently is worth more than a modest speed increase, and it costs nothing in steel.\n\nWhen you compare suppliers, ask what share of your real task stream can be dual-commanded, not what the theoretical dual-command rate is.",
+  "layoutWorkflow": "A Worked Illustration With Assumed Inputs\n\nThe following is a method demonstration, not measured data from any project.\n\nAssumed inputs: average combined move of 30 metres travel and 15 metres hoist; loaded travel 160 metres per minute; loaded hoist 40 metres per minute; empty return faster; positioning and settling 3 seconds per stop; load handling 8 seconds per pick or place.\n\nSingle command, one store operation. Station pick-up 8 s. Combined move: travel 30 m at 160 m/min is 11.25 s, hoist 15 m at 40 m/min is 22.5 s, so the move takes 22.5 s because the axes run together. Settling 3 s. Deposit 8 s. Empty return 18 s. Total about 59.5 seconds per operation, roughly 60 operations per hour for that crane.\n\nDual command, one store plus one retrieve. Station pick-up 8 s. Move to storage location 22.5 s. Settling 3 s and deposit 8 s. Interleave hop 8 s. Settling 3 s and extract 8 s. Return to station 18 s. Station set-down 8 s. Total about 86.5 seconds for two operations, about 43 seconds per operation, roughly 83 operations per hour.\n\nWhat the example shows. The hoist, not the travel, set the move time. Dual command raised output by roughly 38 percent with no hardware change. Settling and load handling together account for a large share of the cycle.\n\nHow to do it properly. Real projects use a recognised cycle-time method such as the FEM 9.851 approach, with defined reference points and stated duty assumptions rather than a single average move. Ask every supplier for the same method, the same reference points, the same load and the same station positions.\n\nThen apply operational reality: availability, fault recovery, inbound and outbound imbalance, and the share of tasks that can actually be paired. A theoretical crane rate is not a system rate.",
+  "results": [
+    "What a Proper Cycle Model Gives You",
+    "You can see which axis governs, so upgrade money goes where it changes the answer.",
+    "Settling time becomes visible, which is often the largest reducible component.",
+    "The dual-command share is calculated from your real task stream rather than assumed.",
+    "Station positioning becomes a design decision with a measurable effect.",
+    "Supplier quotations become comparable because they use the same method and inputs.",
+    "Peak sizing is based on sustained system rate rather than a theoretical machine figure.",
+    "Note on Figures",
+    "All numbers in the worked example are illustrative and based on assumed inputs. They are not measured performance for any installation. Project figures are established from your geometry, load, station positions and order profile at engineering stage."
+  ],
+  "equipmentList": [
+    "Inputs You Must Supply for a Credible Calculation",
+    "Aisle length, clear storage height and station positions",
+    "Pallet dimensions, maximum weight and load distribution",
+    "Loaded and empty travel and hoist speeds, with acceleration profiles",
+    "Positioning tolerance and settling time at rated load at the top of the rack",
+    "Load handling time for the actual pallet type and attachment",
+    "Inbound and outbound task rates by hour, showing the real imbalance",
+    "Share of tasks that can be paired for dual command",
+    "Availability assumption including charging, maintenance and fault recovery",
+    "Cycle-time method and reference points used by the supplier"
+  ],
+  "relatedProjects": [
+    {
+      "title": "Heavy-Duty High-Bay ASRS | High-Speed Stacker Crane Cycle Time and Throughput",
+      "href": "/case/heavy-duty-high-bay-asrs-high-speed-stacker-crane-cycle-time-throughput/"
+    },
+    {
+      "title": "How Does a 42-Stacker Crane ASRS Warehouse Work? | Large-Scale Automated Storage and Retrieval System Case Study",
+      "href": "/case/how-does-a-42-stacker-crane-asrs-warehouse-work-large-scale-automated-storage-and-retrieva/"
+    },
+    {
+      "title": "Inside an ASRS Testing Laboratory | Rack, Stacker Crane and Shuttle Robot Validation",
+      "href": "/case/asrs-testing-laboratory-rack-stacker-crane-shuttle-robot-factory-acceptance-tests/"
+    }
+  ],
+  "relatedSolutions": [
+    {
+      "title": "ASRS vs Traditional Warehouse Systems: Cost, ROI, and Performance Comparison for Industrial Buyers",
+      "href": "/blog/asrs-vs-traditional-warehouse-systems-cost-roi-and-performance-comparison-for-industrial-buyers/"
+    },
+    {
+      "title": "How Much Does a Complete ASRS Warehouse System Cost ?",
+      "href": "/blog/how-much-does-a-complete-asrs-warehouse-system-cost/"
+    }
+  ],
+  "contentHtml": "<h2>Project Overview</h2>\n<p>In a heavy-duty high-bay store, a single crane serves a long narrow aisle with very tall racking on both sides. The machine travels on a floor rail with a top guide, and its carriage lifts a pallet to any position in that block.</p>\n<p>Because one crane serves one aisle, the aisle's throughput ceiling is set by that crane's cycle. Everything else, including how many pallets the building holds, is secondary to the cycle when you are sizing for peak.</p>\n<p>This guide explains how to build that cycle and convert it into a number you can hold a supplier to.</p>\n<p>The same calculation applies to any ASRS aisle, whether it serves pallets, drums or totes. What changes between them is the load handling time and the acceleration the load allows, not the structure of the model.</p>\n<h2>Key Points</h2>\n<p>Travel and hoist run together. The time to reach a location is the longer of the two, so in tall stores the hoist usually governs.</p>\n<p>Acceleration dominates short moves. Rated speed is often never reached in a store where most tasks are near the station.</p>\n<p>Settling time is paid on every cycle and is absent from speed tables. Anti-sway control is a throughput feature, not a comfort feature.</p>\n<p>Dual command replaces the empty return with useful work and is the largest no-hardware gain available.</p>\n<p>Compare cycle models, not speed tables, and insist on the same method and inputs from every supplier.</p>\n<h2>Why Taller Is Not Always Better</h2>\n<p>Height adds storage locations cheaply, which is why high-bay designs are attractive. But height also lengthens the hoist leg, and the hoist is usually the governing axis.</p>\n<p>Beyond some height you are buying capacity with throughput, unless you also improve hoist performance or add aisles. That trade-off should be explicit in the design rather than discovered at commissioning.</p>\n<p>The same logic applies to aisle length. A longer aisle adds locations but lengthens the travel leg. If travel is already the faster axis, lengthening the aisle costs little in cycle time. If the store is short and very tall, adding length may be almost free throughput-wise while adding height is not.</p>\n<p>This is why geometry should be chosen after the cycle model exists, not before it.</p>\n<h2>From Crane Rate to System Rate</h2>\n<p>A crane rate is a mechanical figure. A system rate is what your dispatch station actually sees, and the gap between them is where projects disappoint.</p>\n<p>Availability removes time for charging, planned maintenance and fault recovery. Task imbalance means the crane is busy inbound while outbound queues, or the reverse. Pairing share determines how much of the dual-command benefit you actually capture. Conveyor and station capacity can cap the rate regardless of crane performance.</p>\n<p>A credible quotation states all of these assumptions. A quotation that offers only a crane cycle figure has answered a narrower question than the one you asked.</p>\n<h2>Frequently Asked Questions</h2>\n<p>What is FEM 9.851?<br>It is a recognised European method for calculating stacker crane cycle times using defined reference points and duty assumptions, so that different machines can be compared on a consistent basis. Ask which method a supplier uses and request the same one from all of them.</p>\n<p>How many cranes do I need?<br>Usually one per aisle, so aisle count is a throughput decision. Calculate the required system rate first, then choose aisle count and geometry together rather than maximising locations per aisle.</p>\n<p>Can I add throughput later without rebuilding?<br>Partly. Task pairing, station repositioning and control tuning can help. Adding aisles later is expensive and disruptive, so expected growth belongs in the initial geometry decision.</p>\n<p>Does a heavier pallet slow the system down?<br>Yes, through acceleration, sway and load handling time. That is why the cycle must be modelled with your actual maximum load rather than a nominal figure.</p>\n<h2>Conclusion</h2>\n<p>Throughput is calculable, and that is the main advantage of a crane-served store over manual operation. But the calculation is only as good as its inputs, and the inputs must be yours.</p>\n<p>Ask for the cycle model with the quotation, using a named method, your geometry, your load and your station positions. When two suppliers answer that request properly, the difference between them becomes a real engineering difference rather than a difference in optimism.</p>",
+  "coverLinkTarget": "/case/heavy-duty-high-bay-asrs-high-speed-stacker-crane-cycle-time-throughput/",
+  "coverLinkAlt": "Heavy-duty high-bay ASRS aisle with a high-speed stacker crane carrying a pallet"
+}

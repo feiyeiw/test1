@@ -1,0 +1,97 @@
+{
+  "fileName": "how-to-write-an-asrs-rfq-and-compare-warehouse-automation-quotations.html",
+  "contentType": "blog",
+  "country": "",
+  "countryLabel": "",
+  "industry": "all-industries",
+  "industryLabel": "All Industries",
+  "solution": "asrs",
+  "solutionLabel": "ASRS / Automated Storage & Retrieval Systems",
+  "functionCategory": "warehouse-automation",
+  "functionLabel": "Warehouse Automation",
+  "application": "warehouse-storage",
+  "applicationLabel": "Warehouse & Storage",
+  "category": "Buyer Guides",
+  "youtubeUrl": "",
+  "author": "13ASRS",
+  "date": "2026-12-31",
+  "projectImages": [],
+  "keywords": [],
+  "urlSlug": "how-to-write-an-asrs-rfq-and-compare-warehouse-automation-quotations",
+  "title": "How to Write an ASRS RFQ and Compare Warehouse Automation Quotations",
+  "blogCategory": "buyer-guides",
+  "blogCategoryLabel": "Buyer Guides",
+  "coverImage": "images/uploads/pallet-shuttle-cross-layer-lift-cover.jpg",
+  "seoTitle": "How to Write an ASRS RFQ and Compare Quotes | 13ASRS",
+  "seoDescription": "The data and structure an ASRS request for quotation needs, why warehouse quotes are not comparable by default, and how to build a fair comparison sheet.",
+  "summary": "Why Two ASRS Quotes Are Never Comparable by Default\n\nBuyers routinely receive two quotations for an automated warehouse that differ by a large margin and conclude that one supplier is cheaper. Usually the two offers are answering different questions.\n\nOne may have sized for average daily volume while the other sized for the peak hour. One may have assumed a standard pallet while the other priced custom load handling. One may include the interface conveyors, guarding and software integration while the other treats them as options.\n\nNone of that is visible in a total price. It is visible only in the assumptions, and assumptions are only comparable if the buyer supplied them.\n\nThis guide sets out what a request for quotation must contain, how to structure it so that offers can be compared line by line, and how to build a comparison sheet that exposes scope differences instead of hiding them behind a single number.",
+  "technology": [
+    "The Inputs That Determine an ASRS Design",
+    "Load unit definition",
+    "Dimensions, maximum weight, weight distribution, condition and whether the load is palletised at all.",
+    "Inventory profile",
+    "Pallets or bins per SKU and pick frequency, which decide lane depth and architecture.",
+    "Peak rates and duty mix",
+    "Inbound and outbound rates by hour, including the seasonal peak and the shift model.",
+    "Building constraints",
+    "Clear height, floor condition and tolerance, column grid, fire strategy and available footprint.",
+    "Environment",
+    "Temperature, humidity, dust, washdown or hazardous area classification where applicable.",
+    "Scope boundaries",
+    "Who supplies conveyors, guarding, software integration, civil works, installation and commissioning."
+  ],
+  "challenge": "The Assumptions That Silently Change the Price\n\nAverage versus peak. Sizing for average daily throughput produces a much smaller system than sizing for the peak hour. Both are legitimate interpretations of a vague enquiry, and the price difference can be enormous.\n\nStandard versus actual load. If the enquiry says \"pallets\" without dimensions, weight and condition, one supplier assumes a clean standard pallet and another assumes your worst case. For long products or framed assemblies the difference is a custom load handler, which is not a small line item.\n\nIncluded versus optional scope. Interface conveyors, guarding, access control, identification stations, software integration, spares and training are all real costs. Whether they appear in the total or in a footnote changes the comparison completely.\n\nAvailability assumptions. A throughput figure quoted at ideal availability is not the same offer as one quoted with charging, maintenance and fault recovery included.\n\nGrowth assumptions. A design sized for today and a design sized for year five differ in rack, control architecture and interface capacity. If the enquiry does not state the growth expectation, suppliers will choose for you.\n\nArchitecture bias. Suppliers propose the product they build. Without your inventory profile, a shuttle specialist will propose deep lanes and a crane specialist will propose aisles, and both will be internally consistent.",
+  "solutionDetail": "Write the RFQ So Offers Answer the Same Question\n\nState the load unit precisely. Dimensions, maximum weight, weight distribution, pallet type and condition, and whether the load is palletised. Attach photographs of real loads, including a bad one. This single paragraph removes more ambiguity than anything else in the document.\n\nGive the inventory profile, not just totals. Pallets per SKU and pick frequency across a representative period including the peak. This is what allows a supplier to propose a lane plan rather than a standard product.\n\nGive peak rates by hour with the shift model. Average daily volume is useful context; the peak hour is what sizes the system. State the imbalance between inbound and outbound explicitly, because it determines how much dual-command benefit is available.\n\nState building and environment constraints. Clear height, floor tolerance and condition, column grid, fire strategy, temperature and any hazardous classification. These are constraints, not preferences, and discovering them late is expensive.\n\nDefine scope boundaries line by line. List every element and mark who supplies it. Interface conveyors, guarding, identification, software integration, civil works, installation, commissioning, spares and training should each have a named party.\n\nState growth and phasing expectations. Even an approximate five-year view lets suppliers design the interface and control architecture for the final phase instead of for today.\n\nAttach the acceptance item schedule. Ask suppliers to confirm which items they will demonstrate at factory and site, with tolerances and methods. This makes the technical comparison as structured as the commercial one.",
+  "layoutWorkflow": "Building a Comparison Sheet That Exposes Differences\n\nStep 1: Create one row per scope element from your RFQ, including the ones suppliers often treat as options.\n\nStep 2: For each supplier, record what is included, what is excluded and what is optional, rather than only the price.\n\nStep 3: Add rows for the assumptions: peak rate used, load unit assumed, availability, growth phase, architecture proposed.\n\nStep 4: Add rows for the design outputs: position count, lane depth per group, aisle or fleet count, entrance count, stated throughput and how it was calculated.\n\nStep 5: Add rows for acceptance: which items are demonstrated, at which stage, with what tolerance and method.\n\nStep 6: Normalise. Where a supplier sized differently, ask for a re-quote against the stated inputs rather than adjusting the price yourself.\n\nStep 7: Compare cost per pallet moved at peak and total cost of ownership, not cost per position and not headline price.\n\nWhat to Do With an Outlier\n\nA much lower price usually means a scope or assumption difference, not a better deal. Find it before you shortlist. The most common causes are average-versus-peak sizing, excluded interfaces, a standard pallet assumption and ideal availability.\n\nA much higher price sometimes means the supplier understood a constraint the others missed, such as floor tolerance, fire strategy or a custom load handler. Ask what drove it before discarding the offer.",
+  "results": [
+    "What a Structured RFQ Delivers",
+    "Offers that answer the same question, so price differences mean something.",
+    "Scope gaps visible before order rather than as variations during installation.",
+    "A lane plan or aisle plan derived from your inventory instead of a standard product.",
+    "Comparable throughput figures because the method and assumptions are stated.",
+    "Acceptance items agreed while you still have commercial leverage.",
+    "A defensible shortlist decision you can explain internally.",
+    "Note on Figures",
+    "This guide describes procurement method. Price levels, savings and payback depend on your scope, building and market conditions, and no generic cost multiplier should be used as a substitute for comparable quotations."
+  ],
+  "equipmentList": [
+    "RFQ Checklist: What to Attach",
+    "Load unit definition with dimensions, weights, condition and photographs",
+    "Inventory profile: pallets or bins per SKU and pick frequency including peak season",
+    "Inbound and outbound rates by hour with the shift model",
+    "Building drawings with clear height, floor condition, column grid and fire strategy",
+    "Environment statement including temperature, humidity, dust and hazardous classification",
+    "Scope boundary table marking who supplies each element",
+    "Growth and phasing expectation for the next several years",
+    "Acceptance item schedule with tolerances, methods and stage allocation",
+    "Required documentation, spares, training and maintenance deliverables",
+    "Comparison sheet template with scope, assumption, design and acceptance rows"
+  ],
+  "relatedProjects": [
+    {
+      "title": "Inside an ASRS Testing Laboratory | Rack, Stacker Crane and Shuttle Robot Validation",
+      "href": "/case/asrs-testing-laboratory-rack-stacker-crane-shuttle-robot-factory-acceptance-tests/"
+    },
+    {
+      "title": "Pallet Shuttle ASRS with Cross-Layer Lift | The Universal High-Density Warehouse Design",
+      "href": "/case/pallet-shuttle-asrs-cross-layer-lift-universal-high-density-warehouse-design/"
+    },
+    {
+      "title": "Heavy-Duty High-Bay ASRS | High-Speed Stacker Crane Cycle Time and Throughput",
+      "href": "/case/heavy-duty-high-bay-asrs-high-speed-stacker-crane-cycle-time-throughput/"
+    }
+  ],
+  "relatedSolutions": [
+    {
+      "title": "How Much Does a Complete ASRS Warehouse System Cost ?",
+      "href": "/blog/how-much-does-a-complete-asrs-warehouse-system-cost/"
+    },
+    {
+      "title": "ASRS Warehouse Design Guide 2026: How AI Scheduling Systems Improve 1,000+ Operations Per Hour Efficiency",
+      "href": "/blog/asrs-warehouse-design-guide-2026-how-ai-scheduling-systems-improve-1-000-operations-per-hour-efficiency/"
+    }
+  ],
+  "contentHtml": "<h2>Project Overview</h2>\n<p>An automated warehouse is not a catalogue item. It is an engineered system whose size, architecture and price follow from a set of inputs: your load, your inventory profile, your peak rates, your building and your scope boundaries.</p>\n<p>If those inputs are missing from the enquiry, each supplier fills the gaps with their own assumptions. The resulting quotations look comparable and are not.</p>\n<p>This guide is about supplying the inputs so that the comparison becomes meaningful.</p>\n<p>The same discipline applies whether the enquiry is for a high-bay crane store, a shuttle block or a cold storage warehouse. Only the constraints change, not the need to state them.</p>\n<h2>Key Points</h2>\n<p>Two quotes are rarely comparable by default; the difference is usually in assumptions, not in efficiency.</p>\n<p>The load unit definition removes more ambiguity than any other paragraph in the RFQ.</p>\n<p>Peak hour sizes the system; average daily volume does not.</p>\n<p>Pallets per SKU determines architecture, so give it rather than letting suppliers guess.</p>\n<p>Compare cost per pallet moved at peak and total cost of ownership, not headline price.</p>\n<h2>The Five Most Common Scope Gaps</h2>\n<p>Interface conveyors and buffers. The store may be quoted without the transport that connects it to your stations, which is where the system actually delivers pallets.</p>\n<p>Guarding and access control. Fencing, gates, interlocks and presence detection are safety requirements, not accessories, and they are sometimes priced separately.</p>\n<p>Identification and check stations. Pallet identification, dimension and weight checking protect availability. If they are excluded, the fault rate is your problem.</p>\n<p>Software integration. Connecting to your ERP or existing WMS is real engineering work. \"Interface available\" is not the same as \"integration included\".</p>\n<p>Commissioning, spares and training. These determine how quickly you reach rate and how well the system is maintained afterwards, and they are frequently the first items removed to make a price look attractive.</p>\n<h2>How to Read an Outlier Price</h2>\n<p>A significantly lower price is information, not necessarily an opportunity. Before shortlisting, find out what differs. In practice the cause is usually one of four things: sizing to average rather than peak, excluding interfaces or guarding, assuming a clean standard pallet, or quoting throughput at ideal availability.</p>\n<p>A significantly higher price also deserves investigation. Sometimes the supplier has understood a constraint the others missed, such as floor tolerance, a fire strategy requirement, a hazardous classification or the need for a custom load handler. Discarding that offer without asking may remove the only realistic proposal from your shortlist.</p>\n<p>The disciplined response to any outlier is to ask for a re-quote against the stated inputs, with the assumptions written down. That converts a price argument into a scope conversation.</p>\n<h2>Frequently Asked Questions</h2>\n<p>How many suppliers should I invite?<br>Enough to see real architectural alternatives, usually three or four. More than that dilutes the engineering attention each supplier gives your enquiry, and the comparison becomes unwieldy.</p>\n<p>Should I tell suppliers my budget?<br>A range can be useful to avoid proposals that are structurally out of reach, but it should not replace the technical inputs. A budget without inputs produces a system sized to the budget rather than to your operation.</p>\n<p>Can I compare offers if one proposes shuttle and another proposes crane?<br>Yes, provided both were sized against the same load unit, inventory profile, peak rates and availability assumptions. That is exactly why those inputs must be in the RFQ.</p>\n<p>What if my data is incomplete?<br>Say so explicitly and state the assumptions you want suppliers to use. An agreed assumption is comparable; a hidden one is not.</p>\n<h2>Conclusion</h2>\n<p>The quality of an automated warehouse purchase is largely determined before any supplier is contacted, by the quality of the inputs the buyer supplies.</p>\n<p>Write the load unit, inventory profile, peak rates, constraints, scope boundaries and acceptance schedule into the RFQ. Then compare offers line by line against those inputs. The cheapest quote and the best system are not always the same thing, and only a structured comparison can tell you which is which.</p>",
+  "coverLinkTarget": "/case/pallet-shuttle-asrs-cross-layer-lift-universal-high-density-warehouse-design/",
+  "coverLinkAlt": "Pallet shuttle ASRS layout used as a reference architecture for comparing quotations"
+}

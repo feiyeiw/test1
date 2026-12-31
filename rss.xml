@@ -5,8 +5,78 @@
     <link>https://13asrs.com/</link>
     <description>Latest industrial automation blog posts, case studies, and news from 13ASRS.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 07:51:30 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 09:30:20 GMT</lastBuildDate>
     <atom:link href="https://13asrs.com/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>ASRS FAT and SAT: Acceptance Testing Checklist for Warehouse Buyers</title>
+      <link>https://13asrs.com/blog/asrs-factory-acceptance-and-site-acceptance-testing-checklist-for-buyers/</link>
+      <guid isPermaLink="true">https://13asrs.com/blog/asrs-factory-acceptance-and-site-acceptance-testing-checklist-for-buyers/</guid>
+      <description>A practical FAT and SAT checklist for automated warehouse buyers: what to test at the factory, what only your site can prove, and what to put in the contract.</description>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Cold Storage Automation: Envelope, Energy and Cold-Soak Commissioning</title>
+      <link>https://13asrs.com/blog/cold-storage-automation-envelope-energy-and-cold-soak-commissioning/</link>
+      <guid isPermaLink="true">https://13asrs.com/blog/cold-storage-automation-envelope-energy-and-cold-soak-commissioning/</guid>
+      <description>Why freezer automation succeeds or fails on the building envelope, door discipline and cold-soak commissioning, and how density changes refrigeration load.</description>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Deep Lane Storage Design: How to Calculate Lane Depth and Rehandling Rate</title>
+      <link>https://13asrs.com/blog/deep-lane-storage-design-how-to-calculate-lane-depth-and-rehandling-rate/</link>
+      <guid isPermaLink="true">https://13asrs.com/blog/deep-lane-storage-design-how-to-calculate-lane-depth-and-rehandling-rate/</guid>
+      <description>How to size lane depth in a shuttle ASRS from pallets per SKU and order profile, estimate rehandling, and avoid quoting density that your operation cannot use.</description>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>How to Calculate ASRS Throughput: Stacker Crane Cycle Time and Dual Command</title>
+      <link>https://13asrs.com/blog/how-to-calculate-asrs-throughput-stacker-crane-cycle-time-and-dual-command/</link>
+      <guid isPermaLink="true">https://13asrs.com/blog/how-to-calculate-asrs-throughput-stacker-crane-cycle-time-and-dual-command/</guid>
+      <description>Turn crane travel and hoist speeds into pallets per hour: cycle components, the governing axis, dual command gains and a worked example with assumed inputs.</description>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>How to Write an ASRS RFQ and Compare Warehouse Automation Quotations</title>
+      <link>https://13asrs.com/blog/how-to-write-an-asrs-rfq-and-compare-warehouse-automation-quotations/</link>
+      <guid isPermaLink="true">https://13asrs.com/blog/how-to-write-an-asrs-rfq-and-compare-warehouse-automation-quotations/</guid>
+      <description>The data and structure an ASRS request for quotation needs, why warehouse quotes are not comparable by default, and how to build a fair comparison sheet.</description>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Indoor to Outdoor Warehouse Automation: Closing the Inter-Building Manual Gap</title>
+      <link>https://13asrs.com/blog/indoor-to-outdoor-warehouse-automation-closing-the-inter-building-manual-gap/</link>
+      <guid isPermaLink="true">https://13asrs.com/blog/indoor-to-outdoor-warehouse-automation-closing-the-inter-building-manual-gap/</guid>
+      <description>Why the manual yard leg between buildings caps your automated warehouse, and how outdoor autonomous vehicles, handover points and traceability close the gap.</description>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Pallet Shuttle vs Stacker Crane: How to Choose Your ASRS Architecture</title>
+      <link>https://13asrs.com/blog/pallet-shuttle-vs-stacker-crane-how-to-choose-your-asrs-architecture/</link>
+      <guid isPermaLink="true">https://13asrs.com/blog/pallet-shuttle-vs-stacker-crane-how-to-choose-your-asrs-architecture/</guid>
+      <description>Compare pallet shuttle plus lift against stacker crane ASRS on density, access, throughput steps and cost, and decide from your pallets-per-SKU data.</description>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Pallet Specification for ASRS: Why Load Unit Quality Determines Uptime</title>
+      <link>https://13asrs.com/blog/pallet-specification-for-asrs-why-load-unit-quality-determines-uptime/</link>
+      <guid isPermaLink="true">https://13asrs.com/blog/pallet-specification-for-asrs-why-load-unit-quality-determines-uptime/</guid>
+      <description>How pallet deflection, broken boards, protruding nails and overhang cause ASRS faults, and how to specify, check and manage load units for reliable automation.</description>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Phased Warehouse Automation: How to Automate Without Stopping Production</title>
+      <link>https://13asrs.com/blog/phased-warehouse-automation-how-to-automate-without-stopping-production/</link>
+      <guid isPermaLink="true">https://13asrs.com/blog/phased-warehouse-automation-how-to-automate-without-stopping-production/</guid>
+      <description>How to sequence warehouse automation in stages while production runs: what to automate first, interface work per stage and designing for the final phase.</description>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Solar Panel Factory Warehouse Automation: Intralogistics Design for PV Plants</title>
+      <link>https://13asrs.com/blog/solar-panel-factory-warehouse-automation-intralogistics-design-for-pv-plants/</link>
+      <guid isPermaLink="true">https://13asrs.com/blog/solar-panel-factory-warehouse-automation-intralogistics-design-for-pv-plants/</guid>
+      <description>How to design warehouse and intralogistics automation for photovoltaic plants: fragile loads, framed modules, outdoor legs, buffers and mixed-fleet scheduling.</description>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>Inside an ASRS Testing Laboratory | Rack, Stacker Crane and Shuttle Robot Validation</title>
       <link>https://13asrs.com/case/asrs-testing-laboratory-rack-stacker-crane-shuttle-robot-factory-acceptance-tests/</link>

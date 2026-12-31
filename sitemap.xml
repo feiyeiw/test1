@@ -85,6 +85,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://13asrs.com/blog/asrs-factory-acceptance-and-site-acceptance-testing-checklist-for-buyers/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://13asrs.com/blog/asrs-vs-traditional-warehouse-systems-cost-roi-and-performance-comparison-for-industrial-buyers/</loc>
     <lastmod>2026-07-16</lastmod>
     <changefreq>weekly</changefreq>
@@ -175,6 +181,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://13asrs.com/blog/cold-storage-automation-envelope-energy-and-cold-soak-commissioning/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://13asrs.com/blog/common-coating-defects-and-how-to-prevent-them-in-industrial-production/</loc>
     <lastmod>2026-07-16</lastmod>
     <changefreq>weekly</changefreq>
@@ -219,6 +231,12 @@
   <url>
     <loc>https://13asrs.com/blog/ctu-warehouse-workflow-explained-from-storage-to-picking-to-dispatch/</loc>
     <lastmod>2026-07-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://13asrs.com/blog/deep-lane-storage-design-how-to-calculate-lane-depth-and-rehandling-rate/</loc>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -469,6 +487,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://13asrs.com/blog/how-to-calculate-asrs-throughput-stacker-crane-cycle-time-and-dual-command/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://13asrs.com/blog/how-to-design-a-200-reel-hour-high-speed-electronics-packaging-line/</loc>
     <lastmod>2026-07-16</lastmod>
     <changefreq>weekly</changefreq>
@@ -529,8 +553,20 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://13asrs.com/blog/how-to-write-an-asrs-rfq-and-compare-warehouse-automation-quotations/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://13asrs.com/blog/how-wms-mes-integration-powers-real-time-smart-warehouse-operations/</loc>
     <lastmod>2026-07-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://13asrs.com/blog/indoor-to-outdoor-warehouse-automation-closing-the-inter-building-manual-gap/</loc>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -601,6 +637,18 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://13asrs.com/blog/pallet-shuttle-vs-stacker-crane-how-to-choose-your-asrs-architecture/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://13asrs.com/blog/pallet-specification-for-asrs-why-load-unit-quality-determines-uptime/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://13asrs.com/blog/paper-cup-machine-cost-guide-investment-roi-and-factory-planning/</loc>
     <lastmod>2026-07-16</lastmod>
     <changefreq>weekly</changefreq>
@@ -615,6 +663,12 @@
   <url>
     <loc>https://13asrs.com/blog/pharmaceutical-warehouse-automation-with-asrs-ensuring-99-9-inventory-accuracy-and-full-traceability/</loc>
     <lastmod>2026-07-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://13asrs.com/blog/phased-warehouse-automation-how-to-automate-without-stopping-production/</loc>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -651,6 +705,12 @@
   <url>
     <loc>https://13asrs.com/blog/smart-warehouse-case-study-how-129-000-storage-locations-transform-supply-chain-efficiency/</loc>
     <lastmod>2026-07-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://13asrs.com/blog/solar-panel-factory-warehouse-automation-intralogistics-design-for-pv-plants/</loc>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>

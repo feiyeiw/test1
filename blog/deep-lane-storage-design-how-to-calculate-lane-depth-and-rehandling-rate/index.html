@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-3XYWJNXE4Z"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-3XYWJNXE4Z');
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deep Lane Storage: Lane Depth and Rehandling | 13ASRS</title>
+    <meta name="description" content="How to size lane depth in a shuttle ASRS from pallets per SKU and order profile, estimate rehandling, and avoid quoting density that your operation cannot use.">
+    
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Deep Lane Storage: Lane Depth and Rehandling | 13ASRS">
+    <meta property="og:description" content="How to size lane depth in a shuttle ASRS from pallets per SKU and order profile, estimate rehandling, and avoid quoting density that your operation cannot use.">
+    <meta property="og:url" content="https://13asrs.com/blog/deep-lane-storage-design-how-to-calculate-lane-depth-and-rehandling-rate/">
+    <meta property="og:image" content="https://13asrs.com/images/uploads/stacker-crane-four-way-shuttle-asrs-cover.jpg">
+    <meta property="article:published_time" content="2026-12-31">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="canonical" href="https://13asrs.com/blog/deep-lane-storage-design-how-to-calculate-lane-depth-and-rehandling-rate/">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","@id":"https://13asrs.com/blog/deep-lane-storage-design-how-to-calculate-lane-depth-and-rehandling-rate/#article","headline":"Deep Lane Storage Design: How to Calculate Lane Depth and Rehandling Rate","description":"How to size lane depth in a shuttle ASRS from pallets per SKU and order profile, estimate rehandling, and avoid quoting density that your operation cannot use.","mainEntityOfPage":{"@type":"WebPage","@id":"https://13asrs.com/blog/deep-lane-storage-design-how-to-calculate-lane-depth-and-rehandling-rate/"},"datePublished":"2026-12-31","dateModified":"2026-12-31","author":{"@type":"Organization","name":"13ASRS"},"publisher":{"@type":"Organization","name":"13ASRS","url":"https://13asrs.com","logo":{"@type":"ImageObject","url":"https://13asrs.com/logo.jpg"}},"articleSection":"Design Guides","image":"https://13asrs.com/images/uploads/stacker-crane-four-way-shuttle-asrs-cover.jpg"},{"@type":"BreadcrumbList","@id":"https://13asrs.com/blog/deep-lane-storage-design-how-to-calculate-lane-depth-and-rehandling-rate/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://13asrs.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://13asrs.com/blog"},{"@type":"ListItem","position":3,"name":"Deep Lane Storage Design: How to Calculate Lane Depth and Rehandling Rate","item":"https://13asrs.com/blog/deep-lane-storage-design-how-to-calculate-lane-depth-and-rehandling-rate/"}]}]}</script>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body class="static-post-page static-blog-page">
+    <header>
+        <div class="header-main">
+            <div class="container">
+                <div class="logo-brand">
+                    <div class="logo"><a href="/"><img src="/logo.jpg?v=20260710" alt="13ASRS" onerror="this.replaceWith(document.createTextNode('13ASRS'))"></a></div>
+                    <span class="logo-slogan">
+                        <span class="slogan-line1">Industrial Automation Solutions</span>
+                        <span class="slogan-line2">Smart warehouse and factory integration</span>
+                    </span>
+                </div>
+                <div class="header-actions">
+                    <div class="language-selector">
+                        <select id="lang-select" onchange="switchLanguage(this.value)">
+                            <option value="en">English</option>
+                            <option value="zh">Chinese</option>
+                            <option value="es">Spanish</option>
+                            <option value="fr">French</option>
+                            <option value="ja">Japanese</option>
+                            <option value="ko">Korean</option>
+                            <option value="ar">Arabic</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <nav>
+            <div class="container">
+                <ul>
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/solutions">Solutions</a></li>
+                    <li><a href="/industries">Industries</a></li>
+                    <li><a href="/case-studies">Case Studies</a></li>
+                    <li><a href="/blog">Blog</a></li>
+                    <li><a href="/about">About</a></li>
+                    <li><a href="/contact">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="blog-detail-upgrade">
+            <div class="container">
+                <article class="blog-shell">
+                    <div class="blog-hero-card">
+                        <div class="blog-hero-copy">
+                            <a href="/blog" class="back-link">Back to Blog</a>
+                            <div class="blog-meta-row">
+                                <span>2026-12-31</span>
+                                <span>Design Guides</span>
+                                <span>13ASRS</span>
+                            </div>
+                            <h1 class="blog-title">Deep Lane Storage Design: How to Calculate Lane Depth and Rehandling Rate</h1>
+                            <div class="project-fact-chips"><span><strong>Industry</strong>All Industries</span><span><strong>Function</strong>Warehouse Automation</span><span><strong>Application</strong>Warehouse &amp; Storage</span></div>
+                        </div>
+                        
+                        <figure class="blog-cover-frame">
+                            <a class="blog-cover-link" href="/case/pallet-shuttle-asrs-cross-layer-lift-universal-high-density-warehouse-design/"><img class="blog-cover" src="../../images/uploads/stacker-crane-four-way-shuttle-asrs-cover.jpg" alt="Deep lane pallet shuttle racking with cars on multiple storage levels"></a>
+                        </figure>
+                    </div>
+
+                    <div class="blog-article-layout">
+                        <aside class="blog-sidebar">
+                            <section class="article-side-panel">
+                                <h2>Table of Contents</h2>
+                                <nav class="toc-list"><a href="#summary">Summary</a><a href="#technology">Technology</a><a href="#challenge">Challenge</a><a href="#solution">Solution</a><a href="#workflow-layout">Workflow &amp; Layout</a><a href="#results-roi">Results &amp; ROI</a><a href="#equipment-list">Equipment List</a><a href="#project-overview-opening">Project Overview / Opening</a><a href="#key-points">Key Points</a><a href="#a-simple-way-to-think-about-rehandling">A Simple Way to Think About Rehandling</a><a href="#why-cold-stores-raise-the-stakes">Why Cold Stores Raise the Stakes</a><a href="#frequently-asked-questions">Frequently Asked Questions</a><a href="#conclusion-next-step">Conclusion / Next Step</a></nav>
+                            </section>
+                            <section class="article-side-panel">
+                                <h2>Article Info</h2>
+                                <div class="article-facts">
+                                    <span>Published</span><strong>2026-12-31</strong>
+                                    <span>Author</span><strong>13ASRS</strong>
+                                    <span>Category</span><strong>Design Guides</strong>
+                                </div>
+                            </section>
+                        </aside>
+
+                        <div class="blog-main-column">
+                            
+                            <section class="article-section" id="summary"><h2>Summary</h2><div class="blog-content"><p>The Number That Decides Whether Deep Lanes Pay</p><p>A shuttle warehouse quotation usually leads with pallet positions. That number is easy to inflate and, on its own, almost meaningless. The parameter that decides whether the design works is lane depth, and the consequence of getting it wrong is rehandling.</p><p>Rehandling is the extra work of moving pallets that are not wanted in order to reach the one that is. In a deep lane it is unavoidable whenever the pallet you need sits behind a different SKU. Do it often enough and the density saving on paper is consumed by extra moves in practice.</p><p>This guide explains how lane depth should be derived from pallets per SKU and your order profile, how to estimate the rehandling penalty before you buy, and why different SKU groups in the same warehouse usually deserve different depths.</p><p>It applies to <a class="contextual-internal-link" data-internal-link="case" href="/case/automated-cold-storage-warehouse-four-way-shuttle-robots-cross-layer-lifts/">four-way</a> shuttle blocks, to shuttle lanes inside hybrid warehouses, and to cold stores where density also saves refrigeration energy.</p></div></section>
+                            <section class="article-section" id="technology"><h2>Technology</h2><ul class="static-detail-list"><li>The Parameters That Control Deep-Lane Behaviour</li><li>Lane depth</li><li>How many pallets sit behind one another in a single lane. The primary density lever and the primary rehandling risk.</li><li>Pallets per SKU</li><li>How many identical pallets you hold of each item. This determines whether a lane can be filled with one SKU.</li><li>Pick frequency and order profile</li><li>Whether pallets leave as full lanes, partial lanes or single pallets, and how mixed the outbound mix is.</li><li>Lane entrance count</li><li>How many positions can hand pallets to and from the transport layer. This caps throughput regardless of fleet size.</li><li>Allocation rules</li><li>Whether the system places fast movers near entrances and keeps one SKU per lane where possible.</li><li>Rehandling rate</li><li>The share of retrievals that require moving an unwanted pallet first. The number to ask for and to hold the design against.</li></ul></section>
+                            <section class="article-section" id="challenge"><h2>Challenge</h2><div class="blog-content"><p>Why Impressive Pallet Counts Hide Bad Designs</p><p>Density is easy to quote and hard to use. Adding depth to a lane always adds positions, so a supplier can raise the headline number simply by making lanes deeper. Nothing in that number tells you whether your operation can actually retrieve efficiently.</p><p>Three situations turn depth into a liability.</p><p>Fragmented inventory. If most SKUs sit as one or two pallets, a deep lane cannot be filled with a single SKU. Almost every retrieval then requires moving someone else&#39;s stock first.</p><p>Mixed outbound. Even with plenty of pallets per SKU, an order profile that picks single pallets across many SKUs breaks lane purity. The lane that was homogeneous at put-away becomes mixed after a day of picking.</p><p>Wave-shaped dispatch. If everything ships in a short window, rehandling moves compete with revenue moves for the same cars, lifts and entrances. The penalty is not just extra moves; it is extra moves at exactly the wrong time.</p><p>The commercial problem is that these effects appear after go-live, when the rack is built and depth cannot be changed cheaply. Lane depth is one of the few design decisions that is genuinely expensive to reverse.</p></div></section>
+                            <section class="article-section" id="solution"><h2>Solution</h2><div class="blog-content"><p>Deriving Lane Depth From Your Own Data</p><p>Start with pallets per SKU, not with a target position count. For each SKU group, ask how many identical pallets are typically held and how they leave.</p><p>If a SKU is held in quantities comfortably larger than a candidate lane depth, and it ships in full or near-full lane quantities, that group can take deep lanes with little rehandling. Beverage, batch food and bulk chemical pallets often behave this way.</p><p>If a SKU is held as fewer pallets than the candidate depth, the lane will be shared. Shared lanes are acceptable only when the co-located SKUs move together or when the retrieval order tolerates digging.</p><p>If a SKU is a single pallet with low pick frequency, deep lanes are the wrong home. That group belongs in direct-access storage, whether a crane aisle or a conventional rack area beside the automated block.</p><p>Then apply the order profile. Full-pallet outbound in SKU batches preserves lane purity. Single-pallet picking across many SKUs erodes it. The same inventory can support different depths depending on how it is shipped.</p><p>Finally, allow different depths for different groups. A single uniform depth across the whole block is a simplification that usually costs money: it is too deep for the tail and too shallow for the bulk. Zoning depth by SKU group is normal good practice, not an exotic request.</p><p>The deliverable to ask for is a lane plan showing depth per group, the resulting position count, and the expected rehandling rate at your peak order profile. If a supplier cannot produce that, the position count in the quotation is not yet a design.</p></div></section>
+                            <section class="article-section" id="workflow-layout"><h2>Workflow &amp; Layout</h2><div class="blog-content"><p>A Procedure You Can Run Before Requesting Quotations</p><p>Step 1: Export pallets per SKU across a representative period, including the seasonal peak, not just an average month.</p><p>Step 2: Export outbound lines showing pallets per pick and how many SKUs appear together in a typical order or wave.</p><p>Step 3: Group SKUs by pallets held and by shipping pattern: bulk full-lane movers, partial-lane movers, and single-pallet tail.</p><p>Step 4: For each group, test candidate lane depths and estimate how often a retrieval would need an unwanted pallet moved.</p><p>Step 5: Choose a depth per group that keeps the rehandling rate acceptable at peak, accepting fewer positions where necessary.</p><p>Step 6: Size lane entrances and buffer positions for the peak retrieval rate, including the rehandling moves you just accepted.</p><p>Step 7: Ask <a class="contextual-internal-link" data-internal-link="site" href="/contact">suppliers</a> to quote against this lane plan, and to state the rehandling rate their allocation rules will achieve.</p><p>Design Details That Change the Answer</p><p>Allocation by dwell time. Fast movers near entrances, slow movers deep. If allocation ignores this, the system does avoidable rehandling every day.</p><p>Lane purity rules. Whether the control system tries to keep one SKU per lane, and what it does when that is impossible.</p><p>Replenishment timing. Consolidating part-empty lanes during quiet periods reduces peak-time digging. This is a scheduling feature worth asking about.</p><p>Buffer positions. Enough accumulation at entrances that a digging sequence does not immediately block the transport layer.</p></div></section>
+                            <section class="article-section" id="results-roi"><h2>Results &amp; ROI</h2><ul class="static-detail-list"><li>What a Proper Lane Plan Gives You</li><li>A position count you can actually use, rather than one inflated by depth your order profile cannot support.</li><li>A stated rehandling rate at peak, which is the honest measure of deep-lane efficiency.</li><li>Depth zoned by SKU group instead of one uniform depth that suits neither bulk nor tail.</li><li>Entrance and buffer sizing that includes rehandling moves, not just revenue moves.</li><li>A basis for comparing suppliers on identical assumptions.</li><li>In cold stores, a defensible balance between density savings and retrieval penalty.</li><li>Note on Figures</li><li>This guide describes the method. Specific lane depths, position counts and rehandling percentages depend on your SKU distribution and order profile and are established at engineering stage. No generic depth or density multiplier should be accepted without that calculation.</li></ul></section>
+                            <section class="article-section" id="equipment-list"><h2>Equipment List</h2><ul class="static-detail-list"><li>What to Request Alongside the Lane Plan</li><li>Lane depth per SKU group with the resulting position count</li><li>Expected rehandling rate at peak order profile</li><li>Lane entrance count and buffer positions with the peak rate they support</li><li>Allocation rules including dwell-time placement and lane purity handling</li><li>Lane consolidation or housekeeping scheduling during quiet periods</li><li>Lift capacity and redundancy, since digging sequences consume lift time</li><li>Pallet specification including deflection under load, which affects lane reliability</li><li>Expansion path showing how depth and entrances change in a later phase</li><li>The SKU and order data used, so all suppliers quote against the same inputs</li></ul></section>
+                            <section class="article-section" id="project-overview-opening"><h2>Project Overview / Opening</h2><div class="blog-content"><p>In a <a class="contextual-internal-link" data-internal-link="case" href="/case/pallet-shuttle-asrs-cross-layer-lift-universal-high-density-warehouse-design/">shuttle block</a>, pallets sit in lanes several positions deep, on rails inside the racking. A car enters the lane, sets a pallet down and returns. The geometry is simple; the consequence is not.</p>
+<p>Because pallets sit behind one another, the order in which they were stored determines how much work it takes to retrieve any one of them. That relationship is what lane depth design is about, and it is a data problem rather than a mechanical one.</p>
+<p>The same reasoning applies to shuttle lanes inside a <a class="contextual-internal-link" data-internal-link="case" href="/case/stacker-crane-four-way-shuttle-asrs-hybrid-high-density-pallet-warehouse/">hybrid</a> warehouse and to cold stores, where the density saving is measured in refrigerated volume as well as floor area.</p>
+<p>Because lane depth is fixed once the racking is built, it deserves to be treated as a primary <a class="contextual-internal-link" data-internal-link="blog" href="/blog/asrs-warehouse-design-guide-2026-how-ai-scheduling-systems-improve-1-000-operations-per-hour-efficiency/">ASRS</a> design decision rather than a detail buried inside a supplier layout drawing.</p></div></section>
+                            <section class="article-section" id="key-points"><h2>Key Points</h2><div class="blog-content"><p>Lane depth, not pallet count, is the parameter that decides whether a deep-lane design works.</p>
+<p>Rehandling is the cost of depth: moving unwanted pallets to reach the wanted one.</p>
+<p><a class="contextual-internal-link" data-internal-link="blog" href="/blog/how-to-design-an-automated-warehouse-for-thousands-of-skus/">Pallets per SKU</a> and shipping pattern determine the depth you can afford, not supplier preference.</p>
+<p>Different SKU groups in one warehouse usually deserve different depths.</p>
+<p>Entrance and buffer sizing must include rehandling moves, not just revenue moves.</p></div></section>
+                            <section class="article-section" id="a-simple-way-to-think-about-rehandling"><h2>A Simple Way to Think About Rehandling</h2><div class="blog-content"><p>Imagine a lane ten positions deep. If all ten pallets are the same SKU and an order takes all ten, depth cost nothing: the car works through the lane and every move is a revenue move.</p>
+<p>If the lane holds ten different <a class="contextual-internal-link" data-internal-link="blog" href="/blog/how-to-design-a-high-sku-automated-warehouse-with-mini-load-asrs/">SKUs</a> and an order needs the pallet at the back, nine pallets must be moved and put somewhere before the wanted one comes out. Those nine moves consume car time, lift time and entrance capacity, and they produce no revenue.</p>
+<p>Real warehouses sit between those extremes, and where they sit is determined by pallets per SKU and by how orders are composed. That is why the calculation must use your data. No generic answer exists, and any supplier offering a universal depth recommendation is guessing.</p></div></section>
+                            <section class="article-section" id="why-cold-stores-raise-the-stakes"><h2>Why Cold Stores Raise the Stakes</h2><div class="blog-content"><p>In a <a class="contextual-internal-link" data-internal-link="blog" href="/blog/how-to-build-an-automated-cold-storage-warehouse-shuttle-asrs-cold-warehouse-project-guide/">freezer</a>, every cubic metre of air you build has to be kept cold continuously. Deep lanes reduce air volume per stored pallet, so density saves both construction cost and running energy.</p>
+<p>That makes the density argument stronger in cold projects, and it also makes the rehandling penalty more expensive: extra moves inside a freezer consume cold-rated equipment life and battery capacity, and they happen in an environment where maintenance is harder.</p>
+<p>The balance still has to be calculated. A cold store with a fragmented SKU mix can lose more to digging than it saves in refrigeration, which is why lane depth in cold projects deserves the same data-driven treatment as any other shuttle design.</p></div></section>
+                            <section class="article-section" id="frequently-asked-questions"><h2>Frequently Asked Questions</h2><div class="blog-content"><p>What rehandling rate is acceptable?<br>There is no universal threshold. It depends on how much spare entrance and lift capacity you have at peak. The right question is whether the peak retrieval rate, including rehandling, still clears your dispatch window.</p>
+<p>Can the <a class="contextual-internal-link" data-internal-link="blog" href="/blog/warehouse-automation-architecture-explained-how-wms-wcs-amr-rgv-and-asrs-work-together/">control system</a> eliminate rehandling?<br>It can reduce it substantially through lane purity rules, dwell-time placement and consolidating part-empty lanes during quiet periods. It cannot eliminate it when the inventory genuinely does not fill lanes.</p>
+<p>Should I always maximise depth to reduce <a class="contextual-internal-link" data-internal-link="blog" href="/blog/how-much-does-a-complete-asrs-warehouse-system-cost/">cost per position</a>?<br>No. Cost per position falls with depth while usable throughput may fall faster. Optimise cost per pallet moved at peak, not cost per position.</p>
+<p>Can I change lane depth after installation?<br>Only at significant cost, because rails, <a class="contextual-internal-link" data-internal-link="blog" href="/blog/high-density-warehouse-design-how-8-6m-racking-systems-double-storage-capacity/">rack</a> structure and interfaces are built for the original geometry. This is one of the decisions worth spending extra time on before order.</p></div></section>
+                            <section class="article-section" id="conclusion-next-step"><h2>Conclusion / Next Step</h2><div class="blog-content"><p>Deep-lane storage is one of the most effective ways to raise warehouse density, and one of the easiest to specify badly. The difference is whether lane depth was derived from your inventory or chosen to make a quotation look attractive.</p>
+<p>Ask for the lane plan with depth per SKU group and a stated rehandling rate at your peak order profile. It is a reasonable request, and the quality of the answer tells you whether you are being offered a design or a product.</p></div></section>
+                            <section class="article-section" id="related-projects">
+                                <h2>Related Case Studies</h2>
+                                <div class="related-grid"><a class="related-card" href="/case/pallet-shuttle-asrs-cross-layer-lift-universal-high-density-warehouse-design/"><span class="eyebrow">Recommended</span><h3>Pallet Shuttle ASRS with Cross-Layer Lift | The Universal High-Density Warehouse Design</h3><p>Explore a relevant 13ASRS reference before planning your project.</p></a><a class="related-card" href="/case/stacker-crane-four-way-shuttle-asrs-hybrid-high-density-pallet-warehouse/"><span class="eyebrow">Recommended</span><h3>Stacker Crane + Four-Way Shuttle ASRS | Hybrid High-Density Pallet Warehouse</h3><p>Explore a relevant 13ASRS reference before planning your project.</p></a><a class="related-card" href="/case/automated-cold-storage-warehouse-four-way-shuttle-robots-cross-layer-lifts/"><span class="eyebrow">Recommended</span><h3>Fully Automated Cold Storage Warehouse | Four-Way Shuttle Robots and Cross-Layer Lifts</h3><p>Explore a relevant 13ASRS reference before planning your project.</p></a></div>
+                            </section>
+                            <section class="article-section">
+                                <h2>Related Blog</h2>
+                                <div class="related-grid"><a class="related-card" href="/blog/asrs-warehouse-design-guide-2026-how-ai-scheduling-systems-improve-1-000-operations-per-hour-efficiency/"><span class="eyebrow">Recommended</span><h3>ASRS Warehouse Design Guide 2026: How AI Scheduling Systems Improve 1,000+ Operations Per Hour Efficiency</h3><p>Explore a relevant 13ASRS reference before planning your project.</p></a><a class="related-card" href="/blog/how-to-design-an-automated-warehouse-for-thousands-of-skus/"><span class="eyebrow">Recommended</span><h3>How to Design an Automated Warehouse for Thousands of SKUs?</h3><p>Explore a relevant 13ASRS reference before planning your project.</p></a><a class="related-card" href="/solutions#asrs"><span class="eyebrow">Recommended</span><h3>ASRS Warehouse Solution</h3><p>Explore a relevant 13ASRS reference before planning your project.</p></a></div>
+                            </section>
+                            <div class="blog-cta">
+                                <div>
+                                    <span class="eyebrow">Business Challenge</span>
+                                    <h2>Start with Your Business Challenge</h2>
+                                    <p>Tell us about your warehouse, factory, or production requirements. We'll help you explore practical automation solutions and relevant project references.</p>
+                                </div>
+                                <a class="btn-industrial" href="/contact">Discuss Your Project</a>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo"><img src="/logo.jpg?v=20260710" alt="13ASRS" onerror="this.replaceWith(document.createTextNode('13ASRS'))"></div>
+                <div class="footer-links">
+                    <a href="/solutions">Solutions</a>
+                    <a href="/case-studies">Case Studies</a>
+                    <a href="/blog">Blog</a>
+                    <a href="/contact">Contact</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>Email: pjm@13asrs.com | Website: 13asrs.com</p>
+                <p>&copy; 2026 13ASRS. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="/utils.js" defer></script>
+    <script src="/i18n.js" defer></script>
+    <script src="/site-upgrade.js" defer></script>
+    <script src="/app.js" defer></script>
+</body>
+</html>

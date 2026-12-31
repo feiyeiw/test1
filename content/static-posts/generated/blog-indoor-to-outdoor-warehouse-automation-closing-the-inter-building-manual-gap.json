@@ -1,0 +1,96 @@
+{
+  "fileName": "indoor-to-outdoor-warehouse-automation-closing-the-inter-building-manual-gap.html",
+  "contentType": "blog",
+  "country": "",
+  "countryLabel": "",
+  "industry": "all-industries",
+  "industryLabel": "All Industries",
+  "solution": "asrs",
+  "solutionLabel": "ASRS / Automated Storage & Retrieval Systems",
+  "functionCategory": "warehouse-automation",
+  "functionLabel": "Warehouse Automation",
+  "application": "warehouse-storage",
+  "applicationLabel": "Warehouse & Storage",
+  "category": "Technology Insights",
+  "youtubeUrl": "",
+  "author": "13ASRS",
+  "date": "2026-12-31",
+  "projectImages": [],
+  "keywords": [],
+  "urlSlug": "indoor-to-outdoor-warehouse-automation-closing-the-inter-building-manual-gap",
+  "title": "Indoor to Outdoor Warehouse Automation: Closing the Inter-Building Manual Gap",
+  "blogCategory": "technology-insights",
+  "blogCategoryLabel": "Technology Insights",
+  "coverImage": "images/uploads/solar-industry-smart-warehouse-4-projects-cover.jpg",
+  "seoTitle": "Indoor to Outdoor Warehouse Automation | 13ASRS",
+  "seoDescription": "Why the manual yard leg between buildings caps your automated warehouse, and how outdoor autonomous vehicles, handover points and traceability close the gap.",
+  "summary": "The Manual Leg in the Middle of an Automated Chain\n\nMany factories have excellent automation inside each building and a manual truck moving material between them. The indoor systems are fast, the yard leg is not, and the plant feels the slowest leg.\n\nThat gap does more than add minutes. It sets the real cycle time, concentrates damage risk at the least controlled point in the chain, breaks traceability unless someone scans manually, and keeps a driver and a vehicle in the cost base that the automation business case assumed would disappear.\n\nThis guide explains why the inter-building leg is usually the highest-return place to automate next, what outdoor-capable vehicles must handle that indoor robots never face, how to design the handover points at each door, and what to state explicitly about weather, surfaces and manual traffic so the system is honest about its limits.",
+  "technology": [
+    "What Changes When Automation Goes Outside",
+    "Surface and gradient",
+    "Yard surfaces are uneven, wet, dusty and sometimes sloped, unlike a prepared indoor floor.",
+    "Weather envelope",
+    "Rain, snow, ice, glare and temperature extremes affect sensing, traction and availability.",
+    "Mixed traffic",
+    "Manual trucks, pedestrians and other vehicles share the yard, so priority and right-of-way rules are essential.",
+    "Handover stations",
+    "Door-side transfer positions where an indoor vehicle and an outdoor vehicle exchange a load without manual handling.",
+    "Identification continuity",
+    "Read points at both sides of every crossing so traceability does not break at the door.",
+    "Fleet scheduling across zones",
+    "One layer dispatching indoor and outdoor vehicles together, so a load does not wait at a door for an unscheduled pickup."
+  ],
+  "challenge": "Why the Yard Leg Caps Everything Else\n\nCycle time is set by the slowest leg. If indoor transport takes two minutes and the yard crossing takes fifteen including waiting for a driver, the indoor investment cannot show its value. Buyers often respond by specifying faster indoor equipment, which changes nothing.\n\nDamage concentrates where control is weakest. Manual loading, manual securing and manual driving over uneven ground is where fragile product gets hurt. In sectors handling glass, laminates or framed assemblies, this is a quality cost, not just a logistics cost.\n\nTraceability breaks at the door. If identification is read at goods-in and at dispatch but not at the crossing, the chain has a hole. Reconstructing what happened in that hole is exactly what investigations later need.\n\nThe business case leaks. Automation proposals often assume labour reduction that the yard leg quietly prevents, because a driver and a vehicle are still required. The saving is real only if the leg is actually closed.\n\nWaiting is invisible until measured. Loads queue at doors because no pickup is scheduled, and that queueing rarely appears in either the indoor or the outdoor specification. It appears only when someone times the whole chain end to end.",
+  "solutionDetail": "Close the Gap With Handovers, Not Just Vehicles\n\nBuying outdoor vehicles is the visible part. The design work is at the handovers.\n\nDefine a transfer position at each door where an indoor vehicle can set a load down and an outdoor vehicle can collect it, without either entering the other's zone. Buffer positions at that station decouple the two fleets so neither waits on the other's arrival.\n\nInterlock the door with the transport sequence. A door should open for a scheduled transfer and close after it, not be held open by a stalled load. In temperature-controlled buildings this is also an energy requirement.\n\nRead identification on both sides. The crossing must produce a record, not a gap. This is cheap to design and expensive to retrofit.\n\nDispatch both fleets from one layer. If indoor and outdoor systems are scheduled independently, loads wait at doors regardless of how capable each fleet is. The scheduling layer is what converts two automated zones into one automated chain.\n\nState the operating envelope honestly. Outdoor vehicles have limits: surface condition, gradient, weather, visibility and interaction with manual traffic. A proposal that names those limits and describes the fallback behaviour is more trustworthy than one that implies unconditional operation.\n\nKeep a manual fallback path. Exception loads, irregular routes and maintenance moves will remain manual for most sites. Designing for that explicitly is better than discovering it during the first storm.",
+  "layoutWorkflow": "How to Evaluate and Close an Inter-Building Gap\n\nStep 1: Time the whole chain end to end, including waiting at doors, rather than measuring each zone separately.\n\nStep 2: Identify every crossing and record its frequency, load type, distance and current handling method.\n\nStep 3: Quantify the damage and quality cost attributable to the manual leg, not just its labour cost.\n\nStep 4: Rank crossings by return, and start with the one that constrains the plant most.\n\nStep 5: Design door-side handover stations with buffer positions and door interlocks.\n\nStep 6: Define the outdoor operating envelope: surface, gradient, weather, visibility and mixed-traffic rules.\n\nStep 7: Place identification read points on both sides of each crossing.\n\nStep 8: Bring both fleets under one dispatch layer and test the handover at peak, including a deliberate delay.\n\nStep 9: Define fallback behaviour when conditions fall outside the envelope, and who is notified.\n\nWhat to Ask a Supplier\n\nWhich crossings are automated and which stay manual, stated explicitly rather than implied.\n\nWhat happens in rain, snow or low visibility, and how the system decides to stop.\n\nHow manual vehicles entering the route are detected and handled.\n\nHow long a load may wait at a handover, and what buffer capacity protects against it.\n\nHow the crossing appears in the traceability record.",
+  "results": [
+    "What Closing the Gap Delivers",
+    "The chain cycle time falls to the indoor pace instead of being set by the yard leg.",
+    "Damage risk moves from uncontrolled manual handling to controlled transfers.",
+    "Traceability holds across buildings because identification is read at both sides of every crossing.",
+    "The labour saving assumed in the business case is actually realised.",
+    "Door open time falls, which matters directly for energy in temperature-controlled buildings.",
+    "Waiting at doors becomes visible and schedulable rather than an unmeasured loss.",
+    "Note on Figures",
+    "This guide describes the design problem and method. Time savings, damage reduction and payback depend on your site distances, crossing frequency, product fragility and current handling, and are established from measured baseline data rather than quoted as generic percentages."
+  ],
+  "equipmentList": [
+    "Scope for an Inter-Building Automation Step",
+    "Outdoor-capable autonomous vehicles sized to the load unit and route",
+    "Door-side handover stations with buffer positions on both sides",
+    "Fast-acting doors interlocked with the transport sequence",
+    "Identification read points at each side of every crossing",
+    "Yard route definition including surface, gradient and traffic rules",
+    "Mixed-traffic detection and priority rules for manual vehicles and pedestrians",
+    "Weather and visibility monitoring with defined stop conditions",
+    "Single dispatch layer covering indoor and outdoor fleets",
+    "Fallback procedure and notification path when outside the operating envelope"
+  ],
+  "relatedProjects": [
+    {
+      "title": "Solar Industry Smart Warehouse | 4 Automated Logistics Projects for PV Manufacturing",
+      "href": "/case/solar-industry-smart-warehouse-4-automated-logistics-projects-pv-manufacturing/"
+    },
+    {
+      "title": "Automatic Truck Loading System: 3-Minute Full Truck Unloading with AGV & Conveyor",
+      "href": "/case/automatic-truck-loading-system-3-minute-full-truck-unloading-with-agv-conveyor/"
+    },
+    {
+      "title": "Complete ASRS Workflow Case Study | AMR + RGV + Stacker Crane Integrated Warehouse Automation System",
+      "href": "/case/complete-asrs-workflow-case-study-amr-rgv-stacker-crane-integrated-warehouse-automation-system/"
+    }
+  ],
+  "relatedSolutions": [
+    {
+      "title": "How to Design a Complete ASRS Warehouse Workflow with AMR, RGV & Stacker Cranes",
+      "href": "/blog/how-to-design-a-complete-asrs-warehouse-workflow-with-amr-rgv-stacker-cranes/"
+    },
+    {
+      "title": "AMR vs RGV vs Stacker Crane: What Does Each Robot Actually Do in an Automated Warehouse?",
+      "href": "/blog/amr-vs-rgv-vs-stacker-crane-what-does-each-robot-actually-do-in-an-automated-warehouse/"
+    }
+  ],
+  "contentHtml": "<h2>Project Overview</h2>\n<p>In a multi-building plant, material often moves through a chain that is automated at both ends and manual in the middle: an indoor AGV or rail leg, a driver-driven yard crossing, then another automated leg on the far side.</p>\n<p>Projects that include outdoor autonomous vehicles close that middle leg. The four solar-sector projects behind this guide treat the outdoor crossing as part of the same chain rather than as a separate transport problem, which is the right way to think about it.</p>\n<p>This guide generalises that approach for any multi-building site.</p>\n<p>The gap is not specific to solar plants. Any site where an ASRS or automated store sits in one building and the next process sits in another has the same structural problem, and the same fix.</p>\n<h2>Key Points</h2>\n<p>The slowest leg sets the chain cycle time, so faster indoor equipment cannot fix a manual yard leg.</p>\n<p>Damage concentrates at the least controlled handling point, which is usually the crossing.</p>\n<p>Traceability breaks at the door unless identification is read on both sides.</p>\n<p>The design work is at the handover stations and in the dispatch layer, not only in the vehicles.</p>\n<p>A credible proposal states its weather, surface and traffic limits and its fallback behaviour.</p>\n<h2>Measure the Whole Chain Before Buying Anything</h2>\n<p>The most useful hour you can spend on this problem is timing the chain end to end, including the waiting. Not the vehicle speeds, not the indoor cycle times: the elapsed time from a load being ready to it arriving usable at the far side.</p>\n<p>Almost always, most of that elapsed time is waiting rather than moving. The load waits for a driver, waits for a door, waits for a forklift on the far side. None of that appears in an equipment specification.</p>\n<p>Once you have that measurement, the return on closing the gap becomes calculable, and it usually dominates the return on upgrading indoor equipment that is already faster than the chain.</p>\n<h2>Handover Design Is the Real Engineering</h2>\n<p>An outdoor vehicle arriving at a door is not a solution by itself. What matters is whether a load can cross without either fleet entering the other's zone, and without either waiting on the other.</p>\n<p>That requires a transfer position with buffer capacity on both sides, a door interlocked with the transport sequence so it opens for a scheduled transfer and closes after it, and identification read at both sides so the crossing produces a record.</p>\n<p>It also requires both fleets to be dispatched by one layer. Two independently scheduled automated zones will still queue at the door, because neither knows when the other will arrive. The dispatch integration is what turns two zones into one chain.</p>\n<h2>Frequently Asked Questions</h2>\n<p>Can outdoor vehicles run in bad weather?<br>Within a stated envelope. Rain, snow, ice, glare and low visibility all impose limits, and a responsible design defines when the system stops and what happens to the loads. Ask for that explicitly rather than assuming unconditional operation.</p>\n<p>Do we still need manual trucks?<br>Usually yes, for exception loads, irregular routes and maintenance moves. The goal is to remove the repetitive leg, not to claim a fully driverless site.</p>\n<p>Is this only relevant to large plants?<br>No. Any site with a repeated crossing between buildings has the same problem. The return scales with crossing frequency and product fragility rather than with plant size.</p>\n<p>What if the yard surface is poor?<br>Surface condition is a design input, not an afterthought. Repairing or specifying the route is often a prerequisite, and it should appear in the project scope rather than being discovered at commissioning.</p>\n<h2>Conclusion</h2>\n<p>The inter-building leg is often the cheapest place to buy real cycle-time improvement, because it is the least controlled part of an otherwise automated chain.</p>\n<p>Measure the whole chain first, rank the crossings by return, then design handovers, door interlocks, identification and dispatch integration together. Buying vehicles without that design work usually moves the queue rather than removing it.</p>",
+  "coverLinkTarget": "/case/solar-industry-smart-warehouse-4-automated-logistics-projects-pv-manufacturing/",
+  "coverLinkAlt": "Smart warehouse project combining indoor AGVs and rail transport with outdoor autonomous trucks"
+}

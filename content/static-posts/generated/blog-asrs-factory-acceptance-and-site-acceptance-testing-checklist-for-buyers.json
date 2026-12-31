@@ -1,0 +1,96 @@
+{
+  "fileName": "asrs-factory-acceptance-and-site-acceptance-testing-checklist-for-buyers.html",
+  "contentType": "blog",
+  "country": "",
+  "countryLabel": "",
+  "industry": "all-industries",
+  "industryLabel": "All Industries",
+  "solution": "asrs",
+  "solutionLabel": "ASRS / Automated Storage & Retrieval Systems",
+  "functionCategory": "warehouse-automation",
+  "functionLabel": "Warehouse Automation",
+  "application": "warehouse-storage",
+  "applicationLabel": "Warehouse & Storage",
+  "category": "Buyer Guides",
+  "youtubeUrl": "",
+  "author": "13ASRS",
+  "date": "2026-12-31",
+  "projectImages": [],
+  "keywords": [],
+  "urlSlug": "asrs-factory-acceptance-and-site-acceptance-testing-checklist-for-buyers",
+  "title": "ASRS FAT and SAT: Acceptance Testing Checklist for Warehouse Buyers",
+  "blogCategory": "buyer-guides",
+  "blogCategoryLabel": "Buyer Guides",
+  "coverImage": "images/uploads/asrs-testing-laboratory-cover.jpg",
+  "seoTitle": "ASRS FAT and SAT Acceptance Test Checklist | 13ASRS",
+  "seoDescription": "A practical FAT and SAT checklist for automated warehouse buyers: what to test at the factory, what only your site can prove, and what to put in the contract.",
+  "summary": "Two Tests, Two Different Jobs\n\nFactory acceptance testing and site acceptance testing are often treated as paperwork. In an automated warehouse project they are the only structured opportunity to convert a supplier's promises into recorded measurements, and the only stage where fixing a problem is still cheap.\n\nThe two stages are not interchangeable. A factory test bay can prove the machine envelope: rated speed, rated load, positioning, settling time, safety functions and control behaviour under controlled conditions. It cannot reproduce your floor, your ambient conditions, your pallet population or your order profile.\n\nA site test can prove system performance with your real building and your real stock, but by then the equipment is installed, the store may be full, and changes are expensive.\n\nThis guide sets out what belongs in each stage, what to measure, and how to write acceptance items so that they are enforceable rather than aspirational. It is written for buyers evaluating stacker crane, shuttle and mixed-fleet systems, and it draws on what a supplier test programme actually looks like inside an ASRS test centre.",
+  "technology": [
+    "What Each Stage Can and Cannot Prove",
+    "Factory acceptance: machine envelope",
+    "Rated travel and hoist speed with rated load, positioning accuracy, settling time, load handling timing and safety function response.",
+    "Factory acceptance: control behaviour",
+    "Task allocation, multi-vehicle interaction, fault injection and recovery, and behaviour at high task density.",
+    "Factory acceptance: structure",
+    "Rack assembly erected to project geometry and loaded to rated load, with deflection and connection observation.",
+    "Site acceptance: real conditions",
+    "Floor flatness, ambient temperature and humidity, dust, power quality and the actual pallet population.",
+    "Site acceptance: real performance",
+    "Sustained throughput with your SKU distribution, lane plan, order waves and shift model.",
+    "Why the split matters commercially",
+    "Leverage is highest before shipment; accessibility is highest before the store is full. Both decline sharply after delivery."
+  ],
+  "challenge": "Why \"System to Achieve Agreed Performance\" Is Not an Acceptance Clause\n\nMost disputes in warehouse automation trace back to acceptance language that sounded reasonable at signature and turned out to be unenforceable.\n\nThe classic failure is a clause stating that the system will achieve an agreed throughput, without naming the measurement method, the reference points, the load, the duty mix or the availability assumptions. When the system underperforms, both sides can produce a defensible calculation, and neither can prove the other wrong.\n\nThe second failure is testing only what is easy. A single-vehicle demonstration at moderate speed proves very little about a fleet that must share levels, queue at a lift and recover from a blocked lane. Yet a demonstration run is often the only test a buyer witnesses.\n\nThe third failure is ignoring the cold, the dust and the floor. Equipment aligned and tuned in a clean, warm factory bay can behave differently once installed in a freezer, a dusty cement plant or a building with an uneven slab.\n\nThe fourth failure is version drift. The control version tested at the factory is not always the version shipped, and a configuration change between the two can invalidate the factory results.\n\nNone of these are exotic risks. They are the normal consequence of buying a long-life capital system without specifying how it will be judged.",
+  "solutionDetail": "Writing Acceptance Items That Can Be Enforced\n\nAn enforceable acceptance item has five parts: the quantity measured, the target value, the tolerance, the measurement method, and the stage at which it is proven. Anything missing turns the item into an argument.\n\nTake positioning as an example. \"Crane positions accurately\" is not an item. \"Residual horizontal deviation at the target location, measured at rated load after a full-speed travel and hoist, within the stated tolerance, using the supplier's documented measurement method, demonstrated at factory acceptance\" is an item.\n\nTake throughput. \"System achieves 200 pallets per hour\" is not an item. \"Sustained outbound rate at the dispatch station, measured over a continuous four-hour run with the agreed SKU mix, lane plan and pallet standard, at the agreed availability, demonstrated at site acceptance\" is an item.\n\nTwo structural rules make the whole schedule work. First, every item is assigned to exactly one stage, so nothing falls between factory and site. Second, the factory results are issued as a document the buyer retains, so site acceptance becomes a comparison against a baseline rather than a fresh negotiation.\n\nIt also helps to name the failure path in advance: what happens if an item fails, who fixes it, within what period, and what retest is required. Agreeing that before order is far easier than agreeing it after a failed run.",
+  "layoutWorkflow": "A Practical Two-Stage Acceptance Schedule\n\nBefore order: agree the item list, tolerances, methods, stage allocation and retest rules, and attach them to the contract.\n\nFactory stage, structure: rack erected to project geometry, loaded to rated load, deflection and connections observed and recorded.\n\nFactory stage, machine: travel and hoist at rated speed with rated load; positioning and settling measured at the top of the rack; load handling timed with your load samples.\n\nFactory stage, fleet: several vehicles sharing levels, queueing at a lift, with a deliberate fault injection and observed recovery.\n\nFactory stage, safety: emergency stop, guarding interlocks, access gate behaviour and presence detection demonstrated.\n\nFactory stage, documentation: test records, calibration references, load test records and the exact control version tested.\n\nSite stage, installation: rail alignment and rack tolerances verified at operating conditions, including a cold-soak run for low-temperature projects.\n\nSite stage, performance: sustained rate at inbound and outbound stations over a continuous run with your real stock and order profile.\n\nSite stage, exceptions: damaged pallet, mis-pick, blocked lane and power interruption scenarios exercised with documented recovery.\n\nSite stage, handover: as-built documentation, spares list, maintenance schedule and operator training signed off against the same item list.",
+  "results": [
+    "What a Well-Written Acceptance Schedule Buys You",
+    "Problems surface while the equipment is still accessible and the supplier still has full incentive to fix them.",
+    "Positioning and settling are measured under the conditions that actually govern cycle time, not at rest.",
+    "Fleet behaviour is proven at density, which is where real throughput is decided.",
+    "Fault recovery is witnessed deliberately rather than discovered during a live shift.",
+    "Site acceptance becomes a comparison against a retained factory baseline.",
+    "The commercial conversation shifts from opinion to recorded measurement.",
+    "Note on Figures",
+    "This guide describes general acceptance practice. Specific tolerances, test loads, accuracy classes and certification scope are project-specific and must be agreed for your own order rather than quoted as a generic supplier specification."
+  ],
+  "equipmentList": [
+    "Documents to Request With the Quotation",
+    "Acceptance item schedule with quantity, target, tolerance, method and stage for each item",
+    "Factory test programme describing which items are demonstrated and how",
+    "Measurement method description for positioning, settling and throughput",
+    "Load test procedure and the rack geometry used for the load test",
+    "Control version identification and change control between factory and shipment",
+    "Fault injection and recovery test description",
+    "Low-temperature provisions and cold-soak procedure where applicable",
+    "Retest and remedy rules if an item fails",
+    "As-built documentation, spares list and maintenance schedule deliverables"
+  ],
+  "relatedProjects": [
+    {
+      "title": "Inside an ASRS Testing Laboratory | Rack, Stacker Crane and Shuttle Robot Validation",
+      "href": "/case/asrs-testing-laboratory-rack-stacker-crane-shuttle-robot-factory-acceptance-tests/"
+    },
+    {
+      "title": "Heavy-Duty High-Bay ASRS | High-Speed Stacker Crane Cycle Time and Throughput",
+      "href": "/case/heavy-duty-high-bay-asrs-high-speed-stacker-crane-cycle-time-throughput/"
+    },
+    {
+      "title": "Stacker Crane + Four-Way Shuttle ASRS | Hybrid High-Density Pallet Warehouse",
+      "href": "/case/stacker-crane-four-way-shuttle-asrs-hybrid-high-density-pallet-warehouse/"
+    }
+  ],
+  "relatedSolutions": [
+    {
+      "title": "How Much Does a Complete ASRS Warehouse System Cost ?",
+      "href": "/blog/how-much-does-a-complete-asrs-warehouse-system-cost/"
+    },
+    {
+      "title": "ASRS Warehouse Design Guide 2026: How AI Scheduling Systems Improve 1,000+ Operations Per Hour Efficiency",
+      "href": "/blog/asrs-warehouse-design-guide-2026-how-ai-scheduling-systems-improve-1-000-operations-per-hour-efficiency/"
+    }
+  ],
+  "contentHtml": "<h2>Project Overview</h2>\n<p>An ASRS test centre is usually organised into zones: a rack testing area, a stacker crane bay and a shuttle robot test track, with monitoring displays recording each run. Watching how those zones are used tells you more about a supplier than any brochure.</p>\n<p>The rack zone answers whether the erected structure behaves under load. The crane bay answers whether the machine holds accuracy at speed. The shuttle track answers whether a fleet behaves when it is crowded. Together they cover structure, machine and control, which are the three domains where automated warehouses fail.</p>\n<p>This guide turns that observation into a purchase process: what to ask for, what to witness, and how to write it down so it holds.</p>\n<h2>Key Points</h2>\n<p>Factory acceptance proves the equipment envelope. Site acceptance proves system performance in your building. Neither replaces the other.</p>\n<p>Every acceptance item needs a quantity, a target, a tolerance, a method and a stage. Five parts, or it is not enforceable.</p>\n<p>Test at rated load and rated speed. Positioning at rest and single-vehicle demos are the two most common ways buyers are shown something that does not predict real behaviour.</p>\n<p>Ask for a deliberate fault. Recovery behaviour is the single clearest indicator of how the system will run in service.</p>\n<p>Keep the factory records. They become the baseline for site acceptance and the reference for any later dispute.</p>\n<h2>What Only Your Site Can Prove</h2>\n<p>A factory bay has a clean, level floor, stable power, ambient temperature and the supplier's own test pallets. Your building has none of those guarantees.</p>\n<p>Floor flatness affects rail alignment and therefore positioning. Ambient temperature affects lubricants, batteries and cable behaviour. Dust and humidity affect sensors. Power quality affects drive behaviour. Your pallet population, with its real mix of conditions and deflection, affects fault rates more than any machine parameter.</p>\n<p>Throughput belongs here too. A crane or shuttle rate measured with a balanced demo flow says little about a warehouse that receives all day and ships in a two-hour wave. Only a run with your stock and your order profile can settle that.</p>\n<p>For low-temperature projects, add a cold-soak run. Equipment aligned warm can behave differently once everything has contracted, and lubricants and batteries only reveal their real behaviour at operating temperature.</p>\n<h2>Questions to Ask on a Supplier Visit</h2>\n<p>Can I see a run at rated speed with my own load samples, and keep the recorded results?</p>\n<p>How is positioning measured, and what is the settling time before a load may be placed?</p>\n<p>Can I see several vehicles sharing a level and queueing at a lift, rather than one vehicle on a clean track?</p>\n<p>What happens if one vehicle faults or one lane is blocked? Can we trigger that now?</p>\n<p>Which control version is being tested, and will the same version be shipped?</p>\n<p>Which items can only be proven on my site, and how will the factory baseline be used for comparison?</p>\n<h2>Frequently Asked Questions</h2>\n<p>Is witnessing tests remotely acceptable?<br>Yes, if the run is recorded, the instrumentation is visible and the results are issued as a document you retain. Evidence you can compare later matters more than physical presence.</p>\n<p>Does passing factory acceptance guarantee my throughput target?<br>No. Factory acceptance proves the machine envelope and control behaviour. Achieved throughput also depends on lane plan, SKU distribution, order profile and building, which is why peak sustained rate must be a site item.</p>\n<p>Who should pay for a failed acceptance item?<br>That is exactly what should be agreed before order. Name the remedy, the period and the retest requirement in the contract, rather than relying on goodwill afterwards.</p>\n<p>How long should acceptance runs be?<br>Long enough to be representative. A short burst hides thermal effects, charging cycles and queue build-up. Continuous multi-hour runs at peak conditions are far more informative than a few demonstration cycles.</p>\n<h2>Conclusion</h2>\n<p>Acceptance testing is the cheapest risk reduction available in a warehouse automation project, and it is entirely a procurement discipline rather than a technical one. The buyer who asks for the item schedule with the quotation is in a different position from the buyer who asks for it after delivery.</p>\n<p>If you are evaluating suppliers, request the test programme and the acceptance item list as part of the offer. The quality of that response tells you a great deal about how the project will be run.</p>",
+  "coverLinkTarget": "/case/asrs-testing-laboratory-rack-stacker-crane-shuttle-robot-factory-acceptance-tests/",
+  "coverLinkAlt": "Inside an ASRS testing laboratory with rack, stacker crane and shuttle robot validation zones"
+}

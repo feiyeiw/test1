@@ -1,0 +1,96 @@
+{
+  "fileName": "deep-lane-storage-design-how-to-calculate-lane-depth-and-rehandling-rate.html",
+  "contentType": "blog",
+  "country": "",
+  "countryLabel": "",
+  "industry": "all-industries",
+  "industryLabel": "All Industries",
+  "solution": "asrs",
+  "solutionLabel": "ASRS / Automated Storage & Retrieval Systems",
+  "functionCategory": "warehouse-automation",
+  "functionLabel": "Warehouse Automation",
+  "application": "warehouse-storage",
+  "applicationLabel": "Warehouse & Storage",
+  "category": "Design Guides",
+  "youtubeUrl": "",
+  "author": "13ASRS",
+  "date": "2026-12-31",
+  "projectImages": [],
+  "keywords": [],
+  "urlSlug": "deep-lane-storage-design-how-to-calculate-lane-depth-and-rehandling-rate",
+  "title": "Deep Lane Storage Design: How to Calculate Lane Depth and Rehandling Rate",
+  "blogCategory": "design-guides",
+  "blogCategoryLabel": "Design Guides",
+  "coverImage": "images/uploads/stacker-crane-four-way-shuttle-asrs-cover.jpg",
+  "seoTitle": "Deep Lane Storage: Lane Depth and Rehandling | 13ASRS",
+  "seoDescription": "How to size lane depth in a shuttle ASRS from pallets per SKU and order profile, estimate rehandling, and avoid quoting density that your operation cannot use.",
+  "summary": "The Number That Decides Whether Deep Lanes Pay\n\nA shuttle warehouse quotation usually leads with pallet positions. That number is easy to inflate and, on its own, almost meaningless. The parameter that decides whether the design works is lane depth, and the consequence of getting it wrong is rehandling.\n\nRehandling is the extra work of moving pallets that are not wanted in order to reach the one that is. In a deep lane it is unavoidable whenever the pallet you need sits behind a different SKU. Do it often enough and the density saving on paper is consumed by extra moves in practice.\n\nThis guide explains how lane depth should be derived from pallets per SKU and your order profile, how to estimate the rehandling penalty before you buy, and why different SKU groups in the same warehouse usually deserve different depths.\n\nIt applies to four-way shuttle blocks, to shuttle lanes inside hybrid warehouses, and to cold stores where density also saves refrigeration energy.",
+  "technology": [
+    "The Parameters That Control Deep-Lane Behaviour",
+    "Lane depth",
+    "How many pallets sit behind one another in a single lane. The primary density lever and the primary rehandling risk.",
+    "Pallets per SKU",
+    "How many identical pallets you hold of each item. This determines whether a lane can be filled with one SKU.",
+    "Pick frequency and order profile",
+    "Whether pallets leave as full lanes, partial lanes or single pallets, and how mixed the outbound mix is.",
+    "Lane entrance count",
+    "How many positions can hand pallets to and from the transport layer. This caps throughput regardless of fleet size.",
+    "Allocation rules",
+    "Whether the system places fast movers near entrances and keeps one SKU per lane where possible.",
+    "Rehandling rate",
+    "The share of retrievals that require moving an unwanted pallet first. The number to ask for and to hold the design against."
+  ],
+  "challenge": "Why Impressive Pallet Counts Hide Bad Designs\n\nDensity is easy to quote and hard to use. Adding depth to a lane always adds positions, so a supplier can raise the headline number simply by making lanes deeper. Nothing in that number tells you whether your operation can actually retrieve efficiently.\n\nThree situations turn depth into a liability.\n\nFragmented inventory. If most SKUs sit as one or two pallets, a deep lane cannot be filled with a single SKU. Almost every retrieval then requires moving someone else's stock first.\n\nMixed outbound. Even with plenty of pallets per SKU, an order profile that picks single pallets across many SKUs breaks lane purity. The lane that was homogeneous at put-away becomes mixed after a day of picking.\n\nWave-shaped dispatch. If everything ships in a short window, rehandling moves compete with revenue moves for the same cars, lifts and entrances. The penalty is not just extra moves; it is extra moves at exactly the wrong time.\n\nThe commercial problem is that these effects appear after go-live, when the rack is built and depth cannot be changed cheaply. Lane depth is one of the few design decisions that is genuinely expensive to reverse.",
+  "solutionDetail": "Deriving Lane Depth From Your Own Data\n\nStart with pallets per SKU, not with a target position count. For each SKU group, ask how many identical pallets are typically held and how they leave.\n\nIf a SKU is held in quantities comfortably larger than a candidate lane depth, and it ships in full or near-full lane quantities, that group can take deep lanes with little rehandling. Beverage, batch food and bulk chemical pallets often behave this way.\n\nIf a SKU is held as fewer pallets than the candidate depth, the lane will be shared. Shared lanes are acceptable only when the co-located SKUs move together or when the retrieval order tolerates digging.\n\nIf a SKU is a single pallet with low pick frequency, deep lanes are the wrong home. That group belongs in direct-access storage, whether a crane aisle or a conventional rack area beside the automated block.\n\nThen apply the order profile. Full-pallet outbound in SKU batches preserves lane purity. Single-pallet picking across many SKUs erodes it. The same inventory can support different depths depending on how it is shipped.\n\nFinally, allow different depths for different groups. A single uniform depth across the whole block is a simplification that usually costs money: it is too deep for the tail and too shallow for the bulk. Zoning depth by SKU group is normal good practice, not an exotic request.\n\nThe deliverable to ask for is a lane plan showing depth per group, the resulting position count, and the expected rehandling rate at your peak order profile. If a supplier cannot produce that, the position count in the quotation is not yet a design.",
+  "layoutWorkflow": "A Procedure You Can Run Before Requesting Quotations\n\nStep 1: Export pallets per SKU across a representative period, including the seasonal peak, not just an average month.\n\nStep 2: Export outbound lines showing pallets per pick and how many SKUs appear together in a typical order or wave.\n\nStep 3: Group SKUs by pallets held and by shipping pattern: bulk full-lane movers, partial-lane movers, and single-pallet tail.\n\nStep 4: For each group, test candidate lane depths and estimate how often a retrieval would need an unwanted pallet moved.\n\nStep 5: Choose a depth per group that keeps the rehandling rate acceptable at peak, accepting fewer positions where necessary.\n\nStep 6: Size lane entrances and buffer positions for the peak retrieval rate, including the rehandling moves you just accepted.\n\nStep 7: Ask suppliers to quote against this lane plan, and to state the rehandling rate their allocation rules will achieve.\n\nDesign Details That Change the Answer\n\nAllocation by dwell time. Fast movers near entrances, slow movers deep. If allocation ignores this, the system does avoidable rehandling every day.\n\nLane purity rules. Whether the control system tries to keep one SKU per lane, and what it does when that is impossible.\n\nReplenishment timing. Consolidating part-empty lanes during quiet periods reduces peak-time digging. This is a scheduling feature worth asking about.\n\nBuffer positions. Enough accumulation at entrances that a digging sequence does not immediately block the transport layer.",
+  "results": [
+    "What a Proper Lane Plan Gives You",
+    "A position count you can actually use, rather than one inflated by depth your order profile cannot support.",
+    "A stated rehandling rate at peak, which is the honest measure of deep-lane efficiency.",
+    "Depth zoned by SKU group instead of one uniform depth that suits neither bulk nor tail.",
+    "Entrance and buffer sizing that includes rehandling moves, not just revenue moves.",
+    "A basis for comparing suppliers on identical assumptions.",
+    "In cold stores, a defensible balance between density savings and retrieval penalty.",
+    "Note on Figures",
+    "This guide describes the method. Specific lane depths, position counts and rehandling percentages depend on your SKU distribution and order profile and are established at engineering stage. No generic depth or density multiplier should be accepted without that calculation."
+  ],
+  "equipmentList": [
+    "What to Request Alongside the Lane Plan",
+    "Lane depth per SKU group with the resulting position count",
+    "Expected rehandling rate at peak order profile",
+    "Lane entrance count and buffer positions with the peak rate they support",
+    "Allocation rules including dwell-time placement and lane purity handling",
+    "Lane consolidation or housekeeping scheduling during quiet periods",
+    "Lift capacity and redundancy, since digging sequences consume lift time",
+    "Pallet specification including deflection under load, which affects lane reliability",
+    "Expansion path showing how depth and entrances change in a later phase",
+    "The SKU and order data used, so all suppliers quote against the same inputs"
+  ],
+  "relatedProjects": [
+    {
+      "title": "Pallet Shuttle ASRS with Cross-Layer Lift | The Universal High-Density Warehouse Design",
+      "href": "/case/pallet-shuttle-asrs-cross-layer-lift-universal-high-density-warehouse-design/"
+    },
+    {
+      "title": "Stacker Crane + Four-Way Shuttle ASRS | Hybrid High-Density Pallet Warehouse",
+      "href": "/case/stacker-crane-four-way-shuttle-asrs-hybrid-high-density-pallet-warehouse/"
+    },
+    {
+      "title": "Fully Automated Cold Storage Warehouse | Four-Way Shuttle Robots and Cross-Layer Lifts",
+      "href": "/case/automated-cold-storage-warehouse-four-way-shuttle-robots-cross-layer-lifts/"
+    }
+  ],
+  "relatedSolutions": [
+    {
+      "title": "ASRS Warehouse Design Guide 2026: How AI Scheduling Systems Improve 1,000+ Operations Per Hour Efficiency",
+      "href": "/blog/asrs-warehouse-design-guide-2026-how-ai-scheduling-systems-improve-1-000-operations-per-hour-efficiency/"
+    },
+    {
+      "title": "How to Design an Automated Warehouse for Thousands of SKUs?",
+      "href": "/blog/how-to-design-an-automated-warehouse-for-thousands-of-skus/"
+    }
+  ],
+  "contentHtml": "<h2>Project Overview</h2>\n<p>In a shuttle block, pallets sit in lanes several positions deep, on rails inside the racking. A car enters the lane, sets a pallet down and returns. The geometry is simple; the consequence is not.</p>\n<p>Because pallets sit behind one another, the order in which they were stored determines how much work it takes to retrieve any one of them. That relationship is what lane depth design is about, and it is a data problem rather than a mechanical one.</p>\n<p>The same reasoning applies to shuttle lanes inside a hybrid warehouse and to cold stores, where the density saving is measured in refrigerated volume as well as floor area.</p>\n<p>Because lane depth is fixed once the racking is built, it deserves to be treated as a primary ASRS design decision rather than a detail buried inside a supplier layout drawing.</p>\n<h2>Key Points</h2>\n<p>Lane depth, not pallet count, is the parameter that decides whether a deep-lane design works.</p>\n<p>Rehandling is the cost of depth: moving unwanted pallets to reach the wanted one.</p>\n<p>Pallets per SKU and shipping pattern determine the depth you can afford, not supplier preference.</p>\n<p>Different SKU groups in one warehouse usually deserve different depths.</p>\n<p>Entrance and buffer sizing must include rehandling moves, not just revenue moves.</p>\n<h2>A Simple Way to Think About Rehandling</h2>\n<p>Imagine a lane ten positions deep. If all ten pallets are the same SKU and an order takes all ten, depth cost nothing: the car works through the lane and every move is a revenue move.</p>\n<p>If the lane holds ten different SKUs and an order needs the pallet at the back, nine pallets must be moved and put somewhere before the wanted one comes out. Those nine moves consume car time, lift time and entrance capacity, and they produce no revenue.</p>\n<p>Real warehouses sit between those extremes, and where they sit is determined by pallets per SKU and by how orders are composed. That is why the calculation must use your data. No generic answer exists, and any supplier offering a universal depth recommendation is guessing.</p>\n<h2>Why Cold Stores Raise the Stakes</h2>\n<p>In a freezer, every cubic metre of air you build has to be kept cold continuously. Deep lanes reduce air volume per stored pallet, so density saves both construction cost and running energy.</p>\n<p>That makes the density argument stronger in cold projects, and it also makes the rehandling penalty more expensive: extra moves inside a freezer consume cold-rated equipment life and battery capacity, and they happen in an environment where maintenance is harder.</p>\n<p>The balance still has to be calculated. A cold store with a fragmented SKU mix can lose more to digging than it saves in refrigeration, which is why lane depth in cold projects deserves the same data-driven treatment as any other shuttle design.</p>\n<h2>Frequently Asked Questions</h2>\n<p>What rehandling rate is acceptable?<br>There is no universal threshold. It depends on how much spare entrance and lift capacity you have at peak. The right question is whether the peak retrieval rate, including rehandling, still clears your dispatch window.</p>\n<p>Can the control system eliminate rehandling?<br>It can reduce it substantially through lane purity rules, dwell-time placement and consolidating part-empty lanes during quiet periods. It cannot eliminate it when the inventory genuinely does not fill lanes.</p>\n<p>Should I always maximise depth to reduce cost per position?<br>No. Cost per position falls with depth while usable throughput may fall faster. Optimise cost per pallet moved at peak, not cost per position.</p>\n<p>Can I change lane depth after installation?<br>Only at significant cost, because rails, rack structure and interfaces are built for the original geometry. This is one of the decisions worth spending extra time on before order.</p>\n<h2>Conclusion</h2>\n<p>Deep-lane storage is one of the most effective ways to raise warehouse density, and one of the easiest to specify badly. The difference is whether lane depth was derived from your inventory or chosen to make a quotation look attractive.</p>\n<p>Ask for the lane plan with depth per SKU group and a stated rehandling rate at your peak order profile. It is a reasonable request, and the quality of the answer tells you whether you are being offered a design or a product.</p>",
+  "coverLinkTarget": "/case/pallet-shuttle-asrs-cross-layer-lift-universal-high-density-warehouse-design/",
+  "coverLinkAlt": "Deep lane pallet shuttle racking with cars on multiple storage levels"
+}

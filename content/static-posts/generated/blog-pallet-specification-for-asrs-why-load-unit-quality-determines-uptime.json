@@ -1,0 +1,96 @@
+{
+  "fileName": "pallet-specification-for-asrs-why-load-unit-quality-determines-uptime.html",
+  "contentType": "blog",
+  "country": "",
+  "countryLabel": "",
+  "industry": "all-industries",
+  "industryLabel": "All Industries",
+  "solution": "asrs",
+  "solutionLabel": "ASRS / Automated Storage & Retrieval Systems",
+  "functionCategory": "warehouse-automation",
+  "functionLabel": "Warehouse Automation",
+  "application": "warehouse-storage",
+  "applicationLabel": "Warehouse & Storage",
+  "category": "Troubleshooting",
+  "youtubeUrl": "",
+  "author": "13ASRS",
+  "date": "2026-12-31",
+  "projectImages": [],
+  "keywords": [],
+  "urlSlug": "pallet-specification-for-asrs-why-load-unit-quality-determines-uptime",
+  "title": "Pallet Specification for ASRS: Why Load Unit Quality Determines Uptime",
+  "blogCategory": "troubleshooting",
+  "blogCategoryLabel": "Troubleshooting",
+  "coverImage": "images/uploads/heavy-duty-high-bay-stacker-crane-cover.jpg",
+  "seoTitle": "Pallet Specification for ASRS and System Uptime | 13ASRS",
+  "seoDescription": "How pallet deflection, broken boards, protruding nails and overhang cause ASRS faults, and how to specify, check and manage load units for reliable automation.",
+  "summary": "The Cheapest Component Decides Whether the System Runs\n\nAn automated warehouse contains expensive machines, sophisticated software and a structure engineered to tight tolerances. All of it depends on a wooden or plastic platform that costs very little and is often bought by a different department on price.\n\nLoad handling equipment is designed around a defined load unit. When the actual pallet differs from that definition, the machine does not adapt; it faults, or worse, it succeeds and leaves a load in a condition that fails later.\n\nThis guide explains which pallet properties actually matter for automation, how each one produces a specific class of fault, what to specify and check, and why the pallet standard belongs in the automation contract rather than in a purchasing footnote.",
+  "technology": [
+    "Load Unit Properties That Automation Depends On",
+    "Overall dimensions and tolerance",
+    "Length, width and height within the range the load handler and rack geometry accept.",
+    "Deflection under load",
+    "How much the pallet bows when loaded and stored. Excessive sag changes the effective height and the fork entry geometry.",
+    "Deck and board integrity",
+    "Broken or missing boards change fork entry and can allow product to fall through.",
+    "Fastener condition",
+    "Protruding nails catch on rails, guides and sensors and damage equipment.",
+    "Overhang and load stability",
+    "Product extending beyond the pallet footprint collides with rack uprights or neighbouring loads.",
+    "Weight and distribution",
+    "Total weight within rating, and distribution such that the load does not tip or shift during acceleration."
+  ],
+  "challenge": "How Pallet Problems Show Up as Machine Faults\n\nBuyers usually experience pallet problems as equipment problems, because that is where the alarm appears. The mapping is fairly consistent.\n\nOut-of-tolerance dimensions cause entry failures. The load handler expects a defined fork pocket position and height. A pallet outside tolerance is either refused or, more dangerously, partially engaged.\n\nDeflection causes height and clearance faults. A pallet that sags under load presents a different effective height than the design assumed. In deep lanes and tight rack clearances this produces contact, jamming or refusal at locations that worked with a test pallet.\n\nBroken boards cause drops and jams. Fork entry into a damaged deck can displace product or leave part of the load behind. In a deep lane, recovering from that is far harder than in an open aisle.\n\nProtruding nails cause damage and sensor faults. They catch on guides, cut cable, and trigger presence detection inconsistently. This is one of the most common causes of unexplained intermittent faults.\n\nOverhang causes collisions. Product extending past the footprint hits uprights or the neighbouring load, and in a dense block the damage can propagate.\n\nPoor wrap or unstable stacking causes load shift. Acceleration and deceleration move an unstable load, changing its geometry mid-cycle, which is exactly when the machine is relying on that geometry.\n\nNone of these are equipment defects. They are the system correctly refusing, or incorrectly accepting, a load unit outside its specification.",
+  "solutionDetail": "Specify, Check and Manage the Load Unit\n\nWrite a pallet standard into the automation specification. Dimensions with tolerances, construction type, deck condition requirements, maximum deflection under the stated load, fastener condition, maximum overhang and maximum weight with distribution limits. Attach it to the contract, not to an internal memo.\n\nCheck at the boundary. A check station at inbound that verifies dimensions, weight and condition prevents bad load units from entering the automated block at all. This is one of the highest-return single items in an automation project, because it converts unpredictable internal faults into a controlled rejection at the door.\n\nManage the population, not just the specification. Pallets degrade in service. A pool that starts compliant becomes non-compliant through use, so inspection, repair and retirement need an owner and a routine. In closed-loop operations this is straightforward; with supplier-delivered pallets it requires a repalletising step.\n\nReconcile purchasing and engineering. If procurement buys on unit price while engineering owns uptime, the organisation will keep buying the cause of its own faults. The pallet standard needs to be a purchasing requirement with a named owner.\n\nConsider the load unit as part of the design, not an input. For long products, framed assemblies or non-palletised loads, the load handler and the rack geometry are designed together. In those cases there is no standard pallet to fall back on, and the load definition becomes a primary engineering deliverable.\n\nTest with your worst acceptable pallet, not your best. Acceptance testing with clean new pallets proves very little about a population that includes years of service. Bring real loads, including marginal ones, to the factory test.",
+  "layoutWorkflow": "A Practical Load Unit Programme\n\nStep 1: Define the standard: dimensions and tolerances, construction, deck condition, maximum deflection under load, fasteners, overhang and weight limits.\n\nStep 2: Attach the standard to the automation contract and to purchasing requirements, with a named owner.\n\nStep 3: Install an inbound check station verifying dimensions, weight and condition before entry to the automated block.\n\nStep 4: Define the rejection and repalletising path so a rejected load does not block inbound.\n\nStep 5: Establish inspection, repair and retirement routines for the pallet pool, with a frequency tied to throughput.\n\nStep 6: Include marginal real pallets in factory acceptance testing, not only clean samples.\n\nStep 7: Log fault causes by load unit condition so the correlation is visible rather than anecdotal.\n\nStep 8: Review the standard after the first months of operation and adjust either the standard or the handling design.\n\nSymptom-to-Cause Quick Reference\n\nEntry failures at random locations: check dimensional tolerance and deck condition.\n\nContact or refusal at high or deep locations: check deflection under load.\n\nIntermittent sensor faults with no pattern: check protruding fasteners and loose wrap.\n\nCollisions with uprights in dense lanes: check overhang and load stability.\n\nProduct left behind or displaced: check broken boards and fork pocket integrity.\n\nFaults that cluster on certain suppliers' deliveries: check the inbound population, not the machine.",
+  "results": [
+    "What a Load Unit Programme Delivers",
+    "Fewer unexplained intermittent faults, because the largest cause is controlled at the boundary.",
+    "Less equipment damage from fasteners and overhang.",
+    "Predictable behaviour in deep lanes, where recovery from a load fault is most expensive.",
+    "Acceptance testing that reflects the real population rather than clean samples.",
+    "A purchasing requirement aligned with uptime instead of working against it.",
+    "Fault data that points at causes rather than at machines.",
+    "Note on Figures",
+    "This guide describes general practice. Specific tolerances, deflection limits and weight ratings depend on your load handler, rack geometry and product, and must be established for your own system rather than adopted from a generic pallet standard."
+  ],
+  "equipmentList": [
+    "What to Put in Place",
+    "Written load unit standard with dimensions, tolerances, deflection limit and condition requirements",
+    "Inbound check station for dimensions, weight and condition",
+    "Defined rejection and repalletising path with buffer positions",
+    "Pallet pool inspection, repair and retirement routine with an owner",
+    "Fault logging that records load unit condition alongside the fault",
+    "Marginal real load samples included in factory acceptance testing",
+    "Supplier pallet requirements where loads arrive on third-party pallets",
+    "Purpose-built load handler and rack geometry for non-standard loads",
+    "Periodic review of the standard against observed fault data"
+  ],
+  "relatedProjects": [
+    {
+      "title": "Heavy-Duty High-Bay ASRS | High-Speed Stacker Crane Cycle Time and Throughput",
+      "href": "/case/heavy-duty-high-bay-asrs-high-speed-stacker-crane-cycle-time-throughput/"
+    },
+    {
+      "title": "Inside an ASRS Testing Laboratory | Rack, Stacker Crane and Shuttle Robot Validation",
+      "href": "/case/asrs-testing-laboratory-rack-stacker-crane-shuttle-robot-factory-acceptance-tests/"
+    },
+    {
+      "title": "Heavy-Duty ASRS for Chemical Drums: How Stacker Cranes Handle Extreme Loads",
+      "href": "/case/heavy-duty-asrs-for-chemical-drums-how-stacker-cranes-handle-extreme-loads/"
+    }
+  ],
+  "relatedSolutions": [
+    {
+      "title": "ASRS Warehouse Design Guide 2026: How AI Scheduling Systems Improve 1,000+ Operations Per Hour Efficiency",
+      "href": "/blog/asrs-warehouse-design-guide-2026-how-ai-scheduling-systems-improve-1-000-operations-per-hour-efficiency/"
+    },
+    {
+      "title": "How Much Does a Complete ASRS Warehouse System Cost ?",
+      "href": "/blog/how-much-does-a-complete-asrs-warehouse-system-cost/"
+    }
+  ],
+  "contentHtml": "<h2>Project Overview</h2>\n<p>Every automated pallet store, whether crane-served or shuttle-based, is engineered around a defined load unit. The rack clearances, fork geometry, sensor positions and acceleration profiles all assume that definition holds.</p>\n<p>In practice the load unit is the least controlled component in the system. It is bought on price, degrades in service, and often arrives from third parties whose standards nobody has checked.</p>\n<p>This guide explains the fault mechanisms that follow, and what to do about them.</p>\n<h2>Key Points</h2>\n<p>Most unexplained intermittent ASRS faults trace back to load unit condition, not to equipment defects.</p>\n<p>Deflection under load changes effective height and is invisible in a dimensional check.</p>\n<p>An inbound check station converts unpredictable internal faults into controlled rejections at the door.</p>\n<p>Acceptance testing with clean new pallets does not represent your real population.</p>\n<p>The pallet standard must be a purchasing requirement with an owner, not an engineering footnote.</p>\n<h2>Why Deep Lanes Make This Worse</h2>\n<p>In a crane aisle, every position is directly reachable. If a load faults, a technician can usually reach it, and recovery is inconvenient but bounded.</p>\n<p>In a deep shuttle lane, the fault may be several positions inside the block, behind other pallets. Recovery requires moving those pallets, sometimes manually, sometimes with the lane taken out of service. What would be a five-minute interruption in an open aisle can become a significant outage.</p>\n<p>That asymmetry is why load unit discipline matters more in shuttle systems than in crane systems, even though the machines themselves are equally sensitive. The cost of a bad pallet is not the fault; it is the recovery.</p>\n<h2>The Organisational Cause</h2>\n<p>In most businesses, engineering owns uptime and procurement owns pallet cost. Those two objectives are not aligned by default, and nothing in the reporting structure forces them to meet.</p>\n<p>The result is predictable: procurement saves a small amount per pallet, engineering absorbs a larger amount in faults, damage and lost throughput, and neither number appears in the same report.</p>\n<p>The fix is administrative rather than technical. Make the load unit standard a purchasing specification, name an owner for the pallet pool, and log fault causes by load condition so the correlation becomes visible. Once the data exists, the conversation usually resolves itself.</p>\n<h2>Frequently Asked Questions</h2>\n<p>Can the system be designed to tolerate poor pallets?<br>Within limits. More generous clearances and more robust handling reduce sensitivity but cost capacity and money. It is almost always cheaper to control the load unit than to engineer around a bad one.</p>\n<p>Are plastic pallets better for automation?<br>They are more dimensionally consistent and have no fasteners, which removes two common fault causes. They can be more expensive and may behave differently under load and at low temperature. Evaluate against your specific handling design.</p>\n<p>What if loads arrive on supplier pallets?<br>Add a check and repalletising step at inbound, or write pallet requirements into supplier terms. Accepting third-party pallets unchecked into an automated block transfers their quality risk directly into your uptime.</p>\n<p>How do I prove pallets are the cause?<br>Log load unit condition alongside each fault for a period. If faults cluster by condition or by supplier delivery, the correlation is usually clear within weeks.</p>\n<h2>Conclusion</h2>\n<p>The load unit is the cheapest component in an automated warehouse and one of the largest determinants of whether it runs reliably. That mismatch between cost and consequence is why it is so often neglected.</p>\n<p>Write the standard into the contract, check at the boundary, manage the pool, and test with real marginal loads. These are inexpensive measures, and they address the most common source of faults that buyers otherwise blame on the machines.</p>",
+  "coverLinkTarget": "/case/heavy-duty-high-bay-asrs-high-speed-stacker-crane-cycle-time-throughput/",
+  "coverLinkAlt": "Wrapped pallet load carried by a stacker crane in a high-bay ASRS aisle"
+}

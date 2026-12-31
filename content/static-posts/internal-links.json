@@ -6564,6 +6564,1149 @@
       "target": "/case/cold-storage-asrs-upgrade-case-study-7-000-pallet-positions-at-25-c-automated-warehouse/",
       "targetTitle": "Cold Storage ASRS Upgrade Case Study: 7,000 Pallet Positions at -25°C Automated Warehouse",
       "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "asrs-factory-acceptance-and-site-acceptance-testing-checklist-for-buyers",
+      "sourceTitle": "ASRS FAT and SAT: Acceptance Testing Checklist for Warehouse Buyers",
+      "section": "project-overview-opening",
+      "anchor": "ASRS",
+      "target": "/blog/asrs-warehouse-design-guide-2026-how-ai-scheduling-systems-improve-1-000-operations-per-hour-efficiency/",
+      "targetTitle": "ASRS Warehouse Design Guide 2026: How AI Scheduling Systems Improve 1,000+ Operations Per Hour Efficiency",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "asrs-factory-acceptance-and-site-acceptance-testing-checklist-for-buyers",
+      "sourceTitle": "ASRS FAT and SAT: Acceptance Testing Checklist for Warehouse Buyers",
+      "section": "key-points",
+      "anchor": "factory acceptance",
+      "target": "/case/asrs-testing-laboratory-rack-stacker-crane-shuttle-robot-factory-acceptance-tests/",
+      "targetTitle": "Inside an ASRS Testing Laboratory | Rack, Stacker Crane and Shuttle Robot Validation",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "asrs-factory-acceptance-and-site-acceptance-testing-checklist-for-buyers",
+      "sourceTitle": "ASRS FAT and SAT: Acceptance Testing Checklist for Warehouse Buyers",
+      "section": "results-roi",
+      "anchor": "cycle time",
+      "target": "/case/heavy-duty-high-bay-asrs-high-speed-stacker-crane-cycle-time-throughput/",
+      "targetTitle": "Heavy-Duty High-Bay ASRS | High-Speed Stacker Crane Cycle Time and Throughput",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "asrs-factory-acceptance-and-site-acceptance-testing-checklist-for-buyers",
+      "sourceTitle": "ASRS FAT and SAT: Acceptance Testing Checklist for Warehouse Buyers",
+      "section": "conclusion-next-step",
+      "anchor": "quotation",
+      "target": "/blog/how-much-does-a-complete-asrs-warehouse-system-cost/",
+      "targetTitle": "How Much Does a Complete ASRS Warehouse System Cost ?",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "asrs-factory-acceptance-and-site-acceptance-testing-checklist-for-buyers",
+      "sourceTitle": "ASRS FAT and SAT: Acceptance Testing Checklist for Warehouse Buyers",
+      "section": "what-only-your-site-can-prove",
+      "anchor": "cold-soak",
+      "target": "/blog/how-to-build-an-automated-cold-storage-warehouse-shuttle-asrs-cold-warehouse-project-guide/",
+      "targetTitle": "How to Build an Automated Cold Storage Warehouse? Shuttle ASRS Cold Warehouse Project Guide",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "asrs-factory-acceptance-and-site-acceptance-testing-checklist-for-buyers",
+      "sourceTitle": "ASRS FAT and SAT: Acceptance Testing Checklist for Warehouse Buyers",
+      "section": "equipment-list",
+      "anchor": "rack geometry",
+      "target": "/blog/high-density-warehouse-design-how-8-6m-racking-systems-double-storage-capacity/",
+      "targetTitle": "High-Density Warehouse Design: How 8.6m Racking Systems Double Storage Capacity",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "asrs-factory-acceptance-and-site-acceptance-testing-checklist-for-buyers",
+      "sourceTitle": "ASRS FAT and SAT: Acceptance Testing Checklist for Warehouse Buyers",
+      "section": "workflow-layout",
+      "anchor": "projects",
+      "target": "/case-studies?solution=asrs#caseGrid",
+      "targetTitle": "13ASRS",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "asrs-factory-acceptance-and-site-acceptance-testing-checklist-for-buyers",
+      "sourceTitle": "ASRS FAT and SAT: Acceptance Testing Checklist for Warehouse Buyers",
+      "section": "conclusion-next-step",
+      "anchor": "evaluating suppliers",
+      "target": "/contact",
+      "targetTitle": "13ASRS",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "how-to-calculate-asrs-throughput-stacker-crane-cycle-time-and-dual-command",
+      "sourceTitle": "How to Calculate ASRS Throughput: Stacker Crane Cycle Time and Dual Command",
+      "section": "project-overview-opening",
+      "anchor": "heavy-duty high-bay",
+      "target": "/case/heavy-duty-high-bay-asrs-high-speed-stacker-crane-cycle-time-throughput/",
+      "targetTitle": "Heavy-Duty High-Bay ASRS | High-Speed Stacker Crane Cycle Time and Throughput",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "how-to-calculate-asrs-throughput-stacker-crane-cycle-time-and-dual-command",
+      "sourceTitle": "How to Calculate ASRS Throughput: Stacker Crane Cycle Time and Dual Command",
+      "section": "project-overview-opening",
+      "anchor": "crane",
+      "target": "/case/how-does-a-42-stacker-crane-asrs-warehouse-work-large-scale-automated-storage-and-retrieva/",
+      "targetTitle": "How Does a 42-Stacker Crane ASRS Warehouse Work? | Large-Scale Automated Storage and Retrieval System Case Study",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "how-to-calculate-asrs-throughput-stacker-crane-cycle-time-and-dual-command",
+      "sourceTitle": "How to Calculate ASRS Throughput: Stacker Crane Cycle Time and Dual Command",
+      "section": "solution",
+      "anchor": "control system",
+      "target": "/blog/warehouse-automation-architecture-explained-how-wms-wcs-amr-rgv-and-asrs-work-together/",
+      "targetTitle": "Warehouse Automation Architecture Explained: How WMS, WCS, AMR, RGV and ASRS Work Together",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "how-to-calculate-asrs-throughput-stacker-crane-cycle-time-and-dual-command",
+      "sourceTitle": "How to Calculate ASRS Throughput: Stacker Crane Cycle Time and Dual Command",
+      "section": "from-crane-rate-to-system-rate",
+      "anchor": "quotation",
+      "target": "/blog/how-much-does-a-complete-asrs-warehouse-system-cost/",
+      "targetTitle": "How Much Does a Complete ASRS Warehouse System Cost ?",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "how-to-calculate-asrs-throughput-stacker-crane-cycle-time-and-dual-command",
+      "sourceTitle": "How to Calculate ASRS Throughput: Stacker Crane Cycle Time and Dual Command",
+      "section": "challenge",
+      "anchor": "heavy-duty",
+      "target": "/blog/heavy-load-asrs-system-how-to-handle-1-ton-chemical-drums-safely/",
+      "targetTitle": "Heavy Load ASRS System: How to Handle 1 Ton Chemical Drums Safely",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "how-to-calculate-asrs-throughput-stacker-crane-cycle-time-and-dual-command",
+      "sourceTitle": "How to Calculate ASRS Throughput: Stacker Crane Cycle Time and Dual Command",
+      "section": "conclusion-next-step",
+      "anchor": "suppliers",
+      "target": "/contact",
+      "targetTitle": "13ASRS",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "pallet-shuttle-vs-stacker-crane-how-to-choose-your-asrs-architecture",
+      "sourceTitle": "Pallet Shuttle vs Stacker Crane: How to Choose Your ASRS Architecture",
+      "section": "challenge",
+      "anchor": "automated pallet store",
+      "target": "/blog/asrs-warehouse-design-guide-2026-how-ai-scheduling-systems-improve-1-000-operations-per-hour-efficiency/",
+      "targetTitle": "ASRS Warehouse Design Guide 2026: How AI Scheduling Systems Improve 1,000+ Operations Per Hour Efficiency",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "pallet-shuttle-vs-stacker-crane-how-to-choose-your-asrs-architecture",
+      "sourceTitle": "Pallet Shuttle vs Stacker Crane: How to Choose Your ASRS Architecture",
+      "section": "project-overview-opening",
+      "anchor": "pallet shuttle",
+      "target": "/case/pallet-shuttle-asrs-cross-layer-lift-universal-high-density-warehouse-design/",
+      "targetTitle": "Pallet Shuttle ASRS with Cross-Layer Lift | The Universal High-Density Warehouse Design",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "pallet-shuttle-vs-stacker-crane-how-to-choose-your-asrs-architecture",
+      "sourceTitle": "Pallet Shuttle vs Stacker Crane: How to Choose Your ASRS Architecture",
+      "section": "key-points",
+      "anchor": "hybrid",
+      "target": "/case/stacker-crane-four-way-shuttle-asrs-hybrid-high-density-pallet-warehouse/",
+      "targetTitle": "Stacker Crane + Four-Way Shuttle ASRS | Hybrid High-Density Pallet Warehouse",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "pallet-shuttle-vs-stacker-crane-how-to-choose-your-asrs-architecture",
+      "sourceTitle": "Pallet Shuttle vs Stacker Crane: How to Choose Your ASRS Architecture",
+      "section": "equipment-list",
+      "anchor": "high-bay",
+      "target": "/case/heavy-duty-high-bay-asrs-high-speed-stacker-crane-cycle-time-throughput/",
+      "targetTitle": "Heavy-Duty High-Bay ASRS | High-Speed Stacker Crane Cycle Time and Throughput",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "pallet-shuttle-vs-stacker-crane-how-to-choose-your-asrs-architecture",
+      "sourceTitle": "Pallet Shuttle vs Stacker Crane: How to Choose Your ASRS Architecture",
+      "section": "where-each-architecture-loses",
+      "anchor": "capital",
+      "target": "/blog/how-much-does-a-complete-asrs-warehouse-system-cost/",
+      "targetTitle": "How Much Does a Complete ASRS Warehouse System Cost ?",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "pallet-shuttle-vs-stacker-crane-how-to-choose-your-asrs-architecture",
+      "sourceTitle": "Pallet Shuttle vs Stacker Crane: How to Choose Your ASRS Architecture",
+      "section": "key-points",
+      "anchor": "pallets per SKU",
+      "target": "/blog/how-to-design-an-automated-warehouse-for-thousands-of-skus/",
+      "targetTitle": "How to Design an Automated Warehouse for Thousands of SKUs?",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "pallet-shuttle-vs-stacker-crane-how-to-choose-your-asrs-architecture",
+      "sourceTitle": "Pallet Shuttle vs Stacker Crane: How to Choose Your ASRS Architecture",
+      "section": "where-each-architecture-loses",
+      "anchor": "clear height",
+      "target": "/blog/high-density-warehouse-design-how-8-6m-racking-systems-double-storage-capacity/",
+      "targetTitle": "High-Density Warehouse Design: How 8.6m Racking Systems Double Storage Capacity",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "pallet-shuttle-vs-stacker-crane-how-to-choose-your-asrs-architecture",
+      "sourceTitle": "Pallet Shuttle vs Stacker Crane: How to Choose Your ASRS Architecture",
+      "section": "project-overview-opening",
+      "anchor": "direct access",
+      "target": "/blog/acr-vs-amr-vs-stacker-crane-which-warehouse-automation-system-is-best/",
+      "targetTitle": "ACR vs AMR vs Stacker Crane: Which Warehouse Automation System Is Best?",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "pallet-shuttle-vs-stacker-crane-how-to-choose-your-asrs-architecture",
+      "sourceTitle": "Pallet Shuttle vs Stacker Crane: How to Choose Your ASRS Architecture",
+      "section": "failure-behaviour-and-why-it-matters",
+      "anchor": "control system",
+      "target": "/blog/warehouse-automation-architecture-explained-how-wms-wcs-amr-rgv-and-asrs-work-together/",
+      "targetTitle": "Warehouse Automation Architecture Explained: How WMS, WCS, AMR, RGV and ASRS Work Together",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "pallet-shuttle-vs-stacker-crane-how-to-choose-your-asrs-architecture",
+      "sourceTitle": "Pallet Shuttle vs Stacker Crane: How to Choose Your ASRS Architecture",
+      "section": "conclusion-next-step",
+      "anchor": "projects",
+      "target": "/case-studies?solution=asrs#caseGrid",
+      "targetTitle": "13ASRS",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "deep-lane-storage-design-how-to-calculate-lane-depth-and-rehandling-rate",
+      "sourceTitle": "Deep Lane Storage Design: How to Calculate Lane Depth and Rehandling Rate",
+      "section": "project-overview-opening",
+      "anchor": "shuttle block",
+      "target": "/case/pallet-shuttle-asrs-cross-layer-lift-universal-high-density-warehouse-design/",
+      "targetTitle": "Pallet Shuttle ASRS with Cross-Layer Lift | The Universal High-Density Warehouse Design",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "deep-lane-storage-design-how-to-calculate-lane-depth-and-rehandling-rate",
+      "sourceTitle": "Deep Lane Storage Design: How to Calculate Lane Depth and Rehandling Rate",
+      "section": "project-overview-opening",
+      "anchor": "hybrid",
+      "target": "/case/stacker-crane-four-way-shuttle-asrs-hybrid-high-density-pallet-warehouse/",
+      "targetTitle": "Stacker Crane + Four-Way Shuttle ASRS | Hybrid High-Density Pallet Warehouse",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "deep-lane-storage-design-how-to-calculate-lane-depth-and-rehandling-rate",
+      "sourceTitle": "Deep Lane Storage Design: How to Calculate Lane Depth and Rehandling Rate",
+      "section": "summary",
+      "anchor": "four-way",
+      "target": "/case/automated-cold-storage-warehouse-four-way-shuttle-robots-cross-layer-lifts/",
+      "targetTitle": "Fully Automated Cold Storage Warehouse | Four-Way Shuttle Robots and Cross-Layer Lifts",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "deep-lane-storage-design-how-to-calculate-lane-depth-and-rehandling-rate",
+      "sourceTitle": "Deep Lane Storage Design: How to Calculate Lane Depth and Rehandling Rate",
+      "section": "key-points",
+      "anchor": "pallets per SKU",
+      "target": "/blog/how-to-design-an-automated-warehouse-for-thousands-of-skus/",
+      "targetTitle": "How to Design an Automated Warehouse for Thousands of SKUs?",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "deep-lane-storage-design-how-to-calculate-lane-depth-and-rehandling-rate",
+      "sourceTitle": "Deep Lane Storage Design: How to Calculate Lane Depth and Rehandling Rate",
+      "section": "a-simple-way-to-think-about-rehandling",
+      "anchor": "SKUs",
+      "target": "/blog/how-to-design-a-high-sku-automated-warehouse-with-mini-load-asrs/",
+      "targetTitle": "How to Design a High SKU Automated Warehouse with Mini Load ASRS",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "deep-lane-storage-design-how-to-calculate-lane-depth-and-rehandling-rate",
+      "sourceTitle": "Deep Lane Storage Design: How to Calculate Lane Depth and Rehandling Rate",
+      "section": "frequently-asked-questions",
+      "anchor": "control system",
+      "target": "/blog/warehouse-automation-architecture-explained-how-wms-wcs-amr-rgv-and-asrs-work-together/",
+      "targetTitle": "Warehouse Automation Architecture Explained: How WMS, WCS, AMR, RGV and ASRS Work Together",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "deep-lane-storage-design-how-to-calculate-lane-depth-and-rehandling-rate",
+      "sourceTitle": "Deep Lane Storage Design: How to Calculate Lane Depth and Rehandling Rate",
+      "section": "frequently-asked-questions",
+      "anchor": "cost per position",
+      "target": "/blog/how-much-does-a-complete-asrs-warehouse-system-cost/",
+      "targetTitle": "How Much Does a Complete ASRS Warehouse System Cost ?",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "deep-lane-storage-design-how-to-calculate-lane-depth-and-rehandling-rate",
+      "sourceTitle": "Deep Lane Storage Design: How to Calculate Lane Depth and Rehandling Rate",
+      "section": "why-cold-stores-raise-the-stakes",
+      "anchor": "freezer",
+      "target": "/blog/how-to-build-an-automated-cold-storage-warehouse-shuttle-asrs-cold-warehouse-project-guide/",
+      "targetTitle": "How to Build an Automated Cold Storage Warehouse? Shuttle ASRS Cold Warehouse Project Guide",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "deep-lane-storage-design-how-to-calculate-lane-depth-and-rehandling-rate",
+      "sourceTitle": "Deep Lane Storage Design: How to Calculate Lane Depth and Rehandling Rate",
+      "section": "workflow-layout",
+      "anchor": "suppliers",
+      "target": "/contact",
+      "targetTitle": "13ASRS",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "cold-storage-automation-envelope-energy-and-cold-soak-commissioning",
+      "sourceTitle": "Cold Storage Automation: Envelope, Energy and Cold-Soak Commissioning",
+      "section": "summary",
+      "anchor": "automated warehouse",
+      "target": "/blog/asrs-warehouse-design-guide-2026-how-ai-scheduling-systems-improve-1-000-operations-per-hour-efficiency/",
+      "targetTitle": "ASRS Warehouse Design Guide 2026: How AI Scheduling Systems Improve 1,000+ Operations Per Hour Efficiency",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "cold-storage-automation-envelope-energy-and-cold-soak-commissioning",
+      "sourceTitle": "Cold Storage Automation: Envelope, Energy and Cold-Soak Commissioning",
+      "section": "project-overview-opening",
+      "anchor": "automated freezer",
+      "target": "/case/automated-cold-storage-warehouse-four-way-shuttle-robots-cross-layer-lifts/",
+      "targetTitle": "Fully Automated Cold Storage Warehouse | Four-Way Shuttle Robots and Cross-Layer Lifts",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "cold-storage-automation-envelope-energy-and-cold-soak-commissioning",
+      "sourceTitle": "Cold Storage Automation: Envelope, Energy and Cold-Soak Commissioning",
+      "section": "frequently-asked-questions",
+      "anchor": "retrofit",
+      "target": "/case/cold-storage-asrs-upgrade-case-study-7-000-pallet-positions-at-25-c-automated-warehouse/",
+      "targetTitle": "Cold Storage ASRS Upgrade Case Study: 7,000 Pallet Positions at -25°C Automated Warehouse",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "cold-storage-automation-envelope-energy-and-cold-soak-commissioning",
+      "sourceTitle": "Cold Storage Automation: Envelope, Energy and Cold-Soak Commissioning",
+      "section": "key-points",
+      "anchor": "freezer",
+      "target": "/blog/how-to-build-an-automated-cold-storage-warehouse-shuttle-asrs-cold-warehouse-project-guide/",
+      "targetTitle": "How to Build an Automated Cold Storage Warehouse? Shuttle ASRS Cold Warehouse Project Guide",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "cold-storage-automation-envelope-energy-and-cold-soak-commissioning",
+      "sourceTitle": "Cold Storage Automation: Envelope, Energy and Cold-Soak Commissioning",
+      "section": "why-density-is-an-energy-argument-here",
+      "anchor": "frozen",
+      "target": "/blog/food-beverage-cold-storage-automation-how-asrs-systems-handle-perishable-goods-efficiently/",
+      "targetTitle": "Food & Beverage Cold Storage Automation: How ASRS Systems Handle Perishable Goods Efficiently",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "cold-storage-automation-envelope-energy-and-cold-soak-commissioning",
+      "sourceTitle": "Cold Storage Automation: Envelope, Energy and Cold-Soak Commissioning",
+      "section": "why-density-is-an-energy-argument-here",
+      "anchor": "deep lanes",
+      "target": "/case/pallet-shuttle-asrs-cross-layer-lift-universal-high-density-warehouse-design/",
+      "targetTitle": "Pallet Shuttle ASRS with Cross-Layer Lift | The Universal High-Density Warehouse Design",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "cold-storage-automation-envelope-energy-and-cold-soak-commissioning",
+      "sourceTitle": "Cold Storage Automation: Envelope, Energy and Cold-Soak Commissioning",
+      "section": "the-interface-nobody-owns",
+      "anchor": "racking",
+      "target": "/blog/high-density-warehouse-design-how-8-6m-racking-systems-double-storage-capacity/",
+      "targetTitle": "High-Density Warehouse Design: How 8.6m Racking Systems Double Storage Capacity",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "solar-panel-factory-warehouse-automation-intralogistics-design-for-pv-plants",
+      "sourceTitle": "Solar Panel Factory Warehouse Automation: Intralogistics Design for PV Plants",
+      "section": "project-overview-opening",
+      "anchor": "photovoltaic",
+      "target": "/case/solar-industry-smart-warehouse-4-automated-logistics-projects-pv-manufacturing/",
+      "targetTitle": "Solar Industry Smart Warehouse | 4 Automated Logistics Projects for PV Manufacturing",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "solar-panel-factory-warehouse-automation-intralogistics-design-for-pv-plants",
+      "sourceTitle": "Solar Panel Factory Warehouse Automation: Intralogistics Design for PV Plants",
+      "section": "key-points",
+      "anchor": "dispatch",
+      "target": "/case/automatic-truck-loading-system-3-minute-full-truck-unloading-with-agv-conveyor/",
+      "targetTitle": "Automatic Truck Loading System: 3-Minute Full Truck Unloading with AGV & Conveyor",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "solar-panel-factory-warehouse-automation-intralogistics-design-for-pv-plants",
+      "sourceTitle": "Solar Panel Factory Warehouse Automation: Intralogistics Design for PV Plants",
+      "section": "key-points",
+      "anchor": "material flow",
+      "target": "/blog/how-to-design-a-complete-asrs-warehouse-workflow-with-amr-rgv-stacker-cranes/",
+      "targetTitle": "How to Design a Complete ASRS Warehouse Workflow with AMR, RGV & Stacker Cranes",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "solar-panel-factory-warehouse-automation-intralogistics-design-for-pv-plants",
+      "sourceTitle": "Solar Panel Factory Warehouse Automation: Intralogistics Design for PV Plants",
+      "section": "key-points",
+      "anchor": "scheduling layer",
+      "target": "/blog/warehouse-automation-architecture-explained-how-wms-wcs-amr-rgv-and-asrs-work-together/",
+      "targetTitle": "Warehouse Automation Architecture Explained: How WMS, WCS, AMR, RGV and ASRS Work Together",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "solar-panel-factory-warehouse-automation-intralogistics-design-for-pv-plants",
+      "sourceTitle": "Solar Panel Factory Warehouse Automation: Intralogistics Design for PV Plants",
+      "section": "challenge",
+      "anchor": "AGV",
+      "target": "/blog/amr-vs-rgv-vs-stacker-crane-what-does-each-robot-actually-do-in-an-automated-warehouse/",
+      "targetTitle": "AMR vs RGV vs Stacker Crane: What Does Each Robot Actually Do in an Automated Warehouse?",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "solar-panel-factory-warehouse-automation-intralogistics-design-for-pv-plants",
+      "sourceTitle": "Solar Panel Factory Warehouse Automation: Intralogistics Design for PV Plants",
+      "section": "the-outdoor-leg-is-usually-the-weakest-link",
+      "anchor": "traceability",
+      "target": "/blog/how-wms-mes-integration-powers-real-time-smart-warehouse-operations/",
+      "targetTitle": "How WMS + MES Integration Powers Real-Time Smart Warehouse Operations",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "solar-panel-factory-warehouse-automation-intralogistics-design-for-pv-plants",
+      "sourceTitle": "Solar Panel Factory Warehouse Automation: Intralogistics Design for PV Plants",
+      "section": "frequently-asked-questions",
+      "anchor": "clear height",
+      "target": "/blog/high-density-warehouse-design-how-8-6m-racking-systems-double-storage-capacity/",
+      "targetTitle": "High-Density Warehouse Design: How 8.6m Racking Systems Double Storage Capacity",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "solar-panel-factory-warehouse-automation-intralogistics-design-for-pv-plants",
+      "sourceTitle": "Solar Panel Factory Warehouse Automation: Intralogistics Design for PV Plants",
+      "section": "challenge",
+      "anchor": "projects",
+      "target": "/case-studies?solution=asrs#caseGrid",
+      "targetTitle": "13ASRS",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "indoor-to-outdoor-warehouse-automation-closing-the-inter-building-manual-gap",
+      "sourceTitle": "Indoor to Outdoor Warehouse Automation: Closing the Inter-Building Manual Gap",
+      "section": "project-overview-opening",
+      "anchor": "solar",
+      "target": "/case/solar-industry-smart-warehouse-4-automated-logistics-projects-pv-manufacturing/",
+      "targetTitle": "Solar Industry Smart Warehouse | 4 Automated Logistics Projects for PV Manufacturing",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "indoor-to-outdoor-warehouse-automation-closing-the-inter-building-manual-gap",
+      "sourceTitle": "Indoor to Outdoor Warehouse Automation: Closing the Inter-Building Manual Gap",
+      "section": "key-points",
+      "anchor": "dispatch",
+      "target": "/case/automatic-truck-loading-system-3-minute-full-truck-unloading-with-agv-conveyor/",
+      "targetTitle": "Automatic Truck Loading System: 3-Minute Full Truck Unloading with AGV & Conveyor",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "indoor-to-outdoor-warehouse-automation-closing-the-inter-building-manual-gap",
+      "sourceTitle": "Indoor to Outdoor Warehouse Automation: Closing the Inter-Building Manual Gap",
+      "section": "project-overview-opening",
+      "anchor": "AGV",
+      "target": "/blog/how-to-design-a-complete-asrs-warehouse-workflow-with-amr-rgv-stacker-cranes/",
+      "targetTitle": "How to Design a Complete ASRS Warehouse Workflow with AMR, RGV & Stacker Cranes",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "indoor-to-outdoor-warehouse-automation-closing-the-inter-building-manual-gap",
+      "sourceTitle": "Indoor to Outdoor Warehouse Automation: Closing the Inter-Building Manual Gap",
+      "section": "solution",
+      "anchor": "scheduling layer",
+      "target": "/blog/warehouse-automation-architecture-explained-how-wms-wcs-amr-rgv-and-asrs-work-together/",
+      "targetTitle": "Warehouse Automation Architecture Explained: How WMS, WCS, AMR, RGV and ASRS Work Together",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "indoor-to-outdoor-warehouse-automation-closing-the-inter-building-manual-gap",
+      "sourceTitle": "Indoor to Outdoor Warehouse Automation: Closing the Inter-Building Manual Gap",
+      "section": "key-points",
+      "anchor": "traceability",
+      "target": "/blog/how-wms-mes-integration-powers-real-time-smart-warehouse-operations/",
+      "targetTitle": "How WMS + MES Integration Powers Real-Time Smart Warehouse Operations",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "indoor-to-outdoor-warehouse-automation-closing-the-inter-building-manual-gap",
+      "sourceTitle": "Indoor to Outdoor Warehouse Automation: Closing the Inter-Building Manual Gap",
+      "section": "challenge",
+      "anchor": "business case",
+      "target": "/blog/asrs-vs-traditional-warehouse-systems-cost-roi-and-performance-comparison-for-industrial-buyers/",
+      "targetTitle": "ASRS vs Traditional Warehouse Systems: Cost, ROI, and Performance Comparison for Industrial Buyers",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "how-to-write-an-asrs-rfq-and-compare-warehouse-automation-quotations",
+      "sourceTitle": "How to Write an ASRS RFQ and Compare Warehouse Automation Quotations",
+      "section": "project-overview-opening",
+      "anchor": "automated warehouse",
+      "target": "/blog/asrs-warehouse-design-guide-2026-how-ai-scheduling-systems-improve-1-000-operations-per-hour-efficiency/",
+      "targetTitle": "ASRS Warehouse Design Guide 2026: How AI Scheduling Systems Improve 1,000+ Operations Per Hour Efficiency",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "how-to-write-an-asrs-rfq-and-compare-warehouse-automation-quotations",
+      "sourceTitle": "How to Write an ASRS RFQ and Compare Warehouse Automation Quotations",
+      "section": "key-points",
+      "anchor": "total cost of ownership",
+      "target": "/blog/how-much-does-a-complete-asrs-warehouse-system-cost/",
+      "targetTitle": "How Much Does a Complete ASRS Warehouse System Cost ?",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "how-to-write-an-asrs-rfq-and-compare-warehouse-automation-quotations",
+      "sourceTitle": "How to Write an ASRS RFQ and Compare Warehouse Automation Quotations",
+      "section": "challenge",
+      "anchor": "deep lanes",
+      "target": "/case/pallet-shuttle-asrs-cross-layer-lift-universal-high-density-warehouse-design/",
+      "targetTitle": "Pallet Shuttle ASRS with Cross-Layer Lift | The Universal High-Density Warehouse Design",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "how-to-write-an-asrs-rfq-and-compare-warehouse-automation-quotations",
+      "sourceTitle": "How to Write an ASRS RFQ and Compare Warehouse Automation Quotations",
+      "section": "key-points",
+      "anchor": "pallets per SKU",
+      "target": "/blog/how-to-design-an-automated-warehouse-for-thousands-of-skus/",
+      "targetTitle": "How to Design an Automated Warehouse for Thousands of SKUs?",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "how-to-write-an-asrs-rfq-and-compare-warehouse-automation-quotations",
+      "sourceTitle": "How to Write an ASRS RFQ and Compare Warehouse Automation Quotations",
+      "section": "solution",
+      "anchor": "clear height",
+      "target": "/blog/high-density-warehouse-design-how-8-6m-racking-systems-double-storage-capacity/",
+      "targetTitle": "High-Density Warehouse Design: How 8.6m Racking Systems Double Storage Capacity",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "how-to-write-an-asrs-rfq-and-compare-warehouse-automation-quotations",
+      "sourceTitle": "How to Write an ASRS RFQ and Compare Warehouse Automation Quotations",
+      "section": "results-roi",
+      "anchor": "payback",
+      "target": "/blog/asrs-vs-traditional-warehouse-systems-cost-roi-and-performance-comparison-for-industrial-buyers/",
+      "targetTitle": "ASRS vs Traditional Warehouse Systems: Cost, ROI, and Performance Comparison for Industrial Buyers",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "how-to-write-an-asrs-rfq-and-compare-warehouse-automation-quotations",
+      "sourceTitle": "How to Write an ASRS RFQ and Compare Warehouse Automation Quotations",
+      "section": "frequently-asked-questions",
+      "anchor": "suppliers",
+      "target": "/contact",
+      "targetTitle": "13ASRS",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "pallet-specification-for-asrs-why-load-unit-quality-determines-uptime",
+      "sourceTitle": "Pallet Specification for ASRS: Why Load Unit Quality Determines Uptime",
+      "section": "project-overview-opening",
+      "anchor": "automated pallet store",
+      "target": "/blog/asrs-warehouse-design-guide-2026-how-ai-scheduling-systems-improve-1-000-operations-per-hour-efficiency/",
+      "targetTitle": "ASRS Warehouse Design Guide 2026: How AI Scheduling Systems Improve 1,000+ Operations Per Hour Efficiency",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "pallet-specification-for-asrs-why-load-unit-quality-determines-uptime",
+      "sourceTitle": "Pallet Specification for ASRS: Why Load Unit Quality Determines Uptime",
+      "section": "workflow-layout",
+      "anchor": "factory acceptance",
+      "target": "/case/asrs-testing-laboratory-rack-stacker-crane-shuttle-robot-factory-acceptance-tests/",
+      "targetTitle": "Inside an ASRS Testing Laboratory | Rack, Stacker Crane and Shuttle Robot Validation",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "pallet-specification-for-asrs-why-load-unit-quality-determines-uptime",
+      "sourceTitle": "Pallet Specification for ASRS: Why Load Unit Quality Determines Uptime",
+      "section": "challenge",
+      "anchor": "deep lanes",
+      "target": "/case/pallet-shuttle-asrs-cross-layer-lift-universal-high-density-warehouse-design/",
+      "targetTitle": "Pallet Shuttle ASRS with Cross-Layer Lift | The Universal High-Density Warehouse Design",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "pallet-specification-for-asrs-why-load-unit-quality-determines-uptime",
+      "sourceTitle": "Pallet Specification for ASRS: Why Load Unit Quality Determines Uptime",
+      "section": "solution",
+      "anchor": "rack geometry",
+      "target": "/blog/high-density-warehouse-design-how-8-6m-racking-systems-double-storage-capacity/",
+      "targetTitle": "High-Density Warehouse Design: How 8.6m Racking Systems Double Storage Capacity",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "pallet-specification-for-asrs-why-load-unit-quality-determines-uptime",
+      "sourceTitle": "Pallet Specification for ASRS: Why Load Unit Quality Determines Uptime",
+      "section": "workflow-layout",
+      "anchor": "suppliers",
+      "target": "/contact",
+      "targetTitle": "13ASRS",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "phased-warehouse-automation-how-to-automate-without-stopping-production",
+      "sourceTitle": "Phased Warehouse Automation: How to Automate Without Stopping Production",
+      "section": "project-overview-opening",
+      "anchor": "solar",
+      "target": "/case/solar-industry-smart-warehouse-4-automated-logistics-projects-pv-manufacturing/",
+      "targetTitle": "Solar Industry Smart Warehouse | 4 Automated Logistics Projects for PV Manufacturing",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "phased-warehouse-automation-how-to-automate-without-stopping-production",
+      "sourceTitle": "Phased Warehouse Automation: How to Automate Without Stopping Production",
+      "section": "designing-stage-one-for-stage-three",
+      "anchor": "quotation",
+      "target": "/blog/how-much-does-a-complete-asrs-warehouse-system-cost/",
+      "targetTitle": "How Much Does a Complete ASRS Warehouse System Cost ?",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "phased-warehouse-automation-how-to-automate-without-stopping-production",
+      "sourceTitle": "Phased Warehouse Automation: How to Automate Without Stopping Production",
+      "section": "results-roi",
+      "anchor": "payback",
+      "target": "/blog/asrs-vs-traditional-warehouse-systems-cost-roi-and-performance-comparison-for-industrial-buyers/",
+      "targetTitle": "ASRS vs Traditional Warehouse Systems: Cost, ROI, and Performance Comparison for Industrial Buyers",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "asrs-factory-acceptance-and-site-acceptance-testing-checklist-for-buyers",
+      "sourceTitle": "ASRS FAT and SAT: Acceptance Testing Checklist for Warehouse Buyers",
+      "section": "project-overview-opening",
+      "anchor": "shuttle",
+      "target": "/case/pallet-shuttle-asrs-cross-layer-lift-universal-high-density-warehouse-design/",
+      "targetTitle": "Pallet Shuttle ASRS with Cross-Layer Lift | The Universal High-Density Warehouse Design",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "asrs-factory-acceptance-and-site-acceptance-testing-checklist-for-buyers",
+      "sourceTitle": "ASRS FAT and SAT: Acceptance Testing Checklist for Warehouse Buyers",
+      "section": "summary",
+      "anchor": "stacker crane",
+      "target": "/blog/acr-vs-amr-vs-stacker-crane-which-warehouse-automation-system-is-best/",
+      "targetTitle": "ACR vs AMR vs Stacker Crane: Which Warehouse Automation System Is Best?",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "how-to-calculate-asrs-throughput-stacker-crane-cycle-time-and-dual-command",
+      "sourceTitle": "How to Calculate ASRS Throughput: Stacker Crane Cycle Time and Dual Command",
+      "section": "key-points",
+      "anchor": "return",
+      "target": "/blog/asrs-vs-traditional-warehouse-systems-cost-roi-and-performance-comparison-for-industrial-buyers/",
+      "targetTitle": "ASRS vs Traditional Warehouse Systems: Cost, ROI, and Performance Comparison for Industrial Buyers",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "how-to-calculate-asrs-throughput-stacker-crane-cycle-time-and-dual-command",
+      "sourceTitle": "How to Calculate ASRS Throughput: Stacker Crane Cycle Time and Dual Command",
+      "section": "equipment-list",
+      "anchor": "rack",
+      "target": "/blog/high-density-warehouse-design-how-8-6m-racking-systems-double-storage-capacity/",
+      "targetTitle": "High-Density Warehouse Design: How 8.6m Racking Systems Double Storage Capacity",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "deep-lane-storage-design-how-to-calculate-lane-depth-and-rehandling-rate",
+      "sourceTitle": "Deep Lane Storage Design: How to Calculate Lane Depth and Rehandling Rate",
+      "section": "frequently-asked-questions",
+      "anchor": "rack",
+      "target": "/blog/high-density-warehouse-design-how-8-6m-racking-systems-double-storage-capacity/",
+      "targetTitle": "High-Density Warehouse Design: How 8.6m Racking Systems Double Storage Capacity",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "cold-storage-automation-envelope-energy-and-cold-soak-commissioning",
+      "sourceTitle": "Cold Storage Automation: Envelope, Energy and Cold-Soak Commissioning",
+      "section": "conclusion-next-step",
+      "anchor": "price",
+      "target": "/blog/how-much-does-a-complete-asrs-warehouse-system-cost/",
+      "targetTitle": "How Much Does a Complete ASRS Warehouse System Cost ?",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "solar-panel-factory-warehouse-automation-intralogistics-design-for-pv-plants",
+      "sourceTitle": "Solar Panel Factory Warehouse Automation: Intralogistics Design for PV Plants",
+      "section": "project-overview-opening",
+      "anchor": "chain",
+      "target": "/case/complete-asrs-workflow-case-study-amr-rgv-stacker-crane-integrated-warehouse-automation-system/",
+      "targetTitle": "Complete ASRS Workflow Case Study | AMR + RGV + Stacker Crane Integrated Warehouse Automation System",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "solar-panel-factory-warehouse-automation-intralogistics-design-for-pv-plants",
+      "sourceTitle": "Solar Panel Factory Warehouse Automation: Intralogistics Design for PV Plants",
+      "section": "frequently-asked-questions",
+      "anchor": "shuttle",
+      "target": "/case/pallet-shuttle-asrs-cross-layer-lift-universal-high-density-warehouse-design/",
+      "targetTitle": "Pallet Shuttle ASRS with Cross-Layer Lift | The Universal High-Density Warehouse Design",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "indoor-to-outdoor-warehouse-automation-closing-the-inter-building-manual-gap",
+      "sourceTitle": "Indoor to Outdoor Warehouse Automation: Closing the Inter-Building Manual Gap",
+      "section": "key-points",
+      "anchor": "chain",
+      "target": "/case/complete-asrs-workflow-case-study-amr-rgv-stacker-crane-integrated-warehouse-automation-system/",
+      "targetTitle": "Complete ASRS Workflow Case Study | AMR + RGV + Stacker Crane Integrated Warehouse Automation System",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "indoor-to-outdoor-warehouse-automation-closing-the-inter-building-manual-gap",
+      "sourceTitle": "Indoor to Outdoor Warehouse Automation: Closing the Inter-Building Manual Gap",
+      "section": "solution",
+      "anchor": "temperature-controlled",
+      "target": "/blog/food-beverage-cold-storage-automation-how-asrs-systems-handle-perishable-goods-efficiently/",
+      "targetTitle": "Food & Beverage Cold Storage Automation: How ASRS Systems Handle Perishable Goods Efficiently",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "indoor-to-outdoor-warehouse-automation-closing-the-inter-building-manual-gap",
+      "sourceTitle": "Indoor to Outdoor Warehouse Automation: Closing the Inter-Building Manual Gap",
+      "section": "workflow-layout",
+      "anchor": "supplier",
+      "target": "/contact",
+      "targetTitle": "13ASRS",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "how-to-write-an-asrs-rfq-and-compare-warehouse-automation-quotations",
+      "sourceTitle": "How to Write an ASRS RFQ and Compare Warehouse Automation Quotations",
+      "section": "the-five-most-common-scope-gaps",
+      "anchor": "software",
+      "target": "/blog/warehouse-automation-architecture-explained-how-wms-wcs-amr-rgv-and-asrs-work-together/",
+      "targetTitle": "Warehouse Automation Architecture Explained: How WMS, WCS, AMR, RGV and ASRS Work Together",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "pallet-specification-for-asrs-why-load-unit-quality-determines-uptime",
+      "sourceTitle": "Pallet Specification for ASRS: Why Load Unit Quality Determines Uptime",
+      "section": "solution",
+      "anchor": "maximum weight",
+      "target": "/blog/heavy-load-asrs-system-how-to-handle-1-ton-chemical-drums-safely/",
+      "targetTitle": "Heavy Load ASRS System: How to Handle 1 Ton Chemical Drums Safely",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "pallet-specification-for-asrs-why-load-unit-quality-determines-uptime",
+      "sourceTitle": "Pallet Specification for ASRS: Why Load Unit Quality Determines Uptime",
+      "section": "summary",
+      "anchor": "software",
+      "target": "/blog/warehouse-automation-architecture-explained-how-wms-wcs-amr-rgv-and-asrs-work-together/",
+      "targetTitle": "Warehouse Automation Architecture Explained: How WMS, WCS, AMR, RGV and ASRS Work Together",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "pallet-specification-for-asrs-why-load-unit-quality-determines-uptime",
+      "sourceTitle": "Pallet Specification for ASRS: Why Load Unit Quality Determines Uptime",
+      "section": "project-overview-opening",
+      "anchor": "price",
+      "target": "/blog/how-much-does-a-complete-asrs-warehouse-system-cost/",
+      "targetTitle": "How Much Does a Complete ASRS Warehouse System Cost ?",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "phased-warehouse-automation-how-to-automate-without-stopping-production",
+      "sourceTitle": "Phased Warehouse Automation: How to Automate Without Stopping Production",
+      "section": "solution",
+      "anchor": "storage block",
+      "target": "/blog/asrs-warehouse-design-guide-2026-how-ai-scheduling-systems-improve-1-000-operations-per-hour-efficiency/",
+      "targetTitle": "ASRS Warehouse Design Guide 2026: How AI Scheduling Systems Improve 1,000+ Operations Per Hour Efficiency",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "phased-warehouse-automation-how-to-automate-without-stopping-production",
+      "sourceTitle": "Phased Warehouse Automation: How to Automate Without Stopping Production",
+      "section": "why-the-easiest-area-is-usually-the-wrong-start",
+      "anchor": "chain",
+      "target": "/case/complete-asrs-workflow-case-study-amr-rgv-stacker-crane-integrated-warehouse-automation-system/",
+      "targetTitle": "Complete ASRS Workflow Case Study | AMR + RGV + Stacker Crane Integrated Warehouse Automation System",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "phased-warehouse-automation-how-to-automate-without-stopping-production",
+      "sourceTitle": "Phased Warehouse Automation: How to Automate Without Stopping Production",
+      "section": "project-overview-opening",
+      "anchor": "running operation",
+      "target": "/blog/aluminum-extrusion-line-upgrade-guide-how-to-modernize-old-production-lines-without-full-replacement/",
+      "targetTitle": "Aluminum Extrusion Line Upgrade Guide: How to Modernize Old Production Lines Without Full Replacement",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "phased-warehouse-automation-how-to-automate-without-stopping-production",
+      "sourceTitle": "Phased Warehouse Automation: How to Automate Without Stopping Production",
+      "section": "frequently-asked-questions",
+      "anchor": "transport",
+      "target": "/blog/how-to-design-a-complete-asrs-warehouse-workflow-with-amr-rgv-stacker-cranes/",
+      "targetTitle": "How to Design a Complete ASRS Warehouse Workflow with AMR, RGV & Stacker Cranes",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "phased-warehouse-automation-how-to-automate-without-stopping-production",
+      "sourceTitle": "Phased Warehouse Automation: How to Automate Without Stopping Production",
+      "section": "designing-stage-one-for-stage-three",
+      "anchor": "control software",
+      "target": "/blog/warehouse-automation-architecture-explained-how-wms-wcs-amr-rgv-and-asrs-work-together/",
+      "targetTitle": "Warehouse Automation Architecture Explained: How WMS, WCS, AMR, RGV and ASRS Work Together",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "how-to-calculate-asrs-throughput-stacker-crane-cycle-time-and-dual-command",
+      "sourceTitle": "How to Calculate ASRS Throughput: Stacker Crane Cycle Time and Dual Command",
+      "section": "project-overview-opening",
+      "anchor": "ASRS",
+      "target": "/blog/asrs-warehouse-design-guide-2026-how-ai-scheduling-systems-improve-1-000-operations-per-hour-efficiency/",
+      "targetTitle": "ASRS Warehouse Design Guide 2026: How AI Scheduling Systems Improve 1,000+ Operations Per Hour Efficiency",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "deep-lane-storage-design-how-to-calculate-lane-depth-and-rehandling-rate",
+      "sourceTitle": "Deep Lane Storage Design: How to Calculate Lane Depth and Rehandling Rate",
+      "section": "project-overview-opening",
+      "anchor": "ASRS",
+      "target": "/blog/asrs-warehouse-design-guide-2026-how-ai-scheduling-systems-improve-1-000-operations-per-hour-efficiency/",
+      "targetTitle": "ASRS Warehouse Design Guide 2026: How AI Scheduling Systems Improve 1,000+ Operations Per Hour Efficiency",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "indoor-to-outdoor-warehouse-automation-closing-the-inter-building-manual-gap",
+      "sourceTitle": "Indoor to Outdoor Warehouse Automation: Closing the Inter-Building Manual Gap",
+      "section": "project-overview-opening",
+      "anchor": "ASRS",
+      "target": "/blog/asrs-warehouse-design-guide-2026-how-ai-scheduling-systems-improve-1-000-operations-per-hour-efficiency/",
+      "targetTitle": "ASRS Warehouse Design Guide 2026: How AI Scheduling Systems Improve 1,000+ Operations Per Hour Efficiency",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "solar-panel-factory-warehouse-automation-intralogistics-design-for-pv-plants",
+      "sourceTitle": "Solar Panel Factory Warehouse Automation: Intralogistics Design for PV Plants",
+      "section": "project-overview-opening",
+      "anchor": "ASRS",
+      "target": "/blog/asrs-warehouse-design-guide-2026-how-ai-scheduling-systems-improve-1-000-operations-per-hour-efficiency/",
+      "targetTitle": "ASRS Warehouse Design Guide 2026: How AI Scheduling Systems Improve 1,000+ Operations Per Hour Efficiency",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "how-to-write-an-asrs-rfq-and-compare-warehouse-automation-quotations",
+      "sourceTitle": "How to Write an ASRS RFQ and Compare Warehouse Automation Quotations",
+      "section": "project-overview-opening",
+      "anchor": "high-bay",
+      "target": "/case/heavy-duty-high-bay-asrs-high-speed-stacker-crane-cycle-time-throughput/",
+      "targetTitle": "Heavy-Duty High-Bay ASRS | High-Speed Stacker Crane Cycle Time and Throughput",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "asrs-testing-laboratory-rack-stacker-crane-shuttle-robot-factory-acceptance-tests",
+      "sourceTitle": "Inside an ASRS Testing Laboratory | Rack, Stacker Crane and Shuttle Robot Validation",
+      "section": "what-each-test-zone-validates",
+      "anchor": "testing",
+      "target": "/blog/asrs-factory-acceptance-and-site-acceptance-testing-checklist-for-buyers/",
+      "targetTitle": "ASRS FAT and SAT: Acceptance Testing Checklist for Warehouse Buyers",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "how-much-does-a-complete-asrs-warehouse-system-cost",
+      "sourceTitle": "How Much Does a Complete ASRS Warehouse System Cost ?",
+      "section": "key-points",
+      "anchor": "commissioning",
+      "target": "/blog/asrs-factory-acceptance-and-site-acceptance-testing-checklist-for-buyers/",
+      "targetTitle": "ASRS FAT and SAT: Acceptance Testing Checklist for Warehouse Buyers",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "heavy-duty-high-bay-asrs-high-speed-stacker-crane-cycle-time-throughput",
+      "sourceTitle": "Heavy-Duty High-Bay ASRS | High-Speed Stacker Crane Cycle Time and Throughput",
+      "section": "frequently-asked-questions",
+      "anchor": "throughput",
+      "target": "/blog/how-to-calculate-asrs-throughput-stacker-crane-cycle-time-and-dual-command/",
+      "targetTitle": "How to Calculate ASRS Throughput: Stacker Crane Cycle Time and Dual Command",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "asrs-warehouse-design-guide-2026-how-ai-scheduling-systems-improve-1-000-operations-per-hour-efficiency",
+      "sourceTitle": "ASRS Warehouse Design Guide 2026: How AI Scheduling Systems Improve 1,000+ Operations Per Hour Efficiency",
+      "section": "customer-value-results",
+      "anchor": "throughput",
+      "target": "/blog/how-to-calculate-asrs-throughput-stacker-crane-cycle-time-and-dual-command/",
+      "targetTitle": "How to Calculate ASRS Throughput: Stacker Crane Cycle Time and Dual Command",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "how-does-a-42-stacker-crane-asrs-warehouse-work-large-scale-automated-storage-and-retrieva",
+      "sourceTitle": "How Does a 42-Stacker Crane ASRS Warehouse Work? | Large-Scale Automated Storage and Retrieval System Case Study",
+      "section": "three-way-rotating-fork-technology",
+      "anchor": "throughput",
+      "target": "/blog/how-to-calculate-asrs-throughput-stacker-crane-cycle-time-and-dual-command/",
+      "targetTitle": "How to Calculate ASRS Throughput: Stacker Crane Cycle Time and Dual Command",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "asrs-vs-traditional-warehouse-systems-cost-roi-and-performance-comparison-for-industrial-buyers",
+      "sourceTitle": "ASRS vs Traditional Warehouse Systems: Cost, ROI, and Performance Comparison for Industrial Buyers",
+      "section": "implementation-workflow",
+      "anchor": "throughput",
+      "target": "/blog/how-to-calculate-asrs-throughput-stacker-crane-cycle-time-and-dual-command/",
+      "targetTitle": "How to Calculate ASRS Throughput: Stacker Crane Cycle Time and Dual Command",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "pallet-shuttle-asrs-cross-layer-lift-universal-high-density-warehouse-design",
+      "sourceTitle": "Pallet Shuttle ASRS with Cross-Layer Lift | The Universal High-Density Warehouse Design",
+      "section": "how-shuttle-and-lift-divide-the-work",
+      "anchor": "architecture",
+      "target": "/blog/pallet-shuttle-vs-stacker-crane-how-to-choose-your-asrs-architecture/",
+      "targetTitle": "Pallet Shuttle vs Stacker Crane: How to Choose Your ASRS Architecture",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "stacker-crane-four-way-shuttle-asrs-hybrid-high-density-pallet-warehouse",
+      "sourceTitle": "Stacker Crane + Four-Way Shuttle ASRS | Hybrid High-Density Pallet Warehouse",
+      "section": "project-overview-opening",
+      "anchor": "stacker crane",
+      "target": "/blog/pallet-shuttle-vs-stacker-crane-how-to-choose-your-asrs-architecture/",
+      "targetTitle": "Pallet Shuttle vs Stacker Crane: How to Choose Your ASRS Architecture",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "acr-vs-amr-vs-stacker-crane-which-warehouse-automation-system-is-best",
+      "sourceTitle": "ACR vs AMR vs Stacker Crane: Which Warehouse Automation System Is Best?",
+      "section": "technology",
+      "anchor": "stacker crane",
+      "target": "/blog/pallet-shuttle-vs-stacker-crane-how-to-choose-your-asrs-architecture/",
+      "targetTitle": "Pallet Shuttle vs Stacker Crane: How to Choose Your ASRS Architecture",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "pallet-shuttle-asrs-cross-layer-lift-universal-high-density-warehouse-design",
+      "sourceTitle": "Pallet Shuttle ASRS with Cross-Layer Lift | The Universal High-Density Warehouse Design",
+      "section": "project-overview-opening",
+      "anchor": "lane",
+      "target": "/blog/deep-lane-storage-design-how-to-calculate-lane-depth-and-rehandling-rate/",
+      "targetTitle": "Deep Lane Storage Design: How to Calculate Lane Depth and Rehandling Rate",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "stacker-crane-four-way-shuttle-asrs-hybrid-high-density-pallet-warehouse",
+      "sourceTitle": "Stacker Crane + Four-Way Shuttle ASRS | Hybrid High-Density Pallet Warehouse",
+      "section": "which-industries-fit-this-warehouse",
+      "anchor": "lane",
+      "target": "/blog/deep-lane-storage-design-how-to-calculate-lane-depth-and-rehandling-rate/",
+      "targetTitle": "Deep Lane Storage Design: How to Calculate Lane Depth and Rehandling Rate",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "high-density-warehouse-design-how-8-6m-racking-systems-double-storage-capacity",
+      "sourceTitle": "High-Density Warehouse Design: How 8.6m Racking Systems Double Storage Capacity",
+      "section": "project-overview-opening",
+      "anchor": "density",
+      "target": "/blog/deep-lane-storage-design-how-to-calculate-lane-depth-and-rehandling-rate/",
+      "targetTitle": "Deep Lane Storage Design: How to Calculate Lane Depth and Rehandling Rate",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "how-to-design-an-automated-warehouse-for-thousands-of-skus",
+      "sourceTitle": "How to Design an Automated Warehouse for Thousands of SKUs?",
+      "section": "summary",
+      "anchor": "SKU",
+      "target": "/blog/deep-lane-storage-design-how-to-calculate-lane-depth-and-rehandling-rate/",
+      "targetTitle": "Deep Lane Storage Design: How to Calculate Lane Depth and Rehandling Rate",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "automated-cold-storage-warehouse-four-way-shuttle-robots-cross-layer-lifts",
+      "sourceTitle": "Fully Automated Cold Storage Warehouse | Four-Way Shuttle Robots and Cross-Layer Lifts",
+      "section": "how-shuttle-and-lift-divide-the-work",
+      "anchor": "cold",
+      "target": "/blog/cold-storage-automation-envelope-energy-and-cold-soak-commissioning/",
+      "targetTitle": "Cold Storage Automation: Envelope, Energy and Cold-Soak Commissioning",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "how-to-build-an-automated-cold-storage-warehouse-shuttle-asrs-cold-warehouse-project-guide",
+      "sourceTitle": "How to Build an Automated Cold Storage Warehouse? Shuttle ASRS Cold Warehouse Project Guide",
+      "section": "why-cold-storage-warehouses-require-different-designs",
+      "anchor": "cold storage",
+      "target": "/blog/cold-storage-automation-envelope-energy-and-cold-soak-commissioning/",
+      "targetTitle": "Cold Storage Automation: Envelope, Energy and Cold-Soak Commissioning",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "cold-storage-asrs-upgrade-case-study-7-000-pallet-positions-at-25-c-automated-warehouse",
+      "sourceTitle": "Cold Storage ASRS Upgrade Case Study: 7,000 Pallet Positions at -25°C Automated Warehouse",
+      "section": "why-upgrade-a-traditional-cold-storage-warehouse",
+      "anchor": "cold",
+      "target": "/blog/cold-storage-automation-envelope-energy-and-cold-soak-commissioning/",
+      "targetTitle": "Cold Storage Automation: Envelope, Energy and Cold-Soak Commissioning",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "food-beverage-cold-storage-automation-how-asrs-systems-handle-perishable-goods-efficiently",
+      "sourceTitle": "Food & Beverage Cold Storage Automation: How ASRS Systems Handle Perishable Goods Efficiently",
+      "section": "key-points",
+      "anchor": "cold",
+      "target": "/blog/cold-storage-automation-envelope-energy-and-cold-soak-commissioning/",
+      "targetTitle": "Cold Storage Automation: Envelope, Energy and Cold-Soak Commissioning",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "solar-industry-smart-warehouse-4-automated-logistics-projects-pv-manufacturing",
+      "sourceTitle": "Solar Industry Smart Warehouse | 4 Automated Logistics Projects for PV Manufacturing",
+      "section": "project-overview-opening",
+      "anchor": "photovoltaic",
+      "target": "/blog/solar-panel-factory-warehouse-automation-intralogistics-design-for-pv-plants/",
+      "targetTitle": "Solar Panel Factory Warehouse Automation: Intralogistics Design for PV Plants",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "warehouse-automation-architecture-explained-how-wms-wcs-amr-rgv-and-asrs-work-together",
+      "sourceTitle": "Warehouse Automation Architecture Explained: How WMS, WCS, AMR, RGV and ASRS Work Together",
+      "section": "implementation-workflow",
+      "anchor": "manufacturing",
+      "target": "/blog/solar-panel-factory-warehouse-automation-intralogistics-design-for-pv-plants/",
+      "targetTitle": "Solar Panel Factory Warehouse Automation: Intralogistics Design for PV Plants",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "solar-industry-smart-warehouse-4-automated-logistics-projects-pv-manufacturing",
+      "sourceTitle": "Solar Industry Smart Warehouse | 4 Automated Logistics Projects for PV Manufacturing",
+      "section": "why-pv-factories-need-a-mixed-fleet-rather-than-one-machine",
+      "anchor": "outdoor",
+      "target": "/blog/indoor-to-outdoor-warehouse-automation-closing-the-inter-building-manual-gap/",
+      "targetTitle": "Indoor to Outdoor Warehouse Automation: Closing the Inter-Building Manual Gap",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "automatic-truck-loading-system-3-minute-full-truck-unloading-with-agv-conveyor",
+      "sourceTitle": "Automatic Truck Loading System: 3-Minute Full Truck Unloading with AGV & Conveyor",
+      "section": "executive-summary",
+      "anchor": "truck",
+      "target": "/blog/indoor-to-outdoor-warehouse-automation-closing-the-inter-building-manual-gap/",
+      "targetTitle": "Indoor to Outdoor Warehouse Automation: Closing the Inter-Building Manual Gap",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "complete-asrs-workflow-case-study-amr-rgv-stacker-crane-integrated-warehouse-automation-system",
+      "sourceTitle": "Complete ASRS Workflow Case Study | AMR + RGV + Stacker Crane Integrated Warehouse Automation System",
+      "section": "challenge",
+      "anchor": "transport",
+      "target": "/blog/indoor-to-outdoor-warehouse-automation-closing-the-inter-building-manual-gap/",
+      "targetTitle": "Indoor to Outdoor Warehouse Automation: Closing the Inter-Building Manual Gap",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "how-much-does-a-complete-asrs-warehouse-system-cost",
+      "sourceTitle": "How Much Does a Complete ASRS Warehouse System Cost ?",
+      "section": "challenge",
+      "anchor": "suppliers",
+      "target": "/blog/how-to-write-an-asrs-rfq-and-compare-warehouse-automation-quotations/",
+      "targetTitle": "How to Write an ASRS RFQ and Compare Warehouse Automation Quotations",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "heavy-duty-high-bay-asrs-high-speed-stacker-crane-cycle-time-throughput",
+      "sourceTitle": "Heavy-Duty High-Bay ASRS | High-Speed Stacker Crane Cycle Time and Throughput",
+      "section": "project-overview-opening",
+      "anchor": "pallet",
+      "target": "/blog/pallet-specification-for-asrs-why-load-unit-quality-determines-uptime/",
+      "targetTitle": "Pallet Specification for ASRS: Why Load Unit Quality Determines Uptime",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "heavy-load-asrs-system-how-to-handle-1-ton-chemical-drums-safely",
+      "sourceTitle": "Heavy Load ASRS System: How to Handle 1 Ton Chemical Drums Safely",
+      "section": "project-overview-opening",
+      "anchor": "load",
+      "target": "/blog/pallet-specification-for-asrs-why-load-unit-quality-determines-uptime/",
+      "targetTitle": "Pallet Specification for ASRS: Why Load Unit Quality Determines Uptime",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "heavy-duty-asrs-for-chemical-drums-how-stacker-cranes-handle-extreme-loads",
+      "sourceTitle": "Heavy-Duty ASRS for Chemical Drums: How Stacker Cranes Handle Extreme Loads",
+      "section": "project-overview-opening",
+      "anchor": "load",
+      "target": "/blog/pallet-specification-for-asrs-why-load-unit-quality-determines-uptime/",
+      "targetTitle": "Pallet Specification for ASRS: Why Load Unit Quality Determines Uptime",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "miniload-asrs-bin-warehouse-how-automated-tote-logistics-works",
+      "sourceTitle": "Inside a Miniload ASRS Warehouse | How Automated Bin and Tote Logistics Works",
+      "section": "frequently-asked-questions",
+      "anchor": "load",
+      "target": "/blog/pallet-specification-for-asrs-why-load-unit-quality-determines-uptime/",
+      "targetTitle": "Pallet Specification for ASRS: Why Load Unit Quality Determines Uptime",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "solar-industry-smart-warehouse-4-automated-logistics-projects-pv-manufacturing",
+      "sourceTitle": "Solar Industry Smart Warehouse | 4 Automated Logistics Projects for PV Manufacturing",
+      "section": "the-four-project-patterns-and-when-each-one-fits",
+      "anchor": "upgrade",
+      "target": "/blog/phased-warehouse-automation-how-to-automate-without-stopping-production/",
+      "targetTitle": "Phased Warehouse Automation: How to Automate Without Stopping Production",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "aluminum-extrusion-line-upgrade-guide-how-to-modernize-old-production-lines-without-full-replacement",
+      "sourceTitle": "Aluminum Extrusion Line Upgrade Guide: How to Modernize Old Production Lines Without Full Replacement",
+      "section": "project-overview-opening",
+      "anchor": "upgrade",
+      "target": "/blog/phased-warehouse-automation-how-to-automate-without-stopping-production/",
+      "targetTitle": "Phased Warehouse Automation: How to Automate Without Stopping Production",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "cold-storage-asrs-upgrade-case-study-7-000-pallet-positions-at-25-c-automated-warehouse",
+      "sourceTitle": "Cold Storage ASRS Upgrade Case Study: 7,000 Pallet Positions at -25°C Automated Warehouse",
+      "section": "conclusion-next-step",
+      "anchor": "upgrade",
+      "target": "/blog/phased-warehouse-automation-how-to-automate-without-stopping-production/",
+      "targetTitle": "Phased Warehouse Automation: How to Automate Without Stopping Production",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "asrs-warehouse-design-guide-2026-how-ai-scheduling-systems-improve-1-000-operations-per-hour-efficiency",
+      "sourceTitle": "ASRS Warehouse Design Guide 2026: How AI Scheduling Systems Improve 1,000+ Operations Per Hour Efficiency",
+      "section": "conclusion-next-step",
+      "anchor": "cost",
+      "target": "/blog/how-to-write-an-asrs-rfq-and-compare-warehouse-automation-quotations/",
+      "targetTitle": "How to Write an ASRS RFQ and Compare Warehouse Automation Quotations",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "asrs-testing-laboratory-rack-stacker-crane-shuttle-robot-factory-acceptance-tests",
+      "sourceTitle": "Inside an ASRS Testing Laboratory | Rack, Stacker Crane and Shuttle Robot Validation",
+      "section": "what-each-test-zone-validates",
+      "anchor": "buyer",
+      "target": "/blog/how-to-write-an-asrs-rfq-and-compare-warehouse-automation-quotations/",
+      "targetTitle": "How to Write an ASRS RFQ and Compare Warehouse Automation Quotations",
+      "origin": "topic-plan"
+    },
+    {
+      "sourceSlug": "how-to-design-a-complete-asrs-warehouse-workflow-with-amr-rgv-stacker-cranes",
+      "sourceTitle": "How to Design a Complete ASRS Warehouse Workflow with AMR, RGV & Stacker Cranes",
+      "section": "solution",
+      "anchor": "robot",
+      "target": "/blog/solar-panel-factory-warehouse-automation-intralogistics-design-for-pv-plants/",
+      "targetTitle": "Solar Panel Factory Warehouse Automation: Intralogistics Design for PV Plants",
+      "origin": "topic-plan"
     }
   ]
 }
