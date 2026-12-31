@@ -14,7 +14,10 @@
     "audit:seo": "node tools/audit-seo.js",
     "audit:internal-links": "node tools/audit-blog-case-internal-links.js",
     "import:internal-links": "node tools/import-reviewed-internal-links.js",
-    "studio:posts": "node tools/static-post-studio.js"
+    "studio:posts": "node tools/static-post-studio.js",
+    "deploy": "bash ops/redeploy.sh",
+    "ops:backup-kv": "node ops/backup-kv.mjs",
+    "ops:restore-kv": "node ops/restore-kv.mjs"
   },
   "devDependencies": {
     "clean-css": "^5.3.3",

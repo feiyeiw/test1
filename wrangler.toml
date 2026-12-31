@@ -1,12 +1,15 @@
-name = "1cube-machine-blog-api"
+# Cloudflare Pages project configuration for 13asrs.com (Nathan180533@gmail.com account).
+# Recommended deploy path is ops/redeploy.sh (or ops/redeploy.ps1), which stages
+# functions/ in an isolated directory so Pages Functions always compile.
+name = "13asrs"
 compatibility_date = "2025-01-01"
 compatibility_flags = ["nodejs_compat"]
 pages_build_output_dir = "./dist"
 
 [[kv_namespaces]]
 binding = "BLOG_DATA"
-id = "d90f93c9485747fd80c497b9ce508ca2"
+id = "b96af3cbf0774777adc1ee426c0d1de5"
 
-# Deploy command: wrangler pages deploy ./dist
-# Secrets managed via Cloudflare Dashboard (Variables and Secrets)
-# Required: API_KEY, ADMIN_USERNAME, ADMIN_PASSWORD_HASH, JWT_SECRET
+# Secrets managed via Cloudflare Dashboard -> Workers & Pages -> 13asrs -> Settings -> Variables and Secrets:
+#   ADMIN_USERNAME, ADMIN_PASSWORD_HASH, JWT_SECRET
+# Local deploys require CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID env vars (never store them here).

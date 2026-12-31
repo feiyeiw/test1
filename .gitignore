@@ -48,3 +48,7 @@ hero-contact-automation.webp
 
 # Claude Code memory files
 .claude/
+
+# ops deploy staging and local credentials
+.deploy-staging/
+ops/.ops-credentials.json
