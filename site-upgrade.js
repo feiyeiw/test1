@@ -185,7 +185,7 @@ function getCaseLink(caseItem) {
     const outputPath = String(caseItem.outputPath || '').replace(/index\.html$/i, '');
     if (outputPath) return outputPath;
 
-    const slug = String(caseItem.urlSlug || caseItem.slug || '').trim();
+    const slug = String(caseItem.urlSlug || String(caseItem.fileName || '').replace(/\.html$/i, '') || caseItem.slug || '').trim();
     return slug ? `/case/${encodeURIComponent(slug)}/` : '/case-studies';
 }
 

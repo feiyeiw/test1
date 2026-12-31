@@ -31,6 +31,7 @@ const LEGACY_BLOG_DETAIL_TARGETS = new Map([
 // Clean detail URLs that were retired. Their topic is covered by a live page,
 // so the authority is passed on instead of being dropped with a 404/410.
 const RETIRED_CLEAN_TARGETS = new Map([
+    ['/case/4-aisle-mini-load-asrs-warehouse-automation-system-for-high-sku-storage-and-fast-picking', '/case/4-aisle-mini-load-asrs-warehouse-high-sku-automated-storage-and-goods-to-person-picking-solution/'],
     ['/blog/how-much-does-a-mini-load-asrs-warehouse-cost-investment-guide-for-high-sku-warehouses', '/blog/how-much-does-a-mini-load-asrs-cost-complete-investment-guide-for-automated-bin-storage-systems/'],
     ['/blog/top-5-warehouse-problems-solved-by-ctu-goods-to-person-automation', '/blog/goods-to-person-picking-system-explained-how-automated-warehouses-improve-order-efficiency/'],
     ['/blog/goods-to-person-system-explained-why-manual-picking-is-no-longer-competitive', '/blog/goods-to-person-picking-system-explained-how-automated-warehouses-improve-order-efficiency/'],

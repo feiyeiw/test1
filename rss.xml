@@ -5,7 +5,7 @@
     <link>https://13asrs.com/</link>
     <description>Latest industrial automation blog posts, case studies, and news from 13ASRS.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 09:30:20 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 10:03:06 GMT</lastBuildDate>
     <atom:link href="https://13asrs.com/rss.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>ASRS FAT and SAT: Acceptance Testing Checklist for Warehouse Buyers</title>
@@ -141,13 +141,6 @@
       <pubDate>Wed, 05 Aug 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>4-Aisle Mini Load ASRS Warehouse Automation System for High SKU Storage and Fast Picking</title>
-      <link>https://13asrs.com/case/4-aisle-mini-load-asrs-warehouse-automation-system-for-high-sku-storage-and-fast-picking/</link>
-      <guid isPermaLink="true">https://13asrs.com/case/4-aisle-mini-load-asrs-warehouse-automation-system-for-high-sku-storage-and-fast-picking/</guid>
-      <description>High-Speed Mini Load ASRS Solution for High SKU Warehouse Operations Modern warehouses are facing increasing challenges from growing SKU numbers, faster...</description>
-      <pubDate>Wed, 05 Aug 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
       <title>Mini Load ASRS vs Traditional Warehouse: Why High SKU Warehouses Are Moving Toward Automation</title>
       <link>https://13asrs.com/blog/mini-load-asrs-vs-traditional-warehouse-why-high-sku-warehouses-are-moving-toward-automation/</link>
       <guid isPermaLink="true">https://13asrs.com/blog/mini-load-asrs-vs-traditional-warehouse-why-high-sku-warehouses-are-moving-toward-automation/</guid>
@@ -221,7 +214,7 @@
       <title>4-Aisle Mini Load ASRS Warehouse | High SKU Automated Storage and Goods-to-Person Picking Solution</title>
       <link>https://13asrs.com/case/4-aisle-mini-load-asrs-warehouse-high-sku-automated-storage-and-goods-to-person-picking-solution/</link>
       <guid isPermaLink="true">https://13asrs.com/case/4-aisle-mini-load-asrs-warehouse-high-sku-automated-storage-and-goods-to-person-picking-solution/</guid>
-      <description>This project demonstrates a high-density mini load ASRS warehouse designed for businesses managing thousands of SKUs and high-frequency order picking...</description>
+      <description>A 4-aisle mini load ASRS case study: automated bin storage, conveyor and sorting integration, goods-to-person picking and WMS/WCS control for high SKU sites.</description>
       <pubDate>Fri, 10 Jul 2026 00:00:00 GMT</pubDate>
     </item>
     <item>

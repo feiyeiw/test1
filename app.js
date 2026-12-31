@@ -68,7 +68,7 @@ async function loadBlogsOnHome() {
             console.log('Rendering blog:', blog.id, blog.title);
             const blogLink = document.createElement('a');
             const outputPath = String(blog.outputPath || '').replace(/index\.html$/i, '');
-            const slug = String(blog.urlSlug || blog.slug || '').trim();
+            const slug = String(blog.urlSlug || String(blog.fileName || '').replace(/\.html$/i, '') || blog.slug || '').trim();
             blogLink.href = outputPath || (slug ? `/blog/${encodeURIComponent(slug)}/` : 'blog.html');
             blogLink.className = 'service-item blog-link';
             blogLink.style.display = 'block';
