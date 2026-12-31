@@ -901,7 +901,60 @@ async function renderPageModules() {
     }
 }
 
+function initResponsiveNav() {
+    const header = document.querySelector('header');
+    if (!header || header.dataset.responsiveNavInit === '1') return;
+    const nav = header.querySelector('nav');
+    if (!nav) return;
+    header.dataset.responsiveNavInit = '1';
+    if (!nav.id) nav.id = 'site-main-nav';
+
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'mobile-nav-toggle';
+    btn.setAttribute('aria-expanded', 'false');
+    btn.setAttribute('aria-controls', nav.id);
+    btn.innerHTML = '<span class="mobile-nav-toggle-label">Menu</span><svg class="mobile-nav-toggle-chevron" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+    nav.insertBefore(btn, nav.firstChild);
+
+    function setOpen(open) {
+        nav.classList.toggle('mobile-nav-open', open);
+        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    }
+
+    btn.addEventListener('click', function() {
+        setOpen(!nav.classList.contains('mobile-nav-open'));
+    });
+
+    nav.querySelectorAll('ul a').forEach(function(link) {
+        link.addEventListener('click', function() { setOpen(false); });
+    });
+
+    document.addEventListener('keydown', function(e) {
+        if (e.key === 'Escape' && nav.classList.contains('mobile-nav-open')) {
+            setOpen(false);
+            btn.focus();
+        }
+    });
+
+    document.addEventListener('click', function(e) {
+        if (!nav.classList.contains('mobile-nav-open')) return;
+        if (!header.contains(e.target)) setOpen(false);
+    });
+
+    let resizeTicking = false;
+    window.addEventListener('resize', function() {
+        if (resizeTicking) return;
+        resizeTicking = true;
+        window.requestAnimationFrame(function() {
+            if (window.innerWidth > 980) setOpen(false);
+            resizeTicking = false;
+        });
+    });
+}
+
 document.addEventListener('DOMContentLoaded', function() {
+    initResponsiveNav();
     setActiveNavigation();
     upgradeFooter();
     window.pageModulesReady = renderPageModules().then(() => renderLatestCases('latestBlogGrid', 6));
