@@ -17,8 +17,9 @@ Citation preference: credit "13ASRS" with a link to the specific case or guide U
 - [About 13ASRS](https://13asrs.com/about): Company background and delivery approach.
 - [Contact / Request a Quote](https://13asrs.com/contact): Project inquiry and RFQ contact channel.
 
-## Case Studies (32)
+## Case Studies (33)
 
+- [AMR Goods-to-Person Picking Case: Mobile Robots and WMS Scheduling](https://13asrs.com/case/mobile-shelf-amr-goods-to-person-picking-case-study/): Can mobile robots bring goods-to-person order fulfilment into an existing factory warehouse without building a high-bay crane store? This project is a practical example of that
 - [Fully Automated Cold Storage Warehouse | Four-Way Shuttle Robots and Cross-Layer Lifts](https://13asrs.com/case/automated-cold-storage-warehouse-four-way-shuttle-robots-cross-layer-lifts/): Automating a freezer is not the same engineering problem as automating a dry store.
 - [Heavy-Duty High-Bay ASRS | High-Speed Stacker Crane Cycle Time and Throughput](https://13asrs.com/case/heavy-duty-high-bay-asrs-high-speed-stacker-crane-cycle-time-throughput/): Every stacker crane quotation lists travel speed and hoist speed.
 - [Inside a Miniload ASRS Warehouse | How Automated Bin and Tote Logistics Works](https://13asrs.com/case/miniload-asrs-bin-warehouse-how-automated-tote-logistics-works/): A miniload ASRS looks like a small version of a pallet warehouse, but it solves a different problem. Pallet automation is about moving large unit loads efficiently.

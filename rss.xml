@@ -5,8 +5,15 @@
     <link>https://13asrs.com/</link>
     <description>Latest industrial automation blog posts, case studies, and news from 13ASRS.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 14:24:53 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 16:19:23 GMT</lastBuildDate>
     <atom:link href="https://13asrs.com/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>AMR Goods-to-Person Picking Case: Mobile Robots and WMS Scheduling</title>
+      <link>https://13asrs.com/case/mobile-shelf-amr-goods-to-person-picking-case-study/</link>
+      <guid isPermaLink="true">https://13asrs.com/case/mobile-shelf-amr-goods-to-person-picking-case-study/</guid>
+      <description>AMR goods-to-person picking with mobile robots, WMS scheduling and sorting integration. Video reports +35% picking efficiency and 99.95% sorting accuracy.</description>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>ASRS FAT and SAT: Acceptance Testing Checklist for Warehouse Buyers</title>
       <link>https://13asrs.com/blog/asrs-factory-acceptance-and-site-acceptance-testing-checklist-for-buyers/</link>
