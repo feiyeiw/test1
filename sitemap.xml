@@ -49,8 +49,20 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://13asrs.com/blog/abc-analysis-sku-velocity-slotting-high-sku-warehouses/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://13asrs.com/blog/acr-vs-amr-vs-stacker-crane-which-warehouse-automation-system-is-best/</loc>
     <lastmod>2026-07-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://13asrs.com/blog/agv-vs-amr-warehouse-pallet-transport-asrs-handover-guide/</loc>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -135,6 +147,12 @@
   <url>
     <loc>https://13asrs.com/blog/beverage-production-line-cost-how-much-investment-is-needed-to-build-a-bottling-factory/</loc>
     <lastmod>2026-07-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://13asrs.com/blog/bin-pool-sizing-real-time-wms-bin-tracking-warehouse/</loc>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -255,6 +273,12 @@
   <url>
     <loc>https://13asrs.com/blog/energy-saving-in-aluminum-production-how-modern-extrusion-lines-reduce-power-consumption-by-30/</loc>
     <lastmod>2026-07-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://13asrs.com/blog/estimate-pallet-storage-capacity-building-length-clear-height/</loc>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -685,6 +709,18 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://13asrs.com/blog/single-deep-vs-double-deep-stacker-cranes-selection-guide/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://13asrs.com/blog/sliding-contact-power-vs-battery-power-warehouse-robots-24-7/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://13asrs.com/blog/smart-aluminum-factory-how-iot-and-automation-improve-extrusion-production-efficiency/</loc>
     <lastmod>2026-07-16</lastmod>
     <changefreq>weekly</changefreq>
@@ -711,6 +747,12 @@
   <url>
     <loc>https://13asrs.com/blog/solar-panel-factory-warehouse-automation-intralogistics-design-for-pv-plants/</loc>
     <lastmod>2026-12-31</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://13asrs.com/blog/sorting-packing-workstation-capacity-calculation-warehouse-automation/</loc>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -757,6 +799,18 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://13asrs.com/blog/two-way-vs-four-way-pallet-shuttle-asrs-layout-throughput/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://13asrs.com/blog/unmanned-forklift-vs-rgv-vs-chain-conveyor-pallet-asrs-infeed/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://13asrs.com/blog/uv-sterilization-in-paper-cup-production-why-hygiene-matters-in-food-packaging/</loc>
     <lastmod>2026-07-16</lastmod>
     <changefreq>weekly</changefreq>
@@ -771,6 +825,12 @@
   <url>
     <loc>https://13asrs.com/blog/vision-inspection-vs-manual-quality-control-which-one-delivers-better-results-for-motor-assembly/</loc>
     <lastmod>2026-07-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://13asrs.com/blog/wall-mounted-rail-bin-robots-floor-amrs-hybrid-tote-automation/</loc>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -847,10 +907,22 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://13asrs.com/blog/wms-putaway-dynamic-storage-location-assignment-strategies/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://13asrs.com/case-studies</loc>
     <lastmod>2026-08-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://13asrs.com/case/15000-sku-bin-robot-warehouse-16-sorting-stations-case/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/case/4-aisle-mini-load-asrs-warehouse-high-sku-automated-storage-and-goods-to-person-picking-solution/</loc>
@@ -909,6 +981,12 @@
   <url>
     <loc>https://13asrs.com/case/can-108-amrs-46-acrs-replace-manual-picking-high-density-asrs-automation-case-study/</loc>
     <lastmod>2026-07-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://13asrs.com/case/chemical-pallet-asrs-unmanned-forklift-rgv-stacker-crane-case/</loc>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1033,6 +1111,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://13asrs.com/case/printing-warehouse-asrs-retrofit-1280-pallet-positions-case/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://13asrs.com/case/solar-industry-smart-warehouse-4-automated-logistics-projects-pv-manufacturing/</loc>
     <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
@@ -1045,8 +1129,20 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://13asrs.com/case/stationery-factory-smart-warehouse-upgrade-amr-robot-sorting/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://13asrs.com/case/tomato-paste-canned-tomato-production-line-fully-automated-food-processing-filling-packaging-asrs-system/</loc>
     <lastmod>2026-07-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://13asrs.com/case/wall-mounted-flying-bin-asrs-wallbot-case-sliding-contact-power/</loc>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>

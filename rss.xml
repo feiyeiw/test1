@@ -5,13 +5,125 @@
     <link>https://13asrs.com/</link>
     <description>Latest industrial automation blog posts, case studies, and news from 13ASRS.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 16:19:23 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 17:03:06 GMT</lastBuildDate>
     <atom:link href="https://13asrs.com/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>ABC Analysis and SKU Velocity Slotting for High-SKU Warehouses</title>
+      <link>https://13asrs.com/blog/abc-analysis-sku-velocity-slotting-high-sku-warehouses/</link>
+      <guid isPermaLink="true">https://13asrs.com/blog/abc-analysis-sku-velocity-slotting-high-sku-warehouses/</guid>
+      <description>How to calculate SKU velocity for ABC analysis, avoid unit-vs-line confusion, set re-slotting rules and apply ABC in AMR and goods-to-person warehouses.</description>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>AGV vs AMR in Warehouses: Choosing Mobile Robots for Pallet Transport and ASRS</title>
+      <link>https://13asrs.com/blog/agv-vs-amr-warehouse-pallet-transport-asrs-handover-guide/</link>
+      <guid isPermaLink="true">https://13asrs.com/blog/agv-vs-amr-warehouse-pallet-transport-asrs-handover-guide/</guid>
+      <description>Compare AGV vs AMR in warehouses by navigation, obstacle rerouting, pallet interfaces, WMS integration and how to read a 35% efficiency claim.</description>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Bin Pool Sizing and Real-Time WMS Bin Tracking for Large SKU Warehouses</title>
+      <link>https://13asrs.com/blog/bin-pool-sizing-real-time-wms-bin-tracking-warehouse/</link>
+      <guid isPermaLink="true">https://13asrs.com/blog/bin-pool-sizing-real-time-wms-bin-tracking-warehouse/</guid>
+      <description>Size physical tote and bin pools separately from rack locations and design event-driven WMS bin tracking for high-SKU goods-to-person warehouses.</description>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>How to Estimate Pallet Storage Capacity from Building Length and Clear Height</title>
+      <link>https://13asrs.com/blog/estimate-pallet-storage-capacity-building-length-clear-height/</link>
+      <guid isPermaLink="true">https://13asrs.com/blog/estimate-pallet-storage-capacity-building-length-clear-height/</guid>
+      <description>Calculate pallet rack positions from building length and clear height using bays, levels and aisle faces, with an illustrative 1,280-position example.</description>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Single-Deep vs Double-Deep Stacker Cranes: How to Choose for an ASRS Project</title>
+      <link>https://13asrs.com/blog/single-deep-vs-double-deep-stacker-cranes-selection-guide/</link>
+      <guid isPermaLink="true">https://13asrs.com/blog/single-deep-vs-double-deep-stacker-cranes-selection-guide/</guid>
+      <description>Compare single-deep and double-deep stacker cranes for ASRS by selectivity, aisle density, cycle time, SKU fit and WMS pairing rules before choosing.</description>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Sliding Contact Power vs Battery Power for Warehouse Robots: 24/7 Duty Planning</title>
+      <link>https://13asrs.com/blog/sliding-contact-power-vs-battery-power-warehouse-robots-24-7/</link>
+      <guid isPermaLink="true">https://13asrs.com/blog/sliding-contact-power-vs-battery-power-warehouse-robots-24-7/</guid>
+      <description>Compare sliding contact conductor power and battery charging for warehouse robots with illustrative fleet sizing math for 24/7 duty cycles.</description>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>How to Calculate Sorting and Packing Workstation Capacity in an Automated Warehouse</title>
+      <link>https://13asrs.com/blog/sorting-packing-workstation-capacity-calculation-warehouse-automation/</link>
+      <guid isPermaLink="true">https://13asrs.com/blog/sorting-packing-workstation-capacity-calculation-warehouse-automation/</guid>
+      <description>Calculate sorting and packing station capacity from bins/h targets, cycle time and utilization with illustrative 16-station and 1,500-bin/h examples.</description>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Two-Way vs Four-Way Pallet Shuttles: ASRS Layout, Density and Throughput</title>
+      <link>https://13asrs.com/blog/two-way-vs-four-way-pallet-shuttle-asrs-layout-throughput/</link>
+      <guid isPermaLink="true">https://13asrs.com/blog/two-way-vs-four-way-pallet-shuttle-asrs-layout-throughput/</guid>
+      <description>Compare two-way and four-way pallet shuttles in ASRS by rail layout, lane dedication, cross tracks, lift bottlenecks and throughput scaling.</description>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Unmanned Forklifts vs RGV vs Chain Conveyors: Choosing Pallet Infeed Equipment for ASRS</title>
+      <link>https://13asrs.com/blog/unmanned-forklift-vs-rgv-vs-chain-conveyor-pallet-asrs-infeed/</link>
+      <guid isPermaLink="true">https://13asrs.com/blog/unmanned-forklift-vs-rgv-vs-chain-conveyor-pallet-asrs-infeed/</guid>
+      <description>Compare unmanned forklifts, RGVs and chain conveyors for pallet ASRS infeed by route geometry, pallet bottoms, throughput, buffers and layout flexibility.</description>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Wall-Mounted Rail Bin Robots and Floor AMRs: How Hybrid Tote Automation Works</title>
+      <link>https://13asrs.com/blog/wall-mounted-rail-bin-robots-floor-amrs-hybrid-tote-automation/</link>
+      <guid isPermaLink="true">https://13asrs.com/blog/wall-mounted-rail-bin-robots-floor-amrs-hybrid-tote-automation/</guid>
+      <description>Design hybrid tote automation with wall-mounted rail bin robots and floor AMRs: handover buffers, double-deep access and flow matching.</description>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>WMS Putaway Strategies: How Dynamic Storage Location Assignment Works</title>
+      <link>https://13asrs.com/blog/wms-putaway-dynamic-storage-location-assignment-strategies/</link>
+      <guid isPermaLink="true">https://13asrs.com/blog/wms-putaway-dynamic-storage-location-assignment-strategies/</guid>
+      <description>Learn how WMS dynamic storage location assignment works using inventory status, product category, throughput priority and storage strategy.</description>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>15,000-SKU Automated Warehouse Case: 180+ Bin Robots and 16 Sorting Stations</title>
+      <link>https://13asrs.com/case/15000-sku-bin-robot-warehouse-16-sorting-stations-case/</link>
+      <guid isPermaLink="true">https://13asrs.com/case/15000-sku-bin-robot-warehouse-16-sorting-stations-case/</guid>
+      <description>8,000 sqm warehouse with 180+ bin robots, 80,000 bin locations, 16 sorting stations, 1,500 bins/h flow and 99.9% accuracy reported.</description>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Chemical Pallet ASRS Case: Unmanned Forklifts, RGV Transfer and Stacker Cranes</title>
+      <link>https://13asrs.com/case/chemical-pallet-asrs-unmanned-forklift-rgv-stacker-crane-case/</link>
+      <guid isPermaLink="true">https://13asrs.com/case/chemical-pallet-asrs-unmanned-forklift-rgv-stacker-crane-case/</guid>
+      <description>Chemical pallet ASRS case linking robot palletizing, unmanned forklifts, RGV transfer and stacker cranes, with reported density gains explained.</description>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>AMR Goods-to-Person Picking Case: Mobile Robots and WMS Scheduling</title>
       <link>https://13asrs.com/case/mobile-shelf-amr-goods-to-person-picking-case-study/</link>
       <guid isPermaLink="true">https://13asrs.com/case/mobile-shelf-amr-goods-to-person-picking-case-study/</guid>
       <description>AMR goods-to-person picking with mobile robots, WMS scheduling and sorting integration. Video reports +35% picking efficiency and 99.95% sorting accuracy.</description>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Printing Warehouse ASRS Retrofit: 1,280 New Pallet Locations in a 55m Building</title>
+      <link>https://13asrs.com/case/printing-warehouse-asrs-retrofit-1280-pallet-positions-case/</link>
+      <guid isPermaLink="true">https://13asrs.com/case/printing-warehouse-asrs-retrofit-1280-pallet-positions-case/</guid>
+      <description>Printing warehouse retrofit with 2 single-deep stacker cranes and 1,280 new pallet locations in a 55m by 11.5m building, as reported.</description>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Stationery Factory Smart Warehouse Upgrade: AMR Transport and Robot Sorting</title>
+      <link>https://13asrs.com/case/stationery-factory-smart-warehouse-upgrade-amr-robot-sorting/</link>
+      <guid isPermaLink="true">https://13asrs.com/case/stationery-factory-smart-warehouse-upgrade-amr-robot-sorting/</guid>
+      <description>Smart warehouse upgrade for a stationery factory using mobile robot handling, robot arm carton sorting and WMS scheduling across inbound, storage and outbound.</description>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Wall-Mounted Flying Bin ASRS Case: 24/7 Sliding Contact Power and AGV Tandem</title>
+      <link>https://13asrs.com/case/wall-mounted-flying-bin-asrs-wallbot-case-sliding-contact-power/</link>
+      <guid isPermaLink="true">https://13asrs.com/case/wall-mounted-flying-bin-asrs-wallbot-case-sliding-contact-power/</guid>
+      <description>WALLBOT flying bin case with 180 bins/h, 50 kg per bin, double-deep picking, sliding contact power and tandem AGVs, as reported.</description>
       <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
     </item>
     <item>

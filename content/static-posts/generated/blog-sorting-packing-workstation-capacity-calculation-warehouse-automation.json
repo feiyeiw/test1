@@ -1,0 +1,93 @@
+{
+  "fileName": "sorting-packing-workstation-capacity-calculation-warehouse-automation.html",
+  "urlSlug": "sorting-packing-workstation-capacity-calculation-warehouse-automation",
+  "contentType": "blog",
+  "title": "How to Calculate Sorting and Packing Workstation Capacity in an Automated Warehouse",
+  "summary": "Goods-to-person robots can bring bins to workstations at high speed, yet order output still depends on how fast sorting and packing stations process those bins. This guide shows how to convert hourly bin targets into per-station cycle times, account for utilization and breaks, size buffers with Little's Law and check packing bench ratios. All worked numbers are explicitly labeled illustrative.\n\nReference case note: The example uses publisher-disclosed figures from a bin warehouse reporting 1,500 outbound bins per hour, 16 sorting workstations and 2 packing areas, alongside 180+ bin robots and 80,000 bin locations. Those reference figures are publisher-reported, while cycle seconds and utilization rates used in calculations are illustrative assumptions.",
+  "coverImage": "images/uploads/blog-sorting-workstation-capacity-cover.jpg",
+  "country": "",
+  "countryLabel": "",
+  "industry": "all-industries",
+  "industryLabel": "All Industries",
+  "functionCategory": "warehouse-automation",
+  "functionLabel": "Warehouse Automation",
+  "application": "warehouse-storage",
+  "applicationLabel": "Warehouse & Storage",
+  "solution": "asrs",
+  "solutionLabel": "ASRS / Automated Storage & Retrieval Systems",
+  "blogCategory": "design-guides",
+  "blogCategoryLabel": "Design Guides",
+  "category": "Design Guides",
+  "youtubeUrl": "https://youtu.be/VNkFlB_bNT4",
+  "author": "13ASRS",
+  "date": "2027-01-01",
+  "tocEnabled": true,
+  "seoTitle": "Sorting and Packing Workstation Capacity Calculation | 13ASRS",
+  "seoDescription": "Calculate sorting and packing station capacity from bins/h targets, cycle time and utilization with illustrative 16-station and 1,500-bin/h examples.",
+  "keywords": [
+    "sorting station capacity calculation",
+    "packing workstation sizing",
+    "goods-to-person workstation throughput",
+    "bins per hour per station",
+    "Little law warehouse buffer",
+    "sorting packing ratio ASRS"
+  ],
+  "technology": [
+    "Cycle time decomposition: Break a workstation cycle into bin arrival and release, item scan and pick or sort, verification scan, container placement, label print and apply, packing seal and exception handling so improvement targets the slowest element.",
+    "Utilization planning factor: Distinguish mechanical availability of equipment from human effective utilization over a shift including breaks, training, housekeeping and small stops. Model both explicitly instead of hiding both inside a single fudge factor.",
+    "Parallel work inside a station: Two operators working simultaneously at one station do not always double output because they may wait on the same screen, scanner or bin presentation position. Measure operator-level cycle overlap.",
+    "Robot delivery interface time: Time for a robot to arrive, position under or beside the workstation, exchange a tote or rack and depart must be overlapped or budgeted in the station layout; poor interface design leaves workers waiting on robots.",
+    "WIP and bin pool coupling: Every tote or bin sitting in a sorting or packing buffer is a bin unavailable in active storage or retrieval circulation. Workstation buffers and the bin pool budget must be calculated together.",
+    "Data feedback from WMS and station software: Track actual seconds per order line and per bin by station over shifts so initial illustrative assumptions are replaced with measured distributions including 95th percentile tail times."
+  ],
+  "challenge": "In manual picking, workers travel to the shelves, so adding workers increases travel congestion before adding proportional output. Goods-to-person automation removes most travel by bringing bins to fixed workstations. Ironically, that success makes workstation cycle time more critical, not less: once robots deliver bins at 30 or 40 second intervals, a slow scan or awkward pack bench becomes the pacing bottleneck for the whole zone.\n\nBuyers often size workstations by dividing a target hourly figure by the number of stations and stopping there. That ignores two realities. First, people and machines do not run at 100 percent effective utilization for a full shift once breaks, label roll changes, replenishment exceptions and short stoppages are included. Second, sorting and packing are not always the same task. Sorting groups items to order containers or chutes, while packing includes void fill, box closing, label application, weighing and outbound sorting. Treating both as one identical cycle time hides the real bottleneck.\n\nA further ambiguity appears in marketing descriptions. A published figure such as 16 sorting workstations and 2 packing areas tells you there are 16 discrete sorting stations, but 2 packing areas may each be a physical zone containing several packing benches or semi-automatic pack stations. Before sizing equipment, confirm bench counts inside each area. You can see the reference project details in our 15,000-SKU bin robot case and compare another robot-to-station mix in our 536 bins per hour mega warehouse case.",
+  "solutionDetail": "The foundation of station sizing is effective cycle time and target utilization. Effective throughput per station in units or bins per hour is computed as hourly rate at theoretical cycle time multiplied by planning utilization factor. If a task takes T seconds per unit of work, theoretical capacity is 3600 divided by T. Multiplying by a realistic utilization factor U (for example 0.70 to 0.80 for manual workstation planning, which is an illustrative planning range rather than a universal rule) gives an expected sustainable rate.\n\nAlternatively, work backward from demand. Divide total required hourly processing load by number of parallel stations to get required load per station per hour, then convert to an allowed average cycle time using target utilization: T_allowed = 3600 times U divided by load per station. If calculated cycle time from real motion studies is shorter than T_allowed, the station has capacity margin. If longer, you must add stations, improve ergonomics or automate steps.\n\nAfter cycle time math comes buffer math. Stations alternate between busy and starved moments even when average arrival rate matches capacity. Buffers between robot delivery points, sorting chutes and packing benches absorb short-term mismatch. Little's Law states that average WIP inventory in a stable system equals arrival rate multiplied by average time spent in the system. A one-hour buffer for 1,500 bins per hour implies a large physical footprint and large WIP capital sitting on the floor; buffers of a few minutes plus dynamic wave release usually cost less than building giant accumulators.\n\nFinally, model packing separately from sorting. Count sort-to-pack coupling: how many sorted totes or orders must be closed, boxed and labeled per hour, how many packing benches or automated pack machines are inside each packing area, and what percentage of orders trigger exception handling such as oversize items or manual repack. Our warehouse throughput and cycle time guide explains similar logic for crane aisles, and our bin pool sizing and WMS tracking guide explains how totes in buffer affect bin pool demand.",
+  "layoutWorkflow": "Use the following step-by-step procedure with your own time studies and order profile data. The numbers in brackets reference the disclosed bin warehouse figures purely as an illustrative calculation template.\n\nStep 1: Define the workload unit. Decide whether you are calculating bins delivered per hour, order lines processed per hour or completed parcels packed per hour. Those three units are not interchangeable. In the reference case, the published figure is 1,500 bins per hour outbound and 1,500 bins per hour inbound.\n\nStep 2: Calculate simple average load per disclosed sorting station. Dividing 1,500 outbound bins per hour by 16 sorting workstations yields 93.75 bins per station per hour. At 100 percent nonstop running that corresponds to 3600 divided by 93.75, or 38.4 seconds per bin.\n\nStep 3: Apply a realistic utilization factor. At an illustrative 75 percent target utilization, sustainable capacity of 93.75 bins per hour requires an average effective work cycle of 0.75 times 38.4, which is 28.8 seconds of active touch or cycle work per bin, with the remaining 9.6 seconds per cycle available for pauses, micro-delays and utilization allowance. Equivalently, a station with a measured average cycle time of 28.8 seconds running at 75 percent effective utilization produces 93.75 units per hour. State clearly which definition of cycle time your team uses so you do not multiply or divide utilization twice.\n\nStep 4: Model packing bench requirements from order and parcel output, not only bin count. Suppose illustratively that each outbound bin passing sorting supports an average of 2 order parcels (assumed value). That would create an illustrative 3,000 parcels per hour leaving sorting. If each packing bench sustains an illustrative 90 parcels per hour after breaks and label changes, you would need about 34 parallel benches (3,000 divided by 90 = 33.3, rounded up). That immediately shows why confirming how many benches sit inside the 2 reported packing areas is critical.\n\nStep 5: Simulate or spreadsheet-validate wave peaks, inbound and outbound overlap, robot travel queues and station availability, then size accumulation buffers from queueing behavior rather than adding benches blindly.",
+  "results": [
+    "Reference sorting load (derived from publisher figures): 1,500 outbound bins per hour divided by 16 sorting workstations equals an average of 93.75 bins per station per hour.",
+    "Illustrative cycle times at that average load: 38.4 seconds per bin at 100 percent nonstop rate, or 28.8 seconds of active cycle work at 75 percent utilization as explained above. Both values are arithmetic illustrations, not measured project cycle times.",
+    "Packing area caution: The 2 packing areas reported in the source cannot be treated as 2 packing benches. Capacity models must use verified bench or machine counts and measured parcels per hour per bench.",
+    "Buffer sizing trade-off: Doubling downstream buffer time absorbs longer upstream fluctuations but increases tote pool size and physical floor space. Use Little's Law to make that trade-off visible before building hardware.",
+    "Practical next check: Pair workstation calculations with conveyor or robot fleet cycle models and system capex planning. Our ASRS cost guide shows where workstation hardware and software integration sit in total project budget."
+  ],
+  "equipmentList": [
+    "Sorting workstations with bin presentation positions, operator screens, barcode scanners and sort destination indicators or put-to-light modules.",
+    "Packing benches or semi-automatic packing stations with carton erectors, tape sealers, label printers and checkweighers as required.",
+    "Goods-to-person robot delivery interfaces with defined docking clearances and tote release sensors.",
+    "Accumulation buffers and chute or conveyor lanes between sorting stations and packing areas.",
+    "Exception handling benches for barcode failures, damaged items, oversize goods and returns reconciliation.",
+    "WMS and workstation execution software distributing tasks, logging cycle timestamps and tracking order-bin-item bindings."
+  ],
+  "contentHtml": "<h2>Avoiding the Utilization Double-Count Trap</h2>\n<p>Spreadsheet models often go wrong because analysts apply utilization twice in opposite directions. Here is a clean, unambiguous convention. Define active cycle time C_active as the time an operator or machine is actively performing work steps on one bin or order. Then maximum theoretical output per hour is 3600 divided by C_active. Expected sustained output per hour is that theoretical output multiplied by utilization U, where U already accounts for breaks and small interruptions.</p>\n<p>In our illustration above, dividing 3,600 by 93.75 gives 38.4 seconds, which is the average clock time per bin available at 100 percent utilization. Multiplying 38.4 by 0.75 gives 28.8 seconds of active work time per bin. Both statements describe the same relationship; just do not multiply 38.4 by 0.75 and then treat 28.8 as clock time available. Keeping one formula and documenting every symbol prevents hours of review confusion.</p>\n\n<h2>Designing for Peak Waves Instead of Daily Averages</h2>\n<p>A warehouse shipping 60,000 bins in a ten-hour shift averages 6,000 bins per hour on paper, yet courier cut-offs can compress half of daily volume into a three-hour wave. Sizing stations for daily average leaves stations hopelessly backed up during peak waves and idle outside them. Conversely, sizing every station for the absolute highest one-hour spike can create expensive idle capital all year.</p>\n<p>A disciplined approach is to size core station count for a defined high-percentile demand scenario (for example peak week average hour, an illustrative planning target), hold overflow flexibility through cross-trained staff or flexible station assignments, and use WMS wave or batch release limits so robots do not dump unlimited bins into a station buffer faster than downstream benches can clear them.</p>\n\n<h2>How Sorting and Packing Ratios Should Be Set</h2>\n<p>There is no universal rule that says four sorting stations always require one packing station. The right ratio comes from dividing parcel completion workload by sort workload. If orders average many lines per parcel, a sorting stage spends significant time consolidating multiple bins into order totes, while packing spends time boxing and labeling a comparatively smaller number of parcels. If single-line orders dominate, packing or bagging can rival or exceed sorting load.</p>\n<p>Product geometry changes the ratio too. Soft apparel or light stationery can flow into automated bagging machines, whereas mixed metal spare parts need protective dunnage and manual boxing. Test packing ergonomics with real product samples and real carton sizes before locking station counts. Our goods-to-person picking explainer and CTU goods-to-person case show additional station configurations, and our ASRS workflow design guide places workstations in the wider material flow.</p>\n\n<h2>Frequently Asked Questions</h2>\n<p><strong>Is 1,500 bins per hour inbound added to 1,500 bins per hour outbound to size sorting stations?</strong> Not automatically. Inbound bins may go straight into storage or through separate induction and replenishment stations rather than through order sorting workstations. Size each physical station group by the actual flow path passing through it.</p>\n<p><strong>How do I account for robot delivery delays in station capacity?</strong> Measure bin starvation time at stations separately from operator cycle time. If a station has a 25-second active work cycle but sits idle waiting for a robot for 15 seconds per bin, adding faster workers will not increase output until robot or queue dispatch changes.</p>\n<p><strong>Should I buy automatic packing machines or manual benches?</strong> Compare product size variability and order mix. High standardization favors semi-automatic or automatic packing equipment; highly variable parcel shapes often favor flexible manual or assisted packing benches. Both options belong in our cost guide framework for ROI comparison.</p>\n\n<h2>Conclusion / Next Step</h2>\n<p>Reliable workstation sizing starts by separating bins per hour from parcels per hour, verifying actual bench counts inside named areas, applying a single transparent utilization formula and sizing buffers with Little's Law. To review a station capacity model for your project, contact 13ASRS with your bin flow rates, average order lines per order and time study data.</p>",
+  "projectImages": [],
+  "relatedProjects": [
+    {
+      "title": "Goods-to-Person CTU Warehouse: Replace Manual Picking Completely?",
+      "href": "/case/goods-to-person-ctu-warehouse-replace-manual-picking-completely/"
+    },
+    {
+      "title": "536 Bins/Hour Mega Warehouse Automation Case | 33 ACR + 18 AMR",
+      "href": "/case/536-bins-hour-mega-warehouse-automation-case-33-acr-18-amr-intelligent-asrs-system/"
+    },
+    {
+      "title": "4-Aisle Mini Load ASRS Warehouse | High SKU Automated Storage and Goods-to-Person Picking",
+      "href": "/case/4-aisle-mini-load-asrs-warehouse-high-sku-automated-storage-and-goods-to-person-picking-solution/"
+    }
+  ],
+  "relatedSolutions": [
+    {
+      "title": "How to Calculate ASRS Throughput: Stacker Crane Cycle Time and Dual Command",
+      "href": "/blog/how-to-calculate-asrs-throughput-stacker-crane-cycle-time-and-dual-command/"
+    },
+    {
+      "title": "Goods-to-Person Picking System Explained",
+      "href": "/blog/goods-to-person-picking-system-explained-how-automated-warehouses-improve-order-efficiency/"
+    },
+    {
+      "title": "How Much Does a Complete ASRS Warehouse System Cost?",
+      "href": "/blog/how-much-does-a-complete-asrs-warehouse-system-cost/"
+    }
+  ],
+  "coverLinkTarget": "",
+  "coverLinkAlt": "How to Calculate Sorting and Packing Workstation Capacity in an Automated Warehouse"
+}

@@ -1,0 +1,95 @@
+{
+  "fileName": "printing-warehouse-asrs-retrofit-1280-pallet-positions-case.html",
+  "urlSlug": "printing-warehouse-asrs-retrofit-1280-pallet-positions-case",
+  "contentType": "case",
+  "title": "Printing Warehouse ASRS Retrofit: 1,280 New Pallet Locations in a 55m Building",
+  "summary": "An existing printing warehouse upgraded into an automated high-bay storage system inside a building 55 meters long and 11.5 meters high. The publisher reports two single-deep stacker cranes, 1,280 additional pallet locations without expanding the building footprint, and a six-month contract-to-delivery period, with other warehouse areas continuing normal operation during construction.\n\nNote on Figures: building dimensions, pallet position count, crane count, delivery duration and non-stop operation statements are taken from the publisher video, description and on-screen captions. Floor area, clear height loss under sprinklers or lighting, pallet weight and rack bay pitch were not published, so illustrative layout math in this case is clearly labeled and should not be read as a verified as-built drawing.",
+  "coverImage": "images/uploads/printing-warehouse-asrs-retrofit-cover.jpg",
+  "country": "",
+  "countryLabel": "",
+  "industry": "packaging-printing",
+  "industryLabel": "Packaging & Printing",
+  "functionCategory": "warehouse-automation",
+  "functionLabel": "Old Warehouse Retrofit",
+  "application": "warehouse-storage",
+  "applicationLabel": "Pallet ASRS Retrofit",
+  "solution": "asrs",
+  "solutionLabel": "ASRS / Automated Storage & Retrieval Systems",
+  "category": "ASRS / Automated Storage & Retrieval Systems",
+  "youtubeUrl": "https://youtu.be/a71siTrKxJk",
+  "author": "13ASRS",
+  "date": "2027-01-01",
+  "tocEnabled": true,
+  "seoTitle": "Printing Warehouse ASRS Retrofit Case | 1,280 Pallets | 13ASRS",
+  "seoDescription": "Printing warehouse retrofit with 2 single-deep stacker cranes and 1,280 new pallet locations in a 55m by 11.5m building, as reported.",
+  "keywords": [
+    "printing warehouse automation",
+    "old warehouse ASRS retrofit",
+    "1280 pallet positions",
+    "single-deep stacker crane retrofit",
+    "55m warehouse high-bay ASRS",
+    "brownfield warehouse automation"
+  ],
+  "technology": [
+    "Two single-deep stacker cranes: The publisher states two single-deep stacker cranes handle the ASRS aisles. Single-deep configuration stores one pallet depth per rack side and avoids deep-lane retrieval shuffling.",
+    "Telescopic fork carriage mechanism: Close-up footage shows a yellow crane load carriage with telescopic forks extending toward pallet loads between rack beams, enabling fork reach into both sides of the aisle.",
+    "Blue and orange narrow-aisle pallet racking: Tall rack bays rise within the 11.5 meter building height, converting vertical building space into pallet storage levels above normal floor-stack height.",
+    "WMS and real-time pallet tracking: The publisher states every pallet is tracked in real time, with inbound, storage and outbound handled automatically through integrated software and hardware.",
+    "55m by 11.5m building envelope utilization: Publisher-disclosed building length and height form the fixed geometric boundary inside which the 1,280 new positions are fitted.",
+    "Controlled construction phasing: Six-month contract-to-delivery timeline and continued operation in other warehouse zones are stated by the source, implying partition and cutover planning alongside mechanical installation."
+  ],
+  "challenge": "Printing and packaging plants store a mixture of bulky paper or board inputs, printed semi-finished pallets and finished cartons that cannot always be crushed or over-stacked. In an older warehouse building, floor stacking and conventional wide-aisle racks waste vertical height while consuming aisle space that grows with every forklift route added.\n\nReplacing an old warehouse from scratch is rarely an option for a working plant. Land next to the building may not be available, permits for a new building take time, and shutting down warehouse operations for months interrupts press or converting schedules. The project described in the video is explicitly framed as an old warehouse upgrade inside existing building boundaries: 55 meters of building length and 11.5 meters of height had to be turned into higher storage capacity.\n\nA second operational constraint is continuous business activity. The original cover caption states operation not affected during construction, and narration states the other areas of the warehouse operated normally during the build. For brownfield automation projects, the installation schedule is often just as important as the final rack count. Our guide to automating a warehouse without stopping production discusses the general phasing logic behind this kind of constraint.",
+  "solutionDetail": "The core solution is a pallet ASRS fitted inside the existing envelope using two single-deep stacker cranes rather than a sprawling multi-system installation. Single-deep cranes store one pallet deep on each side of the aisle, which keeps rack faces open and preserves direct access to pallets without deep-lane reshuffling.\n\nFootage shows yellow stacker crane carriages and telescopic fork assemblies operating between blue and orange pallet racks, and aisle shots show tall narrow rack faces extending upward inside a confined building width. Two stacker cranes mean two working aisles served by dedicated crane units, each performing aisle storage and retrieval cycles.\n\nReal-time pallet tracking and automated inbound, storage and outbound handling are explicitly stated by the publisher. For a printing warehouse, pallet identity matters because paper board lots, print job batches and customer-specific finished cartons must not be mixed on an unlabeled floor stack. WMS-assigned locations allow stock to be stored according to system logic while the rack hardware simply executes physical storage.\n\nSoftware and hardware integration is listed as part of the scope. Retrofitting inside an existing building also brings civil and interface work that new-build sites do not face in the same way: verifying floor flatness and slab loading for tall racks and crane rails, checking column positions, lighting clearance, sprinkler clearances and roof steelwork. A complete ASRS cost and integration guide should budget these brownfield checks early.",
+  "layoutWorkflow": "The source reports a six-month period from contract to delivery and states that construction did not interrupt normal operation in other warehouse areas. The delivery and construction phases described in or implied by this kind of retrofit can be understood as a sequence of controlled zones.\n\nFirst comes survey and layout engineering on the 55 meter by 11.5 meter building volume. Rack row layout, two aisle positions, crane rail centerlines and transfer station interfaces are fixed around existing columns, doors and active warehouse zones. Isolating the construction zone with physical barriers and controlled access keeps ongoing warehouse traffic away from crane assembly areas.\n\nSecond is rack and stacker crane installation inside the isolated envelope. Telescopic fork close-ups in the footage show the load-handling mechanism aligned with rack beams and yellow pallets. Rail alignment, rack plumb tolerances and load-profile tolerances all have to be commissioned together so cranes can reach every upper slot reliably.\n\nThird is software integration and cutover. Pallets are registered in the WMS, assigned storage locations and transitioned from manual inventory records to system-directed inbound and outbound transactions. Moving stock into the new racks zone by zone avoids needing to empty and refill the entire warehouse in one weekend.\n\nOnce operational, inbound pallets are identified, placed into storage by the two single-deep stacker cranes, tracked in real time and retrieved for outbound dispatch. Adding 1,280 pallet positions inside the same building envelope increases capacity without adding roof area. Buyers comparing pallet handling alternatives in dense buildings can also review our pallet shuttle ASRS with cross-layer lift case and stacker crane plus four-way shuttle hybrid case.",
+  "results": [
+    "Reported 1,280 additional pallet locations: Added inside the existing building without expanding the building footprint, as stated by the publisher.",
+    "Building volume used: Publisher-disclosed 55 meter length and 11.5 meter height. Simple floor area of that envelope is 632.5 square meters (55 x 11.5), an arithmetic figure only; 1,280 positions over 632.5 square meters averages roughly 2.03 pallet positions per square meter of building footprint, including aisles and structure.",
+    "Equipment count: 2 single-deep stacker cranes stated by the publisher. Dividing 1,280 positions equally by two aisles gives an illustrative 640 positions per aisle, though exact left and right bay distribution is not published.",
+    "Reported delivery period: 6 months from contract to delivery shown on the source cover caption.",
+    "Operational continuity: The source states warehouse operation was not affected during construction and other warehouse areas continued operating normally.",
+    "Traceability improvement: Real-time pallet tracking and full inbound, storage and outbound automation are stated by the publisher as replacing manual handling and tracking."
+  ],
+  "equipmentList": [
+    "2 single-deep stacker cranes with telescopic fork load-handling assemblies.",
+    "High-bay narrow-aisle pallet racking fitted within the existing 55m long, 11.5m high building.",
+    "Crane aisle rails and transfer or conveyor interfaces connecting storage aisles to inbound and outbound points.",
+    "Warehouse Management System (WMS) for real-time pallet tracking, location assignment and inbound, storage and outbound automation.",
+    "Integrated machine and control hardware linking stacker crane drives, position sensing and safety interlocks with WCS and WMS.",
+    "Physical construction isolation and phased cutover arrangements allowing other warehouse areas to keep operating."
+  ],
+  "contentHtml": "<h2>Why Retrofits Are Measured Against the Building Envelope</h2>\n<p>In a greenfield warehouse you design racks and aisles first and size the building around them. In a brownfield project the building comes first. Length, column grid, roof truss height, door locations and active floor zones are fixed constraints. Here the publisher gives two clean geometric inputs: 55 meters of length and 11.5 meters of height.</p>\n<p>Eleven and a half meters of building height does not mean 11.5 meters of rack height. Buyers should always subtract space for roof structure, lighting fixtures, sprinkler clearances and the lowest pallet above floor level. Likewise, 55 meters of length must accommodate aisle transfer stations or end-of-aisle clearances so stacker cranes can accelerate and decelerate safely. To see how an envelope translates into rack rows, bays and levels, read our guide on estimating pallet storage capacity from building dimensions.</p>\n\n<h2>Why Two Single-Deep Cranes Fit a Retrofit</h2>\n<p>With two single-deep stacker cranes, each crane serves one aisle with direct access to the pallet positions on either side. That makes inventory access predictable: retrieving a pallet does not require moving a blocking pallet in front of it. In a printing warehouse where different paper stocks or customer orders are called in mixed sequence, direct single-deep access is often worth more than the extra positions of double-deep storage.</p>\n<p>Single-deep is not always the densest choice, so it helps to compare the trade-off explicitly. If you have very few SKUs and large batch quantities per SKU, double-deep storage can pack more pallets into fewer rack faces. Our dedicated single-deep versus double-deep stacker crane comparison explains when the extra density outweighs reduced selectivity.</p>\n\n<h2>What Six Months Contract to Delivery Implies</h2>\n<p>Six months from contract to delivery is stated on the original video cover. Buyers should read a delivery window together with what happens inside that window: site measurement, rack and crane manufacturing, control panel and software configuration, transport, installation, commissioning and trial running. Delivery of major hardware to site is not identical to production release at full performance, so contract milestones should define factory acceptance tests and site acceptance tests explicitly.</p>\n<p>The claim that operation was not affected during construction also deserves milestone definition. Usually it means adjacent warehouse zones stayed open while the retrofit bay was isolated, followed by cutover steps that were planned around live stock movement. Our phased warehouse automation guide and ASRS testing laboratory case explain why pre-installation validation reduces on-site surprises.</p>\n\n<h2>Protecting Capacity Claims with Clean Input Data</h2>\n<p>1,280 new pallet positions is only meaningful if every position is usable for your real pallets. Overhanging stretch wrap, pallet repair timbers or heavy paper roll loads can force wider clearances than a nominal rack brochure assumes. Before freezing rack bay widths, measure your heaviest and widest pallet lot and specify maximum load mass including pallet weight.</p>\n<p>Software integration with existing ERP or production planning is another hidden critical path. Inbound from printing or converting lines may arrive by job number rather than by generic SKU code. Real-time pallet tracking in WMS works best when lot and job attributes are carried with the pallet ID from receiving through storage to dispatch. Our ASRS warehouse design guide lists the master data fields buyers should prepare early, and our high-bay stacker crane case shows related aisle equipment configurations.</p>\n\n<h2>Frequently Asked Questions</h2>\n<p><strong>Where is the project located?</strong> On-screen Chinese captions in the source footage refer to a leading printing enterprise, an old warehouse upgraded to an automated warehouse, and Shanghai, China. This case focuses on the published engineering figures rather than customer identity.</p>\n<p><strong>How many pallets fit in 55 meters of length?</strong> It depends on rack direction, bay pitch and aisle transfer space. Using our illustrative pallet capacity estimation method, you can calculate bay counts along a row and levels from clear height, but the exact 1,280-position layout requires the project rack drawing.</p>\n<p><strong>Is single-deep storage good for high SKU counts?</strong> Yes, because every pallet position has direct aisle access without pulling out a front pallet. For a comparison of mobile picking robots in high SKU environments, see our mobile AMR goods-to-person case.</p>\n\n<h2>Conclusion / Next Step</h2>\n<p>This printing warehouse retrofit shows that meaningful pallet capacity gains are possible inside an existing building when rack geometry, two single-deep stacker cranes, WMS tracking and phased construction are planned together. If you have an older warehouse with unused height, contact 13ASRS with your building length, clear height and pallet specifications for a retrofit assessment.</p>",
+  "projectImages": [
+    "images/uploads/printing-stacker-crane-fork-carriage.jpg | Yellow single-deep stacker crane telescopic fork carriage handling pallets between blue and orange rack beams.",
+    "images/uploads/printing-stacker-crane-high-aisle.jpg | Narrow high-bay aisle inside the retrofitted printing warehouse showing tall racks and crane structure."
+  ],
+  "relatedProjects": [
+    {
+      "title": "Heavy-Duty High-Bay ASRS | High-Speed Stacker Crane Cycle Time and Throughput",
+      "href": "/case/heavy-duty-high-bay-asrs-high-speed-stacker-crane-cycle-time-throughput/"
+    },
+    {
+      "title": "Pallet Shuttle ASRS with Cross-Layer Lift | Universal High-Density Warehouse Design",
+      "href": "/case/pallet-shuttle-asrs-cross-layer-lift-universal-high-density-warehouse-design/"
+    },
+    {
+      "title": "Stacker Crane + Four-Way Shuttle ASRS | Hybrid High-Density Pallet Warehouse",
+      "href": "/case/stacker-crane-four-way-shuttle-asrs-hybrid-high-density-pallet-warehouse/"
+    }
+  ],
+  "relatedSolutions": [
+    {
+      "title": "Phased Warehouse Automation: How to Automate Without Stopping Production",
+      "href": "/blog/phased-warehouse-automation-how-to-automate-without-stopping-production/"
+    },
+    {
+      "title": "How to Calculate ASRS Throughput: Stacker Crane Cycle Time and Dual Command",
+      "href": "/blog/how-to-calculate-asrs-throughput-stacker-crane-cycle-time-and-dual-command/"
+    },
+    {
+      "title": "ASRS Warehouse Design Guide 2026",
+      "href": "/blog/asrs-warehouse-design-guide-2026-how-ai-scheduling-systems-improve-1-000-operations-per-hour-efficiency/"
+    }
+  ],
+  "coverLinkTarget": "",
+  "coverLinkAlt": "Printing Warehouse ASRS Retrofit: 1,280 New Pallet Locations in a 55m Building"
+}

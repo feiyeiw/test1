@@ -1,0 +1,93 @@
+{
+  "fileName": "single-deep-vs-double-deep-stacker-cranes-selection-guide.html",
+  "urlSlug": "single-deep-vs-double-deep-stacker-cranes-selection-guide",
+  "contentType": "blog",
+  "title": "Single-Deep vs Double-Deep Stacker Cranes: How to Choose for an ASRS Project",
+  "summary": "Single-deep and double-deep stacker cranes both serve narrow-aisle pallet racking, but they make opposite trade-offs between direct pallet selectivity and storage density per aisle. This buyer guide compares reach geometry, aisle count, cycle time, SKU fit, rehandling logic and rack interface details, using a 1,280-position retrofit case as a practical reference.\n\nMethodology note: rack pitches, cycle times and position totals used in examples are explicitly labeled illustrative. Building and crane counts quoted from named case studies are cited as publisher-reported figures.",
+  "coverImage": "images/uploads/blog-single-vs-double-deep-cover.jpg",
+  "country": "",
+  "countryLabel": "",
+  "industry": "all-industries",
+  "industryLabel": "All Industries",
+  "functionCategory": "warehouse-automation",
+  "functionLabel": "Warehouse Automation",
+  "application": "warehouse-storage",
+  "applicationLabel": "Warehouse & Storage",
+  "solution": "asrs",
+  "solutionLabel": "ASRS / Automated Storage & Retrieval Systems",
+  "blogCategory": "buyer-guides",
+  "blogCategoryLabel": "Buyer Guides",
+  "category": "Buyer Guides",
+  "youtubeUrl": "https://youtu.be/a71siTrKxJk",
+  "author": "13ASRS",
+  "date": "2027-01-01",
+  "tocEnabled": true,
+  "seoTitle": "Single-Deep vs Double-Deep Stacker Cranes Guide | 13ASRS",
+  "seoDescription": "Compare single-deep and double-deep stacker cranes for ASRS by selectivity, aisle density, cycle time, SKU fit and WMS pairing rules before choosing.",
+  "keywords": [
+    "single deep vs double deep stacker crane",
+    "double-deep ASRS",
+    "double reach stacker crane",
+    "ASRS selectivity",
+    "stacker crane aisle density"
+  ],
+  "technology": [
+    "Single-deep telescopic fork assembly: Telescopic forks extend from the crane carriage to reach into one rack position on either side of the aisle, matching standard single-deep pallet rack beams.",
+    "Double-deep extended-stroke forks: Longer-stroke or double-reach telescopic fork assemblies reach beyond an outer pallet to place or retrieve an inner pallet position, requiring precise fork alignment and load stability.",
+    "Double-deep rack support structure: Support beams or rails for inner positions set further back in the rack, increasing rack structural depth and requiring consistent pallet bottom support geometry.",
+    "Load profile and clearance checking: Double-deep operation magnifies the cost of load overhang because an oversized outer pallet can obstruct fork passage to the inner position behind it. Automatic load contour checking at infeed is strongly recommended.",
+    "WMS location pairing and reservation logic: Software pairs compatible SKUs or lots into outer-inner positions and tracks inner/outer status so putaway can prefer outer spaces when inner space cannot be directly accessed.",
+    "Dual command scheduling impact: Both crane types benefit from combining an inbound putaway with an outbound retrieval in one aisle trip, which reduces empty return travel as explained in our throughput calculation guide."
+  ],
+  "challenge": "When planning a pallet ASRS, buyers face a fundamental space equation: every storage aisle consumes floor width that cannot hold rack pallets, yet every additional pallet stored behind another pallet adds an access constraint. Single-deep stacker cranes place or retrieve directly from the single rack position on each side of the aisle. Double-deep stacker cranes reach past an outer pallet to place or retrieve an inner pallet position, storing two pallets deep per rack face.\n\nOn paper double-deep sounds like an easy win because it can reduce aisle count for a given pallet target. In daily operations, however, inner pallets are blocked by outer pallets. If your warehouse stores 4,000 SKUs with one or two pallets per SKU, double-deep storage can force constant reshuffling of blocking pallets before orders can ship. Conversely, if you store 300 SKUs in 20-pallet lots, single-deep storage may add aisles you never needed and widen the building footprint.\n\nFork extension and clearance geometry also differ. Double-deep operation demands a longer telescopic stroke and more rack beam or aisle envelope clarity at deeper reach. Many buyers discover late that a double-deep concept cut rack count on a CAD drawing but failed peak-hour throughput or LIFO/FIFO stock rotation requirements. Our pallet shuttle versus stacker crane comparison and deep lane design guide cover neighboring architecture decisions.",
+  "solutionDetail": "A single-deep stacker crane has load handling forks that extend to serve one pallet position on the left rack face and one pallet position on the right rack face. Every pallet slot in the system is directly accessible from the aisle without moving another pallet first. This gives maximum inventory selectivity and clean support for random or FIFO stock rotation across large SKU catalogs.\n\nA double-deep stacker crane uses telescopic forks with extended stroke or a double-reach load handling mechanism to access the second (rear) position behind an outer position on each rack face. One aisle therefore serves four pallet positions across its width: two on the left (outer and inner) and two on the right (outer and inner). Compared with two single-deep rack faces, double-deep frontage packs more positions per rack line.\n\nThe storage penalty is access sequencing. A single-deep aisle can retrieve any pallet directly; a double-deep aisle must first retrieve or relocate the outer pallet whenever the target SKU is in the inner position and the outer position is occupied. Warehouse Management System (WMS) putaway and location pairing rules determine how often this blocking happens. Pairing two pallets of the same SKU in one outer-inner pair (known as twin or paired putaway) dramatically reduces wasted reshuffles for batch-oriented inventory.\n\nIn our printing warehouse ASRS retrofit case study, the publisher reports two single-deep stacker cranes delivering 1,280 new pallet locations inside a 55m long, 11.5m high building. Single-deep access suits a printing operation where different print lots and customer batches are retrieved in varied sequence. For bulk chemicals or ingredients, by contrast, our chemical pallet ASRS case shows another pallet handling chain where load geometry and throughput rule design.",
+  "layoutWorkflow": "Choosing between single-deep and double-deep works best as a six-step quantitative comparison on your own SKU and order data.\n\nFirst, calculate pallets per active SKU. Group SKUs by typical average pallet quantity held in stock. If a large share of SKUs regularly hold 2 or more pallets, double-deep pairing becomes practical. If most SKUs hold 1 pallet, double-deep storage suffers high outer-to-inner mismatch.\n\nSecond, model storage positions per unit of building length. For the same bay pitch and number of rack levels, a single-deep rack arrangement needs twice as many rack row faces (and therefore more aisles and floor width) to deliver a given number of positions compared with double-deep rack faces. Exact building width savings depend on aisle width, rack back spacing and end-of-aisle transfer zones, not simply on a 50 percent floor area reduction claim.\n\nThird, compare crane cycle times with honest motion profiles. Double-deep reach adds fork extension and retraction distance when accessing inner positions. Although the telescopic motion is fast, at high daily cycle counts those extra seconds multiply. Use our throughput and crane cycle time guide to model single and dual command cycles separately for outer and inner positions.\n\nFourth, write WMS pairing and stock rotation rules. Pure FIFO rotation across outer and inner positions is harder than random access because newer stock cannot pass older stock in a double-deep lane. Double-deep naturally leans toward LIFO or paired-lot behavior unless WMS intentionally sequences placement. Buyers with strict expiry or shelf-life rotation rules (common in food, chemical or pharmaceutical products) must verify FEFO/FIFO behavior before choosing double-deep.\n\nFifth, verify rack and load mechanical fit. Outer and inner pallet positions in double-deep racks typically rest on cantilevered or rear support beams rather than a single continuous front beam pair across both depths. Check rear pallet overhang support, pallet stiffness under longer bridge spans, flue space for fire protection and telescopic fork clearance to sprinkler piping.\n\nSixth, run a cost and throughput comparison. Compute total rack positions, required crane count to meet peak pallets per hour, building footprint saved and expected reshuffle trips per hour. Our ASRS cost guide helps organize these capex and footprint trade-offs.",
+  "results": [
+    "Direct selectivity difference: Single-deep gives direct aisle access to 100 percent of stored pallet positions. Double-deep gives direct access to outer positions and requires moving outer pallets to reach blocked inner positions.",
+    "Illustrative reshuffle example (assumed data): If 40 percent of retrieval tasks in a poorly paired double-deep warehouse hit an inner slot blocked by a different SKU, and each outer-blocker move adds an assumed 40 seconds of crane work, then 1,000 retrievals per day generate 400 reshuffles costing roughly 4.4 hours of extra crane work per day (400 x 40 = 16,000 seconds). Pairing the same SKU into outer-inner pairs cuts this penalty sharply. All inputs here are illustrative.",
+    "Space efficiency depends on baseline: Double-deep reduces the number of rack rows and aisles needed for a fixed pallet count, but total building area reduction also depends on aisle width, end-of-aisle conveyor or transfer space and building column grid.",
+    "Rotation rule fit: Single-deep suits high SKU diversity and strict mixed FIFO/FEFO demands; double-deep suits fewer SKUs with multiple pallets per lot where pair-matching or batch retrieval is normal.",
+    "Alternative when deeper density is required: If your product mix is very uniform and you want 4 to 10 or more pallets deep rather than two, compare double-deep cranes with pallet shuttle or deep-lane shuttle systems rather than stretching crane reach further."
+  ],
+  "equipmentList": [
+    "Single-deep stacker cranes with standard telescopic fork carriages for direct one-deep pallet access.",
+    "Double-deep stacker cranes with extended-stroke telescopic forks or double-reach load handlers.",
+    "Single-deep selective pallet racking with direct front beam support per position.",
+    "Double-deep pallet racking with inner-position support beams and increased row depth.",
+    "Load dimension and contour check stations at ASRS inbound conveyor or fork transfer points.",
+    "WMS location pairing, inner/outer position inventory tracking and retrieval sequence optimization software.",
+    "Aisle transfer stations, pallet conveyors or shuttle interfaces connecting crane front ends to inbound and outbound logistics."
+  ],
+  "contentHtml": "<h2>Comparing Rack Frontage and Aisle Math Without Hype</h2>\n<p>A common sales shortcut says double-deep doubles storage density. Strictly speaking, going from single-deep to double-deep doubles storage depth per rack face, not the total pallet positions per square meter of warehouse. You still have aisles between rack blocks, and wider crane aisle or transfer zones can eat part of the gain.</p>\n<p>For an apples-to-apples check, compute pallet positions per linear meter of rack row length and then multiply by the number of rack row sides your building width can hold. Our guide to estimating pallet positions from building dimensions shows the full row, bay and level calculation. If your constraint is building length or ceiling height rather than building width, double-deep may not be the constraint remover you need.</p>\n\n<h2>Why the Printing Retrofit Chose Single-Deep</h2>\n<p>In the printing retrofit case, two single-deep stacker cranes add 1,280 positions inside an existing building 55m long and 11.5m high. In that environment, pallets often belong to different print jobs, paper grades or customer dispatch dates. Losing direct access to half the positions just to squeeze in more depth could slow retrieval of varied lots.</p>\n<p>That does not mean single-deep is always superior. A chemical raw material store holding thousands of pallets across a few hundred standard SKUs might gain more from double-deep density or from a pallet shuttle system. The right test is to simulate order retrieval sequences with your actual batch size distribution. Our deep lane storage design guide explains rehandling mathematics in deeper lanes, and our high-bay stacker crane case shows single-aisle crane performance context.</p>\n\n<h2>When Double-Deep Makes Clear Financial Sense</h2>\n<p>Double-deep becomes attractive when three conditions align. First, average pallets per active SKU is comfortably above two so WMS can pair identical SKUs into outer-inner locations consistently. Second, building width or land cost is constrained enough that eliminating aisles has real monetary value. Third, order rotation tolerates batch-paired or LIFO-like behavior on paired slots.</p>\n<p>Even when those conditions hold, always verify telescopic fork reach tolerance against rack deflection and inner pallet position. Higher rack levels experience small mast deflection under load; inner positions require exact fork height and reach positioning so forks do not clip pallet bottom boards on entry or withdraw. Site commissioning must test both outer and inner positions at maximum load across all levels, similar in spirit to the validation work described in our ASRS testing laboratory case.</p>\n\n<h2>Frequently Asked Questions</h2>\n<p><strong>Is double-deep stacker crane storage the same as a pallet shuttle system?</strong> No. A double-deep crane reaches only two pallets deep from an aisle. A pallet shuttle system carries a motorized shuttle into a deep lane to place or retrieve pallets many positions deep. Double-deep stacker cranes keep cranes moving in the aisle; shuttles send a smaller vehicle inside the rack lane.</p>\n<p><strong>Can you store different SKUs in outer and inner positions?</strong> Technically yes, and WMS supports it, but doing so without a matching retrieval pattern increases reshuffle moves. Many plants restrict mixing SKUs in an outer-inner pair except under controlled demand rules.</p>\n<p><strong>Do double-deep cranes cost twice as much as single-deep cranes?</strong> No. Crane price does not scale linearly with storage depth, but longer-stroke forks, deeper racks and possible extra crane capacity to cover cycle and reshuffle time all affect system budget. Price the complete system, not a single crane unit.</p>\n\n<h2>Conclusion / Next Step</h2>\n<p>Choose single-deep stacker cranes for maximum pallet selectivity, clean stock rotation and high SKU variety. Choose double-deep stacker cranes when land or aisle space is tight and your SKU batch profile supports paired storage with low reshuffling. To model both options on your rack and throughput targets, contact 13ASRS with your SKU pallet profile and building dimensions.</p>",
+  "projectImages": [],
+  "relatedProjects": [
+    {
+      "title": "Heavy-Duty High-Bay ASRS | High-Speed Stacker Crane Cycle Time and Throughput",
+      "href": "/case/heavy-duty-high-bay-asrs-high-speed-stacker-crane-cycle-time-throughput/"
+    },
+    {
+      "title": "Pallet Shuttle ASRS with Cross-Layer Lift | Universal High-Density Warehouse Design",
+      "href": "/case/pallet-shuttle-asrs-cross-layer-lift-universal-high-density-warehouse-design/"
+    },
+    {
+      "title": "Stacker Crane + Four-Way Shuttle ASRS | Hybrid High-Density Pallet Warehouse",
+      "href": "/case/stacker-crane-four-way-shuttle-asrs-hybrid-high-density-pallet-warehouse/"
+    }
+  ],
+  "relatedSolutions": [
+    {
+      "title": "Pallet Shuttle vs Stacker Crane: How to Choose Your ASRS Architecture",
+      "href": "/blog/pallet-shuttle-vs-stacker-crane-how-to-choose-your-asrs-architecture/"
+    },
+    {
+      "title": "How to Calculate ASRS Throughput: Stacker Crane Cycle Time and Dual Command",
+      "href": "/blog/how-to-calculate-asrs-throughput-stacker-crane-cycle-time-and-dual-command/"
+    },
+    {
+      "title": "How Much Does a Complete ASRS Warehouse System Cost?",
+      "href": "/blog/how-much-does-a-complete-asrs-warehouse-system-cost/"
+    }
+  ],
+  "coverLinkTarget": "",
+  "coverLinkAlt": "Single-Deep vs Double-Deep Stacker Cranes: How to Choose for an ASRS Project"
+}

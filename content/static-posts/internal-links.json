@@ -7772,6 +7772,1567 @@
       "anchor": "transportation tasks to available AMRs",
       "target": "/case/mobile-shelf-amr-goods-to-person-picking-case-study/",
       "targetTitle": "AMR Goods-to-Person Picking Case: Mobile Robots and WMS Scheduling"
+    },
+    {
+      "sourceSlug": "stationery-factory-smart-warehouse-upgrade-amr-robot-sorting",
+      "section": "why-multi-sku-stationery-plants-outgrow-manual-handling",
+      "anchor": "warehouse automation cost guide",
+      "target": "/blog/how-much-does-a-complete-asrs-warehouse-system-cost/",
+      "targetTitle": "How Much Does a Complete ASRS Warehouse System Cost?"
+    },
+    {
+      "sourceSlug": "stationery-factory-smart-warehouse-upgrade-amr-robot-sorting",
+      "section": "challenge",
+      "anchor": "complete warehouse workflow design",
+      "target": "/blog/how-to-design-a-complete-asrs-warehouse-workflow-with-amr-rgv-stacker-cranes/",
+      "targetTitle": "How to Design a Complete ASRS Warehouse Workflow with AMR, RGV and Stacker Cranes"
+    },
+    {
+      "sourceSlug": "stationery-factory-smart-warehouse-upgrade-amr-robot-sorting",
+      "section": "solution",
+      "anchor": "AMR vs RGV vs stacker crane role guide",
+      "target": "/blog/amr-vs-rgv-vs-stacker-crane-what-does-each-robot-actually-do-in-an-automated-warehouse/",
+      "targetTitle": "AMR vs RGV vs Stacker Crane: What Each Robot Actually Does"
+    },
+    {
+      "sourceSlug": "stationery-factory-smart-warehouse-upgrade-amr-robot-sorting",
+      "section": "workflow-layout",
+      "anchor": "ABC analysis and SKU velocity slotting",
+      "target": "/blog/abc-analysis-sku-velocity-slotting-high-sku-warehouses/",
+      "targetTitle": "ABC Analysis and SKU Velocity Slotting for High-SKU Warehouses"
+    },
+    {
+      "sourceSlug": "stationery-factory-smart-warehouse-upgrade-amr-robot-sorting",
+      "section": "workflow-layout",
+      "anchor": "AMR goods-to-person picking case",
+      "target": "/case/mobile-shelf-amr-goods-to-person-picking-case-study/",
+      "targetTitle": "AMR Goods-to-Person Picking Case: Mobile Robots and WMS Scheduling"
+    },
+    {
+      "sourceSlug": "stationery-factory-smart-warehouse-upgrade-amr-robot-sorting",
+      "section": "wms-coordination-across-inbound-storage-and-outbound",
+      "anchor": "order-based mobile picking, our goods-to-person",
+      "target": "/case/goods-to-person-ctu-warehouse-replace-manual-picking-completely/",
+      "targetTitle": "Goods-to-Person CTU Warehouse: Replace Manual Picking Completely?"
+    },
+    {
+      "sourceSlug": "stationery-factory-smart-warehouse-upgrade-amr-robot-sorting",
+      "section": "technology",
+      "anchor": "warehouse automation architecture guide",
+      "target": "/blog/warehouse-automation-architecture-explained-how-wms-wcs-amr-rgv-and-asrs-work-together/",
+      "targetTitle": "Warehouse Automation Architecture: How WMS, WCS, AMR, RGV and ASRS Work Together"
+    },
+    {
+      "sourceSlug": "stationery-factory-smart-warehouse-upgrade-amr-robot-sorting",
+      "section": "frequently-asked-questions",
+      "anchor": "ASRS warehouse solutions",
+      "target": "/solutions",
+      "targetTitle": "ASRS Warehouse Solutions"
+    },
+    {
+      "sourceSlug": "stationery-factory-smart-warehouse-upgrade-amr-robot-sorting",
+      "section": "summary",
+      "anchor": "organization, higher order fulfillment efficiency",
+      "target": "/blog/goods-to-person-picking-system-explained-how-automated-warehouses-improve-order-efficiency/",
+      "targetTitle": "Goods-to-Person Picking System Explained: How Automated Warehouses Improve Order Efficiency"
+    },
+    {
+      "sourceSlug": "stationery-factory-smart-warehouse-upgrade-amr-robot-sorting",
+      "section": "what-buyers-should-specify-before-upgrading-a-light-manufacturing-warehouse",
+      "anchor": "related solar manufacturing warehouse projects",
+      "target": "/case/solar-industry-smart-warehouse-4-automated-logistics-projects-pv-manufacturing/",
+      "targetTitle": "Solar Industry Smart Warehouse | 4 Automated Logistics Projects for PV Manufacturing"
+    },
+    {
+      "sourceSlug": "stationery-factory-smart-warehouse-upgrade-amr-robot-sorting",
+      "section": "conclusion-next-step",
+      "anchor": "contact 13ASRS",
+      "target": "/contact",
+      "targetTitle": "Contact 13ASRS"
+    },
+    {
+      "sourceSlug": "chemical-pallet-asrs-unmanned-forklift-rgv-stacker-crane-case",
+      "section": "challenge",
+      "anchor": "ASRS versus traditional warehouse comparison",
+      "target": "/blog/asrs-vs-traditional-warehouse-systems-cost-roi-and-performance-comparison-for-industrial-buyers/",
+      "targetTitle": "ASRS vs Traditional Warehouse Systems: Cost, ROI, and Performance Comparison"
+    },
+    {
+      "sourceSlug": "chemical-pallet-asrs-unmanned-forklift-rgv-stacker-crane-case",
+      "section": "solution",
+      "anchor": "unmanned forklift vs RGV vs chain conveyor comparison",
+      "target": "/blog/unmanned-forklift-vs-rgv-vs-chain-conveyor-pallet-asrs-infeed/",
+      "targetTitle": "Unmanned Forklifts vs RGV vs Chain Conveyors: Choosing Pallet Infeed Equipment for ASRS"
+    },
+    {
+      "sourceSlug": "chemical-pallet-asrs-unmanned-forklift-rgv-stacker-crane-case",
+      "section": "solution",
+      "anchor": "fork entry and stacker crane",
+      "target": "/blog/amr-vs-rgv-vs-stacker-crane-what-does-each-robot-actually-do-in-an-automated-warehouse/",
+      "targetTitle": "AMR vs RGV vs Stacker Crane: What Does Each Robot Actually Do in an Automated Warehouse?"
+    },
+    {
+      "sourceSlug": "chemical-pallet-asrs-unmanned-forklift-rgv-stacker-crane-case",
+      "section": "workflow-layout",
+      "anchor": "complete AMR, RGV and stacker crane workflow case",
+      "target": "/case/complete-asrs-workflow-case-study-amr-rgv-stacker-crane-integrated-warehouse-automation-system/",
+      "targetTitle": "Complete ASRS Workflow Case | AMR + RGV + Stacker Crane Integrated Warehouse"
+    },
+    {
+      "sourceSlug": "chemical-pallet-asrs-unmanned-forklift-rgv-stacker-crane-case",
+      "section": "summary",
+      "anchor": "high-bay stacker crane storage",
+      "target": "/case/stacker-crane-four-way-shuttle-asrs-hybrid-high-density-pallet-warehouse/",
+      "targetTitle": "Stacker Crane + Four-Way Shuttle ASRS | Hybrid High-Density Pallet Warehouse"
+    },
+    {
+      "sourceSlug": "chemical-pallet-asrs-unmanned-forklift-rgv-stacker-crane-case",
+      "section": "technology",
+      "anchor": "automated conveyor case for beverage production",
+      "target": "/case/automated-conveyor-system-for-beverage-production-line-smart-factory-material-handling-solution/",
+      "targetTitle": "Automated Conveyor System for Beverage Production Line Case"
+    },
+    {
+      "sourceSlug": "chemical-pallet-asrs-unmanned-forklift-rgv-stacker-crane-case",
+      "section": "why-four-equipment-types-are-linked-in-series",
+      "anchor": "throughput and cycle time calculation guide",
+      "target": "/blog/how-to-calculate-asrs-throughput-stacker-crane-cycle-time-and-dual-command/",
+      "targetTitle": "How to Calculate ASRS Throughput: Stacker Crane Cycle Time and Dual Command"
+    },
+    {
+      "sourceSlug": "chemical-pallet-asrs-unmanned-forklift-rgv-stacker-crane-case",
+      "section": "how-to-interpret-the-reported-210-density-figure",
+      "anchor": "ASRS cost guide",
+      "target": "/blog/how-much-does-a-complete-asrs-warehouse-system-cost/",
+      "targetTitle": "How Much Does a Complete ASRS Warehouse System Cost?"
+    },
+    {
+      "sourceSlug": "chemical-pallet-asrs-unmanned-forklift-rgv-stacker-crane-case",
+      "section": "safety-and-traceability-boundaries-in-a-chemical-asrs",
+      "anchor": "safe chemical ASRS design guide",
+      "target": "/blog/how-to-design-a-safe-chemical-storage-warehouse-with-stacker-crane-asrs-system/",
+      "targetTitle": "How to Design a Safe Chemical Storage Warehouse with Stacker Crane ASRS"
+    },
+    {
+      "sourceSlug": "chemical-pallet-asrs-unmanned-forklift-rgv-stacker-crane-case",
+      "section": "safety-and-traceability-boundaries-in-a-chemical-asrs",
+      "anchor": "need for chemical-specific warehouse",
+      "target": "/blog/warehouse-automation-architecture-explained-how-wms-wcs-amr-rgv-and-asrs-work-together/",
+      "targetTitle": "Warehouse Automation Architecture Explained: How WMS, WCS, AMR, RGV and ASRS Work Together"
+    },
+    {
+      "sourceSlug": "chemical-pallet-asrs-unmanned-forklift-rgv-stacker-crane-case",
+      "section": "bagged-chemical-pallets-are-not-drum-pallets",
+      "anchor": "heavy-duty drum ASRS case",
+      "target": "/case/heavy-duty-asrs-for-chemical-drums-how-stacker-cranes-handle-extreme-loads/",
+      "targetTitle": "Heavy-Duty ASRS for Chemical Drums: How Stacker Cranes Handle Extreme Loads"
+    },
+    {
+      "sourceSlug": "chemical-pallet-asrs-unmanned-forklift-rgv-stacker-crane-case",
+      "section": "frequently-asked-questions",
+      "anchor": "solar smart warehouse case study",
+      "target": "/case/solar-industry-smart-warehouse-4-automated-logistics-projects-pv-manufacturing/",
+      "targetTitle": "Solar Industry Smart Warehouse | 4 Automated Logistics Projects for PV Manufacturing"
+    },
+    {
+      "sourceSlug": "chemical-pallet-asrs-unmanned-forklift-rgv-stacker-crane-case",
+      "section": "conclusion-next-step",
+      "anchor": "contact 13ASRS",
+      "target": "/contact",
+      "targetTitle": "Contact 13ASRS"
+    },
+    {
+      "sourceSlug": "15000-sku-bin-robot-warehouse-16-sorting-stations-case",
+      "section": "challenge",
+      "anchor": "goods-to-person picking system explainer",
+      "target": "/blog/goods-to-person-picking-system-explained-how-automated-warehouses-improve-order-efficiency/",
+      "targetTitle": "Goods-to-Person Picking System Explained"
+    },
+    {
+      "sourceSlug": "15000-sku-bin-robot-warehouse-16-sorting-stations-case",
+      "section": "solution",
+      "anchor": "sorting and packing workstation capacity calculation guide",
+      "target": "/blog/sorting-packing-workstation-capacity-calculation-warehouse-automation/",
+      "targetTitle": "How to Calculate Sorting and Packing Workstation Capacity in an Automated Warehouse"
+    },
+    {
+      "sourceSlug": "15000-sku-bin-robot-warehouse-16-sorting-stations-case",
+      "section": "why-symmetric-1-500-bins-hour-in-and-out-matters",
+      "anchor": "bin pool sizing and WMS bin tracking article",
+      "target": "/blog/bin-pool-sizing-real-time-wms-bin-tracking-warehouse/",
+      "targetTitle": "Bin Pool Sizing and Real-Time WMS Bin Tracking for Large SKU Warehouses"
+    },
+    {
+      "sourceSlug": "15000-sku-bin-robot-warehouse-16-sorting-stations-case",
+      "section": "workflow-layout",
+      "anchor": "108 AMR and 46 ACR case study",
+      "target": "/case/can-108-amrs-46-acrs-replace-manual-picking-high-density-asrs-automation-case-study/",
+      "targetTitle": "Can 108 AMRs + 46 ACRs Replace Manual Picking? High-Density ASRS Automation Case"
+    },
+    {
+      "sourceSlug": "15000-sku-bin-robot-warehouse-16-sorting-stations-case",
+      "section": "workflow-layout",
+      "anchor": "1,500 bins per hour",
+      "target": "/case/536-bins-hour-mega-warehouse-automation-case-33-acr-18-amr-intelligent-asrs-system/",
+      "targetTitle": "536 Bins/Hour Mega Warehouse Automation Case | 33 ACR + 18 AMR Intelligent ASRS System"
+    },
+    {
+      "sourceSlug": "15000-sku-bin-robot-warehouse-16-sorting-stations-case",
+      "section": "where-this-architecture-fits-and-where-it-does-not",
+      "anchor": "cost comparison guide",
+      "target": "/blog/how-much-does-a-mini-load-asrs-cost-complete-investment-guide-for-automated-bin-storage-systems/",
+      "targetTitle": "How Much Does a Mini Load ASRS Cost? Investment Guide for Automated Bin Storage"
+    },
+    {
+      "sourceSlug": "15000-sku-bin-robot-warehouse-16-sorting-stations-case",
+      "section": "summary",
+      "anchor": "square meter high-SKU automated warehouse",
+      "target": "/blog/asrs-warehouse-design-guide-2026-how-ai-scheduling-systems-improve-1-000-operations-per-hour-efficiency/",
+      "targetTitle": "ASRS Warehouse Design Guide 2026: How AI Scheduling Systems Improve 1,000+ Operations Per Hour Efficiency"
+    },
+    {
+      "sourceSlug": "15000-sku-bin-robot-warehouse-16-sorting-stations-case",
+      "section": "robot-count-versus-workstation-throughput",
+      "anchor": "CTU warehouse case",
+      "target": "/case/goods-to-person-ctu-warehouse-replace-manual-picking-completely/",
+      "targetTitle": "Goods-to-Person CTU Warehouse: Replace Manual Picking Completely?"
+    },
+    {
+      "sourceSlug": "15000-sku-bin-robot-warehouse-16-sorting-stations-case",
+      "section": "robot-count-versus-workstation-throughput",
+      "anchor": "robots to a fleet",
+      "target": "/blog/amr-fleet-management-system-how-108-robots-are-coordinated-in-real-time/",
+      "targetTitle": "AMR Fleet Management System: How 108 Robots Are Coordinated in Real-Time"
+    },
+    {
+      "sourceSlug": "15000-sku-bin-robot-warehouse-16-sorting-stations-case",
+      "section": "frequently-asked-questions",
+      "anchor": "heavy-duty high-bay ASRS case",
+      "target": "/case/heavy-duty-high-bay-asrs-high-speed-stacker-crane-cycle-time-throughput/",
+      "targetTitle": "Heavy-Duty High-Bay ASRS | High-Speed Stacker Crane Cycle Time and Throughput"
+    },
+    {
+      "sourceSlug": "15000-sku-bin-robot-warehouse-16-sorting-stations-case",
+      "section": "conclusion-next-step",
+      "anchor": "contact 13ASRS",
+      "target": "/contact",
+      "targetTitle": "Contact 13ASRS"
+    },
+    {
+      "sourceSlug": "printing-warehouse-asrs-retrofit-1280-pallet-positions-case",
+      "section": "challenge",
+      "anchor": "automating a warehouse without stopping production",
+      "target": "/blog/phased-warehouse-automation-how-to-automate-without-stopping-production/",
+      "targetTitle": "Phased Warehouse Automation: How to Automate Without Stopping Production"
+    },
+    {
+      "sourceSlug": "printing-warehouse-asrs-retrofit-1280-pallet-positions-case",
+      "section": "solution",
+      "anchor": "ASRS cost and integration guide",
+      "target": "/blog/how-much-does-a-complete-asrs-warehouse-system-cost/",
+      "targetTitle": "How Much Does a Complete ASRS Warehouse System Cost?"
+    },
+    {
+      "sourceSlug": "printing-warehouse-asrs-retrofit-1280-pallet-positions-case",
+      "section": "workflow-layout",
+      "anchor": "pallet shuttle ASRS with cross-layer lift case",
+      "target": "/case/pallet-shuttle-asrs-cross-layer-lift-universal-high-density-warehouse-design/",
+      "targetTitle": "Pallet Shuttle ASRS with Cross-Layer Lift | Universal High-Density Warehouse Design"
+    },
+    {
+      "sourceSlug": "printing-warehouse-asrs-retrofit-1280-pallet-positions-case",
+      "section": "summary",
+      "anchor": "automated high-bay storage system",
+      "target": "/case/stacker-crane-four-way-shuttle-asrs-hybrid-high-density-pallet-warehouse/",
+      "targetTitle": "Stacker Crane + Four-Way Shuttle ASRS | Hybrid High-Density Pallet Warehouse"
+    },
+    {
+      "sourceSlug": "printing-warehouse-asrs-retrofit-1280-pallet-positions-case",
+      "section": "why-retrofits-are-measured-against-the-building-envelope",
+      "anchor": "estimating pallet storage capacity from building dimensions",
+      "target": "/blog/estimate-pallet-storage-capacity-building-length-clear-height/",
+      "targetTitle": "How to Estimate Pallet Storage Capacity from Building Length and Clear Height"
+    },
+    {
+      "sourceSlug": "printing-warehouse-asrs-retrofit-1280-pallet-positions-case",
+      "section": "why-two-single-deep-cranes-fit-a-retrofit",
+      "anchor": "single-deep versus double-deep stacker crane comparison",
+      "target": "/blog/single-deep-vs-double-deep-stacker-cranes-selection-guide/",
+      "targetTitle": "Single-Deep vs Double-Deep Stacker Cranes: How to Choose for an ASRS Project"
+    },
+    {
+      "sourceSlug": "printing-warehouse-asrs-retrofit-1280-pallet-positions-case",
+      "section": "what-six-months-contract-to-delivery-implies",
+      "anchor": "ASRS testing laboratory case",
+      "target": "/case/asrs-testing-laboratory-rack-stacker-crane-shuttle-robot-factory-acceptance-tests/",
+      "targetTitle": "Inside an ASRS Testing Laboratory | Rack, Stacker Crane and Shuttle Robot Validation"
+    },
+    {
+      "sourceSlug": "printing-warehouse-asrs-retrofit-1280-pallet-positions-case",
+      "section": "protecting-capacity-claims-with-clean-input-data",
+      "anchor": "ASRS warehouse design guide",
+      "target": "/blog/asrs-warehouse-design-guide-2026-how-ai-scheduling-systems-improve-1-000-operations-per-hour-efficiency/",
+      "targetTitle": "ASRS Warehouse Design Guide 2026"
+    },
+    {
+      "sourceSlug": "printing-warehouse-asrs-retrofit-1280-pallet-positions-case",
+      "section": "solution",
+      "anchor": "Real-time pallet tracking and automated",
+      "target": "/case/heavy-duty-high-bay-asrs-high-speed-stacker-crane-cycle-time-throughput/",
+      "targetTitle": "Heavy-Duty High-Bay ASRS | High-Speed Stacker Crane Cycle Time and Throughput"
+    },
+    {
+      "sourceSlug": "printing-warehouse-asrs-retrofit-1280-pallet-positions-case",
+      "section": "frequently-asked-questions",
+      "anchor": "mobile AMR goods-to-person case",
+      "target": "/case/mobile-shelf-amr-goods-to-person-picking-case-study/",
+      "targetTitle": "AMR Goods-to-Person Picking Case: Mobile Robots and WMS Scheduling"
+    },
+    {
+      "sourceSlug": "printing-warehouse-asrs-retrofit-1280-pallet-positions-case",
+      "section": "conclusion-next-step",
+      "anchor": "contact 13ASRS",
+      "target": "/contact",
+      "targetTitle": "Contact 13ASRS"
+    },
+    {
+      "sourceSlug": "wall-mounted-flying-bin-asrs-wallbot-case-sliding-contact-power",
+      "section": "challenge",
+      "anchor": "sliding contact power versus battery power guide",
+      "target": "/blog/sliding-contact-power-vs-battery-power-warehouse-robots-24-7/",
+      "targetTitle": "Sliding Contact Power vs Battery Power for Warehouse Robots: 24/7 Duty Planning"
+    },
+    {
+      "sourceSlug": "wall-mounted-flying-bin-asrs-wallbot-case-sliding-contact-power",
+      "section": "solution",
+      "anchor": "wall-mounted rail robots and floor AMR hybrid design guide",
+      "target": "/blog/wall-mounted-rail-bin-robots-floor-amrs-hybrid-tote-automation/",
+      "targetTitle": "Wall-Mounted Rail Bin Robots and Floor AMRs: How Hybrid Tote Automation Works"
+    },
+    {
+      "sourceSlug": "wall-mounted-flying-bin-asrs-wallbot-case-sliding-contact-power",
+      "section": "workflow-layout",
+      "anchor": "miniload ASRS bin warehouse case",
+      "target": "/case/miniload-asrs-bin-warehouse-how-automated-tote-logistics-works/",
+      "targetTitle": "Inside a Miniload ASRS Warehouse | How Automated Bin and Tote Logistics Works"
+    },
+    {
+      "sourceSlug": "wall-mounted-flying-bin-asrs-wallbot-case-sliding-contact-power",
+      "section": "summary",
+      "anchor": "bin-handling automation case built",
+      "target": "/case/15000-sku-bin-robot-warehouse-16-sorting-stations-case/",
+      "targetTitle": "15,000-SKU Automated Warehouse Case: 180+ Bin Robots and 16 Sorting Stations"
+    },
+    {
+      "sourceSlug": "wall-mounted-flying-bin-asrs-wallbot-case-sliding-contact-power",
+      "section": "why-sliding-contact-power-changes-the-24-7-equation",
+      "anchor": "WMS-WCS automation architecture",
+      "target": "/blog/warehouse-automation-architecture-explained-how-wms-wcs-amr-rgv-and-asrs-work-together/",
+      "targetTitle": "Warehouse Automation Architecture: How WMS, WCS, AMR, RGV and ASRS Work Together"
+    },
+    {
+      "sourceSlug": "wall-mounted-flying-bin-asrs-wallbot-case-sliding-contact-power",
+      "section": "where-rail-plus-agv-hybrid-makes-more-sense-than-pure-agvs",
+      "anchor": "goods-to-person CTU case",
+      "target": "/case/goods-to-person-ctu-warehouse-replace-manual-picking-completely/",
+      "targetTitle": "Goods-to-Person CTU Warehouse: Replace Manual Picking Completely?"
+    },
+    {
+      "sourceSlug": "wall-mounted-flying-bin-asrs-wallbot-case-sliding-contact-power",
+      "section": "frequently-asked-questions",
+      "anchor": "ASRS warehouse solutions",
+      "target": "/solutions",
+      "targetTitle": "ASRS Warehouse Solutions"
+    },
+    {
+      "sourceSlug": "wall-mounted-flying-bin-asrs-wallbot-case-sliding-contact-power",
+      "section": "conclusion-next-step",
+      "anchor": "contact 13ASRS",
+      "target": "/contact",
+      "targetTitle": "Contact 13ASRS"
+    },
+    {
+      "sourceSlug": "wall-mounted-flying-bin-asrs-wallbot-case-sliding-contact-power",
+      "section": "results-roi",
+      "anchor": "Storage density from double-deep picking",
+      "target": "/case/4-aisle-mini-load-asrs-warehouse-high-sku-automated-storage-and-goods-to-person-picking-solution/",
+      "targetTitle": "4-Aisle Mini Load ASRS Warehouse | High SKU Automated Storage and Goods-to-Person Picking"
+    },
+    {
+      "sourceSlug": "wall-mounted-flying-bin-asrs-wallbot-case-sliding-contact-power",
+      "section": "technology",
+      "anchor": "positions deep, improving linear storage",
+      "target": "/blog/how-much-does-a-mini-load-asrs-cost-complete-investment-guide-for-automated-bin-storage-systems/",
+      "targetTitle": "How Much Does a Mini Load ASRS Cost? Investment Guide for Automated Bin Storage"
+    },
+    {
+      "sourceSlug": "wall-mounted-flying-bin-asrs-wallbot-case-sliding-contact-power",
+      "section": "technology",
+      "anchor": "kilograms in the wall-mounted system",
+      "target": "/blog/ctu-vs-amr-vs-asrs-which-goods-to-person-system-is-best-for-warehouses/",
+      "targetTitle": "CTU vs AMR vs ASRS: Which Goods-to-Person System Is Best for Warehouses?"
+    },
+    {
+      "sourceSlug": "abc-analysis-sku-velocity-slotting-high-sku-warehouses",
+      "section": "solution",
+      "anchor": "WMS putaway and dynamic storage location assignment",
+      "target": "/blog/wms-putaway-dynamic-storage-location-assignment-strategies/",
+      "targetTitle": "WMS Putaway and Dynamic Location Assignment"
+    },
+    {
+      "sourceSlug": "abc-analysis-sku-velocity-slotting-high-sku-warehouses",
+      "section": "workflow-layout",
+      "anchor": "miniload ASRS case",
+      "target": "/case/miniload-asrs-bin-warehouse-how-automated-tote-logistics-works/",
+      "targetTitle": "Inside a Miniload ASRS Warehouse | How Automated Bin and Tote Logistics Works"
+    },
+    {
+      "sourceSlug": "abc-analysis-sku-velocity-slotting-high-sku-warehouses",
+      "section": "why-order-lines-and-units-tell-different-stories",
+      "anchor": "goods-to-person and piece-picking workflows",
+      "target": "/case/goods-to-person-ctu-warehouse-replace-manual-picking-completely/",
+      "targetTitle": "Goods-to-Person CTU Warehouse: Replace Manual Picking Completely?"
+    },
+    {
+      "sourceSlug": "abc-analysis-sku-velocity-slotting-high-sku-warehouses",
+      "section": "technology",
+      "anchor": "AMR fleet management guide",
+      "target": "/blog/amr-fleet-management-system-how-108-robots-are-coordinated-in-real-time/",
+      "targetTitle": "AMR Fleet Management System: How 108 Robots Are Coordinated in Real-Time"
+    },
+    {
+      "sourceSlug": "abc-analysis-sku-velocity-slotting-high-sku-warehouses",
+      "section": "results-roi",
+      "anchor": "complete ASRS system cost guide",
+      "target": "/blog/how-much-does-a-complete-asrs-warehouse-system-cost/",
+      "targetTitle": "How Much Does a Complete ASRS Warehouse System Cost?"
+    },
+    {
+      "sourceSlug": "abc-analysis-sku-velocity-slotting-high-sku-warehouses",
+      "section": "why-order-lines-and-units-tell-different-stories",
+      "anchor": "Consider an illustrative stationery warehouse",
+      "target": "/case/stationery-factory-smart-warehouse-upgrade-amr-robot-sorting/",
+      "targetTitle": "Stationery Factory Smart Warehouse Upgrade: AMR Transport and Robot Sorting"
+    },
+    {
+      "sourceSlug": "abc-analysis-sku-velocity-slotting-high-sku-warehouses",
+      "section": "applying-abc-logic-in-robot-driven-warehouses",
+      "anchor": "bin pool sizing and WMS tracking guide",
+      "target": "/blog/bin-pool-sizing-real-time-wms-bin-tracking-warehouse/",
+      "targetTitle": "Bin Pool Sizing and WMS Bin Tracking Guide"
+    },
+    {
+      "sourceSlug": "abc-analysis-sku-velocity-slotting-high-sku-warehouses",
+      "section": "equipment-list",
+      "anchor": "fleet scheduling and WMS interfaces",
+      "target": "/case/mobile-shelf-amr-goods-to-person-picking-case-study/",
+      "targetTitle": "AMR Goods-to-Person Picking Case: Mobile Robots and WMS Scheduling"
+    },
+    {
+      "sourceSlug": "abc-analysis-sku-velocity-slotting-high-sku-warehouses",
+      "section": "measuring-slotting-success-beyond-labels",
+      "anchor": "ASRS warehouse design guide",
+      "target": "/blog/asrs-warehouse-design-guide-2026-how-ai-scheduling-systems-improve-1-000-operations-per-hour-efficiency/",
+      "targetTitle": "ASRS Warehouse Design Guide 2026"
+    },
+    {
+      "sourceSlug": "abc-analysis-sku-velocity-slotting-high-sku-warehouses",
+      "section": "conclusion-next-step",
+      "anchor": "robots, shuttles or stacker cranes",
+      "target": "/blog/how-to-design-a-complete-asrs-warehouse-workflow-with-amr-rgv-stacker-cranes/",
+      "targetTitle": "How to Design a Complete ASRS Warehouse Workflow with AMR, RGV & Stacker Cranes"
+    },
+    {
+      "sourceSlug": "abc-analysis-sku-velocity-slotting-high-sku-warehouses",
+      "section": "workflow-layout",
+      "anchor": "Exclude one-off bulk project shipments",
+      "target": "/contact",
+      "targetTitle": "Contact 13ASRS"
+    },
+    {
+      "sourceSlug": "unmanned-forklift-vs-rgv-vs-chain-conveyor-pallet-asrs-infeed",
+      "section": "challenge",
+      "anchor": "chemical bagged-pallet case",
+      "target": "/case/chemical-pallet-asrs-unmanned-forklift-rgv-stacker-crane-case/",
+      "targetTitle": "Chemical Pallet ASRS Infeed Case"
+    },
+    {
+      "sourceSlug": "unmanned-forklift-vs-rgv-vs-chain-conveyor-pallet-asrs-infeed",
+      "section": "technology",
+      "anchor": "chemical pallet ASRS case study",
+      "target": "/case/complete-asrs-workflow-case-study-amr-rgv-stacker-crane-integrated-warehouse-automation-system/",
+      "targetTitle": "Complete ASRS Workflow Case Study | AMR + RGV + Stacker Crane Integrated Warehouse Automation System"
+    },
+    {
+      "sourceSlug": "unmanned-forklift-vs-rgv-vs-chain-conveyor-pallet-asrs-infeed",
+      "section": "workflow-layout",
+      "anchor": "ASRS cost guide",
+      "target": "/blog/how-much-does-a-complete-asrs-warehouse-system-cost/",
+      "targetTitle": "How Much Does a Complete ASRS Warehouse System Cost?"
+    },
+    {
+      "sourceSlug": "unmanned-forklift-vs-rgv-vs-chain-conveyor-pallet-asrs-infeed",
+      "section": "pallet-bottom-geometry-decides-conveyor-compatibility",
+      "anchor": "conveyor automation case",
+      "target": "/case/automated-conveyor-system-for-beverage-production-line-smart-factory-material-handling-solution/",
+      "targetTitle": "Automated Conveyor System for Beverage Production Line Case"
+    },
+    {
+      "sourceSlug": "unmanned-forklift-vs-rgv-vs-chain-conveyor-pallet-asrs-infeed",
+      "section": "how-queueing-changes-when-you-add-more-vehicles",
+      "anchor": "AMR vs RGV vs stacker crane role comparison",
+      "target": "/blog/amr-vs-rgv-vs-stacker-crane-what-does-each-robot-actually-do-in-an-automated-warehouse/",
+      "targetTitle": "AMR vs RGV vs Stacker Crane: What Each Robot Actually Does"
+    },
+    {
+      "sourceSlug": "unmanned-forklift-vs-rgv-vs-chain-conveyor-pallet-asrs-infeed",
+      "section": "results-roi",
+      "anchor": "throughput calculation method",
+      "target": "/blog/how-to-calculate-asrs-throughput-stacker-crane-cycle-time-and-dual-command/",
+      "targetTitle": "How to Calculate ASRS Throughput: Stacker Crane Cycle Time and Dual Command"
+    },
+    {
+      "sourceSlug": "unmanned-forklift-vs-rgv-vs-chain-conveyor-pallet-asrs-infeed",
+      "section": "choosing-hybrid-versus-single-equipment-infeed",
+      "anchor": "heavy-duty high-bay ASRS case",
+      "target": "/case/heavy-duty-high-bay-asrs-high-speed-stacker-crane-cycle-time-throughput/",
+      "targetTitle": "Heavy-Duty High-Bay ASRS | High-Speed Stacker Crane Cycle Time and Throughput"
+    },
+    {
+      "sourceSlug": "unmanned-forklift-vs-rgv-vs-chain-conveyor-pallet-asrs-infeed",
+      "section": "workflow-layout",
+      "anchor": "two-way or four-way pallet entry",
+      "target": "/case/pallet-shuttle-asrs-cross-layer-lift-universal-high-density-warehouse-design/",
+      "targetTitle": "Pallet Shuttle ASRS with Cross-Layer Lift | The Universal High-Density Warehouse Design"
+    },
+    {
+      "sourceSlug": "unmanned-forklift-vs-rgv-vs-chain-conveyor-pallet-asrs-infeed",
+      "section": "frequently-asked-questions",
+      "anchor": "Conveyors have many moving contact",
+      "target": "/contact",
+      "targetTitle": "Contact 13ASRS"
+    },
+    {
+      "sourceSlug": "unmanned-forklift-vs-rgv-vs-chain-conveyor-pallet-asrs-infeed",
+      "section": "summary",
+      "anchor": "AMRs, RGVs and stacker cranes",
+      "target": "/case/heavy-duty-asrs-for-chemical-drums-how-stacker-cranes-handle-extreme-loads/",
+      "targetTitle": "Heavy-Duty ASRS for Chemical Drums: How Stacker Cranes Handle Extreme Loads"
+    },
+    {
+      "sourceSlug": "sorting-packing-workstation-capacity-calculation-warehouse-automation",
+      "section": "challenge",
+      "anchor": "15,000-SKU bin robot case",
+      "target": "/case/15000-sku-bin-robot-warehouse-16-sorting-stations-case/",
+      "targetTitle": "15,000-SKU Bin Robot Warehouse Case"
+    },
+    {
+      "sourceSlug": "sorting-packing-workstation-capacity-calculation-warehouse-automation",
+      "section": "summary",
+      "anchor": "500 outbound bins per hour",
+      "target": "/case/536-bins-hour-mega-warehouse-automation-case-33-acr-18-amr-intelligent-asrs-system/",
+      "targetTitle": "536 Bins/Hour Mega Warehouse Automation Case | 33 ACR + 18 AMR Intelligent ASRS System"
+    },
+    {
+      "sourceSlug": "sorting-packing-workstation-capacity-calculation-warehouse-automation",
+      "section": "solution",
+      "anchor": "warehouse throughput and cycle time guide",
+      "target": "/blog/how-to-calculate-asrs-throughput-stacker-crane-cycle-time-and-dual-command/",
+      "targetTitle": "How to Calculate ASRS Throughput: Stacker Crane Cycle Time and Dual Command"
+    },
+    {
+      "sourceSlug": "sorting-packing-workstation-capacity-calculation-warehouse-automation",
+      "section": "solution",
+      "anchor": "sizing is effective cycle time",
+      "target": "/blog/bin-pool-sizing-real-time-wms-bin-tracking-warehouse/",
+      "targetTitle": "Bin Pool Sizing and Real-Time WMS Bin Tracking for Large SKU Warehouses"
+    },
+    {
+      "sourceSlug": "sorting-packing-workstation-capacity-calculation-warehouse-automation",
+      "section": "how-sorting-and-packing-ratios-should-be-set",
+      "anchor": "goods-to-person picking explainer",
+      "target": "/blog/goods-to-person-picking-system-explained-how-automated-warehouses-improve-order-efficiency/",
+      "targetTitle": "Goods-to-Person Picking System Explained"
+    },
+    {
+      "sourceSlug": "sorting-packing-workstation-capacity-calculation-warehouse-automation",
+      "section": "summary",
+      "anchor": "Goods-to-person robots can bring bins",
+      "target": "/case/goods-to-person-ctu-warehouse-replace-manual-picking-completely/",
+      "targetTitle": "Goods-to-Person CTU Warehouse: Replace Manual Picking Completely?"
+    },
+    {
+      "sourceSlug": "sorting-packing-workstation-capacity-calculation-warehouse-automation",
+      "section": "technology",
+      "anchor": "poor interface design leaves workers",
+      "target": "/blog/how-to-design-a-complete-asrs-warehouse-workflow-with-amr-rgv-stacker-cranes/",
+      "targetTitle": "How to Design a Complete ASRS Warehouse Workflow with AMR, RGV & Stacker Cranes"
+    },
+    {
+      "sourceSlug": "sorting-packing-workstation-capacity-calculation-warehouse-automation",
+      "section": "frequently-asked-questions",
+      "anchor": "cost guide",
+      "target": "/blog/how-much-does-a-complete-asrs-warehouse-system-cost/",
+      "targetTitle": "How Much Does a Complete ASRS Warehouse System Cost?"
+    },
+    {
+      "sourceSlug": "sorting-packing-workstation-capacity-calculation-warehouse-automation",
+      "section": "conclusion-next-step",
+      "anchor": "contact 13ASRS",
+      "target": "/contact",
+      "targetTitle": "Contact 13ASRS"
+    },
+    {
+      "sourceSlug": "sorting-packing-workstation-capacity-calculation-warehouse-automation",
+      "section": "challenge",
+      "anchor": "Goods-to-person automation removes most travel",
+      "target": "/case/4-aisle-mini-load-asrs-warehouse-high-sku-automated-storage-and-goods-to-person-picking-solution/",
+      "targetTitle": "4-Aisle Mini Load ASRS Warehouse | High SKU Automated Storage and Goods-to-Person Picking"
+    },
+    {
+      "sourceSlug": "sorting-packing-workstation-capacity-calculation-warehouse-automation",
+      "section": "solution",
+      "anchor": "inventory in a stable system",
+      "target": "/case/complete-asrs-workflow-case-study-amr-rgv-stacker-crane-integrated-warehouse-automation-system/",
+      "targetTitle": "Complete ASRS Workflow Case Study | AMR + RGV + Stacker Crane Integrated Warehouse Automation System"
+    },
+    {
+      "sourceSlug": "bin-pool-sizing-real-time-wms-bin-tracking-warehouse",
+      "section": "challenge",
+      "anchor": "WMS, WCS and AMR architecture guide",
+      "target": "/blog/warehouse-automation-architecture-explained-how-wms-wcs-amr-rgv-and-asrs-work-together/",
+      "targetTitle": "Warehouse Automation Architecture: How WMS, WCS, AMR, RGV and ASRS Work Together"
+    },
+    {
+      "sourceSlug": "bin-pool-sizing-real-time-wms-bin-tracking-warehouse",
+      "section": "solution",
+      "anchor": "15,000-SKU bin robot case",
+      "target": "/case/15000-sku-bin-robot-warehouse-16-sorting-stations-case/",
+      "targetTitle": "15,000-SKU Bin Robot Warehouse Case"
+    },
+    {
+      "sourceSlug": "bin-pool-sizing-real-time-wms-bin-tracking-warehouse",
+      "section": "summary",
+      "anchor": "high-SKU bin warehouse, physical tote",
+      "target": "/case/miniload-asrs-bin-warehouse-how-automated-tote-logistics-works/",
+      "targetTitle": "Inside a Miniload ASRS Warehouse | How Automated Bin and Tote Logistics Works"
+    },
+    {
+      "sourceSlug": "bin-pool-sizing-real-time-wms-bin-tracking-warehouse",
+      "section": "workflow-layout",
+      "anchor": "mini load ASRS cost guide",
+      "target": "/blog/how-much-does-a-mini-load-asrs-cost-complete-investment-guide-for-automated-bin-storage-systems/",
+      "targetTitle": "How Much Does a Mini Load ASRS Cost? Investment Guide for Automated Bin Storage"
+    },
+    {
+      "sourceSlug": "bin-pool-sizing-real-time-wms-bin-tracking-warehouse",
+      "section": "technology",
+      "anchor": "Goods-to-person delivery lets WMS release",
+      "target": "/blog/how-much-does-a-ctu-goods-to-person-warehouse-cost-in-2026/",
+      "targetTitle": "How Much Does a CTU Goods-to-Person Warehouse Cost in 2026?"
+    },
+    {
+      "sourceSlug": "bin-pool-sizing-real-time-wms-bin-tracking-warehouse",
+      "section": "technology",
+      "anchor": "sorting and packing workstation capacity guide",
+      "target": "/blog/sorting-packing-workstation-capacity-calculation-warehouse-automation/",
+      "targetTitle": "Sorting and Packing Workstation Capacity Guide"
+    },
+    {
+      "sourceSlug": "bin-pool-sizing-real-time-wms-bin-tracking-warehouse",
+      "section": "results-roi",
+      "anchor": "ABC analysis and velocity slotting guide",
+      "target": "/blog/abc-analysis-sku-velocity-slotting-high-sku-warehouses/",
+      "targetTitle": "ABC Analysis and SKU Velocity Slotting"
+    },
+    {
+      "sourceSlug": "bin-pool-sizing-real-time-wms-bin-tracking-warehouse",
+      "section": "results-roi",
+      "anchor": "complete ASRS cost guide",
+      "target": "/blog/how-much-does-a-complete-asrs-warehouse-system-cost/",
+      "targetTitle": "How Much Does a Complete ASRS Warehouse System Cost?"
+    },
+    {
+      "sourceSlug": "bin-pool-sizing-real-time-wms-bin-tracking-warehouse",
+      "section": "preventing-ghost-stock-through-event-discipline",
+      "anchor": "AMR fleet management guide",
+      "target": "/blog/amr-fleet-management-system-how-108-robots-are-coordinated-in-real-time/",
+      "targetTitle": "AMR Fleet Management System: How 108 Robots Are Coordinated in Real-Time"
+    },
+    {
+      "sourceSlug": "bin-pool-sizing-real-time-wms-bin-tracking-warehouse",
+      "section": "conclusion-next-step",
+      "anchor": "contact 13ASRS",
+      "target": "/contact",
+      "targetTitle": "Contact 13ASRS"
+    },
+    {
+      "sourceSlug": "bin-pool-sizing-real-time-wms-bin-tracking-warehouse",
+      "section": "why-empty-bins-deserve-their-own-calculation",
+      "anchor": "goods-to-person systems where picked",
+      "target": "/case/goods-to-person-ctu-warehouse-replace-manual-picking-completely/",
+      "targetTitle": "Goods-to-Person CTU Warehouse: Replace Manual Picking Completely?"
+    },
+    {
+      "sourceSlug": "single-deep-vs-double-deep-stacker-cranes-selection-guide",
+      "section": "solution",
+      "anchor": "printing warehouse ASRS retrofit case",
+      "target": "/case/printing-warehouse-asrs-retrofit-1280-pallet-positions-case/",
+      "targetTitle": "Printing Warehouse ASRS Retrofit Case"
+    },
+    {
+      "sourceSlug": "single-deep-vs-double-deep-stacker-cranes-selection-guide",
+      "section": "challenge",
+      "anchor": "pallet shuttle versus stacker crane comparison",
+      "target": "/blog/pallet-shuttle-vs-stacker-crane-how-to-choose-your-asrs-architecture/",
+      "targetTitle": "Pallet Shuttle vs Stacker Crane: How to Choose Your ASRS Architecture"
+    },
+    {
+      "sourceSlug": "single-deep-vs-double-deep-stacker-cranes-selection-guide",
+      "section": "why-the-printing-retrofit-chose-single-deep",
+      "anchor": "deep lane storage design",
+      "target": "/blog/deep-lane-storage-design-how-to-calculate-lane-depth-and-rehandling-rate/",
+      "targetTitle": "Deep Lane Storage Design: How to Calculate Lane Depth and Rehandling Rate"
+    },
+    {
+      "sourceSlug": "single-deep-vs-double-deep-stacker-cranes-selection-guide",
+      "section": "summary",
+      "anchor": "pallet selectivity and storage density",
+      "target": "/case/chemical-pallet-asrs-unmanned-forklift-rgv-stacker-crane-case/",
+      "targetTitle": "Chemical Pallet ASRS Case: Unmanned Forklifts, RGV Transfer and Stacker Cranes"
+    },
+    {
+      "sourceSlug": "single-deep-vs-double-deep-stacker-cranes-selection-guide",
+      "section": "workflow-layout",
+      "anchor": "throughput and crane cycle time guide",
+      "target": "/blog/how-to-calculate-asrs-throughput-stacker-crane-cycle-time-and-dual-command/",
+      "targetTitle": "How to Calculate ASRS Throughput: Stacker Crane Cycle Time and Dual Command"
+    },
+    {
+      "sourceSlug": "single-deep-vs-double-deep-stacker-cranes-selection-guide",
+      "section": "workflow-layout",
+      "anchor": "ASRS cost guide",
+      "target": "/blog/how-much-does-a-complete-asrs-warehouse-system-cost/",
+      "targetTitle": "How Much Does a Complete ASRS Warehouse System Cost?"
+    },
+    {
+      "sourceSlug": "single-deep-vs-double-deep-stacker-cranes-selection-guide",
+      "section": "comparing-rack-frontage-and-aisle-math-without-hype",
+      "anchor": "estimating pallet positions from building dimensions",
+      "target": "/blog/estimate-pallet-storage-capacity-building-length-clear-height/",
+      "targetTitle": "Estimate Pallet Capacity from Building Dimensions"
+    },
+    {
+      "sourceSlug": "single-deep-vs-double-deep-stacker-cranes-selection-guide",
+      "section": "solution",
+      "anchor": "single-deep stacker crane has load",
+      "target": "/case/heavy-duty-high-bay-asrs-high-speed-stacker-crane-cycle-time-throughput/",
+      "targetTitle": "Heavy-Duty High-Bay ASRS | High-Speed Stacker Crane Cycle Time and Throughput"
+    },
+    {
+      "sourceSlug": "single-deep-vs-double-deep-stacker-cranes-selection-guide",
+      "section": "when-double-deep-makes-clear-financial-sense",
+      "anchor": "ASRS testing laboratory case",
+      "target": "/case/asrs-testing-laboratory-rack-stacker-crane-shuttle-robot-factory-acceptance-tests/",
+      "targetTitle": "Inside an ASRS Testing Laboratory | Rack, Stacker Crane and Shuttle Robot Validation"
+    },
+    {
+      "sourceSlug": "single-deep-vs-double-deep-stacker-cranes-selection-guide",
+      "section": "conclusion-next-step",
+      "anchor": "contact 13ASRS",
+      "target": "/contact",
+      "targetTitle": "Contact 13ASRS"
+    },
+    {
+      "sourceSlug": "single-deep-vs-double-deep-stacker-cranes-selection-guide",
+      "section": "challenge",
+      "anchor": "planning a pallet ASRS",
+      "target": "/case/pallet-shuttle-asrs-cross-layer-lift-universal-high-density-warehouse-design/",
+      "targetTitle": "Pallet Shuttle ASRS with Cross-Layer Lift | Universal High-Density Warehouse Design"
+    },
+    {
+      "sourceSlug": "estimate-pallet-storage-capacity-building-length-clear-height",
+      "section": "solution",
+      "anchor": "printing warehouse case",
+      "target": "/case/printing-warehouse-asrs-retrofit-1280-pallet-positions-case/",
+      "targetTitle": "Printing Warehouse ASRS Retrofit Case"
+    },
+    {
+      "sourceSlug": "estimate-pallet-storage-capacity-building-length-clear-height",
+      "section": "summary",
+      "anchor": "numbers in any high-bay ASRS",
+      "target": "/blog/how-much-does-a-complete-asrs-warehouse-system-cost/",
+      "targetTitle": "How Much Does a Complete ASRS Warehouse System Cost ?"
+    },
+    {
+      "sourceSlug": "estimate-pallet-storage-capacity-building-length-clear-height",
+      "section": "challenge",
+      "anchor": "ASRS throughput and cycle time calculation guide",
+      "target": "/blog/how-to-calculate-asrs-throughput-stacker-crane-cycle-time-and-dual-command/",
+      "targetTitle": "How to Calculate ASRS Throughput: Stacker Crane Cycle Time and Dual Command"
+    },
+    {
+      "sourceSlug": "estimate-pallet-storage-capacity-building-length-clear-height",
+      "section": "results-roi",
+      "anchor": "high-density capacity guide",
+      "target": "/blog/high-density-warehouse-design-how-8-6m-racking-systems-double-storage-capacity/",
+      "targetTitle": "High-Density Warehouse Design and Racking Capacity"
+    },
+    {
+      "sourceSlug": "estimate-pallet-storage-capacity-building-length-clear-height",
+      "section": "static-positions-versus-throughput-do-not-mix-them",
+      "anchor": "high-bay stacker crane throughput",
+      "target": "/case/heavy-duty-high-bay-asrs-high-speed-stacker-crane-cycle-time-throughput/",
+      "targetTitle": "Heavy-Duty High-Bay ASRS | High-Speed Stacker Crane Cycle Time and Throughput"
+    },
+    {
+      "sourceSlug": "estimate-pallet-storage-capacity-building-length-clear-height",
+      "section": "conclusion-next-step",
+      "anchor": "contact 13ASRS",
+      "target": "/contact",
+      "targetTitle": "Contact 13ASRS"
+    },
+    {
+      "sourceSlug": "estimate-pallet-storage-capacity-building-length-clear-height",
+      "section": "technology",
+      "anchor": "uprights, typically governed by pallet",
+      "target": "/case/pallet-shuttle-asrs-cross-layer-lift-universal-high-density-warehouse-design/",
+      "targetTitle": "Pallet Shuttle ASRS with Cross-Layer Lift | Universal High-Density Warehouse Design"
+    },
+    {
+      "sourceSlug": "estimate-pallet-storage-capacity-building-length-clear-height",
+      "section": "technology",
+      "anchor": "equal to pallet and load",
+      "target": "/case/4-aisle-mini-load-asrs-warehouse-high-sku-automated-storage-and-goods-to-person-picking-solution/",
+      "targetTitle": "4-Aisle Mini Load ASRS Warehouse | High SKU Automated Storage and Goods-to-Person Picking"
+    },
+    {
+      "sourceSlug": "estimate-pallet-storage-capacity-building-length-clear-height",
+      "section": "challenge",
+      "anchor": "warehouse floor patch measuring",
+      "target": "/blog/asrs-warehouse-design-guide-2026-how-ai-scheduling-systems-improve-1-000-operations-per-hour-efficiency/",
+      "targetTitle": "ASRS Warehouse Design Guide 2026"
+    },
+    {
+      "sourceSlug": "estimate-pallet-storage-capacity-building-length-clear-height",
+      "section": "challenge",
+      "anchor": "importantly, pallet positions",
+      "target": "/case/cold-storage-asrs-upgrade-case-study-7-000-pallet-positions-at-25-c-automated-warehouse/",
+      "targetTitle": "Cold Storage ASRS Upgrade Case Study: 7,000 Pallet Positions at -25°C Automated Warehouse"
+    },
+    {
+      "sourceSlug": "sliding-contact-power-vs-battery-power-warehouse-robots-24-7",
+      "section": "challenge",
+      "anchor": "WALLBOT flying bin ASRS case",
+      "target": "/case/wall-mounted-flying-bin-asrs-wallbot-case-sliding-contact-power/",
+      "targetTitle": "WALLBOT Flying Bin ASRS Case"
+    },
+    {
+      "sourceSlug": "sliding-contact-power-vs-battery-power-warehouse-robots-24-7",
+      "section": "solution",
+      "anchor": "AMR fleet management system guide",
+      "target": "/blog/amr-fleet-management-system-how-108-robots-are-coordinated-in-real-time/",
+      "targetTitle": "AMR Fleet Management System: How 108 Robots Are Coordinated in Real-Time"
+    },
+    {
+      "sourceSlug": "sliding-contact-power-vs-battery-power-warehouse-robots-24-7",
+      "section": "workflow-layout",
+      "anchor": "ASRS warehouse cost guide",
+      "target": "/blog/how-much-does-a-complete-asrs-warehouse-system-cost/",
+      "targetTitle": "How Much Does a Complete ASRS Warehouse System Cost?"
+    },
+    {
+      "sourceSlug": "sliding-contact-power-vs-battery-power-warehouse-robots-24-7",
+      "section": "electrical-and-environmental-checks-for-conductor-systems",
+      "anchor": "hybrid wall rail and floor AMR layout guide",
+      "target": "/blog/wall-mounted-rail-bin-robots-floor-amrs-hybrid-tote-automation/",
+      "targetTitle": "Wall Rail Robots and Floor AMRs Hybrid Guide"
+    },
+    {
+      "sourceSlug": "sliding-contact-power-vs-battery-power-warehouse-robots-24-7",
+      "section": "summary",
+      "anchor": "motion problems in warehouse automation",
+      "target": "/blog/warehouse-automation-architecture-explained-how-wms-wcs-amr-rgv-and-asrs-work-together/",
+      "targetTitle": "Warehouse Automation Architecture Explained: How WMS, WCS, AMR, RGV and ASRS Work Together"
+    },
+    {
+      "sourceSlug": "sliding-contact-power-vs-battery-power-warehouse-robots-24-7",
+      "section": "conclusion-next-step",
+      "anchor": "contact 13ASRS",
+      "target": "/contact",
+      "targetTitle": "Contact 13ASRS"
+    },
+    {
+      "sourceSlug": "sliding-contact-power-vs-battery-power-warehouse-robots-24-7",
+      "section": "why-sliding-contact-fits-rails-better-than-open-floor-amrs",
+      "anchor": "bridge carrier, a stacker crane",
+      "target": "/case/miniload-asrs-bin-warehouse-how-automated-tote-logistics-works/",
+      "targetTitle": "Inside a Miniload ASRS Warehouse | How Automated Bin and Tote Logistics Works"
+    },
+    {
+      "sourceSlug": "sliding-contact-power-vs-battery-power-warehouse-robots-24-7",
+      "section": "summary",
+      "anchor": "duty-cycle percentages and fleet",
+      "target": "/case/heavy-duty-high-bay-asrs-high-speed-stacker-crane-cycle-time-throughput/",
+      "targetTitle": "Heavy-Duty High-Bay ASRS | High-Speed Stacker Crane Cycle Time and Throughput"
+    },
+    {
+      "sourceSlug": "sliding-contact-power-vs-battery-power-warehouse-robots-24-7",
+      "section": "challenge",
+      "anchor": "Battery-powered mobile robots carry energy",
+      "target": "/case/mobile-shelf-amr-goods-to-person-picking-case-study/",
+      "targetTitle": "AMR Goods-to-Person Picking Case: Mobile Robots and WMS Scheduling"
+    },
+    {
+      "sourceSlug": "sliding-contact-power-vs-battery-power-warehouse-robots-24-7",
+      "section": "challenge",
+      "anchor": "Round-the-clock warehouse operation breaks",
+      "target": "/case/automated-cold-storage-warehouse-four-way-shuttle-robots-cross-layer-lifts/",
+      "targetTitle": "Fully Automated Cold Storage Warehouse | Four-Way Shuttle Robots and Cross-Layer Lifts"
+    },
+    {
+      "sourceSlug": "wall-mounted-rail-bin-robots-floor-amrs-hybrid-tote-automation",
+      "section": "challenge",
+      "anchor": "sliding contact power versus battery guide",
+      "target": "/blog/sliding-contact-power-vs-battery-power-warehouse-robots-24-7/",
+      "targetTitle": "Sliding Contact Power vs Battery Power Guide"
+    },
+    {
+      "sourceSlug": "wall-mounted-rail-bin-robots-floor-amrs-hybrid-tote-automation",
+      "section": "solution",
+      "anchor": "AMR vs RGV vs stacker crane guide",
+      "target": "/blog/amr-vs-rgv-vs-stacker-crane-what-does-each-robot-actually-do-in-an-automated-warehouse/",
+      "targetTitle": "AMR vs RGV vs Stacker Crane: What Each Robot Actually Does"
+    },
+    {
+      "sourceSlug": "wall-mounted-rail-bin-robots-floor-amrs-hybrid-tote-automation",
+      "section": "why-handover-buffers-beat-point-to-point-handshakes",
+      "anchor": "designing a complete ASRS warehouse",
+      "target": "/blog/warehouse-automation-architecture-explained-how-wms-wcs-amr-rgv-and-asrs-work-together/",
+      "targetTitle": "Warehouse Automation Architecture Explained: How WMS, WCS, AMR, RGV and ASRS Work Together"
+    },
+    {
+      "sourceSlug": "wall-mounted-rail-bin-robots-floor-amrs-hybrid-tote-automation",
+      "section": "workflow-layout",
+      "anchor": "15,000-SKU bin robot case",
+      "target": "/case/15000-sku-bin-robot-warehouse-16-sorting-stations-case/",
+      "targetTitle": "15,000-SKU Bin Robot Warehouse Case"
+    },
+    {
+      "sourceSlug": "wall-mounted-rail-bin-robots-floor-amrs-hybrid-tote-automation",
+      "section": "summary",
+      "anchor": "bi-directional travel and double-deep picking",
+      "target": "/case/goods-to-person-ctu-warehouse-replace-manual-picking-completely/",
+      "targetTitle": "Goods-to-Person CTU Warehouse: Replace Manual Picking Completely?"
+    },
+    {
+      "sourceSlug": "wall-mounted-rail-bin-robots-floor-amrs-hybrid-tote-automation",
+      "section": "choosing-what-goes-on-rails-versus-on-wheels",
+      "anchor": "miniload ASRS case",
+      "target": "/case/miniload-asrs-bin-warehouse-how-automated-tote-logistics-works/",
+      "targetTitle": "Inside a Miniload ASRS Warehouse | How Automated Bin and Tote Logistics Works"
+    },
+    {
+      "sourceSlug": "wall-mounted-rail-bin-robots-floor-amrs-hybrid-tote-automation",
+      "section": "choosing-what-goes-on-rails-versus-on-wheels",
+      "anchor": "forth along one high-density storage",
+      "target": "/case/4-aisle-mini-load-asrs-warehouse-high-sku-automated-storage-and-goods-to-person-picking-solution/",
+      "targetTitle": "4-Aisle Mini Load ASRS Warehouse | High SKU Automated Storage and Goods-to-Person Picking Solution"
+    },
+    {
+      "sourceSlug": "wall-mounted-rail-bin-robots-floor-amrs-hybrid-tote-automation",
+      "section": "summary",
+      "anchor": "storage sequencing, handover station design",
+      "target": "/blog/how-to-design-a-complete-asrs-warehouse-workflow-with-amr-rgv-stacker-cranes/",
+      "targetTitle": "How to Design a Complete ASRS Warehouse Workflow with AMR, RGV & Stacker Cranes"
+    },
+    {
+      "sourceSlug": "wall-mounted-rail-bin-robots-floor-amrs-hybrid-tote-automation",
+      "section": "conclusion-next-step",
+      "anchor": "contact 13ASRS",
+      "target": "/contact",
+      "targetTitle": "Contact 13ASRS"
+    },
+    {
+      "sourceSlug": "wall-mounted-rail-bin-robots-floor-amrs-hybrid-tote-automation",
+      "section": "technology",
+      "anchor": "Low-profile floor mobile robots",
+      "target": "/case/mobile-shelf-amr-goods-to-person-picking-case-study/",
+      "targetTitle": "AMR Goods-to-Person Picking Case: Mobile Robots and WMS Scheduling"
+    },
+    {
+      "sourceSlug": "wall-mounted-rail-bin-robots-floor-amrs-hybrid-tote-automation",
+      "section": "solution",
+      "anchor": "reference WALLBOT system",
+      "target": "/blog/ctu-vs-amr-vs-asrs-which-goods-to-person-system-is-best-for-warehouses/",
+      "targetTitle": "CTU vs AMR vs ASRS: Which Goods-to-Person System Is Best for Warehouses?"
+    },
+    {
+      "sourceSlug": "two-way-vs-four-way-pallet-shuttle-asrs-layout-throughput",
+      "section": "solution",
+      "anchor": "pallet shuttle versus stacker crane guide",
+      "target": "/blog/pallet-shuttle-vs-stacker-crane-how-to-choose-your-asrs-architecture/",
+      "targetTitle": "Pallet Shuttle vs Stacker Crane: How to Choose Your ASRS Architecture"
+    },
+    {
+      "sourceSlug": "two-way-vs-four-way-pallet-shuttle-asrs-layout-throughput",
+      "section": "why-lane-dedication-can-still-beat-shared-pools",
+      "anchor": "pallet shuttle cross-layer lift case",
+      "target": "/case/pallet-shuttle-asrs-cross-layer-lift-universal-high-density-warehouse-design/",
+      "targetTitle": "Pallet Shuttle ASRS with Cross-Layer Lift | Universal High-Density Warehouse Design"
+    },
+    {
+      "sourceSlug": "two-way-vs-four-way-pallet-shuttle-asrs-layout-throughput",
+      "section": "summary",
+      "anchor": "video on four-way shuttle ASRS",
+      "target": "/case/stacker-crane-four-way-shuttle-asrs-hybrid-high-density-pallet-warehouse/",
+      "targetTitle": "Stacker Crane + Four-Way Shuttle ASRS | Hybrid High-Density Pallet Warehouse"
+    },
+    {
+      "sourceSlug": "two-way-vs-four-way-pallet-shuttle-asrs-layout-throughput",
+      "section": "workflow-layout",
+      "anchor": "deep lane storage design guide",
+      "target": "/blog/deep-lane-storage-design-how-to-calculate-lane-depth-and-rehandling-rate/",
+      "targetTitle": "Deep Lane Storage Design Guide"
+    },
+    {
+      "sourceSlug": "two-way-vs-four-way-pallet-shuttle-asrs-layout-throughput",
+      "section": "workflow-layout",
+      "anchor": "cold storage four-way shuttle case",
+      "target": "/case/automated-cold-storage-warehouse-four-way-shuttle-robots-cross-layer-lifts/",
+      "targetTitle": "Fully Automated Cold Storage Warehouse | Four-Way Shuttle Robots and Cross-Layer Lifts"
+    },
+    {
+      "sourceSlug": "two-way-vs-four-way-pallet-shuttle-asrs-layout-throughput",
+      "section": "what-to-ask-suppliers-about-cross-tracks-and-lifts",
+      "anchor": "warehouse workflow design guide",
+      "target": "/blog/how-to-design-a-complete-asrs-warehouse-workflow-with-amr-rgv-stacker-cranes/",
+      "targetTitle": "How to Design a Complete ASRS Warehouse Workflow with AMR, RGV and Stacker Cranes"
+    },
+    {
+      "sourceSlug": "two-way-vs-four-way-pallet-shuttle-asrs-layout-throughput",
+      "section": "workflow-layout",
+      "anchor": "Calculate lift cycle times",
+      "target": "/blog/how-to-calculate-asrs-throughput-stacker-crane-cycle-time-and-dual-command/",
+      "targetTitle": "How to Calculate ASRS Throughput: Stacker Crane Cycle Time and Dual Command"
+    },
+    {
+      "sourceSlug": "two-way-vs-four-way-pallet-shuttle-asrs-layout-throughput",
+      "section": "frequently-asked-questions",
+      "anchor": "miniload ASRS case",
+      "target": "/case/miniload-asrs-bin-warehouse-how-automated-tote-logistics-works/",
+      "targetTitle": "Inside a Miniload ASRS Warehouse | How Automated Bin and Tote Logistics Works"
+    },
+    {
+      "sourceSlug": "two-way-vs-four-way-pallet-shuttle-asrs-layout-throughput",
+      "section": "conclusion-next-step",
+      "anchor": "contact 13ASRS",
+      "target": "/contact",
+      "targetTitle": "Contact 13ASRS"
+    },
+    {
+      "sourceSlug": "two-way-vs-four-way-pallet-shuttle-asrs-layout-throughput",
+      "section": "challenge",
+      "anchor": "conclusion skips the cost",
+      "target": "/blog/how-much-does-a-complete-asrs-warehouse-system-cost/",
+      "targetTitle": "How Much Does a Complete ASRS Warehouse System Cost?"
+    },
+    {
+      "sourceSlug": "two-way-vs-four-way-pallet-shuttle-asrs-layout-throughput",
+      "section": "summary",
+      "anchor": "automate storage inside dense rack",
+      "target": "/case/asrs-testing-laboratory-rack-stacker-crane-shuttle-robot-factory-acceptance-tests/",
+      "targetTitle": "Inside an ASRS Testing Laboratory | Rack, Stacker Crane and Shuttle Robot Validation"
+    },
+    {
+      "sourceSlug": "agv-vs-amr-warehouse-pallet-transport-asrs-handover-guide",
+      "section": "challenge",
+      "anchor": "AMR goods-to-person mobile shelf case",
+      "target": "/case/mobile-shelf-amr-goods-to-person-picking-case-study/",
+      "targetTitle": "AMR Goods-to-Person Picking Case: Mobile Robots and WMS Scheduling"
+    },
+    {
+      "sourceSlug": "agv-vs-amr-warehouse-pallet-transport-asrs-handover-guide",
+      "section": "how-agvs-and-amrs-meet-asrs-equipment-safely",
+      "anchor": "automatic truck loading AGV case",
+      "target": "/case/automatic-truck-loading-system-3-minute-full-truck-unloading-with-agv-conveyor/",
+      "targetTitle": "Automatic Truck Loading System with AGV and Conveyor"
+    },
+    {
+      "sourceSlug": "agv-vs-amr-warehouse-pallet-transport-asrs-handover-guide",
+      "section": "solution",
+      "anchor": "AMR vs RGV vs stacker crane guide",
+      "target": "/blog/amr-vs-rgv-vs-stacker-crane-what-does-each-robot-actually-do-in-an-automated-warehouse/",
+      "targetTitle": "AMR vs RGV vs Stacker Crane: What Each Robot Actually Does"
+    },
+    {
+      "sourceSlug": "agv-vs-amr-warehouse-pallet-transport-asrs-handover-guide",
+      "section": "workflow-layout",
+      "anchor": "fleet management system",
+      "target": "/blog/amr-fleet-management-system-how-108-robots-are-coordinated-in-real-time/",
+      "targetTitle": "AMR Fleet Management System: How 108 Robots Are Coordinated in Real-Time"
+    },
+    {
+      "sourceSlug": "agv-vs-amr-warehouse-pallet-transport-asrs-handover-guide",
+      "section": "workflow-layout",
+      "anchor": "fleet sizing and energy guide",
+      "target": "/blog/sliding-contact-power-vs-battery-power-warehouse-robots-24-7/",
+      "targetTitle": "Sliding Contact and Battery Power Guide"
+    },
+    {
+      "sourceSlug": "agv-vs-amr-warehouse-pallet-transport-asrs-handover-guide",
+      "section": "workflow-layout",
+      "anchor": "ASRS testing laboratory case",
+      "target": "/case/asrs-testing-laboratory-rack-stacker-crane-shuttle-robot-factory-acceptance-tests/",
+      "targetTitle": "Inside an ASRS Testing Laboratory | Rack, Stacker Crane and Shuttle Robot Validation"
+    },
+    {
+      "sourceSlug": "agv-vs-amr-warehouse-pallet-transport-asrs-handover-guide",
+      "section": "results-roi",
+      "anchor": "complete ASRS cost guide",
+      "target": "/blog/how-much-does-a-complete-asrs-warehouse-system-cost/",
+      "targetTitle": "How Much Does a Complete ASRS Warehouse System Cost?"
+    },
+    {
+      "sourceSlug": "agv-vs-amr-warehouse-pallet-transport-asrs-handover-guide",
+      "section": "equipment-list",
+      "anchor": "system servers or controllers handling",
+      "target": "/case/automated-conveyor-system-for-beverage-production-line-smart-factory-material-handling-solution/",
+      "targetTitle": "Automated Conveyor System for Beverage Production Line | Smart Factory Material Handling Solution"
+    },
+    {
+      "sourceSlug": "agv-vs-amr-warehouse-pallet-transport-asrs-handover-guide",
+      "section": "where-agv-style-fixed-routes-still-win",
+      "anchor": "workflow integration case",
+      "target": "/case/complete-asrs-workflow-case-study-amr-rgv-stacker-crane-integrated-warehouse-automation-system/",
+      "targetTitle": "Complete ASRS Workflow Case | AMR + RGV + Stacker Crane Integrated Warehouse"
+    },
+    {
+      "sourceSlug": "agv-vs-amr-warehouse-pallet-transport-asrs-handover-guide",
+      "section": "questions-to-ask-about-a-35-efficiency-and-accuracy-claim",
+      "anchor": "ASRS ROI and cost comparison article",
+      "target": "/blog/asrs-vs-traditional-warehouse-systems-cost-roi-and-performance-comparison-for-industrial-buyers/",
+      "targetTitle": "ASRS vs Traditional Warehouse Systems: Cost, ROI, and Performance Comparison"
+    },
+    {
+      "sourceSlug": "agv-vs-amr-warehouse-pallet-transport-asrs-handover-guide",
+      "section": "conclusion-next-step",
+      "anchor": "contact 13ASRS",
+      "target": "/contact",
+      "targetTitle": "Contact 13ASRS"
+    },
+    {
+      "sourceSlug": "wms-putaway-dynamic-storage-location-assignment-strategies",
+      "section": "solution",
+      "anchor": "ABC analysis and velocity slotting guide",
+      "target": "/blog/abc-analysis-sku-velocity-slotting-high-sku-warehouses/",
+      "targetTitle": "ABC Analysis and SKU Velocity Slotting Guide"
+    },
+    {
+      "sourceSlug": "wms-putaway-dynamic-storage-location-assignment-strategies",
+      "section": "challenge",
+      "anchor": "warehouse automation architecture guide",
+      "target": "/blog/warehouse-automation-architecture-explained-how-wms-wcs-amr-rgv-and-asrs-work-together/",
+      "targetTitle": "Warehouse Automation Architecture: How WMS, WCS, AMR, RGV and ASRS Work Together"
+    },
+    {
+      "sourceSlug": "wms-putaway-dynamic-storage-location-assignment-strategies",
+      "section": "equipment-list",
+      "anchor": "location master management and real-time",
+      "target": "/blog/bin-pool-sizing-real-time-wms-bin-tracking-warehouse/",
+      "targetTitle": "Bin Pool Sizing and Real-Time WMS Bin Tracking for Large SKU Warehouses"
+    },
+    {
+      "sourceSlug": "wms-putaway-dynamic-storage-location-assignment-strategies",
+      "section": "workflow-layout",
+      "anchor": "pallet position estimation guide",
+      "target": "/blog/estimate-pallet-storage-capacity-building-length-clear-height/",
+      "targetTitle": "Building Dimension Pallet Capacity Guide"
+    },
+    {
+      "sourceSlug": "wms-putaway-dynamic-storage-location-assignment-strategies",
+      "section": "technology",
+      "anchor": "AGVs, conveyor controls, stacker cranes",
+      "target": "/blog/how-to-design-a-complete-asrs-warehouse-workflow-with-amr-rgv-stacker-cranes/",
+      "targetTitle": "How to Design a Complete ASRS Warehouse Workflow with AMR, RGV & Stacker Cranes"
+    },
+    {
+      "sourceSlug": "wms-putaway-dynamic-storage-location-assignment-strategies",
+      "section": "results-roi",
+      "anchor": "ASRS cost guide",
+      "target": "/blog/how-much-does-a-complete-asrs-warehouse-system-cost/",
+      "targetTitle": "How Much Does a Complete ASRS Warehouse System Cost?"
+    },
+    {
+      "sourceSlug": "wms-putaway-dynamic-storage-location-assignment-strategies",
+      "section": "dedicated-slotting-versus-dynamic-slotting",
+      "anchor": "pallet shuttle architecture guide",
+      "target": "/blog/pallet-shuttle-vs-stacker-crane-how-to-choose-your-asrs-architecture/",
+      "targetTitle": "Pallet Shuttle vs Stacker Crane: How to Choose Your ASRS Architecture"
+    },
+    {
+      "sourceSlug": "wms-putaway-dynamic-storage-location-assignment-strategies",
+      "section": "why-storage-strategy-and-putaway-priority-pull-against-each-other",
+      "anchor": "throughput calculation guide",
+      "target": "/blog/how-to-calculate-asrs-throughput-stacker-crane-cycle-time-and-dual-command/",
+      "targetTitle": "How to Calculate ASRS Throughput: Stacker Crane Cycle Time and Dual Command"
+    },
+    {
+      "sourceSlug": "wms-putaway-dynamic-storage-location-assignment-strategies",
+      "section": "what-the-source-footage-teaches-about-multi-mode-inbound",
+      "anchor": "stacker crane and four-way shuttle hybrids",
+      "target": "/case/stacker-crane-four-way-shuttle-asrs-hybrid-high-density-pallet-warehouse/",
+      "targetTitle": "Stacker Crane + Four-Way Shuttle ASRS | Hybrid High-Density Pallet Warehouse"
+    },
+    {
+      "sourceSlug": "wms-putaway-dynamic-storage-location-assignment-strategies",
+      "section": "summary",
+      "anchor": "positions and four-way shuttle storage",
+      "target": "/case/automated-cold-storage-warehouse-four-way-shuttle-robots-cross-layer-lifts/",
+      "targetTitle": "Fully Automated Cold Storage Warehouse | Four-Way Shuttle Robots and Cross-Layer Lifts"
+    },
+    {
+      "sourceSlug": "wms-putaway-dynamic-storage-location-assignment-strategies",
+      "section": "conclusion-next-step",
+      "anchor": "contact 13ASRS",
+      "target": "/contact",
+      "targetTitle": "Contact 13ASRS"
+    },
+    {
+      "sourceSlug": "automated-cold-storage-warehouse-four-way-shuttle-robots-cross-layer-lifts",
+      "section": "summary",
+      "anchor": "inbound and outbound movement without",
+      "target": "/case/stationery-factory-smart-warehouse-upgrade-amr-robot-sorting/",
+      "targetTitle": "Stationery Factory Smart Warehouse Upgrade: AMR Transport and Robot Sorting"
+    },
+    {
+      "sourceSlug": "mobile-shelf-amr-goods-to-person-picking-case-study",
+      "section": "summary",
+      "anchor": "existing factory warehouse without building",
+      "target": "/case/stationery-factory-smart-warehouse-upgrade-amr-robot-sorting/",
+      "targetTitle": "Stationery Factory Smart Warehouse Upgrade: AMR Transport and Robot Sorting"
+    },
+    {
+      "sourceSlug": "how-a-fully-automated-motor-assembly-line-increased-throughput-by-200-a-smart-factory-case-study",
+      "section": "solution",
+      "anchor": "Smart Factory Integration",
+      "target": "/case/stationery-factory-smart-warehouse-upgrade-amr-robot-sorting/",
+      "targetTitle": "Stationery Factory Smart Warehouse Upgrade: AMR Transport and Robot Sorting"
+    },
+    {
+      "sourceSlug": "heavy-duty-asrs-for-chemical-drums-how-stacker-cranes-handle-extreme-loads",
+      "section": "summary",
+      "anchor": "system using stacker crane technology designed",
+      "target": "/case/chemical-pallet-asrs-unmanned-forklift-rgv-stacker-crane-case/",
+      "targetTitle": "Chemical Pallet ASRS Case: Unmanned Forklifts, RGV Transfer and Stacker Cranes"
+    },
+    {
+      "sourceSlug": "how-to-design-a-complete-asrs-warehouse-workflow-with-amr-rgv-stacker-cranes",
+      "section": "conclusion-next-step",
+      "anchor": "transfers, stacker cranes for high-density",
+      "target": "/case/chemical-pallet-asrs-unmanned-forklift-rgv-stacker-crane-case/",
+      "targetTitle": "Chemical Pallet ASRS Case: Unmanned Forklifts, RGV Transfer and Stacker Cranes"
+    },
+    {
+      "sourceSlug": "stacker-crane-four-way-shuttle-asrs-hybrid-high-density-pallet-warehouse",
+      "section": "solution",
+      "anchor": "stacker crane",
+      "target": "/case/chemical-pallet-asrs-unmanned-forklift-rgv-stacker-crane-case/",
+      "targetTitle": "Chemical Pallet ASRS Case: Unmanned Forklifts, RGV Transfer and Stacker Cranes"
+    },
+    {
+      "sourceSlug": "goods-to-person-picking-system-explained-how-automated-warehouses-improve-order-efficiency",
+      "section": "five-warehouse-problems-ctu-goods-to-person-automation-solves",
+      "anchor": "sections, more stations",
+      "target": "/case/15000-sku-bin-robot-warehouse-16-sorting-stations-case/",
+      "targetTitle": "15,000-SKU Automated Warehouse Case: 180+ Bin Robots and 16 Sorting Stations"
+    },
+    {
+      "sourceSlug": "how-to-design-a-high-sku-automated-warehouse-with-mini-load-asrs",
+      "section": "mini-load-asrs-applications-by-industry",
+      "anchor": "bins, combining automated racking, high-speed",
+      "target": "/case/15000-sku-bin-robot-warehouse-16-sorting-stations-case/",
+      "targetTitle": "15,000-SKU Automated Warehouse Case: 180+ Bin Robots and 16 Sorting Stations"
+    },
+    {
+      "sourceSlug": "4-aisle-mini-load-asrs-warehouse-high-sku-automated-storage-and-goods-to-person-picking-solution",
+      "section": "summary",
+      "anchor": "costs, this automated warehouse design",
+      "target": "/case/15000-sku-bin-robot-warehouse-16-sorting-stations-case/",
+      "targetTitle": "15,000-SKU Automated Warehouse Case: 180+ Bin Robots and 16 Sorting Stations"
+    },
+    {
+      "sourceSlug": "stacker-crane-four-way-shuttle-asrs-hybrid-high-density-pallet-warehouse",
+      "section": "summary",
+      "anchor": "intelligent high-density warehouse",
+      "target": "/case/printing-warehouse-asrs-retrofit-1280-pallet-positions-case/",
+      "targetTitle": "Printing Warehouse ASRS Retrofit: 1,280 New Pallet Locations in a 55m Building"
+    },
+    {
+      "sourceSlug": "high-density-warehouse-design-how-8-6m-racking-systems-double-storage-capacity",
+      "section": "summary",
+      "anchor": "vertical space utilization, and enables",
+      "target": "/blog/sorting-packing-workstation-capacity-calculation-warehouse-automation/",
+      "targetTitle": "How to Calculate Sorting and Packing Workstation Capacity in an Automated Warehouse"
+    },
+    {
+      "sourceSlug": "goods-to-person-picking-system-explained-how-automated-warehouses-improve-order-efficiency",
+      "section": "summary",
+      "anchor": "products, the automated warehouse delivers",
+      "target": "/blog/sorting-packing-workstation-capacity-calculation-warehouse-automation/",
+      "targetTitle": "How to Calculate Sorting and Packing Workstation Capacity in an Automated Warehouse"
+    },
+    {
+      "sourceSlug": "how-does-a-12-000-automated-warehouse-handle-50-000-storage-locations-full-asrs-system-explained",
+      "section": "summary",
+      "anchor": "coordination, the warehouse achieves high",
+      "target": "/blog/sorting-packing-workstation-capacity-calculation-warehouse-automation/",
+      "targetTitle": "How to Calculate Sorting and Packing Workstation Capacity in an Automated Warehouse"
+    },
+    {
+      "sourceSlug": "how-does-a-42-stacker-crane-asrs-warehouse-work-large-scale-automated-storage-and-retrieva",
+      "section": "summary",
+      "anchor": "featuring 42 stacker cranes, automated",
+      "target": "/blog/single-deep-vs-double-deep-stacker-cranes-selection-guide/",
+      "targetTitle": "Single-Deep vs Double-Deep Stacker Cranes: How to Choose for an ASRS Project"
+    },
+    {
+      "sourceSlug": "pallet-shuttle-vs-stacker-crane-how-to-choose-your-asrs-architecture",
+      "section": "summary",
+      "anchor": "systems and stacker crane systems",
+      "target": "/blog/single-deep-vs-double-deep-stacker-cranes-selection-guide/",
+      "targetTitle": "Single-Deep vs Double-Deep Stacker Cranes: How to Choose for an ASRS Project"
+    },
+    {
+      "sourceSlug": "heavy-duty-asrs-for-chemical-drums-how-stacker-cranes-handle-extreme-loads",
+      "section": "solution",
+      "anchor": "stacker crane",
+      "target": "/blog/single-deep-vs-double-deep-stacker-cranes-selection-guide/",
+      "targetTitle": "Single-Deep vs Double-Deep Stacker Cranes: How to Choose for an ASRS Project"
+    },
+    {
+      "sourceSlug": "cold-storage-asrs-upgrade-case-study-7-000-pallet-positions-at-25-c-automated-warehouse",
+      "section": "planning-a-cold-storage-automation-project",
+      "anchor": "automation opportunities, estimate project investment",
+      "target": "/blog/estimate-pallet-storage-capacity-building-length-clear-height/",
+      "targetTitle": "How to Estimate Pallet Storage Capacity from Building Length and Clear Height"
+    },
+    {
+      "sourceSlug": "4-aisle-mini-load-asrs-warehouse-high-sku-automated-storage-and-goods-to-person-picking-solution",
+      "section": "manual-warehouse-vs-mini-load-asrs",
+      "anchor": "vertical bin storage removes",
+      "target": "/blog/estimate-pallet-storage-capacity-building-length-clear-height/",
+      "targetTitle": "How to Estimate Pallet Storage Capacity from Building Length and Clear Height"
+    },
+    {
+      "sourceSlug": "how-does-a-42-stacker-crane-asrs-warehouse-work-large-scale-automated-storage-and-retrieva",
+      "section": "three-way-rotating-fork-technology",
+      "anchor": "access pallet positions more efficiently",
+      "target": "/blog/estimate-pallet-storage-capacity-building-length-clear-height/",
+      "targetTitle": "How to Estimate Pallet Storage Capacity from Building Length and Clear Height"
+    },
+    {
+      "sourceSlug": "how-to-design-a-high-throughput-asrs-warehouse-with-acr-and-amr-robots",
+      "section": "summary",
+      "anchor": "scalable ASRS warehouse using ACR",
+      "target": "/blog/sliding-contact-power-vs-battery-power-warehouse-robots-24-7/",
+      "targetTitle": "Sliding Contact Power vs Battery Power for Warehouse Robots: 24/7 Duty Planning"
+    },
+    {
+      "sourceSlug": "how-to-plan-a-lithium-battery-factory-from-zero-complete-battery-factory-layout-guide",
+      "section": "conclusion-next-step",
+      "anchor": "manufacturing plant, contact our team",
+      "target": "/blog/sliding-contact-power-vs-battery-power-warehouse-robots-24-7/",
+      "targetTitle": "Sliding Contact Power vs Battery Power for Warehouse Robots: 24/7 Duty Planning"
+    },
+    {
+      "sourceSlug": "cold-storage-automation-envelope-energy-and-cold-soak-commissioning",
+      "section": "solution",
+      "anchor": "control interlocks, floor tolerance",
+      "target": "/blog/wall-mounted-rail-bin-robots-floor-amrs-hybrid-tote-automation/",
+      "targetTitle": "Wall-Mounted Rail Bin Robots and Floor AMRs: How Hybrid Tote Automation Works"
+    },
+    {
+      "sourceSlug": "pallet-shuttle-vs-stacker-crane-how-to-choose-your-asrs-architecture",
+      "section": "summary",
+      "anchor": "excellent density, but",
+      "target": "/blog/two-way-vs-four-way-pallet-shuttle-asrs-layout-throughput/",
+      "targetTitle": "Two-Way vs Four-Way Pallet Shuttles: ASRS Layout, Density and Throughput"
+    },
+    {
+      "sourceSlug": "how-much-does-a-mini-load-asrs-cost-complete-investment-guide-for-automated-bin-storage-systems",
+      "section": "conclusion-next-step",
+      "anchor": "Load ASRS solution",
+      "target": "/case/wall-mounted-flying-bin-asrs-wallbot-case-sliding-contact-power/",
+      "targetTitle": "Wall-Mounted Flying Bin ASRS Case: 24/7 Sliding Contact Power and AGV Tandem"
+    },
+    {
+      "sourceSlug": "miniload-asrs-bin-warehouse-how-automated-tote-logistics-works",
+      "section": "miniload-vs-pallet-asrs-vs-bin-shuttle-or-acr",
+      "anchor": "bin-compatible item range",
+      "target": "/case/wall-mounted-flying-bin-asrs-wallbot-case-sliding-contact-power/",
+      "targetTitle": "Wall-Mounted Flying Bin ASRS Case: 24/7 Sliding Contact Power and AGV Tandem"
+    },
+    {
+      "sourceSlug": "stacker-crane-four-way-shuttle-asrs-hybrid-high-density-pallet-warehouse",
+      "section": "project-overview-opening",
+      "anchor": "along roller conveyors",
+      "target": "/blog/unmanned-forklift-vs-rgv-vs-chain-conveyor-pallet-asrs-infeed/",
+      "targetTitle": "Unmanned Forklifts vs RGV vs Chain Conveyors: Choosing Pallet Infeed Equipment for ASRS"
+    },
+    {
+      "sourceSlug": "how-to-design-a-complete-asrs-warehouse-workflow-with-amr-rgv-stacker-cranes",
+      "section": "summary",
+      "anchor": "buffer zone configuration",
+      "target": "/blog/unmanned-forklift-vs-rgv-vs-chain-conveyor-pallet-asrs-infeed/",
+      "targetTitle": "Unmanned Forklifts vs RGV vs Chain Conveyors: Choosing Pallet Infeed Equipment for ASRS"
+    },
+    {
+      "sourceSlug": "pallet-shuttle-asrs-cross-layer-lift-universal-high-density-warehouse-design",
+      "section": "summary",
+      "anchor": "four-way shuttle robots",
+      "target": "/blog/two-way-vs-four-way-pallet-shuttle-asrs-layout-throughput/",
+      "targetTitle": "Two-Way vs Four-Way Pallet Shuttles: ASRS Layout, Density and Throughput"
+    },
+    {
+      "sourceSlug": "automated-cold-storage-warehouse-four-way-shuttle-robots-cross-layer-lifts",
+      "section": "conclusion-next-step",
+      "anchor": "cross-layer lifts suit",
+      "target": "/blog/two-way-vs-four-way-pallet-shuttle-asrs-layout-throughput/",
+      "targetTitle": "Two-Way vs Four-Way Pallet Shuttles: ASRS Layout, Density and Throughput"
+    },
+    {
+      "sourceSlug": "mobile-shelf-amr-goods-to-person-picking-case-study",
+      "section": "project-overview-opening",
+      "anchor": "autonomous mobile robots",
+      "target": "/blog/agv-vs-amr-warehouse-pallet-transport-asrs-handover-guide/",
+      "targetTitle": "AGV vs AMR in Warehouses: Choosing Mobile Robots for Pallet Transport and ASRS"
+    },
+    {
+      "sourceSlug": "best-asrs-warehouse-solution-for-e-commerce-and-high-sku-distribution-centers",
+      "section": "summary",
+      "anchor": "Autonomous Mobile Robots",
+      "target": "/blog/agv-vs-amr-warehouse-pallet-transport-asrs-handover-guide/",
+      "targetTitle": "AGV vs AMR in Warehouses: Choosing Mobile Robots for Pallet Transport and ASRS"
+    },
+    {
+      "sourceSlug": "ctu-vs-amr-vs-asrs-which-goods-to-person-system-is-best-for-warehouses",
+      "section": "project-overview-opening",
+      "anchor": "warehouses must choose",
+      "target": "/blog/agv-vs-amr-warehouse-pallet-transport-asrs-handover-guide/",
+      "targetTitle": "AGV vs AMR in Warehouses: Choosing Mobile Robots for Pallet Transport and ASRS"
+    },
+    {
+      "sourceSlug": "solar-panel-factory-warehouse-automation-intralogistics-design-for-pv-plants",
+      "section": "summary",
+      "anchor": "storage, AGV forklifts",
+      "target": "/blog/wms-putaway-dynamic-storage-location-assignment-strategies/",
+      "targetTitle": "WMS Putaway Strategies: How Dynamic Storage Location Assignment Works"
+    },
+    {
+      "sourceSlug": "automated-cold-storage-warehouse-four-way-shuttle-robots-cross-layer-lifts",
+      "section": "solution",
+      "anchor": "four-way shuttle robots",
+      "target": "/blog/wms-putaway-dynamic-storage-location-assignment-strategies/",
+      "targetTitle": "WMS Putaway Strategies: How Dynamic Storage Location Assignment Works"
+    },
+    {
+      "sourceSlug": "how-much-does-a-complete-asrs-warehouse-system-cost",
+      "section": "summary",
+      "anchor": "36 months",
+      "target": "/case/printing-warehouse-asrs-retrofit-1280-pallet-positions-case/",
+      "targetTitle": "Printing Warehouse ASRS Retrofit: 1,280 New Pallet Locations in a 55m Building"
+    },
+    {
+      "sourceSlug": "how-does-a-42-stacker-crane-asrs-warehouse-work-large-scale-automated-storage-and-retrieva",
+      "section": "benefits-of-a-large-scale-asrs-warehouse",
+      "anchor": "same building footprint",
+      "target": "/case/printing-warehouse-asrs-retrofit-1280-pallet-positions-case/",
+      "targetTitle": "Printing Warehouse ASRS Retrofit: 1,280 New Pallet Locations in a 55m Building"
+    },
+    {
+      "sourceSlug": "536-bins-hour-mega-warehouse-automation-case-33-acr-18-amr-intelligent-asrs-system",
+      "section": "summary",
+      "anchor": "24/7 operation",
+      "target": "/case/wall-mounted-flying-bin-asrs-wallbot-case-sliding-contact-power/",
+      "targetTitle": "Wall-Mounted Flying Bin ASRS Case: 24/7 Sliding Contact Power and AGV Tandem"
+    },
+    {
+      "sourceSlug": "is-a-fully-automated-asrs-warehouse-worth-the-investment-roi-cost-long-term-benefits",
+      "section": "worked-example-is-a-33-acr-18-amr-warehouse-worth-the-investment",
+      "anchor": "SKU velocity",
+      "target": "/blog/abc-analysis-sku-velocity-slotting-high-sku-warehouses/",
+      "targetTitle": "ABC Analysis and SKU Velocity Slotting for High-SKU Warehouses"
+    },
+    {
+      "sourceSlug": "goods-to-person-picking-system-explained-how-automated-warehouses-improve-order-efficiency",
+      "section": "reported-performance-ranges-for-goods-to-person-automation",
+      "anchor": "SKU velocity",
+      "target": "/blog/abc-analysis-sku-velocity-slotting-high-sku-warehouses/",
+      "targetTitle": "ABC Analysis and SKU Velocity Slotting for High-SKU Warehouses"
+    },
+    {
+      "sourceSlug": "best-asrs-warehouse-solution-for-e-commerce-and-high-sku-distribution-centers",
+      "section": "summary",
+      "anchor": "high-SKU distribution centers",
+      "target": "/blog/abc-analysis-sku-velocity-slotting-high-sku-warehouses/",
+      "targetTitle": "ABC Analysis and SKU Velocity Slotting for High-SKU Warehouses"
+    },
+    {
+      "sourceSlug": "cold-storage-asrs-upgrade-case-study-7-000-pallet-positions-at-25-c-automated-warehouse",
+      "section": "automated-inbound-process",
+      "anchor": "Roller conveyors",
+      "target": "/blog/unmanned-forklift-vs-rgv-vs-chain-conveyor-pallet-asrs-infeed/",
+      "targetTitle": "Unmanned Forklifts vs RGV vs Chain Conveyors: Choosing Pallet Infeed Equipment for ASRS"
+    },
+    {
+      "sourceSlug": "miniload-asrs-bin-warehouse-how-automated-tote-logistics-works",
+      "section": "solution",
+      "anchor": "bin goes back",
+      "target": "/blog/bin-pool-sizing-real-time-wms-bin-tracking-warehouse/",
+      "targetTitle": "Bin Pool Sizing and Real-Time WMS Bin Tracking for Large SKU Warehouses"
+    },
+    {
+      "sourceSlug": "mini-load-asrs-vs-traditional-warehouse-why-high-sku-warehouses-are-moving-toward-automation",
+      "section": "challenge",
+      "anchor": "High SKU Operations",
+      "target": "/blog/bin-pool-sizing-real-time-wms-bin-tracking-warehouse/",
+      "targetTitle": "Bin Pool Sizing and Real-Time WMS Bin Tracking for Large SKU Warehouses"
+    },
+    {
+      "sourceSlug": "mega-asrs-warehouse-case-study-12-000-system-with-50-000-storage-locations-1-000-tasks-hour",
+      "section": "summary",
+      "anchor": "real-time warehouse optimization",
+      "target": "/blog/bin-pool-sizing-real-time-wms-bin-tracking-warehouse/",
+      "targetTitle": "Bin Pool Sizing and Real-Time WMS Bin Tracking for Large SKU Warehouses"
+    },
+    {
+      "sourceSlug": "how-to-design-a-high-sku-automated-warehouse-with-mini-load-asrs",
+      "section": "conclusion-next-step",
+      "anchor": "Contact us",
+      "target": "/blog/sliding-contact-power-vs-battery-power-warehouse-robots-24-7/",
+      "targetTitle": "Sliding Contact Power vs Battery Power for Warehouse Robots: 24/7 Duty Planning"
+    },
+    {
+      "sourceSlug": "miniload-asrs-bin-warehouse-how-automated-tote-logistics-works",
+      "section": "solution",
+      "anchor": "a buffer",
+      "target": "/blog/wall-mounted-rail-bin-robots-floor-amrs-hybrid-tote-automation/",
+      "targetTitle": "Wall-Mounted Rail Bin Robots and Floor AMRs: How Hybrid Tote Automation Works"
+    },
+    {
+      "sourceSlug": "warehouse-automation-architecture-explained-how-wms-wcs-amr-rgv-and-asrs-work-together",
+      "section": "conclusion-next-step",
+      "anchor": "robots and storage",
+      "target": "/blog/wall-mounted-rail-bin-robots-floor-amrs-hybrid-tote-automation/",
+      "targetTitle": "Wall-Mounted Rail Bin Robots and Floor AMRs: How Hybrid Tote Automation Works"
+    },
+    {
+      "sourceSlug": "warehouse-automation-architecture-explained-how-wms-wcs-amr-rgv-and-asrs-work-together",
+      "section": "workflow-layout",
+      "anchor": "WMS, the crane",
+      "target": "/blog/wms-putaway-dynamic-storage-location-assignment-strategies/",
+      "targetTitle": "WMS Putaway Strategies: How Dynamic Storage Location Assignment Works"
     }
   ]
 }
