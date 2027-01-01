@@ -9333,6 +9333,1637 @@
       "anchor": "WMS, the crane",
       "target": "/blog/wms-putaway-dynamic-storage-location-assignment-strategies/",
       "targetTitle": "WMS Putaway Strategies: How Dynamic Storage Location Assignment Works"
+    },
+    {
+      "sourceSlug": "automated-fermentation-workshop-filling-and-packaging-line",
+      "section": "body",
+      "anchor": "automated fermentation",
+      "target": "/case/industrial-bioreactor-system-case-study-automated-fermentation-engineering-for-food-biotec/",
+      "targetTitle": "Industrial Bioreactor System Case Study: Automated Fermentation Engineering for Food, Biotechnology, and Pharmaceutical Production"
+    },
+    {
+      "sourceSlug": "automated-fermentation-workshop-filling-and-packaging-line",
+      "section": "body",
+      "anchor": "sanitary piping",
+      "target": "/blog/cip-cleaning-in-fermentation-workshops-sanitary-piping-guide/",
+      "targetTitle": "CIP Cleaning in Automated Fermentation Workshops: Sanitary Piping and Tank Cleaning Logic"
+    },
+    {
+      "sourceSlug": "automated-fermentation-workshop-filling-and-packaging-line",
+      "section": "body",
+      "anchor": "process control",
+      "target": "/blog/fermentation-process-control-temperature-pressure-agitation-automation/",
+      "targetTitle": "Fermentation Process Control Explained: Temperature, Pressure, Agitation and Recipe Automation"
+    },
+    {
+      "sourceSlug": "automated-fermentation-workshop-filling-and-packaging-line",
+      "section": "body",
+      "anchor": "fermentation tanks",
+      "target": "/blog/fermentation-tank-capacity-vs-filling-line-speed-matching/",
+      "targetTitle": "How to Balance Fermentation Tank Capacity with Filling and Packaging Line Speed"
+    },
+    {
+      "sourceSlug": "automated-fermentation-workshop-filling-and-packaging-line",
+      "section": "body",
+      "anchor": "fermentation workshop",
+      "target": "/blog/aseptic-filling-vs-traditional-filling-which-technology-is-better-for-beverage-production/",
+      "targetTitle": "Aseptic Filling vs Traditional Filling: Which Technology Is Better for Beverage Production?"
+    },
+    {
+      "sourceSlug": "pvdc-precision-coating-machine-high-barrier-film-case",
+      "section": "body",
+      "anchor": "barrier film coating",
+      "target": "/blog/pvdc-high-barrier-film-coating-oxygen-and-moisture-barrier-guide/",
+      "targetTitle": "PVDC High-Barrier Film Coating Explained: Oxygen and Moisture Barrier for Food and Pharma Packs"
+    },
+    {
+      "sourceSlug": "pvdc-precision-coating-machine-high-barrier-film-case",
+      "section": "body",
+      "anchor": "precision coating line",
+      "target": "/blog/web-tension-control-in-precision-coating-line-zones/",
+      "targetTitle": "Web Tension Control in Precision Coating Lines: Unwind, Coating Section and Rewind Zones"
+    },
+    {
+      "sourceSlug": "pvdc-precision-coating-machine-high-barrier-film-case",
+      "section": "body",
+      "anchor": "coating thickness",
+      "target": "/blog/online-coating-thickness-measurement-and-quality-monitoring/",
+      "targetTitle": "Online Coating Thickness Measurement and Quality Monitoring: Sensors, Closed-Loop Control and Traceability"
+    },
+    {
+      "sourceSlug": "pvdc-precision-coating-machine-high-barrier-film-case",
+      "section": "body",
+      "anchor": "coating machine",
+      "target": "/blog/choosing-the-right-coating-machine-slot-die-vs-gravure-vs-comma-coating-systems/",
+      "targetTitle": "Choosing the Right Coating Machine: Slot Die vs Gravure vs Comma Coating Systems"
+    },
+    {
+      "sourceSlug": "pvdc-precision-coating-machine-high-barrier-film-case",
+      "section": "body",
+      "anchor": "coating thickness",
+      "target": "/blog/common-coating-defects-and-how-to-prevent-them-in-industrial-production/",
+      "targetTitle": "Common Coating Defects and How to Prevent Them in Industrial Production"
+    },
+    {
+      "sourceSlug": "high-speed-three-side-seal-bag-making-machine-case",
+      "section": "body",
+      "anchor": "three-side seal",
+      "target": "/blog/three-side-seal-vs-center-seal-vs-quad-seal-bag-guide/",
+      "targetTitle": "Three-Side Seal vs Center-Seal vs Quad-Seal Bags: How to Choose Pouch Format and Film Structure"
+    },
+    {
+      "sourceSlug": "high-speed-three-side-seal-bag-making-machine-case",
+      "section": "body",
+      "anchor": "sealing temperature",
+      "target": "/blog/bag-making-heat-sealing-window-temperature-pressure-dwell/",
+      "targetTitle": "Heat Sealing Window in Bag Making Machines: Temperature, Pressure and Dwell Time Control"
+    },
+    {
+      "sourceSlug": "high-speed-three-side-seal-bag-making-machine-case",
+      "section": "body",
+      "anchor": "bag making machines",
+      "target": "/blog/servo-film-feeding-and-registration-in-bag-making-machines/",
+      "targetTitle": "Servo Film Feeding and Registration Tracking in Bag Making Machines: Reducing Scrap on Changeovers"
+    },
+    {
+      "sourceSlug": "high-speed-three-side-seal-bag-making-machine-case",
+      "section": "body",
+      "anchor": "bag making machine",
+      "target": "/case/complete-kraft-paper-valve-bag-making-production-line-printing-tubing-bottom-pasting/",
+      "targetTitle": "Complete Kraft Paper Valve Bag Making Production Line | Printing, Tubing & Bottom Pasting"
+    },
+    {
+      "sourceSlug": "high-speed-three-side-seal-bag-making-machine-case",
+      "section": "body",
+      "anchor": "servo",
+      "target": "/blog/choosing-the-right-paper-cup-production-line-speed-automation-level-and-packaging-requirements/",
+      "targetTitle": "Choosing the Right Paper Cup Production Line: Speed, Automation Level and Packaging Requirements"
+    },
+    {
+      "sourceSlug": "8-color-gravure-printing-press-400m-min-case-study",
+      "section": "body",
+      "anchor": "electronic line shaft",
+      "target": "/blog/electronic-line-shaft-vs-mechanical-shaft-gravure-presses/",
+      "targetTitle": "Electronic Line Shaft vs Mechanical Line Shaft Gravure Presses: Setup, Registration and Waste"
+    },
+    {
+      "sourceSlug": "8-color-gravure-printing-press-400m-min-case-study",
+      "section": "body",
+      "anchor": "gravure printing",
+      "target": "/blog/gravure-color-registration-control-at-high-speed/",
+      "targetTitle": "Gravure Color Registration Control at High Speed: Marks, Sensors and Closed-Loop Correction"
+    },
+    {
+      "sourceSlug": "8-color-gravure-printing-press-400m-min-case-study",
+      "section": "body",
+      "anchor": "flexible packaging",
+      "target": "/blog/gravure-vs-flexographic-printing-for-flexible-packaging/",
+      "targetTitle": "Gravure vs Flexographic Printing for Flexible Packaging: Cylinder Cost, Run Length and Ink Choice"
+    },
+    {
+      "sourceSlug": "8-color-gravure-printing-press-400m-min-case-study",
+      "section": "body",
+      "anchor": "gravure printing",
+      "target": "/case/printing-warehouse-asrs-retrofit-1280-pallet-positions-case/",
+      "targetTitle": "Printing Warehouse ASRS Retrofit: 1,280 New Pallet Locations in a 55m Building"
+    },
+    {
+      "sourceSlug": "8-color-gravure-printing-press-400m-min-case-study",
+      "section": "body",
+      "anchor": "flexible packaging",
+      "target": "/blog/choosing-the-right-coating-machine-slot-die-vs-gravure-vs-comma-coating-systems/",
+      "targetTitle": "Choosing the Right Coating Machine: Slot Die vs Gravure vs Comma Coating Systems"
+    },
+    {
+      "sourceSlug": "5-axis-6000w-laser-machining-center-3d-parts-case",
+      "section": "body",
+      "anchor": "axis laser cutting",
+      "target": "/blog/5-axis-vs-3-axis-laser-cutting-for-formed-3d-parts/",
+      "targetTitle": "5-Axis vs 3-Axis Laser Cutting for Formed 3D Parts: Reach, Bevel Access and Fixturing"
+    },
+    {
+      "sourceSlug": "5-axis-6000w-laser-machining-center-3d-parts-case",
+      "section": "body",
+      "anchor": "5-axis laser processing center",
+      "target": "/blog/6000w-5-axis-laser-processing-center-evaluation-guide/",
+      "targetTitle": "How to Evaluate a 6000W 5-Axis Laser Processing Center: Power, Working Volume and Machine Rigidity"
+    },
+    {
+      "sourceSlug": "5-axis-6000w-laser-machining-center-3d-parts-case",
+      "section": "body",
+      "anchor": "hole cutting",
+      "target": "/blog/3d-laser-trimming-and-hole-cutting-of-stamped-parts/",
+      "targetTitle": "3D Laser Trimming and Hole Cutting of Stamped Metal Parts: Fixturing, Datums and Accuracy"
+    },
+    {
+      "sourceSlug": "5-axis-6000w-laser-machining-center-3d-parts-case",
+      "section": "body",
+      "anchor": "5-axis laser",
+      "target": "/blog/structural-steel-laser-cutting-vs-sawing-drilling-coping/",
+      "targetTitle": "5-Axis Laser Cutting vs Traditional Sawing, Drilling and Coping for Structural Steel Profiles"
+    },
+    {
+      "sourceSlug": "5-axis-6000w-laser-machining-center-3d-parts-case",
+      "section": "body",
+      "anchor": "cutting head",
+      "target": "/case/5-axis-structural-steel-laser-cutting-machine-case/",
+      "targetTitle": "5-Axis Structural Steel Laser Cutting Case: Integrated Beveling, Drilling and Profile Processing"
+    },
+    {
+      "sourceSlug": "5-axis-structural-steel-laser-cutting-machine-case",
+      "section": "body",
+      "anchor": "structural steel laser cutting",
+      "target": "/blog/structural-steel-laser-cutting-vs-sawing-drilling-coping/",
+      "targetTitle": "5-Axis Laser Cutting vs Traditional Sawing, Drilling and Coping for Structural Steel Profiles"
+    },
+    {
+      "sourceSlug": "5-axis-structural-steel-laser-cutting-machine-case",
+      "section": "body",
+      "anchor": "tekla model import",
+      "target": "/blog/tekla-model-import-to-steel-laser-cutting-workflow/",
+      "targetTitle": "From TEKLA Model to Steel Cutting Machine: Reducing Programming Time in Profile Fabrication"
+    },
+    {
+      "sourceSlug": "5-axis-structural-steel-laser-cutting-machine-case",
+      "section": "body",
+      "anchor": "structural steel laser",
+      "target": "/blog/dual-station-structural-steel-laser-loading-and-contour-detection/",
+      "targetTitle": "Loading, Unloading and Contour Detection on Dual-Station Structural Steel Laser Machines"
+    },
+    {
+      "sourceSlug": "5-axis-structural-steel-laser-cutting-machine-case",
+      "section": "body",
+      "anchor": "laser cutting",
+      "target": "/case/5-axis-6000w-laser-machining-center-3d-parts-case/",
+      "targetTitle": "5-Axis 6000W Laser Machining Center Case: 3D Cutting and Trimming of Complex Formed Parts"
+    },
+    {
+      "sourceSlug": "5-axis-structural-steel-laser-cutting-machine-case",
+      "section": "body",
+      "anchor": "profile cutting",
+      "target": "/blog/3d-laser-trimming-and-hole-cutting-of-stamped-parts/",
+      "targetTitle": "3D Laser Trimming and Hole Cutting of Stamped Metal Parts: Fixturing, Datums and Accuracy"
+    },
+    {
+      "sourceSlug": "cip-cleaning-in-fermentation-workshops-sanitary-piping-guide",
+      "section": "body",
+      "anchor": "automated fermentation workshop",
+      "target": "/case/automated-fermentation-workshop-filling-and-packaging-line/",
+      "targetTitle": "Automated Fermentation Workshop Case: Stainless Tanks, CIP and Integrated Filling & Packaging Line"
+    },
+    {
+      "sourceSlug": "cip-cleaning-in-fermentation-workshops-sanitary-piping-guide",
+      "section": "body",
+      "anchor": "automated fermentation",
+      "target": "/case/industrial-bioreactor-system-case-study-automated-fermentation-engineering-for-food-biotec/",
+      "targetTitle": "Industrial Bioreactor System Case Study: Automated Fermentation Engineering for Food, Biotechnology, and Pharmaceutical Production"
+    },
+    {
+      "sourceSlug": "cip-cleaning-in-fermentation-workshops-sanitary-piping-guide",
+      "section": "body",
+      "anchor": "fermentation tanks",
+      "target": "/blog/fermentation-process-control-temperature-pressure-agitation-automation/",
+      "targetTitle": "Fermentation Process Control Explained: Temperature, Pressure, Agitation and Recipe Automation"
+    },
+    {
+      "sourceSlug": "cip-cleaning-in-fermentation-workshops-sanitary-piping-guide",
+      "section": "body",
+      "anchor": "fermentation tank",
+      "target": "/blog/fermentation-tank-capacity-vs-filling-line-speed-matching/",
+      "targetTitle": "How to Balance Fermentation Tank Capacity with Filling and Packaging Line Speed"
+    },
+    {
+      "sourceSlug": "cip-cleaning-in-fermentation-workshops-sanitary-piping-guide",
+      "section": "body",
+      "anchor": "sanitary piping",
+      "target": "/blog/aseptic-filling-vs-traditional-filling-which-technology-is-better-for-beverage-production/",
+      "targetTitle": "Aseptic Filling vs Traditional Filling: Which Technology Is Better for Beverage Production?"
+    },
+    {
+      "sourceSlug": "fermentation-process-control-temperature-pressure-agitation-automation",
+      "section": "body",
+      "anchor": "automated fermentation workshop",
+      "target": "/case/automated-fermentation-workshop-filling-and-packaging-line/",
+      "targetTitle": "Automated Fermentation Workshop Case: Stainless Tanks, CIP and Integrated Filling & Packaging Line"
+    },
+    {
+      "sourceSlug": "fermentation-process-control-temperature-pressure-agitation-automation",
+      "section": "body",
+      "anchor": "automated fermentation",
+      "target": "/blog/cip-cleaning-in-fermentation-workshops-sanitary-piping-guide/",
+      "targetTitle": "CIP Cleaning in Automated Fermentation Workshops: Sanitary Piping and Tank Cleaning Logic"
+    },
+    {
+      "sourceSlug": "fermentation-process-control-temperature-pressure-agitation-automation",
+      "section": "body",
+      "anchor": "filling and packaging",
+      "target": "/blog/fermentation-tank-capacity-vs-filling-line-speed-matching/",
+      "targetTitle": "How to Balance Fermentation Tank Capacity with Filling and Packaging Line Speed"
+    },
+    {
+      "sourceSlug": "fermentation-process-control-temperature-pressure-agitation-automation",
+      "section": "body",
+      "anchor": "fermentation workshop",
+      "target": "/case/industrial-bioreactor-system-case-study-automated-fermentation-engineering-for-food-biotec/",
+      "targetTitle": "Industrial Bioreactor System Case Study: Automated Fermentation Engineering for Food, Biotechnology, and Pharmaceutical Production"
+    },
+    {
+      "sourceSlug": "fermentation-process-control-temperature-pressure-agitation-automation",
+      "section": "body",
+      "anchor": "beverage production",
+      "target": "/blog/aseptic-filling-vs-traditional-filling-which-technology-is-better-for-beverage-production/",
+      "targetTitle": "Aseptic Filling vs Traditional Filling: Which Technology Is Better for Beverage Production?"
+    },
+    {
+      "sourceSlug": "fermentation-tank-capacity-vs-filling-line-speed-matching",
+      "section": "body",
+      "anchor": "automated fermentation workshop",
+      "target": "/case/automated-fermentation-workshop-filling-and-packaging-line/",
+      "targetTitle": "Automated Fermentation Workshop Case: Stainless Tanks, CIP and Integrated Filling & Packaging Line"
+    },
+    {
+      "sourceSlug": "fermentation-tank-capacity-vs-filling-line-speed-matching",
+      "section": "body",
+      "anchor": "fermentation tank",
+      "target": "/blog/fermentation-process-control-temperature-pressure-agitation-automation/",
+      "targetTitle": "Fermentation Process Control Explained: Temperature, Pressure, Agitation and Recipe Automation"
+    },
+    {
+      "sourceSlug": "fermentation-tank-capacity-vs-filling-line-speed-matching",
+      "section": "body",
+      "anchor": "packaging line",
+      "target": "/blog/cip-cleaning-in-fermentation-workshops-sanitary-piping-guide/",
+      "targetTitle": "CIP Cleaning in Automated Fermentation Workshops: Sanitary Piping and Tank Cleaning Logic"
+    },
+    {
+      "sourceSlug": "fermentation-tank-capacity-vs-filling-line-speed-matching",
+      "section": "body",
+      "anchor": "CIP",
+      "target": "/blog/beverage-production-line-cost-how-much-investment-is-needed-to-build-a-bottling-factory/",
+      "targetTitle": "Beverage Production Line Cost: How Much Investment Is Needed to Build a Bottling Factory?"
+    },
+    {
+      "sourceSlug": "fermentation-tank-capacity-vs-filling-line-speed-matching",
+      "section": "body",
+      "anchor": "CIP",
+      "target": "/case/automated-conveyor-system-for-beverage-production-line-smart-factory-material-handling-solution/",
+      "targetTitle": "Automated Conveyor System for Beverage Production Line | Smart Factory Material Handling Solution"
+    },
+    {
+      "sourceSlug": "pvdc-high-barrier-film-coating-oxygen-and-moisture-barrier-guide",
+      "section": "body",
+      "anchor": "pvdc precision coating",
+      "target": "/case/pvdc-precision-coating-machine-high-barrier-film-case/",
+      "targetTitle": "PVDC Precision Coating Machine Case: High-Barrier Film Production Line with Online Monitoring"
+    },
+    {
+      "sourceSlug": "pvdc-high-barrier-film-coating-oxygen-and-moisture-barrier-guide",
+      "section": "body",
+      "anchor": "coating line",
+      "target": "/blog/web-tension-control-in-precision-coating-line-zones/",
+      "targetTitle": "Web Tension Control in Precision Coating Lines: Unwind, Coating Section and Rewind Zones"
+    },
+    {
+      "sourceSlug": "pvdc-high-barrier-film-coating-oxygen-and-moisture-barrier-guide",
+      "section": "body",
+      "anchor": "coating head",
+      "target": "/blog/online-coating-thickness-measurement-and-quality-monitoring/",
+      "targetTitle": "Online Coating Thickness Measurement and Quality Monitoring: Sensors, Closed-Loop Control and Traceability"
+    },
+    {
+      "sourceSlug": "pvdc-high-barrier-film-coating-oxygen-and-moisture-barrier-guide",
+      "section": "body",
+      "anchor": "high-barrier film",
+      "target": "/blog/roll-to-roll-coating-technology-the-foundation-of-high-speed-industrial-manufacturing/",
+      "targetTitle": "Roll-to-Roll Coating Technology: The Foundation of High-Speed Industrial Manufacturing"
+    },
+    {
+      "sourceSlug": "pvdc-high-barrier-film-coating-oxygen-and-moisture-barrier-guide",
+      "section": "body",
+      "anchor": "flexible packaging",
+      "target": "/blog/common-coating-defects-and-how-to-prevent-them-in-industrial-production/",
+      "targetTitle": "Common Coating Defects and How to Prevent Them in Industrial Production"
+    },
+    {
+      "sourceSlug": "web-tension-control-in-precision-coating-line-zones",
+      "section": "body",
+      "anchor": "precision coating",
+      "target": "/case/pvdc-precision-coating-machine-high-barrier-film-case/",
+      "targetTitle": "PVDC Precision Coating Machine Case: High-Barrier Film Production Line with Online Monitoring"
+    },
+    {
+      "sourceSlug": "web-tension-control-in-precision-coating-line-zones",
+      "section": "body",
+      "anchor": "precision coating",
+      "target": "/blog/online-coating-thickness-measurement-and-quality-monitoring/",
+      "targetTitle": "Online Coating Thickness Measurement and Quality Monitoring: Sensors, Closed-Loop Control and Traceability"
+    },
+    {
+      "sourceSlug": "web-tension-control-in-precision-coating-line-zones",
+      "section": "body",
+      "anchor": "coating machine",
+      "target": "/blog/pvdc-high-barrier-film-coating-oxygen-and-moisture-barrier-guide/",
+      "targetTitle": "PVDC High-Barrier Film Coating Explained: Oxygen and Moisture Barrier for Food and Pharma Packs"
+    },
+    {
+      "sourceSlug": "web-tension-control-in-precision-coating-line-zones",
+      "section": "body",
+      "anchor": "coating machine",
+      "target": "/blog/roll-to-roll-coating-technology-the-foundation-of-high-speed-industrial-manufacturing/",
+      "targetTitle": "Roll-to-Roll Coating Technology: The Foundation of High-Speed Industrial Manufacturing"
+    },
+    {
+      "sourceSlug": "web-tension-control-in-precision-coating-line-zones",
+      "section": "body",
+      "anchor": "coating head",
+      "target": "/blog/choosing-the-right-coating-machine-slot-die-vs-gravure-vs-comma-coating-systems/",
+      "targetTitle": "Choosing the Right Coating Machine: Slot Die vs Gravure vs Comma Coating Systems"
+    },
+    {
+      "sourceSlug": "online-coating-thickness-measurement-and-quality-monitoring",
+      "section": "body",
+      "anchor": "coating machine",
+      "target": "/case/pvdc-precision-coating-machine-high-barrier-film-case/",
+      "targetTitle": "PVDC Precision Coating Machine Case: High-Barrier Film Production Line with Online Monitoring"
+    },
+    {
+      "sourceSlug": "online-coating-thickness-measurement-and-quality-monitoring",
+      "section": "body",
+      "anchor": "coating line",
+      "target": "/blog/web-tension-control-in-precision-coating-line-zones/",
+      "targetTitle": "Web Tension Control in Precision Coating Lines: Unwind, Coating Section and Rewind Zones"
+    },
+    {
+      "sourceSlug": "online-coating-thickness-measurement-and-quality-monitoring",
+      "section": "body",
+      "anchor": "coating thickness",
+      "target": "/blog/common-coating-defects-and-how-to-prevent-them-in-industrial-production/",
+      "targetTitle": "Common Coating Defects and How to Prevent Them in Industrial Production"
+    },
+    {
+      "sourceSlug": "online-coating-thickness-measurement-and-quality-monitoring",
+      "section": "body",
+      "anchor": "coating machine",
+      "target": "/blog/choosing-the-right-coating-machine-slot-die-vs-gravure-vs-comma-coating-systems/",
+      "targetTitle": "Choosing the Right Coating Machine: Slot Die vs Gravure vs Comma Coating Systems"
+    },
+    {
+      "sourceSlug": "online-coating-thickness-measurement-and-quality-monitoring",
+      "section": "body",
+      "anchor": "coating thickness",
+      "target": "/blog/pvdc-high-barrier-film-coating-oxygen-and-moisture-barrier-guide/",
+      "targetTitle": "PVDC High-Barrier Film Coating Explained: Oxygen and Moisture Barrier for Food and Pharma Packs"
+    },
+    {
+      "sourceSlug": "three-side-seal-vs-center-seal-vs-quad-seal-bag-guide",
+      "section": "body",
+      "anchor": "three-side seal",
+      "target": "/case/high-speed-three-side-seal-bag-making-machine-case/",
+      "targetTitle": "High-Speed Three-Side Seal Bag Making Machine Case: Servo Film Feeding, Sealing and Cut-Off"
+    },
+    {
+      "sourceSlug": "three-side-seal-vs-center-seal-vs-quad-seal-bag-guide",
+      "section": "body",
+      "anchor": "heat sealing",
+      "target": "/blog/bag-making-heat-sealing-window-temperature-pressure-dwell/",
+      "targetTitle": "Heat Sealing Window in Bag Making Machines: Temperature, Pressure and Dwell Time Control"
+    },
+    {
+      "sourceSlug": "three-side-seal-vs-center-seal-vs-quad-seal-bag-guide",
+      "section": "body",
+      "anchor": "bag making machine",
+      "target": "/blog/servo-film-feeding-and-registration-in-bag-making-machines/",
+      "targetTitle": "Servo Film Feeding and Registration Tracking in Bag Making Machines: Reducing Scrap on Changeovers"
+    },
+    {
+      "sourceSlug": "three-side-seal-vs-center-seal-vs-quad-seal-bag-guide",
+      "section": "body",
+      "anchor": "bag making machine",
+      "target": "/case/complete-kraft-paper-valve-bag-making-production-line-printing-tubing-bottom-pasting/",
+      "targetTitle": "Complete Kraft Paper Valve Bag Making Production Line | Printing, Tubing & Bottom Pasting"
+    },
+    {
+      "sourceSlug": "three-side-seal-vs-center-seal-vs-quad-seal-bag-guide",
+      "section": "body",
+      "anchor": "packaging line",
+      "target": "/case/fully-automatic-reel-tray-vacuum-packaging-line-with-mes-integration-and-smart-traceability-system/",
+      "targetTitle": "Fully Automatic Reel & Tray Vacuum Packaging Line | MES Integrated Aluminum Bag Packing System with Labeling & Traceability"
+    },
+    {
+      "sourceSlug": "bag-making-heat-sealing-window-temperature-pressure-dwell",
+      "section": "body",
+      "anchor": "three-side seal bag",
+      "target": "/case/high-speed-three-side-seal-bag-making-machine-case/",
+      "targetTitle": "High-Speed Three-Side Seal Bag Making Machine Case: Servo Film Feeding, Sealing and Cut-Off"
+    },
+    {
+      "sourceSlug": "bag-making-heat-sealing-window-temperature-pressure-dwell",
+      "section": "body",
+      "anchor": "three-side seal",
+      "target": "/blog/three-side-seal-vs-center-seal-vs-quad-seal-bag-guide/",
+      "targetTitle": "Three-Side Seal vs Center-Seal vs Quad-Seal Bags: How to Choose Pouch Format and Film Structure"
+    },
+    {
+      "sourceSlug": "bag-making-heat-sealing-window-temperature-pressure-dwell",
+      "section": "body",
+      "anchor": "bag making machines",
+      "target": "/blog/servo-film-feeding-and-registration-in-bag-making-machines/",
+      "targetTitle": "Servo Film Feeding and Registration Tracking in Bag Making Machines: Reducing Scrap on Changeovers"
+    },
+    {
+      "sourceSlug": "bag-making-heat-sealing-window-temperature-pressure-dwell",
+      "section": "body",
+      "anchor": "bag making machine",
+      "target": "/case/complete-kraft-paper-valve-bag-making-production-line-printing-tubing-bottom-pasting/",
+      "targetTitle": "Complete Kraft Paper Valve Bag Making Production Line | Printing, Tubing & Bottom Pasting"
+    },
+    {
+      "sourceSlug": "bag-making-heat-sealing-window-temperature-pressure-dwell",
+      "section": "body",
+      "anchor": "bag making machine",
+      "target": "/case/fully-automatic-reel-tray-vacuum-packaging-line-with-mes-integration-and-smart-traceability-system/",
+      "targetTitle": "Fully Automatic Reel & Tray Vacuum Packaging Line | MES Integrated Aluminum Bag Packing System with Labeling & Traceability"
+    },
+    {
+      "sourceSlug": "servo-film-feeding-and-registration-in-bag-making-machines",
+      "section": "body",
+      "anchor": "high-speed three-side seal",
+      "target": "/case/high-speed-three-side-seal-bag-making-machine-case/",
+      "targetTitle": "High-Speed Three-Side Seal Bag Making Machine Case: Servo Film Feeding, Sealing and Cut-Off"
+    },
+    {
+      "sourceSlug": "servo-film-feeding-and-registration-in-bag-making-machines",
+      "section": "body",
+      "anchor": "bag making machines",
+      "target": "/blog/bag-making-heat-sealing-window-temperature-pressure-dwell/",
+      "targetTitle": "Heat Sealing Window in Bag Making Machines: Temperature, Pressure and Dwell Time Control"
+    },
+    {
+      "sourceSlug": "servo-film-feeding-and-registration-in-bag-making-machines",
+      "section": "body",
+      "anchor": "film feeding",
+      "target": "/blog/three-side-seal-vs-center-seal-vs-quad-seal-bag-guide/",
+      "targetTitle": "Three-Side Seal vs Center-Seal vs Quad-Seal Bags: How to Choose Pouch Format and Film Structure"
+    },
+    {
+      "sourceSlug": "servo-film-feeding-and-registration-in-bag-making-machines",
+      "section": "body",
+      "anchor": "flexible packaging",
+      "target": "/blog/gravure-color-registration-control-at-high-speed/",
+      "targetTitle": "Gravure Color Registration Control at High Speed: Marks, Sensors and Closed-Loop Correction"
+    },
+    {
+      "sourceSlug": "servo-film-feeding-and-registration-in-bag-making-machines",
+      "section": "body",
+      "anchor": "bag making machines",
+      "target": "/case/complete-kraft-paper-valve-bag-making-production-line-printing-tubing-bottom-pasting/",
+      "targetTitle": "Complete Kraft Paper Valve Bag Making Production Line | Printing, Tubing & Bottom Pasting"
+    },
+    {
+      "sourceSlug": "electronic-line-shaft-vs-mechanical-shaft-gravure-presses",
+      "section": "body",
+      "anchor": "gravure printing press",
+      "target": "/case/8-color-gravure-printing-press-400m-min-case-study/",
+      "targetTitle": "8-Color Gravure Printing Press Case: Shaftless Electronic Line Shaft Production at Stated 400 m/min"
+    },
+    {
+      "sourceSlug": "electronic-line-shaft-vs-mechanical-shaft-gravure-presses",
+      "section": "body",
+      "anchor": "gravure press",
+      "target": "/blog/gravure-color-registration-control-at-high-speed/",
+      "targetTitle": "Gravure Color Registration Control at High Speed: Marks, Sensors and Closed-Loop Correction"
+    },
+    {
+      "sourceSlug": "electronic-line-shaft-vs-mechanical-shaft-gravure-presses",
+      "section": "body",
+      "anchor": "printing units",
+      "target": "/blog/gravure-vs-flexographic-printing-for-flexible-packaging/",
+      "targetTitle": "Gravure vs Flexographic Printing for Flexible Packaging: Cylinder Cost, Run Length and Ink Choice"
+    },
+    {
+      "sourceSlug": "electronic-line-shaft-vs-mechanical-shaft-gravure-presses",
+      "section": "body",
+      "anchor": "electronic line shaft",
+      "target": "/case/printing-warehouse-asrs-retrofit-1280-pallet-positions-case/",
+      "targetTitle": "Printing Warehouse ASRS Retrofit: 1,280 New Pallet Locations in a 55m Building"
+    },
+    {
+      "sourceSlug": "electronic-line-shaft-vs-mechanical-shaft-gravure-presses",
+      "section": "body",
+      "anchor": "tension control",
+      "target": "/blog/choosing-the-right-coating-machine-slot-die-vs-gravure-vs-comma-coating-systems/",
+      "targetTitle": "Choosing the Right Coating Machine: Slot Die vs Gravure vs Comma Coating Systems"
+    },
+    {
+      "sourceSlug": "gravure-color-registration-control-at-high-speed",
+      "section": "body",
+      "anchor": "8-color gravure",
+      "target": "/case/8-color-gravure-printing-press-400m-min-case-study/",
+      "targetTitle": "8-Color Gravure Printing Press Case: Shaftless Electronic Line Shaft Production at Stated 400 m/min"
+    },
+    {
+      "sourceSlug": "gravure-color-registration-control-at-high-speed",
+      "section": "body",
+      "anchor": "electronic line shaft",
+      "target": "/blog/electronic-line-shaft-vs-mechanical-shaft-gravure-presses/",
+      "targetTitle": "Electronic Line Shaft vs Mechanical Line Shaft Gravure Presses: Setup, Registration and Waste"
+    },
+    {
+      "sourceSlug": "gravure-color-registration-control-at-high-speed",
+      "section": "body",
+      "anchor": "gravure press",
+      "target": "/blog/gravure-vs-flexographic-printing-for-flexible-packaging/",
+      "targetTitle": "Gravure vs Flexographic Printing for Flexible Packaging: Cylinder Cost, Run Length and Ink Choice"
+    },
+    {
+      "sourceSlug": "gravure-color-registration-control-at-high-speed",
+      "section": "body",
+      "anchor": "electronic line shaft",
+      "target": "/case/printing-warehouse-asrs-retrofit-1280-pallet-positions-case/",
+      "targetTitle": "Printing Warehouse ASRS Retrofit: 1,280 New Pallet Locations in a 55m Building"
+    },
+    {
+      "sourceSlug": "gravure-vs-flexographic-printing-for-flexible-packaging",
+      "section": "body",
+      "anchor": "gravure printing",
+      "target": "/case/8-color-gravure-printing-press-400m-min-case-study/",
+      "targetTitle": "8-Color Gravure Printing Press Case: Shaftless Electronic Line Shaft Production at Stated 400 m/min"
+    },
+    {
+      "sourceSlug": "gravure-vs-flexographic-printing-for-flexible-packaging",
+      "section": "body",
+      "anchor": "flexographic printing",
+      "target": "/blog/electronic-line-shaft-vs-mechanical-shaft-gravure-presses/",
+      "targetTitle": "Electronic Line Shaft vs Mechanical Line Shaft Gravure Presses: Setup, Registration and Waste"
+    },
+    {
+      "sourceSlug": "gravure-vs-flexographic-printing-for-flexible-packaging",
+      "section": "body",
+      "anchor": "flexible packaging",
+      "target": "/blog/gravure-color-registration-control-at-high-speed/",
+      "targetTitle": "Gravure Color Registration Control at High Speed: Marks, Sensors and Closed-Loop Correction"
+    },
+    {
+      "sourceSlug": "gravure-vs-flexographic-printing-for-flexible-packaging",
+      "section": "body",
+      "anchor": "film thickness",
+      "target": "/blog/pvdc-high-barrier-film-coating-oxygen-and-moisture-barrier-guide/",
+      "targetTitle": "PVDC High-Barrier Film Coating Explained: Oxygen and Moisture Barrier for Food and Pharma Packs"
+    },
+    {
+      "sourceSlug": "gravure-vs-flexographic-printing-for-flexible-packaging",
+      "section": "body",
+      "anchor": "flexible packaging",
+      "target": "/case/industrial-coating-machine-applications-case-study-medical-devices-electronics-lithium-batteries-packaging-textile-semiconductor-manufacturing/",
+      "targetTitle": "Industrial Coating Machine Applications Case Study | Medical Devices, Electronics, Lithium Batteries, Packaging, Textile & Semiconductor Manufacturing"
+    },
+    {
+      "sourceSlug": "5-axis-vs-3-axis-laser-cutting-for-formed-3d-parts",
+      "section": "body",
+      "anchor": "laser machining center case",
+      "target": "/case/5-axis-6000w-laser-machining-center-3d-parts-case/",
+      "targetTitle": "5-Axis 6000W Laser Machining Center Case: 3D Cutting and Trimming of Complex Formed Parts"
+    },
+    {
+      "sourceSlug": "5-axis-vs-3-axis-laser-cutting-for-formed-3d-parts",
+      "section": "body",
+      "anchor": "laser cutting",
+      "target": "/blog/3d-laser-trimming-and-hole-cutting-of-stamped-parts/",
+      "targetTitle": "3D Laser Trimming and Hole Cutting of Stamped Metal Parts: Fixturing, Datums and Accuracy"
+    },
+    {
+      "sourceSlug": "5-axis-vs-3-axis-laser-cutting-for-formed-3d-parts",
+      "section": "body",
+      "anchor": "5-axis laser",
+      "target": "/blog/6000w-5-axis-laser-processing-center-evaluation-guide/",
+      "targetTitle": "How to Evaluate a 6000W 5-Axis Laser Processing Center: Power, Working Volume and Machine Rigidity"
+    },
+    {
+      "sourceSlug": "5-axis-vs-3-axis-laser-cutting-for-formed-3d-parts",
+      "section": "body",
+      "anchor": "5-axis structural steel laser",
+      "target": "/case/5-axis-structural-steel-laser-cutting-machine-case/",
+      "targetTitle": "5-Axis Structural Steel Laser Cutting Case: Integrated Beveling, Drilling and Profile Processing"
+    },
+    {
+      "sourceSlug": "5-axis-vs-3-axis-laser-cutting-for-formed-3d-parts",
+      "section": "body",
+      "anchor": "laser cutting",
+      "target": "/case/aluminum-profile-extrusion-production-line-case-study-fully-automated-smart-manufacturing-system-for-industrial-aluminum-processing/",
+      "targetTitle": "Aluminum Profile Extrusion Production Line Case Study | Fully Automated Smart Manufacturing System for Industrial Aluminum Processing"
+    },
+    {
+      "sourceSlug": "6000w-5-axis-laser-processing-center-evaluation-guide",
+      "section": "body",
+      "anchor": "laser machining center",
+      "target": "/case/5-axis-6000w-laser-machining-center-3d-parts-case/",
+      "targetTitle": "5-Axis 6000W Laser Machining Center Case: 3D Cutting and Trimming of Complex Formed Parts"
+    },
+    {
+      "sourceSlug": "6000w-5-axis-laser-processing-center-evaluation-guide",
+      "section": "body",
+      "anchor": "axis laser cutting",
+      "target": "/blog/5-axis-vs-3-axis-laser-cutting-for-formed-3d-parts/",
+      "targetTitle": "5-Axis vs 3-Axis Laser Cutting for Formed 3D Parts: Reach, Bevel Access and Fixturing"
+    },
+    {
+      "sourceSlug": "6000w-5-axis-laser-processing-center-evaluation-guide",
+      "section": "body",
+      "anchor": "laser cutting",
+      "target": "/blog/3d-laser-trimming-and-hole-cutting-of-stamped-parts/",
+      "targetTitle": "3D Laser Trimming and Hole Cutting of Stamped Metal Parts: Fixturing, Datums and Accuracy"
+    },
+    {
+      "sourceSlug": "6000w-5-axis-laser-processing-center-evaluation-guide",
+      "section": "body",
+      "anchor": "5-axis laser",
+      "target": "/blog/structural-steel-laser-cutting-vs-sawing-drilling-coping/",
+      "targetTitle": "5-Axis Laser Cutting vs Traditional Sawing, Drilling and Coping for Structural Steel Profiles"
+    },
+    {
+      "sourceSlug": "6000w-5-axis-laser-processing-center-evaluation-guide",
+      "section": "solution",
+      "anchor": "servo",
+      "target": "/case/high-frequency-transformer-automated-production-line-multi-axis-smart-manufacturing-solution/",
+      "targetTitle": "High Frequency Transformer Automated Production Line | Multi-Axis Smart Manufacturing Solution"
+    },
+    {
+      "sourceSlug": "3d-laser-trimming-and-hole-cutting-of-stamped-parts",
+      "section": "body",
+      "anchor": "laser machining center",
+      "target": "/case/5-axis-6000w-laser-machining-center-3d-parts-case/",
+      "targetTitle": "5-Axis 6000W Laser Machining Center Case: 3D Cutting and Trimming of Complex Formed Parts"
+    },
+    {
+      "sourceSlug": "3d-laser-trimming-and-hole-cutting-of-stamped-parts",
+      "section": "body",
+      "anchor": "axis laser",
+      "target": "/blog/5-axis-vs-3-axis-laser-cutting-for-formed-3d-parts/",
+      "targetTitle": "5-Axis vs 3-Axis Laser Cutting for Formed 3D Parts: Reach, Bevel Access and Fixturing"
+    },
+    {
+      "sourceSlug": "3d-laser-trimming-and-hole-cutting-of-stamped-parts",
+      "section": "body",
+      "anchor": "laser cutting",
+      "target": "/blog/6000w-5-axis-laser-processing-center-evaluation-guide/",
+      "targetTitle": "How to Evaluate a 6000W 5-Axis Laser Processing Center: Power, Working Volume and Machine Rigidity"
+    },
+    {
+      "sourceSlug": "3d-laser-trimming-and-hole-cutting-of-stamped-parts",
+      "section": "body",
+      "anchor": "steel cutting",
+      "target": "/blog/tekla-model-import-to-steel-laser-cutting-workflow/",
+      "targetTitle": "From TEKLA Model to Steel Cutting Machine: Reducing Programming Time in Profile Fabrication"
+    },
+    {
+      "sourceSlug": "3d-laser-trimming-and-hole-cutting-of-stamped-parts",
+      "section": "body",
+      "anchor": "stamped parts",
+      "target": "/case/aluminum-profile-extrusion-production-line-case-study-fully-automated-smart-manufacturing-system-for-industrial-aluminum-processing/",
+      "targetTitle": "Aluminum Profile Extrusion Production Line Case Study | Fully Automated Smart Manufacturing System for Industrial Aluminum Processing"
+    },
+    {
+      "sourceSlug": "structural-steel-laser-cutting-vs-sawing-drilling-coping",
+      "section": "body",
+      "anchor": "structural steel",
+      "target": "/case/5-axis-structural-steel-laser-cutting-machine-case/",
+      "targetTitle": "5-Axis Structural Steel Laser Cutting Case: Integrated Beveling, Drilling and Profile Processing"
+    },
+    {
+      "sourceSlug": "structural-steel-laser-cutting-vs-sawing-drilling-coping",
+      "section": "body",
+      "anchor": "tekla model",
+      "target": "/blog/tekla-model-import-to-steel-laser-cutting-workflow/",
+      "targetTitle": "From TEKLA Model to Steel Cutting Machine: Reducing Programming Time in Profile Fabrication"
+    },
+    {
+      "sourceSlug": "structural-steel-laser-cutting-vs-sawing-drilling-coping",
+      "section": "body",
+      "anchor": "structural steel",
+      "target": "/blog/dual-station-structural-steel-laser-loading-and-contour-detection/",
+      "targetTitle": "Loading, Unloading and Contour Detection on Dual-Station Structural Steel Laser Machines"
+    },
+    {
+      "sourceSlug": "structural-steel-laser-cutting-vs-sawing-drilling-coping",
+      "section": "body",
+      "anchor": "axis laser cutting",
+      "target": "/blog/5-axis-vs-3-axis-laser-cutting-for-formed-3d-parts/",
+      "targetTitle": "5-Axis vs 3-Axis Laser Cutting for Formed 3D Parts: Reach, Bevel Access and Fixturing"
+    },
+    {
+      "sourceSlug": "structural-steel-laser-cutting-vs-sawing-drilling-coping",
+      "section": "body",
+      "anchor": "profile cutting",
+      "target": "/case/aluminum-profile-extrusion-production-line-case-study-fully-automated-smart-manufacturing-system-for-industrial-aluminum-processing/",
+      "targetTitle": "Aluminum Profile Extrusion Production Line Case Study | Fully Automated Smart Manufacturing System for Industrial Aluminum Processing"
+    },
+    {
+      "sourceSlug": "tekla-model-import-to-steel-laser-cutting-workflow",
+      "section": "body",
+      "anchor": "structural steel laser",
+      "target": "/case/5-axis-structural-steel-laser-cutting-machine-case/",
+      "targetTitle": "5-Axis Structural Steel Laser Cutting Case: Integrated Beveling, Drilling and Profile Processing"
+    },
+    {
+      "sourceSlug": "tekla-model-import-to-steel-laser-cutting-workflow",
+      "section": "body",
+      "anchor": "steel laser cutting",
+      "target": "/blog/structural-steel-laser-cutting-vs-sawing-drilling-coping/",
+      "targetTitle": "5-Axis Laser Cutting vs Traditional Sawing, Drilling and Coping for Structural Steel Profiles"
+    },
+    {
+      "sourceSlug": "tekla-model-import-to-steel-laser-cutting-workflow",
+      "section": "body",
+      "anchor": "structural steel",
+      "target": "/blog/dual-station-structural-steel-laser-loading-and-contour-detection/",
+      "targetTitle": "Loading, Unloading and Contour Detection on Dual-Station Structural Steel Laser Machines"
+    },
+    {
+      "sourceSlug": "tekla-model-import-to-steel-laser-cutting-workflow",
+      "section": "body",
+      "anchor": "laser cutting",
+      "target": "/blog/3d-laser-trimming-and-hole-cutting-of-stamped-parts/",
+      "targetTitle": "3D Laser Trimming and Hole Cutting of Stamped Metal Parts: Fixturing, Datums and Accuracy"
+    },
+    {
+      "sourceSlug": "tekla-model-import-to-steel-laser-cutting-workflow",
+      "section": "body",
+      "anchor": "five-axis",
+      "target": "/blog/5-axis-vs-3-axis-laser-cutting-for-formed-3d-parts/",
+      "targetTitle": "5-Axis vs 3-Axis Laser Cutting for Formed 3D Parts: Reach, Bevel Access and Fixturing"
+    },
+    {
+      "sourceSlug": "dual-station-structural-steel-laser-loading-and-contour-detection",
+      "section": "body",
+      "anchor": "5-axis structural steel laser",
+      "target": "/case/5-axis-structural-steel-laser-cutting-machine-case/",
+      "targetTitle": "5-Axis Structural Steel Laser Cutting Case: Integrated Beveling, Drilling and Profile Processing"
+    },
+    {
+      "sourceSlug": "dual-station-structural-steel-laser-loading-and-contour-detection",
+      "section": "body",
+      "anchor": "steel laser cutting",
+      "target": "/blog/tekla-model-import-to-steel-laser-cutting-workflow/",
+      "targetTitle": "From TEKLA Model to Steel Cutting Machine: Reducing Programming Time in Profile Fabrication"
+    },
+    {
+      "sourceSlug": "dual-station-structural-steel-laser-loading-and-contour-detection",
+      "section": "body",
+      "anchor": "structural steel laser",
+      "target": "/blog/structural-steel-laser-cutting-vs-sawing-drilling-coping/",
+      "targetTitle": "5-Axis Laser Cutting vs Traditional Sawing, Drilling and Coping for Structural Steel Profiles"
+    },
+    {
+      "sourceSlug": "dual-station-structural-steel-laser-loading-and-contour-detection",
+      "section": "body",
+      "anchor": "throughput",
+      "target": "/case/chemical-pallet-asrs-unmanned-forklift-rgv-stacker-crane-case/",
+      "targetTitle": "Chemical Pallet ASRS Case: Unmanned Forklifts, RGV Transfer and Stacker Cranes"
+    },
+    {
+      "sourceSlug": "dual-station-structural-steel-laser-loading-and-contour-detection",
+      "section": "body",
+      "anchor": "laser cutting",
+      "target": "/blog/3d-laser-trimming-and-hole-cutting-of-stamped-parts/",
+      "targetTitle": "3D Laser Trimming and Hole Cutting of Stamped Metal Parts: Fixturing, Datums and Accuracy"
+    },
+    {
+      "sourceSlug": "three-way-rotating-fork-stacker-cranes-for-asrs-warehouses",
+      "section": "body",
+      "anchor": "automated storage",
+      "target": "/case/how-does-a-42-stacker-crane-asrs-warehouse-work-large-scale-automated-storage-and-retrieva/",
+      "targetTitle": "How Does a 42-Stacker Crane ASRS Warehouse Work? | Large-Scale Automated Storage and Retrieval System Case Study"
+    },
+    {
+      "sourceSlug": "three-way-rotating-fork-stacker-cranes-for-asrs-warehouses",
+      "section": "body",
+      "anchor": "stacker cranes",
+      "target": "/blog/multi-aisle-stacker-crane-fleet-and-conveyor-coordination/",
+      "targetTitle": "Coordinating Multi-Aisle Stacker Crane Fleets: Roller Conveyors, Handover Buffers and WMS Dispatch"
+    },
+    {
+      "sourceSlug": "three-way-rotating-fork-stacker-cranes-for-asrs-warehouses",
+      "section": "body",
+      "anchor": "stacker crane cycle",
+      "target": "/blog/how-to-calculate-asrs-throughput-stacker-crane-cycle-time-and-dual-command/",
+      "targetTitle": "How to Calculate ASRS Throughput: Stacker Crane Cycle Time and Dual Command"
+    },
+    {
+      "sourceSlug": "three-way-rotating-fork-stacker-cranes-for-asrs-warehouses",
+      "section": "body",
+      "anchor": "stacker cranes",
+      "target": "/case/complete-asrs-workflow-case-study-amr-rgv-stacker-crane-integrated-warehouse-automation-system/",
+      "targetTitle": "Complete ASRS Workflow Case Study | AMR + RGV + Stacker Crane Integrated Warehouse Automation System"
+    },
+    {
+      "sourceSlug": "three-way-rotating-fork-stacker-cranes-for-asrs-warehouses",
+      "section": "body",
+      "anchor": "stacker cranes",
+      "target": "/blog/pallet-shuttle-vs-stacker-crane-how-to-choose-your-asrs-architecture/",
+      "targetTitle": "Pallet Shuttle vs Stacker Crane: How to Choose Your ASRS Architecture"
+    },
+    {
+      "sourceSlug": "multi-aisle-stacker-crane-fleet-and-conveyor-coordination",
+      "section": "body",
+      "anchor": "stacker cranes",
+      "target": "/case/how-does-a-42-stacker-crane-asrs-warehouse-work-large-scale-automated-storage-and-retrieva/",
+      "targetTitle": "How Does a 42-Stacker Crane ASRS Warehouse Work? | Large-Scale Automated Storage and Retrieval System Case Study"
+    },
+    {
+      "sourceSlug": "multi-aisle-stacker-crane-fleet-and-conveyor-coordination",
+      "section": "body",
+      "anchor": "stacker cranes",
+      "target": "/blog/three-way-rotating-fork-stacker-cranes-for-asrs-warehouses/",
+      "targetTitle": "Three-Way Rotating Fork Stacker Cranes: How Load Orientation Changes High-Bay ASRS Flexibility"
+    },
+    {
+      "sourceSlug": "multi-aisle-stacker-crane-fleet-and-conveyor-coordination",
+      "section": "body",
+      "anchor": "stacker crane",
+      "target": "/blog/how-to-calculate-asrs-throughput-stacker-crane-cycle-time-and-dual-command/",
+      "targetTitle": "How to Calculate ASRS Throughput: Stacker Crane Cycle Time and Dual Command"
+    },
+    {
+      "sourceSlug": "multi-aisle-stacker-crane-fleet-and-conveyor-coordination",
+      "section": "body",
+      "anchor": "roller conveyor",
+      "target": "/case/mega-asrs-warehouse-case-study-12-000-system-with-50-000-storage-locations-1-000-tasks-hour/",
+      "targetTitle": "Mega ASRS Warehouse Case Study | 12,000㎡ System with 50,000 Storage Locations & 1,000 Tasks/Hour"
+    },
+    {
+      "sourceSlug": "multi-aisle-stacker-crane-fleet-and-conveyor-coordination",
+      "section": "body",
+      "anchor": "roller conveyor",
+      "target": "/blog/warehouse-automation-architecture-explained-how-wms-wcs-amr-rgv-and-asrs-work-together/",
+      "targetTitle": "Warehouse Automation Architecture Explained: How WMS, WCS, AMR, RGV and ASRS Work Together"
+    },
+    {
+      "sourceSlug": "complete-kraft-paper-valve-bag-making-production-line-printing-tubing-bottom-pasting",
+      "section": "body",
+      "anchor": "finished bags",
+      "target": "/case/high-speed-three-side-seal-bag-making-machine-case/",
+      "targetTitle": "High-Speed Three-Side Seal Bag Making Machine Case: Servo Film Feeding, Sealing and Cut-Off"
+    },
+    {
+      "sourceSlug": "fully-automatic-reel-tray-vacuum-packaging-line-with-mes-integration-and-smart-traceability-system",
+      "section": "equipment-list",
+      "anchor": "sealing machine",
+      "target": "/case/high-speed-three-side-seal-bag-making-machine-case/",
+      "targetTitle": "High-Speed Three-Side Seal Bag Making Machine Case: Servo Film Feeding, Sealing and Cut-Off"
+    },
+    {
+      "sourceSlug": "asrs-testing-laboratory-rack-stacker-crane-shuttle-robot-factory-acceptance-tests",
+      "section": "challenge",
+      "anchor": "high speed",
+      "target": "/case/high-speed-three-side-seal-bag-making-machine-case/",
+      "targetTitle": "High-Speed Three-Side Seal Bag Making Machine Case: Servo Film Feeding, Sealing and Cut-Off"
+    },
+    {
+      "sourceSlug": "automated-conveyor-system-for-beverage-production-line-smart-factory-material-handling-solution",
+      "section": "technology",
+      "anchor": "packaging line",
+      "target": "/case/high-speed-three-side-seal-bag-making-machine-case/",
+      "targetTitle": "High-Speed Three-Side Seal Bag Making Machine Case: Servo Film Feeding, Sealing and Cut-Off"
+    },
+    {
+      "sourceSlug": "complete-kraft-paper-valve-bag-making-production-line-printing-tubing-bottom-pasting",
+      "section": "equipment-list",
+      "anchor": "printing machine",
+      "target": "/case/8-color-gravure-printing-press-400m-min-case-study/",
+      "targetTitle": "8-Color Gravure Printing Press Case: Shaftless Electronic Line Shaft Production at Stated 400 m/min"
+    },
+    {
+      "sourceSlug": "asrs-factory-acceptance-and-site-acceptance-testing-checklist-for-buyers",
+      "section": "technology",
+      "anchor": "positioning accuracy",
+      "target": "/case/5-axis-6000w-laser-machining-center-3d-parts-case/",
+      "targetTitle": "5-Axis 6000W Laser Machining Center Case: 3D Cutting and Trimming of Complex Formed Parts"
+    },
+    {
+      "sourceSlug": "asrs-testing-laboratory-rack-stacker-crane-shuttle-robot-factory-acceptance-tests",
+      "section": "body",
+      "anchor": "positioning accuracy",
+      "target": "/case/5-axis-6000w-laser-machining-center-3d-parts-case/",
+      "targetTitle": "5-Axis 6000W Laser Machining Center Case: 3D Cutting and Trimming of Complex Formed Parts"
+    },
+    {
+      "sourceSlug": "heavy-load-asrs-system-how-to-handle-1-ton-chemical-drums-safely",
+      "section": "body",
+      "anchor": "structural steel",
+      "target": "/case/5-axis-6000w-laser-machining-center-3d-parts-case/",
+      "targetTitle": "5-Axis 6000W Laser Machining Center Case: 3D Cutting and Trimming of Complex Formed Parts"
+    },
+    {
+      "sourceSlug": "high-density-warehouse-design-how-8-6m-racking-systems-double-storage-capacity",
+      "section": "technology",
+      "anchor": "structural steel",
+      "target": "/case/5-axis-6000w-laser-machining-center-3d-parts-case/",
+      "targetTitle": "5-Axis 6000W Laser Machining Center Case: 3D Cutting and Trimming of Complex Formed Parts"
+    },
+    {
+      "sourceSlug": "battery-manufacturing-automation-manual-production-vs-smart-battery-factory-which-model-creates-better-roi",
+      "section": "technology",
+      "anchor": "cutting machine",
+      "target": "/case/5-axis-structural-steel-laser-cutting-machine-case/",
+      "targetTitle": "5-Axis Structural Steel Laser Cutting Case: Integrated Beveling, Drilling and Profile Processing"
+    },
+    {
+      "sourceSlug": "complete-ev-battery-production-line-turnkey-lithium-battery-smart-factory-automation-solution",
+      "section": "equipment-list",
+      "anchor": "cutting machine",
+      "target": "/case/5-axis-structural-steel-laser-cutting-machine-case/",
+      "targetTitle": "5-Axis Structural Steel Laser Cutting Case: Integrated Beveling, Drilling and Profile Processing"
+    },
+    {
+      "sourceSlug": "high-density-warehouse-design-how-8-6m-racking-systems-double-storage-capacity",
+      "section": "equipment-list",
+      "anchor": "structural steel",
+      "target": "/case/5-axis-structural-steel-laser-cutting-machine-case/",
+      "targetTitle": "5-Axis Structural Steel Laser Cutting Case: Integrated Beveling, Drilling and Profile Processing"
+    },
+    {
+      "sourceSlug": "high-frequency-transformer-automated-production-line-multi-axis-smart-manufacturing-solution",
+      "section": "equipment-list",
+      "anchor": "cutting machine",
+      "target": "/case/5-axis-structural-steel-laser-cutting-machine-case/",
+      "targetTitle": "5-Axis Structural Steel Laser Cutting Case: Integrated Beveling, Drilling and Profile Processing"
+    },
+    {
+      "sourceSlug": "fully-automatic-reel-tray-vacuum-packaging-line-with-mes-integration-and-smart-traceability-system",
+      "section": "equipment-list",
+      "anchor": "sealing machine",
+      "target": "/blog/three-side-seal-vs-center-seal-vs-quad-seal-bag-guide/",
+      "targetTitle": "Three-Side Seal vs Center-Seal vs Quad-Seal Bags: How to Choose Pouch Format and Film Structure"
+    },
+    {
+      "sourceSlug": "optical-film-coating-explained-the-technology-behind-lcd-oled-and-flexible-displays",
+      "section": "body",
+      "anchor": "film structure",
+      "target": "/blog/three-side-seal-vs-center-seal-vs-quad-seal-bag-guide/",
+      "targetTitle": "Three-Side Seal vs Center-Seal vs Quad-Seal Bags: How to Choose Pouch Format and Film Structure"
+    },
+    {
+      "sourceSlug": "automated-conveyor-system-for-beverage-production-line-smart-factory-material-handling-solution",
+      "section": "equipment-list",
+      "anchor": "packaging line",
+      "target": "/blog/three-side-seal-vs-center-seal-vs-quad-seal-bag-guide/",
+      "targetTitle": "Three-Side Seal vs Center-Seal vs Quad-Seal Bags: How to Choose Pouch Format and Film Structure"
+    },
+    {
+      "sourceSlug": "best-packaging-automation-solutions-for-beauty-and-cosmetic-manufacturers",
+      "section": "equipment-list",
+      "anchor": "sealing machine",
+      "target": "/blog/three-side-seal-vs-center-seal-vs-quad-seal-bag-guide/",
+      "targetTitle": "Three-Side Seal vs Center-Seal vs Quad-Seal Bags: How to Choose Pouch Format and Film Structure"
+    },
+    {
+      "sourceSlug": "4-aisle-mini-load-asrs-warehouse-high-sku-automated-storage-and-goods-to-person-picking-solution",
+      "section": "equipment-list",
+      "anchor": "time control",
+      "target": "/blog/bag-making-heat-sealing-window-temperature-pressure-dwell/",
+      "targetTitle": "Heat Sealing Window in Bag Making Machines: Temperature, Pressure and Dwell Time Control"
+    },
+    {
+      "sourceSlug": "abc-analysis-sku-velocity-slotting-high-sku-warehouses",
+      "section": "body",
+      "anchor": "dwell time",
+      "target": "/blog/bag-making-heat-sealing-window-temperature-pressure-dwell/",
+      "targetTitle": "Heat Sealing Window in Bag Making Machines: Temperature, Pressure and Dwell Time Control"
+    },
+    {
+      "sourceSlug": "complete-cartoning-case-packing-line-for-pharmaceutical-beauty-health-daily-care-industries",
+      "section": "equipment-list",
+      "anchor": "sealing machine",
+      "target": "/blog/bag-making-heat-sealing-window-temperature-pressure-dwell/",
+      "targetTitle": "Heat Sealing Window in Bag Making Machines: Temperature, Pressure and Dwell Time Control"
+    },
+    {
+      "sourceSlug": "deep-lane-storage-design-how-to-calculate-lane-depth-and-rehandling-rate",
+      "section": "workflow-layout",
+      "anchor": "dwell time",
+      "target": "/blog/bag-making-heat-sealing-window-temperature-pressure-dwell/",
+      "targetTitle": "Heat Sealing Window in Bag Making Machines: Temperature, Pressure and Dwell Time Control"
+    },
+    {
+      "sourceSlug": "end-to-end-layout-of-a-fully-automatic-electronics-packaging-factory-reel-tray-system-for-semiconductor-and-electronics-manufacturing",
+      "section": "solution",
+      "anchor": "packaging line",
+      "target": "/blog/servo-film-feeding-and-registration-in-bag-making-machines/",
+      "targetTitle": "Servo Film Feeding and Registration Tracking in Bag Making Machines: Reducing Scrap on Changeovers"
+    },
+    {
+      "sourceSlug": "freeze-dried-food-processing-plant-project-reducing-product-loss-between-loading-vacuum-dr",
+      "section": "body",
+      "anchor": "packaging line",
+      "target": "/blog/servo-film-feeding-and-registration-in-bag-making-machines/",
+      "targetTitle": "Servo Film Feeding and Registration Tracking in Bag Making Machines: Reducing Scrap on Changeovers"
+    },
+    {
+      "sourceSlug": "from-electric-motors-to-automotive-electronics-how-automated-assembly-lines-are-transforming-manufacturing",
+      "section": "results-roi",
+      "anchor": "reducing scrap",
+      "target": "/blog/servo-film-feeding-and-registration-in-bag-making-machines/",
+      "targetTitle": "Servo Film Feeding and Registration Tracking in Bag Making Machines: Reducing Scrap on Changeovers"
+    },
+    {
+      "sourceSlug": "fully-automated-motor-assembly-line-complete-industrial-case-study",
+      "section": "solution",
+      "anchor": "packaging line",
+      "target": "/blog/servo-film-feeding-and-registration-in-bag-making-machines/",
+      "targetTitle": "Servo Film Feeding and Registration Tracking in Bag Making Machines: Reducing Scrap on Changeovers"
+    },
+    {
+      "sourceSlug": "complete-cartoning-and-case-packing-workflow-explained-step-by-step",
+      "section": "body",
+      "anchor": "high speed",
+      "target": "/blog/gravure-color-registration-control-at-high-speed/",
+      "targetTitle": "Gravure Color Registration Control at High Speed: Marks, Sensors and Closed-Loop Correction"
+    },
+    {
+      "sourceSlug": "fully-automated-motor-assembly-line-complete-industrial-case-study",
+      "section": "body",
+      "anchor": "high speed",
+      "target": "/blog/gravure-color-registration-control-at-high-speed/",
+      "targetTitle": "Gravure Color Registration Control at High Speed: Marks, Sensors and Closed-Loop Correction"
+    },
+    {
+      "sourceSlug": "how-a-fully-automated-motor-assembly-line-increased-throughput-by-200-a-smart-factory-case-study",
+      "section": "body",
+      "anchor": "high speed",
+      "target": "/blog/gravure-color-registration-control-at-high-speed/",
+      "targetTitle": "Gravure Color Registration Control at High Speed: Marks, Sensors and Closed-Loop Correction"
+    },
+    {
+      "sourceSlug": "sorting-packing-workstation-capacity-calculation-warehouse-automation",
+      "section": "summary",
+      "anchor": "high speed",
+      "target": "/blog/gravure-color-registration-control-at-high-speed/",
+      "targetTitle": "Gravure Color Registration Control at High Speed: Marks, Sensors and Closed-Loop Correction"
+    },
+    {
+      "sourceSlug": "how-to-design-a-complete-asrs-warehouse-workflow-with-amr-rgv-stacker-cranes",
+      "section": "body",
+      "anchor": "positioning accuracy",
+      "target": "/blog/5-axis-vs-3-axis-laser-cutting-for-formed-3d-parts/",
+      "targetTitle": "5-Axis vs 3-Axis Laser Cutting for Formed 3D Parts: Reach, Bevel Access and Fixturing"
+    },
+    {
+      "sourceSlug": "from-electric-motors-to-automotive-electronics-how-automated-assembly-lines-are-transforming-manufacturing",
+      "section": "body",
+      "anchor": "laser processing",
+      "target": "/blog/6000w-5-axis-laser-processing-center-evaluation-guide/",
+      "targetTitle": "How to Evaluate a 6000W 5-Axis Laser Processing Center: Power, Working Volume and Machine Rigidity"
+    },
+    {
+      "sourceSlug": "industry-4-0-in-motor-manufacturing-how-smart-assembly-lines-are-shaping-the-future-of-production",
+      "section": "body",
+      "anchor": "laser processing",
+      "target": "/blog/6000w-5-axis-laser-processing-center-evaluation-guide/",
+      "targetTitle": "How to Evaluate a 6000W 5-Axis Laser Processing Center: Power, Working Volume and Machine Rigidity"
+    },
+    {
+      "sourceSlug": "stationery-factory-smart-warehouse-upgrade-amr-robot-sorting",
+      "section": "body",
+      "anchor": "metal parts",
+      "target": "/blog/3d-laser-trimming-and-hole-cutting-of-stamped-parts/",
+      "targetTitle": "3D Laser Trimming and Hole Cutting of Stamped Metal Parts: Fixturing, Datums and Accuracy"
+    },
+    {
+      "sourceSlug": "battery-manufacturing-automation-manual-production-vs-smart-battery-factory-which-model-creates-better-roi",
+      "section": "equipment-list",
+      "anchor": "cutting machine",
+      "target": "/blog/tekla-model-import-to-steel-laser-cutting-workflow/",
+      "targetTitle": "From TEKLA Model to Steel Cutting Machine: Reducing Programming Time in Profile Fabrication"
+    },
+    {
+      "sourceSlug": "how-aluminum-extrusion-technology-improves-product-strength-and-precision-engineering-explained",
+      "section": "equipment-list",
+      "anchor": "cutting machine",
+      "target": "/blog/tekla-model-import-to-steel-laser-cutting-workflow/",
+      "targetTitle": "From TEKLA Model to Steel Cutting Machine: Reducing Programming Time in Profile Fabrication"
+    },
+    {
+      "sourceSlug": "how-much-does-a-complete-ev-battery-production-line-cost-battery-factory-investment-guide",
+      "section": "equipment-list",
+      "anchor": "cutting machine",
+      "target": "/blog/tekla-model-import-to-steel-laser-cutting-workflow/",
+      "targetTitle": "From TEKLA Model to Steel Cutting Machine: Reducing Programming Time in Profile Fabrication"
+    },
+    {
+      "sourceSlug": "how-to-plan-a-lithium-battery-factory-from-zero-complete-battery-factory-layout-guide",
+      "section": "equipment-list",
+      "anchor": "cutting machine",
+      "target": "/blog/tekla-model-import-to-steel-laser-cutting-workflow/",
+      "targetTitle": "From TEKLA Model to Steel Cutting Machine: Reducing Programming Time in Profile Fabrication"
+    },
+    {
+      "sourceSlug": "aseptic-filling-vs-traditional-filling-which-technology-is-better-for-beverage-production",
+      "section": "body",
+      "anchor": "aseptic filling",
+      "target": "/case/automated-fermentation-workshop-filling-and-packaging-line/",
+      "targetTitle": "Automated Fermentation Workshop Case: Stainless Tanks, CIP and Integrated Filling & Packaging Line"
+    },
+    {
+      "sourceSlug": "beverage-production-line-cost-how-much-investment-is-needed-to-build-a-bottling-factory",
+      "section": "results-roi",
+      "anchor": "process control",
+      "target": "/case/automated-fermentation-workshop-filling-and-packaging-line/",
+      "targetTitle": "Automated Fermentation Workshop Case: Stainless Tanks, CIP and Integrated Filling & Packaging Line"
+    },
+    {
+      "sourceSlug": "blow-fill-cap-technology-explained-why-beverage-factories-are-moving-toward-integrated-production",
+      "section": "body",
+      "anchor": "filling and packaging",
+      "target": "/case/automated-fermentation-workshop-filling-and-packaging-line/",
+      "targetTitle": "Automated Fermentation Workshop Case: Stainless Tanks, CIP and Integrated Filling & Packaging Line"
+    },
+    {
+      "sourceSlug": "complete-beverage-manufacturing-process-explained-from-pet-preform-to-finished-product",
+      "section": "body",
+      "anchor": "filling and packaging",
+      "target": "/case/automated-fermentation-workshop-filling-and-packaging-line/",
+      "targetTitle": "Automated Fermentation Workshop Case: Stainless Tanks, CIP and Integrated Filling & Packaging Line"
+    },
+    {
+      "sourceSlug": "choosing-the-right-coating-machine-slot-die-vs-gravure-vs-comma-coating-systems",
+      "section": "body",
+      "anchor": "coating machine",
+      "target": "/case/pvdc-precision-coating-machine-high-barrier-film-case/",
+      "targetTitle": "PVDC Precision Coating Machine Case: High-Barrier Film Production Line with Online Monitoring"
+    },
+    {
+      "sourceSlug": "common-coating-defects-and-how-to-prevent-them-in-industrial-production",
+      "section": "body",
+      "anchor": "precision coating",
+      "target": "/case/pvdc-precision-coating-machine-high-barrier-film-case/",
+      "targetTitle": "PVDC Precision Coating Machine Case: High-Barrier Film Production Line with Online Monitoring"
+    },
+    {
+      "sourceSlug": "how-coating-machines-power-modern-lithium-battery-manufacturing-from-electrode-coating-to-separator-coating",
+      "section": "body",
+      "anchor": "precision coating",
+      "target": "/case/pvdc-precision-coating-machine-high-barrier-film-case/",
+      "targetTitle": "PVDC Precision Coating Machine Case: High-Barrier Film Production Line with Online Monitoring"
+    },
+    {
+      "sourceSlug": "industrial-coating-machine-applications-case-study-medical-devices-electronics-lithium-batteries-packaging-textile-semiconductor-manufacturing",
+      "section": "body",
+      "anchor": "precision coating",
+      "target": "/case/pvdc-precision-coating-machine-high-barrier-film-case/",
+      "targetTitle": "PVDC Precision Coating Machine Case: High-Barrier Film Production Line with Online Monitoring"
+    },
+    {
+      "sourceSlug": "aseptic-filling-vs-traditional-filling-which-technology-is-better-for-beverage-production",
+      "section": "body",
+      "anchor": "aseptic filling",
+      "target": "/blog/cip-cleaning-in-fermentation-workshops-sanitary-piping-guide/",
+      "targetTitle": "CIP Cleaning in Automated Fermentation Workshops: Sanitary Piping and Tank Cleaning Logic"
+    },
+    {
+      "sourceSlug": "beverage-production-line-cost-how-much-investment-is-needed-to-build-a-bottling-factory",
+      "section": "equipment-list",
+      "anchor": "CIP",
+      "target": "/blog/cip-cleaning-in-fermentation-workshops-sanitary-piping-guide/",
+      "targetTitle": "CIP Cleaning in Automated Fermentation Workshops: Sanitary Piping and Tank Cleaning Logic"
+    },
+    {
+      "sourceSlug": "complete-beverage-manufacturing-process-explained-from-pet-preform-to-finished-product",
+      "section": "equipment-list",
+      "anchor": "CIP",
+      "target": "/blog/cip-cleaning-in-fermentation-workshops-sanitary-piping-guide/",
+      "targetTitle": "CIP Cleaning in Automated Fermentation Workshops: Sanitary Piping and Tank Cleaning Logic"
+    },
+    {
+      "sourceSlug": "food-beverage-cold-storage-automation-how-asrs-systems-handle-perishable-goods-efficiently",
+      "section": "body",
+      "anchor": "temperature control",
+      "target": "/blog/cip-cleaning-in-fermentation-workshops-sanitary-piping-guide/",
+      "targetTitle": "CIP Cleaning in Automated Fermentation Workshops: Sanitary Piping and Tank Cleaning Logic"
+    },
+    {
+      "sourceSlug": "food-beverage-cold-storage-automation-how-asrs-systems-handle-perishable-goods-efficiently",
+      "section": "summary",
+      "anchor": "temperature control",
+      "target": "/blog/fermentation-process-control-temperature-pressure-agitation-automation/",
+      "targetTitle": "Fermentation Process Control Explained: Temperature, Pressure, Agitation and Recipe Automation"
+    },
+    {
+      "sourceSlug": "how-smart-beverage-factories-use-automation-to-improve-quality-and-traceability",
+      "section": "equipment-list",
+      "anchor": "CIP cleaning",
+      "target": "/blog/fermentation-process-control-temperature-pressure-agitation-automation/",
+      "targetTitle": "Fermentation Process Control Explained: Temperature, Pressure, Agitation and Recipe Automation"
+    },
+    {
+      "sourceSlug": "how-to-build-a-modern-beverage-factory-with-an-automated-production-line",
+      "section": "results-roi",
+      "anchor": "process control",
+      "target": "/blog/fermentation-process-control-temperature-pressure-agitation-automation/",
+      "targetTitle": "Fermentation Process Control Explained: Temperature, Pressure, Agitation and Recipe Automation"
+    },
+    {
+      "sourceSlug": "industrial-bioreactor-system-case-study-automated-fermentation-engineering-for-food-biotec",
+      "section": "body",
+      "anchor": "fermentation process",
+      "target": "/blog/fermentation-process-control-temperature-pressure-agitation-automation/",
+      "targetTitle": "Fermentation Process Control Explained: Temperature, Pressure, Agitation and Recipe Automation"
+    },
+    {
+      "sourceSlug": "blow-fill-cap-technology-explained-why-beverage-factories-are-moving-toward-integrated-production",
+      "section": "solution",
+      "anchor": "line speed",
+      "target": "/blog/fermentation-tank-capacity-vs-filling-line-speed-matching/",
+      "targetTitle": "How to Balance Fermentation Tank Capacity with Filling and Packaging Line Speed"
+    },
+    {
+      "sourceSlug": "how-smart-beverage-factories-use-automation-to-improve-quality-and-traceability",
+      "section": "technology",
+      "anchor": "filling line",
+      "target": "/blog/fermentation-tank-capacity-vs-filling-line-speed-matching/",
+      "targetTitle": "How to Balance Fermentation Tank Capacity with Filling and Packaging Line Speed"
+    },
+    {
+      "sourceSlug": "how-to-build-a-modern-beverage-factory-with-an-automated-production-line",
+      "section": "body",
+      "anchor": "filling and packaging",
+      "target": "/blog/fermentation-tank-capacity-vs-filling-line-speed-matching/",
+      "targetTitle": "How to Balance Fermentation Tank Capacity with Filling and Packaging Line Speed"
+    },
+    {
+      "sourceSlug": "industrial-bioreactor-system-case-study-automated-fermentation-engineering-for-food-biotec",
+      "section": "body",
+      "anchor": "fermentation tanks",
+      "target": "/blog/fermentation-tank-capacity-vs-filling-line-speed-matching/",
+      "targetTitle": "How to Balance Fermentation Tank Capacity with Filling and Packaging Line Speed"
+    },
+    {
+      "sourceSlug": "choosing-the-right-coating-machine-slot-die-vs-gravure-vs-comma-coating-systems",
+      "section": "body",
+      "anchor": "coating thickness",
+      "target": "/blog/pvdc-high-barrier-film-coating-oxygen-and-moisture-barrier-guide/",
+      "targetTitle": "PVDC High-Barrier Film Coating Explained: Oxygen and Moisture Barrier for Food and Pharma Packs"
+    },
+    {
+      "sourceSlug": "common-coating-defects-and-how-to-prevent-them-in-industrial-production",
+      "section": "body",
+      "anchor": "coating thickness",
+      "target": "/blog/pvdc-high-barrier-film-coating-oxygen-and-moisture-barrier-guide/",
+      "targetTitle": "PVDC High-Barrier Film Coating Explained: Oxygen and Moisture Barrier for Food and Pharma Packs"
+    },
+    {
+      "sourceSlug": "how-coating-machines-power-modern-lithium-battery-manufacturing-from-electrode-coating-to-separator-coating",
+      "section": "body",
+      "anchor": "precision coating",
+      "target": "/blog/pvdc-high-barrier-film-coating-oxygen-and-moisture-barrier-guide/",
+      "targetTitle": "PVDC High-Barrier Film Coating Explained: Oxygen and Moisture Barrier for Food and Pharma Packs"
+    },
+    {
+      "sourceSlug": "industrial-coating-machine-applications-case-study-medical-devices-electronics-lithium-batteries-packaging-textile-semiconductor-manufacturing",
+      "section": "body",
+      "anchor": "coating machine",
+      "target": "/blog/pvdc-high-barrier-film-coating-oxygen-and-moisture-barrier-guide/",
+      "targetTitle": "PVDC High-Barrier Film Coating Explained: Oxygen and Moisture Barrier for Food and Pharma Packs"
+    },
+    {
+      "sourceSlug": "medical-device-coating-technology-improving-biocompatibility-and-drug-delivery-performance",
+      "section": "body",
+      "anchor": "precision coating",
+      "target": "/blog/web-tension-control-in-precision-coating-line-zones/",
+      "targetTitle": "Web Tension Control in Precision Coating Lines: Unwind, Coating Section and Rewind Zones"
+    },
+    {
+      "sourceSlug": "optical-film-coating-explained-the-technology-behind-lcd-oled-and-flexible-displays",
+      "section": "body",
+      "anchor": "precision coating",
+      "target": "/blog/web-tension-control-in-precision-coating-line-zones/",
+      "targetTitle": "Web Tension Control in Precision Coating Lines: Unwind, Coating Section and Rewind Zones"
+    },
+    {
+      "sourceSlug": "roll-to-roll-coating-technology-the-foundation-of-high-speed-industrial-manufacturing",
+      "section": "body",
+      "anchor": "precision coating",
+      "target": "/blog/web-tension-control-in-precision-coating-line-zones/",
+      "targetTitle": "Web Tension Control in Precision Coating Lines: Unwind, Coating Section and Rewind Zones"
+    },
+    {
+      "sourceSlug": "complete-ev-battery-production-line-turnkey-lithium-battery-smart-factory-automation-solution",
+      "section": "technology",
+      "anchor": "coating thickness",
+      "target": "/blog/web-tension-control-in-precision-coating-line-zones/",
+      "targetTitle": "Web Tension Control in Precision Coating Lines: Unwind, Coating Section and Rewind Zones"
+    },
+    {
+      "sourceSlug": "medical-device-coating-technology-improving-biocompatibility-and-drug-delivery-performance",
+      "section": "equipment-list",
+      "anchor": "thickness measurement",
+      "target": "/blog/online-coating-thickness-measurement-and-quality-monitoring/",
+      "targetTitle": "Online Coating Thickness Measurement and Quality Monitoring: Sensors, Closed-Loop Control and Traceability"
+    },
+    {
+      "sourceSlug": "roll-to-roll-coating-technology-the-foundation-of-high-speed-industrial-manufacturing",
+      "section": "body",
+      "anchor": "coating thickness",
+      "target": "/blog/online-coating-thickness-measurement-and-quality-monitoring/",
+      "targetTitle": "Online Coating Thickness Measurement and Quality Monitoring: Sensors, Closed-Loop Control and Traceability"
+    },
+    {
+      "sourceSlug": "aluminum-profile-extrusion-production-line-case-study-fully-automated-smart-manufacturing-system-for-industrial-aluminum-processing",
+      "section": "solution",
+      "anchor": "quality monitoring",
+      "target": "/blog/online-coating-thickness-measurement-and-quality-monitoring/",
+      "targetTitle": "Online Coating Thickness Measurement and Quality Monitoring: Sensors, Closed-Loop Control and Traceability"
+    },
+    {
+      "sourceSlug": "chemical-drum-warehouse-automation-full-workflow-explained-step-by-step",
+      "section": "equipment-list",
+      "anchor": "monitoring sensors",
+      "target": "/blog/online-coating-thickness-measurement-and-quality-monitoring/",
+      "targetTitle": "Online Coating Thickness Measurement and Quality Monitoring: Sensors, Closed-Loop Control and Traceability"
+    },
+    {
+      "sourceSlug": "15000-sku-bin-robot-warehouse-16-sorting-stations-case",
+      "section": "body",
+      "anchor": "stacker cranes",
+      "target": "/blog/three-way-rotating-fork-stacker-cranes-for-asrs-warehouses/",
+      "targetTitle": "Three-Way Rotating Fork Stacker Cranes: How Load Orientation Changes High-Bay ASRS Flexibility"
+    },
+    {
+      "sourceSlug": "4-aisle-mini-load-asrs-warehouse-high-sku-automated-storage-and-goods-to-person-picking-solution",
+      "section": "body",
+      "anchor": "stacker cranes",
+      "target": "/blog/three-way-rotating-fork-stacker-cranes-for-asrs-warehouses/",
+      "targetTitle": "Three-Way Rotating Fork Stacker Cranes: How Load Orientation Changes High-Bay ASRS Flexibility"
+    },
+    {
+      "sourceSlug": "5-major-warehouse-problems-that-asrs-automation-solves-in-large-logistics-centers",
+      "section": "body",
+      "anchor": "throughput",
+      "target": "/blog/three-way-rotating-fork-stacker-cranes-for-asrs-warehouses/",
+      "targetTitle": "Three-Way Rotating Fork Stacker Cranes: How Load Orientation Changes High-Bay ASRS Flexibility"
+    },
+    {
+      "sourceSlug": "5-warehouse-bottlenecks-that-an-integrated-asrs-system-can-eliminate",
+      "section": "body",
+      "anchor": "stacker cranes",
+      "target": "/blog/three-way-rotating-fork-stacker-cranes-for-asrs-warehouses/",
+      "targetTitle": "Three-Way Rotating Fork Stacker Cranes: How Load Orientation Changes High-Bay ASRS Flexibility"
+    },
+    {
+      "sourceSlug": "15000-sku-bin-robot-warehouse-16-sorting-stations-case",
+      "section": "body",
+      "anchor": "stacker crane",
+      "target": "/blog/multi-aisle-stacker-crane-fleet-and-conveyor-coordination/",
+      "targetTitle": "Coordinating Multi-Aisle Stacker Crane Fleets: Roller Conveyors, Handover Buffers and WMS Dispatch"
+    },
+    {
+      "sourceSlug": "5-major-warehouse-problems-that-asrs-automation-solves-in-large-logistics-centers",
+      "section": "body",
+      "anchor": "ASRS",
+      "target": "/blog/multi-aisle-stacker-crane-fleet-and-conveyor-coordination/",
+      "targetTitle": "Coordinating Multi-Aisle Stacker Crane Fleets: Roller Conveyors, Handover Buffers and WMS Dispatch"
+    },
+    {
+      "sourceSlug": "5-warehouse-bottlenecks-that-an-integrated-asrs-system-can-eliminate",
+      "section": "body",
+      "anchor": "stacker cranes",
+      "target": "/blog/multi-aisle-stacker-crane-fleet-and-conveyor-coordination/",
+      "targetTitle": "Coordinating Multi-Aisle Stacker Crane Fleets: Roller Conveyors, Handover Buffers and WMS Dispatch"
+    },
+    {
+      "sourceSlug": "536-bins-hour-mega-warehouse-automation-case-33-acr-18-amr-intelligent-asrs-system",
+      "section": "body",
+      "anchor": "throughput",
+      "target": "/blog/multi-aisle-stacker-crane-fleet-and-conveyor-coordination/",
+      "targetTitle": "Coordinating Multi-Aisle Stacker Crane Fleets: Roller Conveyors, Handover Buffers and WMS Dispatch"
+    },
+    {
+      "sourceSlug": "printing-warehouse-asrs-retrofit-1280-pallet-positions-case",
+      "section": "summary",
+      "anchor": "printing",
+      "target": "/case/8-color-gravure-printing-press-400m-min-case-study/",
+      "targetTitle": "8-Color Gravure Printing Press Case: Shaftless Electronic Line Shaft Production at Stated 400 m/min"
+    },
+    {
+      "sourceSlug": "choosing-the-right-coating-machine-slot-die-vs-gravure-vs-comma-coating-systems",
+      "section": "summary",
+      "anchor": "gravure",
+      "target": "/case/8-color-gravure-printing-press-400m-min-case-study/",
+      "targetTitle": "8-Color Gravure Printing Press Case: Shaftless Electronic Line Shaft Production at Stated 400 m/min"
+    },
+    {
+      "sourceSlug": "common-coating-defects-and-how-to-prevent-them-in-industrial-production",
+      "section": "technology",
+      "anchor": "gravure",
+      "target": "/case/8-color-gravure-printing-press-400m-min-case-study/",
+      "targetTitle": "8-Color Gravure Printing Press Case: Shaftless Electronic Line Shaft Production at Stated 400 m/min"
+    },
+    {
+      "sourceSlug": "printing-warehouse-asrs-retrofit-1280-pallet-positions-case",
+      "section": "solution",
+      "anchor": "printing",
+      "target": "/blog/electronic-line-shaft-vs-mechanical-shaft-gravure-presses/",
+      "targetTitle": "Electronic Line Shaft vs Mechanical Line Shaft Gravure Presses: Setup, Registration and Waste"
+    },
+    {
+      "sourceSlug": "choosing-the-right-coating-machine-slot-die-vs-gravure-vs-comma-coating-systems",
+      "section": "key-points",
+      "anchor": "printing",
+      "target": "/blog/electronic-line-shaft-vs-mechanical-shaft-gravure-presses/",
+      "targetTitle": "Electronic Line Shaft vs Mechanical Line Shaft Gravure Presses: Setup, Registration and Waste"
+    },
+    {
+      "sourceSlug": "complete-kraft-paper-valve-bag-making-production-line-printing-tubing-bottom-pasting",
+      "section": "summary",
+      "anchor": "printing",
+      "target": "/blog/electronic-line-shaft-vs-mechanical-shaft-gravure-presses/",
+      "targetTitle": "Electronic Line Shaft vs Mechanical Line Shaft Gravure Presses: Setup, Registration and Waste"
+    },
+    {
+      "sourceSlug": "fully-automatic-reel-tray-vacuum-packaging-line-with-mes-integration-and-smart-traceability-system",
+      "section": "solution",
+      "anchor": "printing",
+      "target": "/blog/electronic-line-shaft-vs-mechanical-shaft-gravure-presses/",
+      "targetTitle": "Electronic Line Shaft vs Mechanical Line Shaft Gravure Presses: Setup, Registration and Waste"
+    },
+    {
+      "sourceSlug": "printing-warehouse-asrs-retrofit-1280-pallet-positions-case",
+      "section": "challenge",
+      "anchor": "printing",
+      "target": "/blog/gravure-vs-flexographic-printing-for-flexible-packaging/",
+      "targetTitle": "Gravure vs Flexographic Printing for Flexible Packaging: Cylinder Cost, Run Length and Ink Choice"
+    },
+    {
+      "sourceSlug": "industrial-coating-machine-applications-case-study-medical-devices-electronics-lithium-batteries-packaging-textile-semiconductor-manufacturing",
+      "section": "technology",
+      "anchor": "gravure",
+      "target": "/blog/gravure-vs-flexographic-printing-for-flexible-packaging/",
+      "targetTitle": "Gravure vs Flexographic Printing for Flexible Packaging: Cylinder Cost, Run Length and Ink Choice"
+    },
+    {
+      "sourceSlug": "complete-kraft-paper-valve-bag-making-production-line-printing-tubing-bottom-pasting",
+      "section": "solution",
+      "anchor": "printing",
+      "target": "/blog/gravure-vs-flexographic-printing-for-flexible-packaging/",
+      "targetTitle": "Gravure vs Flexographic Printing for Flexible Packaging: Cylinder Cost, Run Length and Ink Choice"
+    },
+    {
+      "sourceSlug": "fully-automatic-reel-tray-vacuum-packaging-line-with-mes-integration-and-smart-traceability-system",
+      "section": "technology",
+      "anchor": "printing",
+      "target": "/blog/gravure-vs-flexographic-printing-for-flexible-packaging/",
+      "targetTitle": "Gravure vs Flexographic Printing for Flexible Packaging: Cylinder Cost, Run Length and Ink Choice"
+    },
+    {
+      "sourceSlug": "agv-vs-amr-warehouse-pallet-transport-asrs-handover-guide",
+      "section": "solution",
+      "anchor": "laser",
+      "target": "/blog/5-axis-vs-3-axis-laser-cutting-for-formed-3d-parts/",
+      "targetTitle": "5-Axis vs 3-Axis Laser Cutting for Formed 3D Parts: Reach, Bevel Access and Fixturing"
+    },
+    {
+      "sourceSlug": "automated-waste-sorting-plant-smart-recycling-solutions-for-household-construction-electro",
+      "section": "project-overview-opening",
+      "anchor": "steel",
+      "target": "/blog/5-axis-vs-3-axis-laser-cutting-for-formed-3d-parts/",
+      "targetTitle": "5-Axis vs 3-Axis Laser Cutting for Formed 3D Parts: Reach, Bevel Access and Fixturing"
+    },
+    {
+      "sourceSlug": "two-way-vs-four-way-pallet-shuttle-asrs-layout-throughput",
+      "section": "technology",
+      "anchor": "steel",
+      "target": "/blog/5-axis-vs-3-axis-laser-cutting-for-formed-3d-parts/",
+      "targetTitle": "5-Axis vs 3-Axis Laser Cutting for Formed 3D Parts: Reach, Bevel Access and Fixturing"
+    },
+    {
+      "sourceSlug": "estimate-pallet-storage-capacity-building-length-clear-height",
+      "section": "technology",
+      "anchor": "steel",
+      "target": "/blog/6000w-5-axis-laser-processing-center-evaluation-guide/",
+      "targetTitle": "How to Evaluate a 6000W 5-Axis Laser Processing Center: Power, Working Volume and Machine Rigidity"
+    },
+    {
+      "sourceSlug": "how-to-build-an-automated-high-frequency-transformer-factory-for-high-volume-production",
+      "section": "workflow-layout",
+      "anchor": "laser",
+      "target": "/blog/6000w-5-axis-laser-processing-center-evaluation-guide/",
+      "targetTitle": "How to Evaluate a 6000W 5-Axis Laser Processing Center: Power, Working Volume and Machine Rigidity"
+    },
+    {
+      "sourceSlug": "automated-cold-storage-warehouse-four-way-shuttle-robots-cross-layer-lifts",
+      "section": "challenge",
+      "anchor": "steel",
+      "target": "/blog/3d-laser-trimming-and-hole-cutting-of-stamped-parts/",
+      "targetTitle": "3D Laser Trimming and Hole Cutting of Stamped Metal Parts: Fixturing, Datums and Accuracy"
+    },
+    {
+      "sourceSlug": "chemical-pallet-asrs-unmanned-forklift-rgv-stacker-crane-case",
+      "section": "challenge",
+      "anchor": "steel",
+      "target": "/blog/3d-laser-trimming-and-hole-cutting-of-stamped-parts/",
+      "targetTitle": "3D Laser Trimming and Hole Cutting of Stamped Metal Parts: Fixturing, Datums and Accuracy"
+    },
+    {
+      "sourceSlug": "heavy-duty-high-bay-asrs-high-speed-stacker-crane-cycle-time-throughput",
+      "section": "solution",
+      "anchor": "steel",
+      "target": "/blog/3d-laser-trimming-and-hole-cutting-of-stamped-parts/",
+      "targetTitle": "3D Laser Trimming and Hole Cutting of Stamped Metal Parts: Fixturing, Datums and Accuracy"
+    },
+    {
+      "sourceSlug": "agv-vs-amr-warehouse-pallet-transport-asrs-handover-guide",
+      "section": "technology",
+      "anchor": "laser",
+      "target": "/blog/structural-steel-laser-cutting-vs-sawing-drilling-coping/",
+      "targetTitle": "5-Axis Laser Cutting vs Traditional Sawing, Drilling and Coping for Structural Steel Profiles"
+    },
+    {
+      "sourceSlug": "unmanned-forklift-vs-rgv-vs-chain-conveyor-pallet-asrs-infeed",
+      "section": "technology",
+      "anchor": "steel",
+      "target": "/blog/structural-steel-laser-cutting-vs-sawing-drilling-coping/",
+      "targetTitle": "5-Axis Laser Cutting vs Traditional Sawing, Drilling and Coping for Structural Steel Profiles"
+    },
+    {
+      "sourceSlug": "amr-vs-rgv-vs-stacker-crane-what-does-each-robot-actually-do-in-an-automated-warehouse",
+      "section": "technology",
+      "anchor": "laser",
+      "target": "/blog/structural-steel-laser-cutting-vs-sawing-drilling-coping/",
+      "targetTitle": "5-Axis Laser Cutting vs Traditional Sawing, Drilling and Coping for Structural Steel Profiles"
+    },
+    {
+      "sourceSlug": "how-to-calculate-asrs-throughput-stacker-crane-cycle-time-and-dual-command",
+      "section": "solution",
+      "anchor": "steel",
+      "target": "/blog/structural-steel-laser-cutting-vs-sawing-drilling-coping/",
+      "targetTitle": "5-Axis Laser Cutting vs Traditional Sawing, Drilling and Coping for Structural Steel Profiles"
+    },
+    {
+      "sourceSlug": "wall-mounted-flying-bin-asrs-wallbot-case-sliding-contact-power",
+      "section": "challenge",
+      "anchor": "metal",
+      "target": "/blog/dual-station-structural-steel-laser-loading-and-contour-detection/",
+      "targetTitle": "Loading, Unloading and Contour Detection on Dual-Station Structural Steel Laser Machines"
+    },
+    {
+      "sourceSlug": "warehouse-automation-architecture-explained-how-wms-wcs-amr-rgv-and-asrs-work-together",
+      "section": "workflow-layout",
+      "anchor": "laser",
+      "target": "/blog/dual-station-structural-steel-laser-loading-and-contour-detection/",
+      "targetTitle": "Loading, Unloading and Contour Detection on Dual-Station Structural Steel Laser Machines"
+    },
+    {
+      "sourceSlug": "how-aluminum-extrusion-technology-improves-product-strength-and-precision-engineering-explained",
+      "section": "workflow-layout",
+      "anchor": "metal",
+      "target": "/blog/dual-station-structural-steel-laser-loading-and-contour-detection/",
+      "targetTitle": "Loading, Unloading and Contour Detection on Dual-Station Structural Steel Laser Machines"
+    },
+    {
+      "sourceSlug": "agv-vs-amr-warehouse-pallet-transport-asrs-handover-guide",
+      "section": "challenge",
+      "anchor": "laser",
+      "target": "/blog/dual-station-structural-steel-laser-loading-and-contour-detection/",
+      "targetTitle": "Loading, Unloading and Contour Detection on Dual-Station Structural Steel Laser Machines"
     }
   ]
 }

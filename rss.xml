@@ -5,8 +5,29 @@
     <link>https://13asrs.com/</link>
     <description>Latest industrial automation blog posts, case studies, and news from 13ASRS.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 17:40:57 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 07:14:49 GMT</lastBuildDate>
     <atom:link href="https://13asrs.com/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>3D Laser Trimming and Hole Cutting of Stamped Metal Parts: Fixturing, Datums and Accuracy</title>
+      <link>https://13asrs.com/blog/3d-laser-trimming-and-hole-cutting-of-stamped-parts/</link>
+      <guid isPermaLink="true">https://13asrs.com/blog/3d-laser-trimming-and-hole-cutting-of-stamped-parts/</guid>
+      <description>How 5-axis 3D laser trimming and hole cutting of stamped metal parts works: part datums, fixture repeatability, thermal distortion and tolerance control.</description>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>5-Axis vs 3-Axis Laser Cutting for Formed 3D Parts: Reach, Bevel Access and Fixturing</title>
+      <link>https://13asrs.com/blog/5-axis-vs-3-axis-laser-cutting-for-formed-3d-parts/</link>
+      <guid isPermaLink="true">https://13asrs.com/blog/5-axis-vs-3-axis-laser-cutting-for-formed-3d-parts/</guid>
+      <description>When 3D formed parts need 5-axis laser cutting instead of 3-axis or 2D laser cutting: head orientation, bevel access, collision avoidance and fixture design.</description>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>How to Evaluate a 6000W 5-Axis Laser Processing Center: Power, Working Volume and Machine Rigidity</title>
+      <link>https://13asrs.com/blog/6000w-5-axis-laser-processing-center-evaluation-guide/</link>
+      <guid isPermaLink="true">https://13asrs.com/blog/6000w-5-axis-laser-processing-center-evaluation-guide/</guid>
+      <description>How to evaluate a 6000W 5-axis laser processing center beyond headline wattage: cutting trials, axis travel, working envelope, rigidity and safety systems.</description>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>ABC Analysis and SKU Velocity Slotting for High-SKU Warehouses</title>
       <link>https://13asrs.com/blog/abc-analysis-sku-velocity-slotting-high-sku-warehouses/</link>
@@ -22,6 +43,13 @@
       <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>Heat Sealing Window in Bag Making Machines: Temperature, Pressure and Dwell Time Control</title>
+      <link>https://13asrs.com/blog/bag-making-heat-sealing-window-temperature-pressure-dwell/</link>
+      <guid isPermaLink="true">https://13asrs.com/blog/bag-making-heat-sealing-window-temperature-pressure-dwell/</guid>
+      <description>How temperature, jaw pressure and dwell time define the heat sealing window on three-side seal bag making machines for clean, strong pouch seals.</description>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Bin Pool Sizing and Real-Time WMS Bin Tracking for Large SKU Warehouses</title>
       <link>https://13asrs.com/blog/bin-pool-sizing-real-time-wms-bin-tracking-warehouse/</link>
       <guid isPermaLink="true">https://13asrs.com/blog/bin-pool-sizing-real-time-wms-bin-tracking-warehouse/</guid>
@@ -29,10 +57,87 @@
       <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>CIP Cleaning in Automated Fermentation Workshops: Sanitary Piping and Tank Cleaning Logic</title>
+      <link>https://13asrs.com/blog/cip-cleaning-in-fermentation-workshops-sanitary-piping-guide/</link>
+      <guid isPermaLink="true">https://13asrs.com/blog/cip-cleaning-in-fermentation-workshops-sanitary-piping-guide/</guid>
+      <description>Learn how CIP cleaning loops, sanitary piping layouts, valve manifolds and automated cleaning sequences keep fermentation tanks hygienic without disassembly.</description>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Loading, Unloading and Contour Detection on Dual-Station Structural Steel Laser Machines</title>
+      <link>https://13asrs.com/blog/dual-station-structural-steel-laser-loading-and-contour-detection/</link>
+      <guid isPermaLink="true">https://13asrs.com/blog/dual-station-structural-steel-laser-loading-and-contour-detection/</guid>
+      <description>Why open dual-station design, profile loading workflow and automatic contour detection determine real uptime on 5-axis structural steel laser machines.</description>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Electronic Line Shaft vs Mechanical Line Shaft Gravure Presses: Setup, Registration and Waste</title>
+      <link>https://13asrs.com/blog/electronic-line-shaft-vs-mechanical-shaft-gravure-presses/</link>
+      <guid isPermaLink="true">https://13asrs.com/blog/electronic-line-shaft-vs-mechanical-shaft-gravure-presses/</guid>
+      <description>Compare electronic line shaft (shaftless) and mechanical line shaft gravure presses on drive architecture, registration control, changeover and maintenance.</description>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>How to Estimate Pallet Storage Capacity from Building Length and Clear Height</title>
       <link>https://13asrs.com/blog/estimate-pallet-storage-capacity-building-length-clear-height/</link>
       <guid isPermaLink="true">https://13asrs.com/blog/estimate-pallet-storage-capacity-building-length-clear-height/</guid>
       <description>Calculate pallet rack positions from building length and clear height using bays, levels and aisle faces, with an illustrative 1,280-position example.</description>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Fermentation Process Control Explained: Temperature, Pressure, Agitation and Recipe Automation</title>
+      <link>https://13asrs.com/blog/fermentation-process-control-temperature-pressure-agitation-automation/</link>
+      <guid isPermaLink="true">https://13asrs.com/blog/fermentation-process-control-temperature-pressure-agitation-automation/</guid>
+      <description>How automated fermentation workshops control temperature, pressure, agitation and timing through PLC recipes, sensor loops and central SCADA monitoring.</description>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>How to Balance Fermentation Tank Capacity with Filling and Packaging Line Speed</title>
+      <link>https://13asrs.com/blog/fermentation-tank-capacity-vs-filling-line-speed-matching/</link>
+      <guid isPermaLink="true">https://13asrs.com/blog/fermentation-tank-capacity-vs-filling-line-speed-matching/</guid>
+      <description>Engineering guide to matching fermentation vessel volume, batch cycle time and CIP turnaround with downstream filling and packaging line capacity.</description>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Gravure Color Registration Control at High Speed: Marks, Sensors and Closed-Loop Correction</title>
+      <link>https://13asrs.com/blog/gravure-color-registration-control-at-high-speed/</link>
+      <guid isPermaLink="true">https://13asrs.com/blog/gravure-color-registration-control-at-high-speed/</guid>
+      <description>How gravure color registration control works at high press speeds: register marks, optical sensors, web tension stability and closed-loop phase correction.</description>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Gravure vs Flexographic Printing for Flexible Packaging: Cylinder Cost, Run Length and Ink Choice</title>
+      <link>https://13asrs.com/blog/gravure-vs-flexographic-printing-for-flexible-packaging/</link>
+      <guid isPermaLink="true">https://13asrs.com/blog/gravure-vs-flexographic-printing-for-flexible-packaging/</guid>
+      <description>Gravure vs flexographic printing for flexible packaging: compare image carrier costs, print quality, ink viscosity, run length economics and changeover speed.</description>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Coordinating Multi-Aisle Stacker Crane Fleets: Roller Conveyors, Handover Buffers and WMS Dispatch</title>
+      <link>https://13asrs.com/blog/multi-aisle-stacker-crane-fleet-and-conveyor-coordination/</link>
+      <guid isPermaLink="true">https://13asrs.com/blog/multi-aisle-stacker-crane-fleet-and-conveyor-coordination/</guid>
+      <description>How large ASRS fleets with dozens of stacker cranes coordinate WMS task dispatch, roller conveyor infeed/outfeed lines and aisle handover buffers.</description>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Online Coating Thickness Measurement and Quality Monitoring: Sensors, Closed-Loop Control and Traceability</title>
+      <link>https://13asrs.com/blog/online-coating-thickness-measurement-and-quality-monitoring/</link>
+      <guid isPermaLink="true">https://13asrs.com/blog/online-coating-thickness-measurement-and-quality-monitoring/</guid>
+      <description>How online coating thickness gauging and process monitoring work on precision coating lines to detect streaks, cross-web variation and coat weight drift.</description>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>PVDC High-Barrier Film Coating Explained: Oxygen and Moisture Barrier for Food and Pharma Packs</title>
+      <link>https://13asrs.com/blog/pvdc-high-barrier-film-coating-oxygen-and-moisture-barrier-guide/</link>
+      <guid isPermaLink="true">https://13asrs.com/blog/pvdc-high-barrier-film-coating-oxygen-and-moisture-barrier-guide/</guid>
+      <description>How PVDC coating on film substrates improves oxygen and moisture barrier for food and pharmaceutical packaging, and what converting buyers should check.</description>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Servo Film Feeding and Registration Tracking in Bag Making Machines: Reducing Scrap on Changeovers</title>
+      <link>https://13asrs.com/blog/servo-film-feeding-and-registration-in-bag-making-machines/</link>
+      <guid isPermaLink="true">https://13asrs.com/blog/servo-film-feeding-and-registration-in-bag-making-machines/</guid>
+      <description>How servo film feeding and registration mark tracking improve cut-length accuracy and reduce film waste on high-speed bag making machines.</description>
       <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -57,6 +162,34 @@
       <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>5-Axis Laser Cutting vs Traditional Sawing, Drilling and Coping for Structural Steel Profiles</title>
+      <link>https://13asrs.com/blog/structural-steel-laser-cutting-vs-sawing-drilling-coping/</link>
+      <guid isPermaLink="true">https://13asrs.com/blog/structural-steel-laser-cutting-vs-sawing-drilling-coping/</guid>
+      <description>Compare 5-axis structural steel laser cutting with conventional sawing, CNC drilling and plasma coping on process steps, bevel capability and material handling.</description>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>From TEKLA Model to Steel Cutting Machine: Reducing Programming Time in Profile Fabrication</title>
+      <link>https://13asrs.com/blog/tekla-model-import-to-steel-laser-cutting-workflow/</link>
+      <guid isPermaLink="true">https://13asrs.com/blog/tekla-model-import-to-steel-laser-cutting-workflow/</guid>
+      <description>How TEKLA 3D structural steel model import reduces programming preparation for 5-axis laser cutting machines and minimizes manual drawing-to-machine errors.</description>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Three-Side Seal vs Center-Seal vs Quad-Seal Bags: How to Choose Pouch Format and Film Structure</title>
+      <link>https://13asrs.com/blog/three-side-seal-vs-center-seal-vs-quad-seal-bag-guide/</link>
+      <guid isPermaLink="true">https://13asrs.com/blog/three-side-seal-vs-center-seal-vs-quad-seal-bag-guide/</guid>
+      <description>Compare three-side seal, center-seal pillow and quad-seal bags on sealing geometry, film usage, display shape and bag making machine requirements.</description>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Three-Way Rotating Fork Stacker Cranes: How Load Orientation Changes High-Bay ASRS Flexibility</title>
+      <link>https://13asrs.com/blog/three-way-rotating-fork-stacker-cranes-for-asrs-warehouses/</link>
+      <guid isPermaLink="true">https://13asrs.com/blog/three-way-rotating-fork-stacker-cranes-for-asrs-warehouses/</guid>
+      <description>How three-way rotating fork attachments on stacker cranes change pallet orientation in high-bay ASRS racks and simplify inbound/outbound conveyor handover.</description>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Two-Way vs Four-Way Pallet Shuttles: ASRS Layout, Density and Throughput</title>
       <link>https://13asrs.com/blog/two-way-vs-four-way-pallet-shuttle-asrs-layout-throughput/</link>
       <guid isPermaLink="true">https://13asrs.com/blog/two-way-vs-four-way-pallet-shuttle-asrs-layout-throughput/</guid>
@@ -78,6 +211,13 @@
       <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>Web Tension Control in Precision Coating Lines: Unwind, Coating Section and Rewind Zones</title>
+      <link>https://13asrs.com/blog/web-tension-control-in-precision-coating-line-zones/</link>
+      <guid isPermaLink="true">https://13asrs.com/blog/web-tension-control-in-precision-coating-line-zones/</guid>
+      <description>Why web tension zones matter in precision coating machines: load cell and dancer feedback, tension isolation between unwind, coating, drying and rewind.</description>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>WMS Putaway Strategies: How Dynamic Storage Location Assignment Works</title>
       <link>https://13asrs.com/blog/wms-putaway-dynamic-storage-location-assignment-strategies/</link>
       <guid isPermaLink="true">https://13asrs.com/blog/wms-putaway-dynamic-storage-location-assignment-strategies/</guid>
@@ -92,10 +232,45 @@
       <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>5-Axis 6000W Laser Machining Center Case: 3D Cutting and Trimming of Complex Formed Parts</title>
+      <link>https://13asrs.com/case/5-axis-6000w-laser-machining-center-3d-parts-case/</link>
+      <guid isPermaLink="true">https://13asrs.com/case/5-axis-6000w-laser-machining-center-3d-parts-case/</guid>
+      <description>5-axis 6000W laser machining center case for cutting complex 3D formed parts, featuring multi-axis positioning, enclosed safety cell and precision trimming.</description>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>5-Axis Structural Steel Laser Cutting Case: Integrated Beveling, Drilling and Profile Processing</title>
+      <link>https://13asrs.com/case/5-axis-structural-steel-laser-cutting-machine-case/</link>
+      <guid isPermaLink="true">https://13asrs.com/case/5-axis-structural-steel-laser-cutting-machine-case/</guid>
+      <description>Five-axis structural steel laser cutting case processing H-beams, channels and profiles with TEKLA model import, dual stations, beveling and hole cutting.</description>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>8-Color Gravure Printing Press Case: Shaftless Electronic Line Shaft Production at Stated 400 m/min</title>
+      <link>https://13asrs.com/case/8-color-gravure-printing-press-400m-min-case-study/</link>
+      <guid isPermaLink="true">https://13asrs.com/case/8-color-gravure-printing-press-400m-min-case-study/</guid>
+      <description>Eight-color shaftless gravure printing press case with electronic line shaft drives, stated up to 400 m/min speed, register control and drying sections.</description>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Automated Fermentation Workshop Case: Stainless Tanks, CIP and Integrated Filling &amp; Packaging Line</title>
+      <link>https://13asrs.com/case/automated-fermentation-workshop-filling-and-packaging-line/</link>
+      <guid isPermaLink="true">https://13asrs.com/case/automated-fermentation-workshop-filling-and-packaging-line/</guid>
+      <description>Fermentation workshop case linking stainless tanks, CIP piping and process control to automated filling, labeling and end-of-line packaging equipment.</description>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Chemical Pallet ASRS Case: Unmanned Forklifts, RGV Transfer and Stacker Cranes</title>
       <link>https://13asrs.com/case/chemical-pallet-asrs-unmanned-forklift-rgv-stacker-crane-case/</link>
       <guid isPermaLink="true">https://13asrs.com/case/chemical-pallet-asrs-unmanned-forklift-rgv-stacker-crane-case/</guid>
       <description>Chemical pallet ASRS case linking robot palletizing, unmanned forklifts, RGV transfer and stacker cranes, with reported density gains explained.</description>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>High-Speed Three-Side Seal Bag Making Machine Case: Servo Film Feeding, Sealing and Cut-Off</title>
+      <link>https://13asrs.com/case/high-speed-three-side-seal-bag-making-machine-case/</link>
+      <guid isPermaLink="true">https://13asrs.com/case/high-speed-three-side-seal-bag-making-machine-case/</guid>
+      <description>High-speed three-side seal bag making machine case with automatic unwinding, servo film feeding, temperature-controlled sealing and clean cut-off...</description>
       <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -110,6 +285,13 @@
       <link>https://13asrs.com/case/printing-warehouse-asrs-retrofit-1280-pallet-positions-case/</link>
       <guid isPermaLink="true">https://13asrs.com/case/printing-warehouse-asrs-retrofit-1280-pallet-positions-case/</guid>
       <description>Printing warehouse retrofit with 2 single-deep stacker cranes and 1,280 new pallet locations in a 55m by 11.5m building, as reported.</description>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>PVDC Precision Coating Machine Case: High-Barrier Film Production Line with Online Monitoring</title>
+      <link>https://13asrs.com/case/pvdc-precision-coating-machine-high-barrier-film-case/</link>
+      <guid isPermaLink="true">https://13asrs.com/case/pvdc-precision-coating-machine-high-barrier-film-case/</guid>
+      <description>PVDC coating line case covering precision unwind tension, coating head control, drying oven section and online monitoring for high-barrier packaging film.</description>
       <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
     </item>
     <item>

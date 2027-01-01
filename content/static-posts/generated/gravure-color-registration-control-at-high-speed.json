@@ -1,0 +1,87 @@
+{
+  "fileName": "gravure-color-registration-control-at-high-speed.html",
+  "urlSlug": "gravure-color-registration-control-at-high-speed",
+  "contentType": "blog",
+  "title": "Gravure Color Registration Control at High Speed: Marks, Sensors and Closed-Loop Correction",
+  "summary": "A technical explanation of high-speed gravure color registration control, covering register mark layout, optical sensor scanning, web tension and temperature influences, and closed-loop phase correction on servo-driven presses.",
+  "coverImage": "images/uploads/blog-yt9-b11-cover.jpg",
+  "country": "",
+  "countryLabel": "",
+  "industry": "packaging-printing",
+  "industryLabel": "Packaging & Printing",
+  "functionCategory": "packaging-automation",
+  "functionLabel": "Packaging Automation",
+  "application": "packaging",
+  "applicationLabel": "Packaging",
+  "solution": "packaging-automation",
+  "solutionLabel": "Packaging Automation",
+  "category": "Technology Insights",
+  "blogCategory": "technology-insights",
+  "blogCategoryLabel": "Technology Insights",
+  "youtubeUrl": "https://youtu.be/eXiB814ihOA",
+  "author": "13MACHINE",
+  "date": "2027-01-01",
+  "tocEnabled": true,
+  "seoTitle": "Gravure Color Registration Control Guide | 13ASRS",
+  "seoDescription": "How gravure color registration control works at high press speeds: register marks, optical sensors, web tension stability and closed-loop phase correction.",
+  "keywords": [
+    "gravure color registration control",
+    "rotogravure auto register system",
+    "high speed printing registration accuracy",
+    "register mark sensor gravure"
+  ],
+  "technology": [
+    "Register marks and lateral position marks: Small printed reference marks positioned on the web give optical sensors a repeatable reference point to compare against ideal color-to-color spacing.",
+    "High-speed optical register sensors: Photoelectric or camera-based register heads detect passing marks at press speeds and convert timing or position signals into length error measurements.",
+    "Phase shift correction in servo drives: Closed-loop register controllers command small angular phase corrections to individual unit servos to move print position without changing average speed.",
+    "Web tension and thermal compensation: Stable tension between units and controlled dryer heat limit web elongation, which would otherwise pull register marks out of alignment."
+  ],
+  "challenge": "In an 8-color gravure press, the web travels through eight separate print units, inter-unit dryers and dozens of rollers before reaching rewind. Even if every cylinder has the exact same circumference, the film web itself stretches slightly under tension, expands or shrinks with temperature change in dryers, and responds to any slip or tension surge by shifting position. At publisher-stated speeds up to 400 m/min on the source machine, even a tiny phase error repeated every cylinder revolution quickly becomes visible blur in fine text or color-to-color outlines.",
+  "solutionDetail": "Modern gravure presses maintain color-to-color register through closed-loop automatic register control rather than manual eye-balling of magnifying glass patterns. Optical sensors positioned after print units detect printed register marks on the running web and compare measured spacing against the target repeat distance. When deviation exceeds a narrow deadband, the controller calculates a correction and applies a brief phase advance or retard to the relevant servo-driven cylinder until mark spacing returns to target.\n\nOn shaftless electronic line shaft machines, this correction is executed electronically by servo phase shift, allowing precise small adjustments without changing the physical mechanical ratio of a line shaft. Automatic register systems also handle initial preset at job start by positioning cylinder phase from stored job data or pre-mark sensors so initial register is found quickly.",
+  "layoutWorkflow": "Operators mount cylinders corresponding to the color sequence and enter or load job-specific cylinder repeat length and register sensor positions. As the web threads through the press and speed increases to production range, register sensors are positioned over the running register marks either manually on a touch slider or automatically from job coordinates. The auto register system locks onto the signal once marks are clearly detected.",
+  "results": [
+    "Cleaner multi-color alignment: Closed-loop phase correction keeps color-to-color spacing stable over extended high-speed production runs.",
+    "Faster startup locking: Automatic register preset and correction shorten the time needed to reach sellable print quality after threading.",
+    "Reduced film waste on job starts: Reaching target register in shorter web lengths lowers the volume of startup waste rolls.",
+    "Consistent register data visibility: Per-unit error displays on the HMI let operators spot developing drift before it reaches reject levels."
+  ],
+  "equipmentList": [
+    "Optical register mark sensors with high-response scanning heads",
+    "Register control unit or PLC module with phase correction algorithms",
+    "Servo drives on gravure cylinders supporting dynamic phase offset commands",
+    "Closed-loop inter-unit web tension control zones and chill rollers",
+    "HMI register interface displaying real-time error per color unit and auto/manual mode"
+  ],
+  "contentHtml": "<h2>Project Overview</h2>\n<p>Auto register adjustment and electronic line shaft synchronization are both highlighted in the source video of the 8-color gravure press. The press cover artwork lists a stated registration precision of plus or minus 0.10 mm — a nameplate specification that depends on sensor placement, film behavior and ink drying as much as on controller response.</p>\n<p>Color registration refers to the relative alignment of different color layers on the substrate. A registration error of a fraction of a millimeter may be acceptable on coarse solid backgrounds but very noticeable on fine black outlines over light tint colors.</p>\n<h2>Key Points</h2>\n<p>Longitudinal (circumferential) register and lateral (sideways) register are controlled differently. Longitudinal errors are corrected by shifting cylinder angular phase; lateral errors caused by web sideways drift are corrected by lateral register mechanisms or web guiding rather than cylinder rotation.</p>\n<p>Cumulative register error between non-adjacent colors can occur even if each adjacent pair looks acceptable at one moment. Good register software monitors reference alignment to a master reference or target positions so corrections converge cleanly without oscillating between units.</p>\n<h2>Implementation / Workflow</h2>\n<p>During press commissioning and acceptance testing, run registration stability checks over extended running periods including acceleration, deceleration and roll change splices, not only a short ideal sample. Web splice bumps passing through tension zones are classic moments where register briefly wanders, and buyers should verify how quickly the auto register recovers.</p>\n<p>Preventive maintenance of register systems focuses on keeping optical sensor lenses clean from ink mist and dust and verifying sensor lighting contrast against different substrate colors. A dirty lens or faded light source reduces signal reliability and causes unnecessary phase corrections.</p>\n<h2>Customer Value / Results</h2>\n<p>Consistent color registration protects brand appearance, reduces edge waste on narrow-web finishing after printing and cuts startup rejects before a job reaches full speed. On multi-color packaging with tight graphic alignment, stable register also lowers customer quality claims tied to blurry fine text or barcodes.</p>\n<p>When evaluating press register specifications, ask the press supplier to demonstrate register accuracy on your actual substrate film at realistic machine speeds, and confirm what film repeat length and cylinder circumference tolerances their quoted accuracy assumes.</p>\n<h2>Conclusion / Next Step</h2>\n<p>Gravure color registration at high speed is maintained by a closed loop of register marks, optical sensors, stable web tension control and rapid cylinder phase correction. Electronic line shaft servo drives make this loop faster and cleaner to control than purely mechanical correction mechanisms.</p>\n<p>Contact 13ASRS to discuss gravure press drive and register control options for your packaging printing projects.</p>",
+  "projectImages": [],
+  "relatedProjects": [
+    {
+      "title": "8-Color Gravure Printing Press Case: Shaftless Electronic Line Shaft Production at Stated 400 m/min",
+      "href": "/case/8-color-gravure-printing-press-400m-min-case-study/"
+    },
+    {
+      "title": "Printing Warehouse ASRS Retrofit: 1,280 New Pallet Locations in a 55m Building",
+      "href": "/case/printing-warehouse-asrs-retrofit-1280-pallet-positions-case/"
+    },
+    {
+      "title": "15,000-SKU Automated Warehouse Case: 180+ Bin Robots and 16 Sorting Stations",
+      "href": "/case/15000-sku-bin-robot-warehouse-16-sorting-stations-case/"
+    }
+  ],
+  "relatedSolutions": [
+    {
+      "title": "Electronic Line Shaft vs Mechanical Line Shaft Gravure Presses: Setup, Registration and Waste",
+      "href": "/blog/electronic-line-shaft-vs-mechanical-shaft-gravure-presses/"
+    },
+    {
+      "title": "Gravure vs Flexographic Printing for Flexible Packaging: Cylinder Cost, Run Length and Ink Choice",
+      "href": "/blog/gravure-vs-flexographic-printing-for-flexible-packaging/"
+    },
+    {
+      "title": "5 Common Packaging Problems Pharmaceutical Companies Face and How Automation Solves Them",
+      "href": "/blog/5-common-packaging-problems-pharmaceutical-companies-face-and-how-automation-solves-them/"
+    }
+  ],
+  "coverLinkTarget": "",
+  "coverLinkAlt": "Gravure Color Registration Control at High Speed: Marks, Sensors and Closed-Loop Correction"
+}

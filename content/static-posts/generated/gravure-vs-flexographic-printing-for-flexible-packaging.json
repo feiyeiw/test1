@@ -1,0 +1,87 @@
+{
+  "fileName": "gravure-vs-flexographic-printing-for-flexible-packaging.html",
+  "urlSlug": "gravure-vs-flexographic-printing-for-flexible-packaging",
+  "contentType": "blog",
+  "title": "Gravure vs Flexographic Printing for Flexible Packaging: Cylinder Cost, Run Length and Ink Choice",
+  "summary": "A clear comparison of gravure and flexographic (CI flexo) printing for flexible packaging, covering image carrier cost and durability, ink types, print detail, setup waste and the run-length economics that decide which process fits your orders.",
+  "coverImage": "images/uploads/blog-yt9-b12-cover.jpg",
+  "country": "",
+  "countryLabel": "",
+  "industry": "packaging-printing",
+  "industryLabel": "Packaging & Printing",
+  "functionCategory": "packaging-automation",
+  "functionLabel": "Packaging Automation",
+  "application": "packaging",
+  "applicationLabel": "Packaging",
+  "solution": "packaging-automation",
+  "solutionLabel": "Packaging Automation",
+  "category": "Buyer Guides",
+  "blogCategory": "buyer-guides",
+  "blogCategoryLabel": "Buyer Guides",
+  "youtubeUrl": "https://youtu.be/eXiB814ihOA",
+  "author": "13MACHINE",
+  "date": "2027-01-01",
+  "tocEnabled": true,
+  "seoTitle": "Gravure vs Flexo Printing Comparison | 13ASRS",
+  "seoDescription": "Gravure vs flexographic printing for flexible packaging: compare image carrier costs, print quality, ink viscosity, run length economics and changeover speed.",
+  "keywords": [
+    "gravure vs flexo printing",
+    "rotogravure vs flexographic packaging",
+    "flexible packaging printing methods",
+    "choose gravure or flexo printing"
+  ],
+  "technology": [
+    "Image carrier mechanism: Gravure transfers ink directly from engraved cells on a metal cylinder, while flexography transfers ink from raised relief plates mounted on a plate cylinder via an anilox roll.",
+    "Ink system and viscosity: Conventional solvent-based gravure often runs low-viscosity liquid ink from open trays, whereas flexo uses enclosed chamber doctor blades on anilox metering rolls.",
+    "Cylinder investment profile: Gravure cylinders are engraved metal cylinders with higher per-job making cost; flexo polymer sleeves or plates are generally cheaper and faster to produce for new jobs.",
+    "Run-length break-even logic: Gravure often gains cost advantage on very long repeat orders where cylinder durability amortizes upfront cost; flexo often suits shorter or frequently changing SKU runs."
+  ],
+  "challenge": "Flexible packaging printers choosing between gravure and flexographic (flexo) presses face a decision that affects their business for ten to fifteen years. Pick gravure when your orders are mostly short runs with weekly artwork revisions, and high cylinder making costs can eat into margins. Pick flexo assuming it replaces gravure in every segment, and you may give up image quality expectations on specific premium gravure jobs or struggle with metallic ink effects and long-run plate consistency your customers demand.",
+  "solutionDetail": "Gravure printing uses an engraved cylinder where recessed cells hold ink and a doctor blade wipes the cylinder surface clean; ink is drawn out by capillary action and pressure onto the film. Because the image sits below the cylinder surface, gravure cylinders can be chrome-plated and used for extremely long runs while maintaining fine dot structure and smooth tonal gradations. The 8-color gravure press in our source video represents the high-speed electronic line shaft end of this technology.\n\nFlexographic printing uses raised polymer plates wrapped or sleeved around plate cylinders, with ink metered by a cell-textured anilox roller. Central impression (CI) flexo presses group color stations around a large central drum, which helps stabilize the web during multi-color printing and supports a broad range of water-based and solvent-based packaging inks. Flexo plates are typically much cheaper and quicker to manufacture than engraved gravure cylinders.",
+  "layoutWorkflow": "To compare processes on a real job portfolio, calculate total per-order cost including image carriers, setup film waste, ink consumption and press time at your typical run length — not just machine purchase price. A simple break-even model plots cost per square meter of printed film against order run length for both technologies using realistic cylinder/plate costs and press speeds for your product mix.\n\nFor brand owners and converters who run both processes, production planners route repeat mega-volume SKUs with stable artwork to gravure, while seasonal promotions, regional SKU variants and new product launches with uncertain volumes frequently go to flexo.",
+  "results": [
+    "More informed capital allocation: Break-even comparison by run length prevents overspending on cylinder tooling when orders are mostly short SKUs.",
+    "Optimized image carrier cost: Matching gravure cylinders to repeat mega-runs and flexo plates to variable SKU portfolios lowers total prepress spend.",
+    "Better ink and drying fit: Selecting ink systems around substrate and packaging regulations improves print durability and food-packaging suitability.",
+    "Clearer plant layout requirements: Accounting for cylinder storage or anilox/plate handling early avoids cramped floor layouts after installation."
+  ],
+  "equipmentList": [
+    "Gravure printing press with engraved cylinders, doctor blade assemblies and drying units",
+    "Central impression (CI) flexo press with anilox rolls, plate sleeves and drying sections",
+    "Engraving and chrome plating supply chain for gravure cylinders",
+    "Plate making, mounting and anilox cleaning systems for flexographic printing",
+    "Ink mixing, viscosity control and solvent recovery/ventilation systems appropriate to ink type"
+  ],
+  "contentHtml": "<h2>Project Overview</h2>\n<p>Flexible packaging converters evaluating a new multi-color press naturally compare the 8-color high-speed gravure printing technology shown in our source video with modern CI flexo presses. Both technologies can print high-quality flexible film for food, coffee, pharmaceutical and personal care packs, but their economics and print characteristics differ sharply.</p>\n<p>Neither technology is universally “better”; each dominates particular order profiles. Understanding cylinder or plate cost, print repeat setup, ink delivery and order run length helps converters invest in the press that matches their customer mix.</p>\n<h2>Key Points</h2>\n<p>Print detail and ink film thickness are classic differentiators. Gravure’s engraved cells can lay down consistent ink film thickness over long runs and handle fine highlight dots and rich solid ink densities. Modern high-line-screen flexo with advanced anilox engraving and plate technology has narrowed the visual gap substantially on many packaging designs.</p>\n<p>Ink choice and sustainability targets are also part of the decision. Flexo has broad adoption of water-based inks on suitable substrates and enclosed chamber doctor systems; gravure commonly uses low-viscosity solvent inks requiring robust drying and solvent handling infrastructure, though water-based and EB/specialty systems exist with their own process considerations.</p>\n<h2>Implementation / Workflow</h2>\n<p>Converters who add flexo after running gravure need to review plant infrastructure too: drying oven temperature curves, web tension setpoints and plate mounting quality procedures all differ. Training operators on anilox volume selection and plate pressure kiss settings avoids over-impression, which flattens halftone dots and thickens type.</p>\n<p>On gravure jobs, cylinder inventory management is an extra logistics step: storing, cleaning and transporting heavy cylinders without damaging chrome surfaces protects print quality. Planning cylinder storage space and handling hoists is part of a complete gravure plant layout.</p>\n<h2>Customer Value / Results</h2>\n<p>For long repeat runs measured in millions of impressions of identical artwork, gravure cylinder durability can deliver very stable unit cost and image consistency. For portfolios with hundreds of SKUs and shorter order runs, flexo plate economics and faster plate mounting can reduce working capital tied up in cylinders.</p>\n<p>When comparing machine quotations, request detailed energy consumption per drying section, solvent recovery requirements, changeover time between jobs on your typical web width, and recommended spare parts so total operating cost is modeled fairly.</p>\n<h2>Conclusion / Next Step</h2>\n<p>Gravure and flexographic printing remain complementary pillars of flexible packaging. Gravure excels in long-run repeat precision and ink laydown with durable engraved cylinders, while flexo offers lower image carrier costs and flexible SKU turnover. Matching press type to your actual run-length distribution is the key to a sound investment.</p>\n<p>Contact 13ASRS to discuss printing equipment options and complete flexible packaging converting lines including printing, coating, lamination and bag making.</p>",
+  "projectImages": [],
+  "relatedProjects": [
+    {
+      "title": "8-Color Gravure Printing Press Case: Shaftless Electronic Line Shaft Production at Stated 400 m/min",
+      "href": "/case/8-color-gravure-printing-press-400m-min-case-study/"
+    },
+    {
+      "title": "Printing Warehouse ASRS Retrofit: 1,280 New Pallet Locations in a 55m Building",
+      "href": "/case/printing-warehouse-asrs-retrofit-1280-pallet-positions-case/"
+    },
+    {
+      "title": "15,000-SKU Automated Warehouse Case: 180+ Bin Robots and 16 Sorting Stations",
+      "href": "/case/15000-sku-bin-robot-warehouse-16-sorting-stations-case/"
+    }
+  ],
+  "relatedSolutions": [
+    {
+      "title": "Electronic Line Shaft vs Mechanical Line Shaft Gravure Presses: Setup, Registration and Waste",
+      "href": "/blog/electronic-line-shaft-vs-mechanical-shaft-gravure-presses/"
+    },
+    {
+      "title": "Gravure Color Registration Control at High Speed: Marks, Sensors and Closed-Loop Correction",
+      "href": "/blog/gravure-color-registration-control-at-high-speed/"
+    },
+    {
+      "title": "5 Common Packaging Problems Pharmaceutical Companies Face and How Automation Solves Them",
+      "href": "/blog/5-common-packaging-problems-pharmaceutical-companies-face-and-how-automation-solves-them/"
+    }
+  ],
+  "coverLinkTarget": "",
+  "coverLinkAlt": "Gravure vs Flexographic Printing for Flexible Packaging: Cylinder Cost, Run Length and Ink Choice"
+}
