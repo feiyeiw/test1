@@ -46,6 +46,20 @@ echo "==> 2/5 Stage Functions in an isolated directory"
 mkdir -p "$STAGE"
 rm -rf "$STAGE/functions"
 cp -r "$ROOT/functions" "$STAGE/functions"
+# Ensure KV + Workers AI bindings are included in wrangler's deployment manifest
+cat > "$STAGE/wrangler.toml" <<WRTOML
+name = "13asrs"
+pages_build_output_dir = "$ROOT/dist"
+compatibility_date = "2025-01-01"
+compatibility_flags = ["nodejs_compat"]
+
+[[kv_namespaces]]
+binding = "BLOG_DATA"
+id = "b96af3cbf0774777adc1ee426c0d1de5"
+
+[ai]
+binding = "AI"
+WRTOML
 
 echo "==> 3/5 Deploy to Cloudflare Pages (project: 13asrs, branch: main)"
 cd "$STAGE"

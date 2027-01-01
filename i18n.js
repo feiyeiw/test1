@@ -171,196 +171,798 @@ const RUNTIME_TRANSLATIONS = {
     'USD 5M+': { zh: '500 万美元以上' }
 };
 
+const UI_GLOSSARY = {
+        "About": { zh: "关于我们", es: "Nosotros", fr: "À propos", ja: "会社概要", ko: "회사 소개", ar: "من نحن" },
+        "About 13ASRS": { zh: "关于 13ASRS", es: "Sobre 13ASRS", fr: "À propos de 13ASRS", ja: "13ASRSについて", ko: "13ASRS 소개", ar: "حول 13ASRS" },
+        "Blog": { zh: "博客", es: "Blog", fr: "Blog", ja: "ブログ", ko: "블로그", ar: "المدونة" },
+        "Insights": { zh: "洞察", es: "Análisis", fr: "Analyses", ja: "インサイト", ko: "인사이트", ar: "رؤى" },
+        "Menu": { zh: "菜单", es: "Menú", fr: "Menu", ja: "メニュー", ko: "메뉴", ar: "القائمة" },
+        "All": { zh: "全部", es: "Todos", fr: "Tous", ja: "すべて", ko: "전체", ar: "الكل" },
+        "All Industries": { zh: "全部行业", es: "Todas las industrias", fr: "Tous les secteurs", ja: "すべての業界", ko: "모든 산업", ar: "جميع القطاعات" },
+        "All Solutions": { zh: "全部方案", es: "Todas las soluciones", fr: "Toutes les solutions", ja: "すべてのソリューション", ko: "모든 솔루션", ar: "جميع الحلول" },
+        "All Categories": { zh: "全部分类", es: "Todas las categorías", fr: "Toutes les catégories", ja: "すべてのカテゴリー", ko: "모든 카테고리", ar: "جميع الفئات" },
+        "Industry": { zh: "行业", es: "Sector", fr: "Secteur", ja: "業界", ko: "산업", ar: "القطاع" },
+        "Function": { zh: "功能", es: "Función", fr: "Fonction", ja: "機能", ko: "기능", ar: "الوظيفة" },
+        "Application": { zh: "应用场景", es: "Aplicación", fr: "Application", ja: "用途", ko: "응용 분야", ar: "التطبيق" },
+        "Applications": { zh: "应用场景", es: "Aplicaciones", fr: "Applications", ja: "用途", ko: "응용 분야", ar: "التطبيقات" },
+        "Solutions": { zh: "解决方案", es: "Soluciones", fr: "Solutions", ja: "ソリューション", ko: "솔루션", ar: "الحلول" },
+        "Solution": { zh: "解决方案", es: "Solución", fr: "Solution", ja: "ソリューション", ko: "솔루션", ar: "الحل" },
+        "Industries": { zh: "行业", es: "Industrias", fr: "Secteurs", ja: "業界", ko: "산업", ar: "القطاعات" },
+        "Case Studies": { zh: "案例研究", es: "Casos de estudio", fr: "Études de cas", ja: "導入事例", ko: "적용 사례", ar: "دراسات الحالة" },
+        "Case Study": { zh: "案例", es: "Caso de estudio", fr: "Étude de cas", ja: "導入事例", ko: "적용 사례", ar: "دراسة حالة" },
+        "Contact": { zh: "联系我们", es: "Contacto", fr: "Contact", ja: "お問い合わせ", ko: "문의하기", ar: "اتصل بنا" },
+        "Contact Us": { zh: "联系我们", es: "Contáctanos", fr: "Nous contacter", ja: "お問い合わせ", ko: "문의하기", ar: "اتصل بنا" },
+        "Home": { zh: "首页", es: "Inicio", fr: "Accueil", ja: "ホーム", ko: "홈", ar: "الرئيسية" },
+        "Read More": { zh: "阅读更多", es: "Leer más", fr: "Lire la suite", ja: "続きを読む", ko: "자세히 보기", ar: "اقرأ المزيد" },
+        "Read More \u2192": { zh: "阅读更多 →", es: "Leer más →", fr: "Lire la suite →", ja: "続きを読む →", ko: "자세히 보기 →", ar: "اقرأ المزيد ←" },
+        "Read Article": { zh: "阅读文章", es: "Leer artículo", fr: "Lire l'article", ja: "記事を読む", ko: "기사 읽기", ar: "اقرأ المقال" },
+        "View complete case and video": { zh: "查看完整案例和视频", es: "Ver caso completo y video", fr: "Voir le cas complet et la vidéo", ja: "事例と動画を見る", ko: "전체 사례 및 영상 보기", ar: "عرض الحالة الكاملة والفيديو" },
+        "Back to Blog": { zh: "返回博客", es: "Volver al blog", fr: "Retour au blog", ja: "ブログ一覧へ", ko: "블로그로 돌아가기", ar: "العودة إلى المدونة" },
+        "Back to Case Studies": { zh: "返回案例列表", es: "Volver a casos de estudio", fr: "Retour aux études de cas", ja: "事例一覧へ戻る", ko: "사례로 돌아가기", ar: "العودة إلى دراسات الحالة" },
+        "Related Projects": { zh: "相关项目", es: "Proyectos relacionados", fr: "Projets connexes", ja: "関連プロジェクト", ko: "관련 프로젝트", ar: "مشاريع ذات صلة" },
+        "Related Case Studies": { zh: "相关案例", es: "Casos relacionados", fr: "Cas connexes", ja: "関連事例", ko: "관련 사례", ar: "حالات ذات صلة" },
+        "Project Gallery": { zh: "项目图库", es: "Galería del proyecto", fr: "Galerie du projet", ja: "プロジェクトギャラリー", ko: "프로젝트 갤러리", ar: "معرض المشروع" },
+        "Summary": { zh: "摘要", es: "Resumen", fr: "Résumé", ja: "概要", ko: "요약", ar: "الملخص" },
+        "Challenge": { zh: "挑战", es: "Desafío", fr: "Défi", ja: "課題", ko: "과제", ar: "التحدي" },
+        "Workflow & Layout": { zh: "工艺流程与布局", es: "Flujo de trabajo y distribución", fr: "Flux de travail et agencement", ja: "ワークフローとレイアウト", ko: "작업 흐름 및 배치", ar: "سير العمل والتصميم" },
+        "Results & ROI": { zh: "成果与投资回报", es: "Resultados y ROI", fr: "Résultats et ROI", ja: "成果とROI", ko: "성과 및 ROI", ar: "النتائج والعائد على الاستثمار" },
+        "Equipment List": { zh: "设备清单", es: "Lista de equipos", fr: "Liste des équipements", ja: "設備リスト", ko: "설비 목록", ar: "قائمة المعدات" },
+        "Key Points": { zh: "核心要点", es: "Puntos clave", fr: "Points clés", ja: "ポイント", ko: "핵심 포인트", ar: "النقاط الرئيسية" },
+        "Project Overview / Opening": { zh: "项目概述", es: "Descripción general / Apertura", fr: "Aperçu du projet / Ouverture", ja: "プロジェクト概要", ko: "프로젝트 개요", ar: "نظرة عامة على المشروع" },
+        "Loading...": { zh: "加载中…", es: "Cargando…", fr: "Chargement…", ja: "読み込み中…", ko: "로딩 중…", ar: "جارٍ التحميل…" },
+        "Loading latest case studies...": { zh: "正在加载最新案例…", es: "Cargando los últimos casos de estudio…", fr: "Chargement des derniers cas…", ja: "最新事例を読み込み中…", ko: "최신 사례 로딩 중…", ar: "جارٍ تحميل أحدث دراسات الحالة…" },
+        "YouTube project video": { zh: "YouTube 项目视频", es: "Video del proyecto en YouTube", fr: "Vidéo du projet sur YouTube", ja: "YouTube プロジェクト動画", ko: "YouTube 프로젝트 영상", ar: "فيديو المشروع على YouTube" },
+        "Previous": { zh: "上一篇", es: "Anterior", fr: "Précédent", ja: "前へ", ko: "이전", ar: "السابق" },
+        "Next": { zh: "下一篇", es: "Siguiente", fr: "Suivant", ja: "次へ", ko: "다음", ar: "التالي" }
+};
+for (const [gk, gm] of Object.entries(UI_GLOSSARY)) {
+    if (!RUNTIME_TRANSLATIONS[gk]) RUNTIME_TRANSLATIONS[gk] = {};
+    Object.assign(RUNTIME_TRANSLATIONS[gk], gm);
+}
+
+const SUPPORTED_LANGS = ['en', 'zh', 'es', 'fr', 'ja', 'ko', 'ar'];
+if (!SUPPORTED_LANGS.includes(currentLanguage)) currentLanguage = 'en';
+
+const PREWARM_URL = '/translations-runtime.json';
+let PREWARM_MAP = {};       // lang -> Map(en -> translated)
+let PREWARM_PROMISE = null;
+let RUNTIME_TRANSLATIONS_RAW = RUNTIME_TRANSLATIONS; // legacy name retained
+
+const SESSION_CACHE = {};   // lang -> Map(normalizedEn -> translated)
+const CACHE_STORAGE_KEY = 'asrs_i18n_cache_v1_';
+for (const lang of SUPPORTED_LANGS) {
+    SESSION_CACHE[lang] = new Map();
+    PREWARM_MAP[lang] = new Map();
+}
+for (const [src, map] of Object.entries(RUNTIME_TRANSLATIONS)) {
+    if (!map || typeof map !== 'object') continue;
+    for (const [lang, val] of Object.entries(map)) {
+        if (typeof val === 'string' && val && SUPPORTED_LANGS.includes(lang)) {
+            SESSION_CACHE[lang].set(src.trim(), val);
+        }
+    }
+}
+
+// Restore compact session cache from sessionStorage (best-effort)
+try {
+    for (const lang of SUPPORTED_LANGS) {
+        if (lang === 'en') continue;
+        const raw = sessionStorage.getItem(CACHE_STORAGE_KEY + lang);
+        if (raw) {
+            const pairs = JSON.parse(raw);
+            if (Array.isArray(pairs)) {
+                for (const pair of pairs) {
+                    if (Array.isArray(pair) && typeof pair[0] === 'string' && typeof pair[1] === 'string') {
+                        SESSION_CACHE[lang].set(pair[0], pair[1]);
+                    }
+                }
+            }
+        }
+    }
+} catch (e) { /* storage unavailable or full */ }
+
+let cacheSaveTimer = null;
+function scheduleCachePersist() {
+    if (cacheSaveTimer) return;
+    cacheSaveTimer = setTimeout(() => {
+        cacheSaveTimer = null;
+        for (const lang of SUPPORTED_LANGS) {
+            if (lang === 'en') continue;
+            try {
+                const entries = Array.from(SESSION_CACHE[lang].entries());
+                const slice = entries.length > 1600 ? entries.slice(entries.length - 1600) : entries;
+                sessionStorage.setItem(CACHE_STORAGE_KEY + lang, JSON.stringify(slice));
+            } catch (e) { /* quota exceeded — ignore */ }
+        }
+    }, 1500);
+}
+
+function ensurePrewarmLoaded() {
+    if (PREWARM_PROMISE) return PREWARM_PROMISE;
+    PREWARM_PROMISE = fetch(PREWARM_URL, { credentials: 'same-origin' })
+        .then(r => (r.ok ? r.json() : null))
+        .then(data => {
+            if (!data || !Array.isArray(data.strings)) return;
+            const strings = data.strings;
+            for (const lang of SUPPORTED_LANGS) {
+                if (lang === 'en') continue;
+                const arr = Array.isArray(data[lang]) ? data[lang] : null;
+                if (!arr) continue;
+                for (let i = 0; i < strings.length; i++) {
+                    const en = strings[i];
+                    const tr = arr[i];
+                    const isEcho = tr && en && tr.trim().toLowerCase() === en.trim().toLowerCase() && en.includes(' ');
+                    if (typeof en === 'string' && typeof tr === 'string' && tr.trim() && !isEcho) {
+                        PREWARM_MAP[lang].set(en, tr);
+                        if (!SESSION_CACHE[lang].has(en)) SESSION_CACHE[lang].set(en, tr);
+                    }
+                }
+            }
+        })
+        .catch(() => {});
+    return PREWARM_PROMISE;
+}
+
 function getCurrentPageKey() {
     const pathSegments = window.location.pathname.split('/').filter(Boolean);
     if (pathSegments.length > 1) return null;
-
-    const filename = (pathSegments[0] || 'index.html').toLowerCase();
-    const pageName = filename.replace(/\.html$/, '') || 'index';
-
+    const filename = pathSegments[0] || 'index.html';
     const htmlToJsonKey = {
+        'index.html': 'index',
         'index': 'index',
+        'about.html': 'about',
         'about': 'about',
-        'services': 'services',
+        'solutions.html': 'solutions',
         'solutions': 'solutions',
-        'insights': 'insights',
-        'case-studies': 'case_studies',
-        'case-ecommerce': 'case_ecommerce',
-        'case-pharma': 'case_pharma',
-        'case-automotive': 'case_automotive',
-        'case-miniload': 'case_miniload',
-        'asrs-design': 'asrs_design',
-        'asrs-cost': 'asrs_cost',
+        'case-studies.html': 'case-studies',
+        'case-studies': 'case-studies',
+        'contact.html': 'contact',
         'contact': 'contact'
     };
-
-    return htmlToJsonKey[pageName] || null;
+    return htmlToJsonKey[filename.toLowerCase()] || null;
 }
 
-async function loadTranslationFile(filename, { optional = false } = {}) {
-    if (!/^translations-[a-z0-9-]+\.json$/i.test(filename)) {
-        if (optional) console.warn('Ignoring invalid optional translation file name:', filename);
-        else console.error('Invalid translation file name:', filename);
-        return null;
-    }
+function loadTranslationFile(fileName) {
+    if (TRANSLATION_CACHE[fileName]) return Promise.resolve(TRANSLATION_CACHE[fileName]);
+    const safeFileName = String(fileName || '').trim();
+    if (!/^translations-[a-z0-9-]+\.json$/i.test(safeFileName)) return Promise.resolve(null);
+    return fetch(`/${safeFileName}`)
+        .then(response => (response.ok ? response.json() : null))
+        .then(data => {
+            if (data) TRANSLATION_CACHE[fileName] = data;
+            return data;
+        })
+        .catch(() => null);
+}
 
-    const url = new URL(filename, `${window.location.origin}/`).href;
-    if (Object.prototype.hasOwnProperty.call(TRANSLATION_CACHE, url)) {
-        return TRANSLATION_CACHE[url];
-    }
-
-    try {
-        const res = await fetch(url);
-        if (!res.ok) throw new Error('HTTP ' + res.status);
-        const data = await res.json();
-        TRANSLATION_CACHE[url] = data;
-        return data;
-    } catch (e) {
-        TRANSLATION_CACHE[url] = null;
-        if (optional) {
-            console.warn('Optional translation file unavailable; original English text remains visible:', filename, e);
-        } else {
-            console.error('Failed to load ' + filename + ':', e);
-        }
-        return null;
-    }
+function mergeTranslationDict(lang, key, data) {
+    if (!translations[lang]) translations[lang] = {};
+    if (key) translations[lang][key] = data;
+    else translations[lang] = { ...translations[lang], ...data };
 }
 
 async function loadTranslations() {
     try {
-        translations = {};
         const commonData = await loadTranslationFile('translations-common.json');
-        if (!commonData || typeof commonData !== 'object' || Array.isArray(commonData)) {
-            return;
+        if (commonData) {
+            for (const lang of SUPPORTED_LANGS) mergeTranslationDict(lang, 'common', commonData);
         }
-
-        for (const lang of Object.keys(commonData)) {
-            translations[lang] = { common: commonData[lang] };
-        }
-
         const pageKey = getCurrentPageKey();
-        if (!pageKey) return;
+        if (pageKey) {
+            const pageFile = `translations-${pageKey}.json`;
+            const pageData = await loadTranslationFile(pageFile);
+            if (pageData) for (const lang of SUPPORTED_LANGS) mergeTranslationDict(lang, pageKey, pageData);
+        }
+        if (currentLanguage !== 'en') await ensurePrewarmLoaded();
+    } catch (error) {
+        console.warn('Translation dictionary load warning:', error);
+    }
+}
 
-        const manifest = await loadTranslationFile('translations-manifest.json', { optional: true });
-        if (!manifest || typeof manifest !== 'object' || Array.isArray(manifest)) return;
+// ===================== Universal DOM Translation Engine =====================
 
-        const manifestKey = pageKey.replace(/_/g, '-');
-        const pageFileBase = manifest[manifestKey];
-        if (typeof pageFileBase !== 'string' || !/^translations-[a-z0-9-]+$/i.test(pageFileBase)) {
+const SKIP_SELECTOR = '#lang-select, script, style, noscript, code, pre, textarea, svg, [data-i18n-skip]';
+const BLOCK_TAGS_SELECTOR = 'h1, h2, h3, h4, h5, p, li, button';
+const NESTED_BLOCK_SELECTOR = 'h1, h2, h3, h4, h5, p, ul, ol, div, section, article';
+
+const BLOCK_MODE = new WeakMap();         // el -> 'whole' | 'mixed'
+const BLOCK_SOURCE_TEXT = new WeakMap();  // el -> normalized English source
+const BLOCK_SOURCE_HTML = new WeakMap();  // el -> original innerHTML before first whole overwrite
+const BLOCK_LAST_WRITE = new WeakMap();   // el -> normalized text we last wrote (whole blocks)
+const BLOCK_APPLIED = new WeakMap();      // el -> {src, lang}
+const MANAGED_BLOCKS = new Set();         // active whole blocks for English restoration
+
+const NODE_SOURCE = new WeakMap();        // text node -> normalized English source
+const NODE_ORIG_RAW = new WeakMap();      // text node -> original raw text
+const NODE_LAST_WRITE = new WeakMap();    // text node -> raw value we last wrote
+const NODE_APPLIED = new WeakMap();       // text node -> {src, lang}
+const TRACKED_NODES = new Set();          // active standalone tracked text nodes
+
+const OPT_ORIG = new WeakMap();           // option -> original textContent
+const INP_ORIG = new WeakMap();           // input/button -> original value
+
+let inFlightBatches = 0;
+let incrementalTimer = null;
+let observerStarted = false;
+let statusPillEl = null;
+
+function normalizeKey(str) {
+    return String(str || '').replace(/\s+/g, ' ').trim();
+}
+
+function isSkippableText(text) {
+    const s = normalizeKey(text);
+    if (!s || s.length < 2) return true;
+    if (!/[A-Za-z]/.test(s)) return true;
+    if (/^https?:\/\/\S+$/i.test(s) || /^www\./i.test(s)) return true;
+    if (/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(s)) return true;
+    if (/^(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\.?\s+\d{1,2},?\s+\d{4}$/i.test(s)) return true;
+    if (/^\d{4}-\d{2}-\d{2}/.test(s)) return true;
+    if (/^(?:[A-Z0-9]{1,5}(?:[-/][A-Z0-9]{1,5})?|[13][³3]\s?(?:ASRS|MACHINE)|13ASRS|13MACHINE|WhatsApp|YouTube|WeChat|LinkedIn|Facebook|Google|Instagram|TikTok)$/.test(s)) return true;
+    return false;
+}
+
+function isElementSkipped(el) {
+    if (!el || el.nodeType !== 1) return true;
+    if (el.closest(SKIP_SELECTOR)) return true;
+    return false;
+}
+
+function canBeWholeBlock(el) {
+    const tag = el.tagName;
+    if (!/^H[1-5]$|^P$|^LI$|^BUTTON$/.test(tag)) return false;
+    if (tag === 'LI' && el.querySelector('ul, ol')) return false;
+    if (el.querySelector('a, svg, img')) return false;
+    if (el.querySelector(NESTED_BLOCK_SELECTOR)) return false;
+    return true;
+}
+
+function lookupLocal(lang, src) {
+    if (!src) return null;
+    const direct = RUNTIME_TRANSLATIONS[src]?.[lang];
+    if (typeof direct === 'string' && direct.trim()) return direct;
+    const cached = SESSION_CACHE[lang]?.get(src);
+    if (typeof cached === 'string' && cached.trim()) return cached;
+    return null;
+}
+
+const RETRY_BACKOFF = new Map(); // lang|src -> timestamp when retry allowed
+const IN_FLIGHT_STRINGS = new Map(); // lang|src -> true while a request for this string is active
+let activePassPromise = null;
+let activePassLang = null;
+let pendingPassRequest = false;
+let engineDomMutationDepth = 0;
+let PRIORITY_SOURCES = new Set();
+let langSwitchEpoch = 0;
+
+function cacheRemoteTranslations(lang, sources, translationsArr) {
+    const cache = SESSION_CACHE[lang];
+    if (!cache) return;
+    for (let i = 0; i < sources.length; i++) {
+        const src = sources[i];
+        const tr = translationsArr ? translationsArr[i] : null;
+        const isEcho = tr && tr.trim().toLowerCase() === src.trim().toLowerCase() && src.includes(' ');
+        if (typeof tr === 'string' && tr.trim() && !isEcho) {
+            cache.set(src, tr);
+            RETRY_BACKOFF.delete(`${lang}|${src}`);
+        } else {
+            // Unresolved or echo: cool down for 30s to avoid retry storms
+            RETRY_BACKOFF.set(`${lang}|${src}`, Date.now() + 30000);
+        }
+    }
+    scheduleCachePersist();
+}
+
+function showStatusPill(active) {
+    try {
+        if (active) {
+            if (!statusPillEl) {
+                statusPillEl = document.createElement('div');
+                statusPillEl.setAttribute('data-i18n-skip', 'true');
+                statusPillEl.style.cssText = 'position:fixed;right:18px;bottom:18px;z-index:99999;padding:7px 14px;border-radius:999px;background:rgba(15,23,42,.88);color:#fff;font:500 12px/1.4 system-ui,-apple-system,sans-serif;box-shadow:0 4px 14px rgba(0,0,0,.2);pointer-events:none;transition:opacity .2s ease;';
+                document.body.appendChild(statusPillEl);
+            }
+            const labels = { zh: '正在翻译…', es: 'Traduciendo…', fr: 'Traduction…', ja: '翻訳中…', ko: '번역 중…', ar: 'جارٍ الترجمة…' };
+            statusPillEl.textContent = labels[currentLanguage] || 'Translating…';
+            statusPillEl.style.opacity = '1';
+            statusPillEl.style.display = 'block';
+        } else if (statusPillEl) {
+            statusPillEl.style.display = 'none';
+        }
+    } catch (e) { /* ignore UI pill errors */ }
+}
+
+async function translateBatchRemote(lang, texts) {
+    const controller = new AbortController();
+    const timeout = setTimeout(() => controller.abort(), 30000);
+    try {
+        const res = await fetch('/api/translate', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            credentials: 'same-origin',
+            signal: controller.signal,
+            body: JSON.stringify({ target: lang, texts })
+        });
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const data = await res.json();
+        if (!data || !Array.isArray(data.translations)) throw new Error('Bad payload');
+        return data.translations;
+    } catch (e) {
+        return null;
+    } finally {
+        clearTimeout(timeout);
+    }
+}
+
+// Collect all translatable items and apply synchronously whatever is cached; return uncached normalized strings.
+function collectAndApplyCached(lang) {
+    PRIORITY_SOURCES = new Set();
+    engineDomMutationDepth++;
+    try {
+        return _collectAndApplyCachedInner(lang);
+    } finally {
+        engineDomMutationDepth--;
+    }
+}
+
+function _collectAndApplyCachedInner(lang) {
+    const missing = new Set();
+    if (!document.body) return missing;
+
+    // 1. Select options (outside #lang-select — preserve option.value)
+    const options = document.querySelectorAll('select:not(#lang-select) option');
+    options.forEach(opt => {
+        if (opt.closest(SKIP_SELECTOR)) return;
+        if (!OPT_ORIG.has(opt)) OPT_ORIG.set(opt, opt.textContent);
+        const orig = OPT_ORIG.get(opt);
+        const src = normalizeKey(orig);
+        if (lang === 'en') {
+            if (opt.textContent !== orig) opt.textContent = orig;
             return;
         }
+        if (isSkippableText(src)) return;
+        const tr = lookupLocal(lang, src);
+        if (tr) {
+            if (opt.textContent !== tr) opt.textContent = tr;
+        } else missing.add(src);
+    });
 
-        const pageData = await loadTranslationFile(`${pageFileBase}.json`, { optional: true });
-        if (pageData && typeof pageData === 'object' && !Array.isArray(pageData)) {
-            for (const lang of Object.keys(pageData)) {
-                if (!translations[lang]) translations[lang] = {};
-                translations[lang][pageKey] = pageData[lang];
-            }
+    // 2. Input placeholders and submit button values
+    document.querySelectorAll('input[placeholder]:not([type=hidden]), textarea[placeholder]').forEach(inp => {
+        if (inp.closest(SKIP_SELECTOR)) return;
+        if (!inp.dataset.i18nOrigPh) inp.dataset.i18nOrigPh = inp.getAttribute('placeholder') || '';
+        const orig = inp.dataset.i18nOrigPh;
+        const src = normalizeKey(orig);
+        if (lang === 'en') {
+            if (inp.getAttribute('placeholder') !== orig) inp.setAttribute('placeholder', orig);
+            return;
         }
-    } catch (e) {
-        console.error('Failed to load translations:', e);
+        if (isSkippableText(src)) return;
+        const tr = lookupLocal(lang, src);
+        if (tr && inp.getAttribute('placeholder') !== tr) inp.setAttribute('placeholder', tr);
+        else if (!tr) missing.add(src);
+    });
+
+    document.querySelectorAll('input[type="submit"], input[type="button"]').forEach(inp => {
+        if (inp.closest(SKIP_SELECTOR)) return;
+        if (!INP_ORIG.has(inp)) INP_ORIG.set(inp, inp.value || '');
+        const orig = INP_ORIG.get(inp);
+        const src = normalizeKey(orig);
+        if (lang === 'en') {
+            if (inp.value !== orig) inp.value = orig;
+            return;
+        }
+        if (isSkippableText(src)) return;
+        const tr = lookupLocal(lang, src);
+        if (tr && inp.value !== tr) inp.value = tr;
+        else if (!tr) missing.add(src);
+    });
+
+    // 3. Blocks (whole-block translation where link-free)
+    const allBlocks = [];
+    if (document.body.matches && document.body.matches(BLOCK_TAGS_SELECTOR)) allBlocks.push(document.body);
+    document.body.querySelectorAll(BLOCK_TAGS_SELECTOR).forEach(el => allBlocks.push(el));
+
+    const wholeBlockSet = new Set();
+    for (const el of allBlocks) {
+        if (!el.isConnected || isElementSkipped(el)) continue;
+        // Skip if nested inside another block handled as whole text
+        let parentWhole = false;
+        let p = el.parentElement;
+        while (p && p !== document.body) {
+            if (BLOCK_MODE.get(p) === 'whole' || (WHOLE_CANDIDATE(el, p))) { parentWhole = true; break; }
+            p = p.parentElement;
+        }
+        if (parentWhole) continue;
+
+        if (canBeWholeBlock(el)) {
+            wholeBlockSet.add(el);
+            if (BLOCK_MODE.get(el) !== 'whole') {
+                // New or previously mixed/english-restored element: capture English original now (only safe if not currently holding translated whole text)
+                if (BLOCK_MODE.get(el) !== 'whole') {
+                    const rawText = el.textContent;
+                    // If previously mixed (translated individual text nodes), restore them first
+                    if (BLOCK_MODE.get(el) === 'mixed') {
+                        restoreTextNodesWithin(el);
+                        BLOCK_MODE.delete(el);
+                    }
+                    const freshText = el.textContent || rawText;
+                    BLOCK_SOURCE_TEXT.set(el, normalizeKey(freshText));
+                    BLOCK_SOURCE_HTML.set(el, el.innerHTML);
+                    BLOCK_MODE.set(el, 'whole');
+                    MANAGED_BLOCKS.add(el);
+                }
+            } else {
+                // Already whole-mode: detect external overwrite by third-party scripts
+                const currentNorm = normalizeKey(el.textContent);
+                if (currentNorm !== BLOCK_LAST_WRITE.get(el)) {
+                    BLOCK_SOURCE_TEXT.set(el, currentNorm);
+                    BLOCK_SOURCE_HTML.set(el, el.innerHTML);
+                    BLOCK_LAST_LANG_RESET(el);
+                    BLOCK_APPLIED.delete(el);
+                }
+            }
+
+            const src = BLOCK_SOURCE_TEXT.get(el);
+            if (lang === 'en') {
+                const origHtml = BLOCK_SOURCE_HTML.get(el);
+                if (origHtml !== undefined && el.innerHTML !== origHtml) el.innerHTML = origHtml;
+                BLOCK_MODE.delete(el);
+                MANAGED_BLOCKS.delete(el);
+                BLOCK_APPLIED.delete(el);
+                continue;
+            }
+            if (!src || isSkippableText(src)) continue;
+            const applied = BLOCK_APPLIED.get(el);
+            if (applied && applied.src === src && applied.lang === lang) continue;
+
+            const tr = lookupLocal(lang, src);
+            if (tr) {
+                if (el.textContent !== tr) el.textContent = tr;
+                BLOCK_LAST_WRITE.set(el, normalizeKey(el.textContent));
+                BLOCK_APPLIED.set(el, { src, lang });
+            } else {
+                missing.add(src);
+                try {
+                    const r = el.getBoundingClientRect();
+                    if (r.top < window.innerHeight * 1.6 && r.bottom > -100) PRIORITY_SOURCES.add(src);
+                } catch (e) {}
+            }
+        } else {
+            // Mixed block: previously whole -> restore innerHTML once so links/text nodes are tracked cleanly
+            if (BLOCK_MODE.get(el) === 'whole') {
+                const origHtml = BLOCK_SOURCE_HTML.get(el);
+                if (origHtml !== undefined) el.innerHTML = origHtml;
+                BLOCK_MODE.delete(el);
+                MANAGED_BLOCKS.delete(el);
+                BLOCK_APPLIED.delete(el);
+            }
+            BLOCK_MODE.set(el, 'mixed');
+        }
     }
+
+    // Prune disconnected tracked blocks occasionally
+    if (MANAGED_BLOCKS.size > 400) {
+        for (const el of MANAGED_BLOCKS) if (!el.isConnected) MANAGED_BLOCKS.delete(el);
+    }
+
+    // 4. Standalone text nodes (labels, spans, badges, mixed paragraphs around links, nav links, etc.)
+    const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, {
+        acceptNode(node) {
+            if (!node.nodeValue || !node.nodeValue.trim()) return NodeFilter.FILTER_REJECT;
+            const parent = node.parentElement;
+            if (!parent) return NodeFilter.FILTER_REJECT;
+            if (parent.closest(SKIP_SELECTOR)) return NodeFilter.FILTER_REJECT;
+            if (parent.closest('option')) return NodeFilter.FILTER_REJECT; // options handled above
+            // Skip text nodes inside any whole-mode block (active on current DOM)
+            let p = parent;
+            while (p) {
+                if (BLOCK_MODE.get(p) === 'whole' && (MANAGED_BLOCKS.has(p) || lang === 'en')) {
+                    if (MANAGED_BLOCKS.has(p)) return NodeFilter.FILTER_REJECT;
+                }
+                if (wholeBlockSet.has(p) || BLOCK_MODE.get(p) === 'whole') return NodeFilter.FILTER_REJECT;
+                p = p.parentElement;
+            }
+            return NodeFilter.FILTER_ACCEPT;
+        }
+    });
+
+    let n;
+    while ((n = walker.nextNode())) {
+        const raw = n.nodeValue;
+        const rawNorm = normalizeKey(raw);
+        if (!NODE_SOURCE.has(n)) {
+            NODE_SOURCE.set(n, rawNorm);
+            NODE_ORIG_RAW.set(n, raw);
+        } else if (NODE_LAST_WRITE.has(n) && raw !== NODE_LAST_WRITE.get(n)) {
+            // External script rewrote node text
+            NODE_SOURCE.set(n, rawNorm);
+            NODE_ORIG_RAW.set(n, raw);
+            NODE_APPLIED.delete(n);
+        }
+
+        if (lang === 'en') {
+            const origRaw = NODE_ORIG_RAW.get(n);
+            if (NODE_LAST_WRITE.has(n) && raw !== origRaw) n.nodeValue = origRaw;
+            NODE_LAST_WRITE.delete(n);
+            NODE_APPLIED.delete(n);
+            TRACKED_NODES.delete(n);
+            continue;
+        }
+
+        TRACKED_NODES.add(n);
+        const src = NODE_SOURCE.get(n);
+        if (!src || isSkippableText(src)) continue;
+        const applied = NODE_APPLIED.get(n);
+        if (applied && applied.src === src && applied.lang === lang) continue;
+
+        const tr = lookupLocal(lang, src);
+        if (tr) {
+            const lead = raw.match(/^\s*/)?.[0] || '';
+            const trail = raw.match(/\s*$/)?.[0] || '';
+            const val = lead + tr + trail;
+            if (n.nodeValue !== val) n.nodeValue = val;
+            NODE_LAST_WRITE.set(n, val);
+            NODE_APPLIED.set(n, { src, lang });
+        } else {
+            missing.add(src);
+        }
+    }
+
+    if (lang === 'en' && TRACKED_NODES.size) TRACKED_NODES.clear();
+    return missing;
+}
+
+function WHOLE_CANDIDATE(childEl, ancestorEl) {
+    return false; // conservative: rely on BLOCK_MODE for explicit whole blocks
+}
+function BLOCK_LAST_LANG_RESET(el) { BLOCK_LAST_WRITE.delete(el); }
+
+function restoreTextNodesWithin(rootEl) {
+    if (!rootEl || !rootEl.querySelectorAll) return;
+    const walker = document.createTreeWalker(rootEl, NodeFilter.SHOW_TEXT);
+    const list = [];
+    while (walker.nextNode()) list.push(walker.currentNode);
+    for (const node of list) {
+        if (NODE_ORIG_RAW.has(node) && NODE_LAST_WRITE.has(node)) {
+            node.nodeValue = NODE_ORIG_RAW.get(node);
+            NODE_LAST_WRITE.delete(node);
+            NODE_APPLIED.delete(node);
+            TRACKED_NODES.delete(node);
+        }
+    }
+}
+
+async function runTranslationPass(lang, batchSize = 12, concurrency = 3, epoch = langSwitchEpoch) {
+    if (currentLanguage !== lang || lang === 'en') return;
+    // Single-flight: merge concurrent triggers into at most one follow-up pass
+    if (activePassPromise) {
+        if (activePassLang === lang) {
+            pendingPassRequest = true;
+            return activePassPromise;
+        }
+    }
+
+    const runLoop = async () => {
+        do {
+            pendingPassRequest = false;
+            activePassLang = lang;
+            if (currentLanguage !== lang) break;
+            const missingSet = collectAndApplyCached(lang);
+            const now = Date.now();
+            const sources = Array.from(missingSet).filter(s => {
+                if (!s || s.length > 2300) return false;
+                const key = `${lang}|${s}`;
+                if (IN_FLIGHT_STRINGS.has(key)) return false;
+                const until = RETRY_BACKOFF.get(key);
+                return !until || until <= now;
+            });
+            // Viewport-first ordering so content the user is looking at translates first
+            sources.sort((a, b) => (PRIORITY_SOURCES.has(b) ? 1 : 0) - (PRIORITY_SOURCES.has(a) ? 1 : 0));
+            if (sources.length) {
+                const batches = [];
+                for (let i = 0; i < sources.length; i += batchSize) batches.push(sources.slice(i, i + batchSize));
+                for (const b of batches) for (const s of b) IN_FLIGHT_STRINGS.set(`${lang}|${s}`, true);
+
+                showStatusPill(true);
+                let nextIndex = 0;
+                async function worker() {
+                    while (nextIndex < batches.length) {
+                        const batch = batches[nextIndex++];
+                        let trs = null;
+                        try {
+                            trs = await translateBatchRemote(lang, batch);
+                        } finally {
+                            for (const s of batch) IN_FLIGHT_STRINGS.delete(`${lang}|${s}`);
+                        }
+                        if (currentLanguage === lang && epoch === langSwitchEpoch) {
+                            cacheRemoteTranslations(lang, batch, trs);
+                            if (trs) collectAndApplyCached(lang);
+                        }
+                    }
+                }
+                await Promise.all(Array.from({ length: Math.min(concurrency, batches.length) }, worker));
+                if (currentLanguage === lang) collectAndApplyCached(lang);
+            }
+            // Continue loop only if new missing strings arrived from late DOM updates during this pass
+            // (and they are not in-flight or in backoff — filter runs next iteration)
+            if (!pendingPassRequest) {
+                // Check if any uncached, non-backoff, non-inflight strings remain (e.g. DOM updated mid-pass)
+                const remain = collectAndApplyCached(lang);
+                const now2 = Date.now();
+                for (const s of remain) {
+                    const k = `${lang}|${s}`;
+                    if (s && s.length <= 2300 && !IN_FLIGHT_STRINGS.has(k) && (!RETRY_BACKOFF.has(k) || RETRY_BACKOFF.get(k) <= now2)) {
+                        pendingPassRequest = true;
+                        break;
+                    }
+                }
+            }
+        } while (pendingPassRequest && currentLanguage === lang && epoch === langSwitchEpoch);
+    };
+
+    activePassPromise = runLoop().finally(() => {
+        activePassPromise = null;
+        activePassLang = null;
+        if (currentLanguage !== 'en' && typeof checkQueueIdle === 'function') checkQueueIdle();
+    });
+    return activePassPromise;
+}
+
+function checkQueueIdle() {
+    // Only hide pill when nothing remains queued/in-flight and no follow-up pass is pending
+    if (!activePassPromise && IN_FLIGHT_STRINGS.size === 0 && !incrementalTimer) showStatusPill(false);
+}
+
+function scheduleIncrementalTranslation() {
+    if (currentLanguage === 'en') {
+        // Still restore on external rewrite if switched back while old text exists? keep cheap
+        return;
+    }
+    const lang = currentLanguage;
+    if (incrementalTimer) clearTimeout(incrementalTimer);
+    incrementalTimer = setTimeout(() => {
+        incrementalTimer = null;
+        if (currentLanguage === lang && lang !== 'en') {
+            runTranslationPass(lang);
+        }
+    }, 180);
+}
+
+function applyCurrentLanguageToDom(lang) {
+    document.documentElement.lang = lang;
+    if (lang === 'ar') document.documentElement.setAttribute('dir', 'rtl');
+    else document.documentElement.removeAttribute('dir');
+    const selects = document.querySelectorAll('#lang-select');
+    selects.forEach(sel => { if (sel.value !== lang) sel.value = lang; });
 }
 
 function translatePage() {
+    document.documentElement.classList.remove('i18n-pending');
+    applyCurrentLanguageToDom(currentLanguage);
+
+    // Legacy data-i18n support (for elements/pages that do define keys)
     const dict = translations[currentLanguage];
-    if (!dict) {
-        applyRuntimeTranslations();
-        return;
+    if (currentLanguage !== 'en' && dict) {
+        document.querySelectorAll('[data-i18n]').forEach(el => {
+            const key = el.getAttribute('data-i18n');
+            const value = typeof getNestedValue === 'function' ? getNestedValue(dict, key) : undefined;
+            if (typeof value === 'string' && value) el.textContent = value;
+        });
     }
 
-    document.querySelectorAll('[data-i18n]').forEach(el => {
-        const key = el.dataset.i18n;
-        const value = getNestedValue(dict, key);
-        if (value !== undefined && el.textContent !== value) {
-            el.textContent = value;
-            el.classList.add('i18n-fade-in');
-        }
-    });
-
-    document.querySelectorAll('[data-i18n-placeholder]').forEach(el => {
-        const key = el.dataset.i18nPlaceholder;
-        const value = getNestedValue(dict, key);
-        if (value !== undefined && el.placeholder !== value) {
-            el.placeholder = value;
-            el.classList.add('i18n-fade-in');
-        }
-    });
-
-    document.documentElement.lang = currentLanguage;
-
-    if (document.getElementById('adminDashboard') && typeof translateAdminPage === 'function') {
-        translateAdminPage();
+    if (currentLanguage !== 'en') {
+        ensurePrewarmLoaded().then(() => {
+            if (currentLanguage !== 'en') runTranslationPass(currentLanguage);
+        });
+        runTranslationPass(currentLanguage);
+    } else {
+        collectAndApplyCached('en');
     }
-
-    applyRuntimeTranslations();
 }
 
-function switchLanguage(lang) {
+async function switchLanguage(lang) {
+    lang = String(lang || 'en').toLowerCase();
+    if (!SUPPORTED_LANGS.includes(lang)) lang = 'en';
     currentLanguage = lang;
-    localStorage.setItem('siteLanguage', lang);
-    document.querySelectorAll('#lang-select').forEach(function(el) {
-        el.value = lang;
-    });
-    translatePage();
-}
+    langSwitchEpoch++;
+    pendingPassRequest = false;
+    if (incrementalTimer) { clearTimeout(incrementalTimer); incrementalTimer = null; }
+    try { localStorage.setItem('siteLanguage', lang); } catch (e) {}
+    applyCurrentLanguageToDom(lang);
+    document.documentElement.classList.add('i18n-switching');
 
-function translateRuntimeText(value, lang = currentLanguage) {
-    const source = String(value || '').trim();
-    if (!source || lang === 'en') return source;
-    return RUNTIME_TRANSLATIONS[source]?.[lang] || source;
-}
+    // Sync immediate pass (local curated dict + session cache)
+    collectAndApplyCached(lang);
 
-function translateRuntimeAttribute(el, attributeName) {
-    const sourceAttribute = `data-i18n-source-${attributeName}`;
-    if (!el.hasAttribute(sourceAttribute)) {
-        const current = el.getAttribute(attributeName);
-        if (current) el.setAttribute(sourceAttribute, current);
+    if (lang !== 'en') {
+        // Apply prewarmed dictionary as soon as available, then translate everything else
+        ensurePrewarmLoaded().then(() => {
+            if (currentLanguage === lang) collectAndApplyCached(lang);
+        });
+        await runTranslationPass(lang, 12, 3, langSwitchEpoch);
+    } else {
+        showStatusPill(false);
+        // Restore all mixed-block text nodes & any tracked nodes
+        for (const n of Array.from(TRACKED_NODES)) {
+            if (!n.isConnected) { TRACKED_NODES.delete(n); continue; }
+        }
+        collectAndApplyCached('en');
     }
-    const source = el.getAttribute(sourceAttribute);
-    if (!source) return;
-    el.setAttribute(attributeName, translateRuntimeText(source));
+    if (currentLanguage === lang) document.documentElement.classList.remove('i18n-switching');
 }
 
-function applyRuntimeTranslations(root = document) {
-    const walker = document.createTreeWalker(
-        root.body || root,
-        NodeFilter.SHOW_TEXT,
-        {
-            acceptNode(node) {
-                if (!node.nodeValue || !node.nodeValue.trim()) return NodeFilter.FILTER_REJECT;
-                const parent = node.parentElement;
-                if (!parent) return NodeFilter.FILTER_REJECT;
-                if (parent.closest('script, style, textarea, [contenteditable="true"], option')) return NodeFilter.FILTER_REJECT;
-                if (parent.closest('[data-i18n]')) return NodeFilter.FILTER_REJECT;
-                return NodeFilter.FILTER_ACCEPT;
-            }
-        }
-    );
+function translateRuntimeText(text, lang) {
+    const target = lang || currentLanguage;
+    if (!text || target === 'en') return text;
+    const src = normalizeKey(text);
+    return lookupLocal(target, src) || text;
+}
 
-    const nodes = [];
-    while (walker.nextNode()) nodes.push(walker.currentNode);
+function translateRuntimeAttribute(text, lang) {
+    return translateRuntimeText(text, lang);
+}
 
-    nodes.forEach(node => {
-        if (!RUNTIME_TEXT_NODE_SOURCE.has(node)) {
-            RUNTIME_TEXT_NODE_SOURCE.set(node, node.nodeValue.trim());
-        }
-        const source = RUNTIME_TEXT_NODE_SOURCE.get(node);
-        const translated = translateRuntimeText(source);
-        const prefix = node.nodeValue.match(/^\s*/)?.[0] || '';
-        const suffix = node.nodeValue.match(/\s*$/)?.[0] || '';
-        node.nodeValue = `${prefix}${translated}${suffix}`;
-    });
-
-    (root.querySelectorAll ? root : document).querySelectorAll('input[placeholder], textarea[placeholder], option').forEach(el => {
-        if (el.hasAttribute('placeholder') && !el.hasAttribute('data-i18n-placeholder')) translateRuntimeAttribute(el, 'placeholder');
-        if (el.tagName === 'OPTION') {
-            if (el.hasAttribute('data-i18n')) return;
-            if (!el.dataset.i18nSourceText) el.dataset.i18nSourceText = el.textContent.trim();
-            el.textContent = translateRuntimeText(el.dataset.i18nSourceText);
-        }
-    });
+function applyRuntimeTranslations(root) {
+    // Called by site-upgrade.js and app.js after dynamic DOM updates.
+    // Keep synchronous semantics for immediate cached translations, then async for the rest.
+    try {
+        collectAndApplyCached(currentLanguage);
+        scheduleIncrementalTranslation();
+    } catch (e) {
+        // Never break page rendering due to translation issues
+    }
 }
 
 window.translateRuntimeText = translateRuntimeText;
 window.applyRuntimeTranslations = applyRuntimeTranslations;
+
+function startTranslationObserver() {
+    if (observerStarted || !document.body || typeof MutationObserver === 'undefined') return;
+    observerStarted = true;
+    let moDebounceTimer = null;
+    const observer = new MutationObserver(mutations => {
+        if (engineDomMutationDepth > 0) return; // ignore synchronous engine rewrites
+        let shouldSchedule = false;
+        for (const m of mutations) {
+            if (m.type === 'characterData') continue; // we never listen to characterData; ignore anyway
+            if (!m.addedNodes || !m.addedNodes.length) continue;
+            // Only react when actual ELEMENT nodes are inserted (new cards, modules, buttons),
+            // NOT when engine replaces textContent (which inserts Text nodes nodeType===3).
+            for (const node of m.addedNodes) {
+                if (node.nodeType !== 1) continue;
+                if (node.getAttribute && node.getAttribute('data-i18n-skip') === 'true') continue;
+                if (node.closest && node.closest('[data-i18n-skip],#lang-select')) continue;
+                shouldSchedule = true;
+                break;
+            }
+            if (shouldSchedule) break;
+        }
+        if (shouldSchedule) {
+            try { collectAndApplyCached(currentLanguage); } catch (e) {}
+            if (currentLanguage !== 'en') scheduleIncrementalTranslation();
+        }
+    });
+    observer.observe(document.body, { childList: true, subtree: true });
+}
+
+// Initialize as early as possible (script is loaded with defer)
+applyCurrentLanguageToDom(currentLanguage);
+document.documentElement.classList.remove('i18n-pending');
+if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', () => {
+        startTranslationObserver();
+        if (currentLanguage !== 'en') {
+            ensurePrewarmLoaded().then(() => {
+                if (currentLanguage !== 'en') runTranslationPass(currentLanguage);
+            });
+        }
+    });
+} else {
+    startTranslationObserver();
+    if (currentLanguage !== 'en') {
+        ensurePrewarmLoaded().then(() => {
+            if (currentLanguage !== 'en') runTranslationPass(currentLanguage);
+        });
+    }
+}
