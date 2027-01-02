@@ -385,8 +385,8 @@ function collectBlogCategories(posts) {
 
 function renderCategoryStrip(categories, activeSlug, totalCount) {
   const chips = [
-    `<a class="category-chip${activeSlug ? '' : ' is-active'}" href="/blog">All articles<span class="category-chip-count">${totalCount}</span></a>`,
-    ...categories.map(entry => `<a class="category-chip${entry.slug === activeSlug ? ' is-active' : ''}" href="/blog/category/${entry.slug}/">${escapeHtml(entry.label)}<span class="category-chip-count">${entry.count}</span></a>`),
+    `<a class="category-chip${activeSlug ? '' : ' is-active'}" href="/blog">All articles <span class="category-chip-count">${totalCount}</span></a>`,
+    ...categories.map(entry => `<a class="category-chip${entry.slug === activeSlug ? ' is-active' : ''}" href="/blog/category/${entry.slug}/">${escapeHtml(entry.label)} <span class="category-chip-count">${entry.count}</span></a>`),
   ];
   return `<div class="category-strip blog-decision-categories" id="blogCategoryStrip">${chips.join('')}</div>`;
 }
