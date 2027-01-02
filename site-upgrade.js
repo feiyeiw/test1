@@ -143,18 +143,30 @@ function setActiveNavigation() {
 function upgradeFooter() {
     const footer = document.querySelector('footer');
     if (!footer) return;
+    // Main pages already ship the current footer in their static HTML (translated on
+    // language pages), so only legacy pages (case / blog detail pages) are upgraded here.
+    if (footer.querySelector('.footer-grid')) return;
     footer.innerHTML = `
         <div class="container">
             <div class="footer-content">
-                <div class="footer-logo"><img src="/logo.jpg?v=20260710" alt="13ASRS" onerror="this.replaceWith(document.createTextNode('13ASRS'))"></div>
-                <div class="footer-columns">
-                    <div><h3>Solutions</h3><a href="/solutions#asrs">Warehouse Automation</a><a href="/solutions#asrs">ASRS Solutions</a><a href="/solutions#factory">Smart Factory Automation</a><a href="/solutions#machinery">Industrial Manufacturing</a></div>
-                    <div><h3>Industries</h3><a href="/industries">Warehousing</a><a href="/industries#manufacturing">Manufacturing</a><a href="/industries#food">Food & Beverage</a><a href="/industries#packaging">Packaging</a><a href="/industries#automotive">Automotive</a><a href="/industries#electronics">Electronics</a></div>
-                    <div><h3>Resources</h3><a href="/case-studies">Case Studies</a><a href="/blog">Knowledge Center</a><a href="/blog">Blog</a><a href="https://www.youtube.com/channel/UCg4UaJdHvit-Ny9QNRPD7Mw" target="_blank" rel="noopener">YouTube Channel</a></div>
-                    <div><h3>Contact</h3><span>Website: 13asrs.com</span><span>Email: pjm@13asrs.com</span><span>Location: China</span></div>
+                <div class="footer-grid">
+                    <div class="footer-brand">
+                        <div class="footer-logo"><img src="/logo.jpg?v=20260710" alt="13ASRS" onerror="this.replaceWith(document.createTextNode('13ASRS'))"></div>
+                        <p class="footer-tagline">Industrial Automation, Equipment &amp; Project Integration</p>
+                        <p class="footer-blurb">Connecting Global Manufacturers with China&#39;s Industrial Solutions.</p>
+                    </div>
+                    <div class="footer-columns">
+                        <div><h3>Solutions</h3><a href="/solutions#machinery">Industrial Machinery &amp; Equipment</a><a href="/solutions#asrs">Automation Systems &amp; Smart Warehousing</a><a href="/solutions#factory">Production Lines &amp; Factory Automation</a><a href="/solutions#integration">Engineering &amp; Project Integration</a></div>
+                        <div><h3>Industries</h3><a href="/industries#food">Food &amp; Beverage</a><a href="/industries#packaging">Packaging &amp; Printing</a><a href="/industries#automotive">Automotive</a><a href="/industries#pharmaceutical">Pharmaceutical &amp; Chemical</a><a href="/industries#electronics">Electronics</a><a href="/industries#manufacturing">General Manufacturing</a><a href="/industries#ecommerce">Logistics &amp; Warehousing</a></div>
+                        <div><h3>Resources</h3><a href="/case-studies">Case Studies</a><a href="/blog">Knowledge Center</a><a href="/blog">Blog</a><a href="https://www.youtube.com/channel/UCg4UaJdHvit-Ny9QNRPD7Mw" target="_blank" rel="noopener">YouTube Channel</a></div>
+                        <div><h3>Company</h3><a href="/about">About Us</a><a href="/contact">Contact Us</a><a href="/contact#contactInquiryForm">Discuss Your Project</a></div>
+                    </div>
                 </div>
             </div>
-            <div class="footer-bottom"><p>&copy; 2026 13ASRS. All rights reserved.</p></div>
+            <div class="footer-bottom">
+                <p class="footer-contact"><span>Website: 13asrs.com</span><span>Email: pjm@13asrs.com</span><span>Location: China</span></p>
+                <p>&copy; 2026 13ASRS. All rights reserved.</p>
+            </div>
         </div>
     `;
 }

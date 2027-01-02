@@ -4116,3 +4116,270 @@ nav.mobile-nav-open ul li a.active {
         flex: 0 0 auto;
     }
 }
+
+/* =====================================================================
+   2027-01-02 homepage redesign (13ASRS HOME PAGE spec)
+   hero keyword links · card bullet lists + buttons · section buttons ·
+   final CTA with contact links · four-column footer
+   ===================================================================== */
+
+/* Hero: supporting keyword links under the buttons */
+.hero-highlights {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    list-style: none;
+    margin: 28px 0 0;
+    padding: 0;
+}
+
+.hero-highlights li {
+    margin: 0;
+}
+
+.hero-highlights a,
+.hero-highlights span {
+    display: inline-flex;
+    align-items: center;
+    padding: 9px 16px;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.06);
+    color: #fff;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.hero-highlights a:hover {
+    border-color: var(--industrial-accent);
+    background: rgba(24, 183, 214, 0.14);
+    color: var(--industrial-accent);
+}
+
+/* Cards: bullet list, list label and button */
+.card-list-label {
+    margin: 18px 0 0;
+    color: var(--industrial-muted);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+}
+
+.dark .card-list-label {
+    color: var(--industrial-accent);
+}
+
+.content-card ul.card-list {
+    margin: 12px 0 0 18px;
+}
+
+.content-card ul.card-list li {
+    margin-bottom: 6px;
+}
+
+.dark .content-card li {
+    color: #aebdca;
+}
+
+.card-action {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 22px;
+    padding: 12px 18px;
+    border: 1px solid #172232;
+    border-radius: 4px;
+    color: #172232;
+    font-size: 15px;
+    font-weight: 800;
+    text-decoration: none;
+}
+
+.card-action:hover {
+    background: #172232;
+    color: #fff;
+}
+
+.dark .card-action {
+    border-color: rgba(255, 255, 255, 0.55);
+    color: #fff;
+}
+
+.dark .card-action:hover {
+    background: #fff;
+    color: #06111f;
+}
+
+.content-card.card-wide {
+    grid-column: 1 / -1;
+}
+
+/* Cards with a button: keep the button pinned to the bottom of the row */
+.content-card.has-action {
+    display: flex;
+    flex-direction: column;
+}
+
+.content-card.has-action > img {
+    flex: 0 0 auto;
+}
+
+.content-card.has-action > div {
+    flex: 1 1 auto;
+    display: flex;
+    flex-direction: column;
+}
+
+.card-action-spacer {
+    display: block;
+    flex: 1 1 22px;
+    min-height: 22px;
+}
+
+.content-card.has-action .card-action {
+    margin-top: 0;
+    align-self: flex-start;
+}
+
+/* Section-level button under a card grid */
+.section-cta {
+    display: flex;
+    margin-top: 32px;
+}
+
+.btn-solid {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 48px;
+    padding: 14px 24px;
+    border: 1px solid #07111f;
+    background: #07111f;
+    color: #fff;
+    font-weight: 800;
+    text-decoration: none;
+}
+
+.btn-solid:hover {
+    background: #0e1c2f;
+    transform: translateY(-2px);
+}
+
+/* Final CTA: stacked copy, two buttons, contact links */
+.final-cta .container {
+    display: block;
+}
+
+.final-cta-copy {
+    max-width: 860px;
+}
+
+.final-cta .btn-row {
+    margin-top: 28px;
+}
+
+.cta-contact {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px 32px;
+    margin-top: 30px;
+}
+
+.cta-contact-item {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 10px;
+    color: #d9e2ec;
+    font-size: 15px;
+    text-decoration: none;
+}
+
+a.cta-contact-item:hover {
+    color: #fff;
+}
+
+.cta-contact-label {
+    color: var(--industrial-accent);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.cta-contact-value {
+    font-weight: 700;
+}
+
+/* Footer: brand block + four link columns */
+.footer-grid {
+    display: grid;
+    grid-template-columns: minmax(260px, 340px) minmax(0, 1fr);
+    gap: 40px;
+    align-items: start;
+    width: 100%;
+}
+
+.footer-brand .footer-logo img {
+    height: 44px;
+}
+
+.footer-tagline {
+    margin-top: 14px;
+    color: #fff;
+    font-size: 15px;
+    font-weight: 800;
+}
+
+.footer-blurb {
+    margin-top: 8px;
+    max-width: 320px;
+    color: #aebdca;
+    font-size: 14px;
+}
+
+.footer-contact {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 6px 18px;
+}
+
+.footer-contact span {
+    color: #aebdca;
+    font-size: 14px;
+}
+
+@media (max-width: 980px) {
+    .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+
+    .footer-grid .footer-columns {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 560px) {
+    .hero-highlights a,
+    .hero-highlights span {
+        padding: 8px 13px;
+        font-size: 13px;
+    }
+
+    .card-action,
+    .section-cta .btn-solid {
+        width: 100%;
+    }
+
+    .footer-grid .footer-columns {
+        grid-template-columns: 1fr;
+    }
+
+    .cta-contact {
+        flex-direction: column;
+        gap: 10px;
+    }
+}

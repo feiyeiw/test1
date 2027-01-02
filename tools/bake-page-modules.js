@@ -122,9 +122,20 @@ function renderPageModule(module, page) {
 
   if (module.type === 'hero') {
     if (module.variant === 'page-hero') {
+      const heroButtons = [
+        module.ctaText && module.ctaHref ? `<a class="btn-industrial" href="${escapeHtml(module.ctaHref)}">${escapeHtml(module.ctaText)}</a>` : '',
+        module.secondaryCtaText && module.secondaryCtaHref ? `<a class="btn-outline" href="${escapeHtml(module.secondaryCtaHref)}">${escapeHtml(module.secondaryCtaText)}</a>` : '',
+      ].filter(Boolean).join('');
+      const highlights = (module.highlights || [])
+        .filter(item => item && (item.title || item.text))
+        .map(item => {
+          const label = escapeHtml(item.title || item.text);
+          return item.href ? `<li><a href="${escapeHtml(item.href)}">${label}</a></li>` : `<li><span>${label}</span></li>`;
+        })
+        .join('');
       return `
         <section class="page-hero cms-module">
-            <div class="container">${eyebrow}${module.title ? `<h1>${escapeHtml(module.title)}</h1>` : ''}${text}</div>
+            <div class="container">${eyebrow}${module.title ? `<h1>${escapeHtml(module.title)}</h1>` : ''}${text}${heroButtons ? `<div class="btn-row hero-cta-row">${heroButtons}</div>` : ''}${highlights ? `<ul class="hero-highlights">${highlights}</ul>` : ''}</div>
         </section>`;
     }
     return `
@@ -196,21 +207,41 @@ function renderPageModule(module, page) {
     }
 
     const gridClass = module.grid === 'two' ? 'card-grid two' : module.grid === 'four' ? 'card-grid four' : 'card-grid';
-    const cards = (module.items || []).map(item => `
-                <article class="content-card">
-                    ${item.image ? `<img src="${escapeHtml(item.image)}" alt="${escapeHtml(item.alt || item.title || 'Solution image')}">` : ''}
+    const cards = (module.items || []).map(item => {
+      const bullets = (item.bullets || []).filter(Boolean).map(line => `<li>${escapeHtml(line)}</li>`).join('');
+      const listBlock = bullets
+        ? `${item.listLabel ? `<p class="card-list-label">${escapeHtml(item.listLabel)}</p>` : ''}<ul class="card-list">${bullets}</ul>`
+        : '';
+      const action = item.href
+        ? (item.buttonText
+          ? `<span class="card-action-spacer"></span><a class="card-action" href="${escapeHtml(item.href)}">${escapeHtml(item.buttonText)}</a>`
+          : `<a class="text-link" href="${escapeHtml(item.href)}">Learn more</a>`)
+        : '';
+      const imageStyle = item.imagePosition ? ` style="object-position:${escapeHtml(item.imagePosition)}"` : '';
+      const cardClass = ['content-card', item.wide ? 'card-wide' : '', item.buttonText ? 'has-action' : ''].filter(Boolean).join(' ');
+      const bodyParts = [
+        `<h3>${escapeHtml(item.title || 'Card')}</h3>`,
+        renderCardText(item.text),
+        listBlock,
+        action,
+      ].filter(Boolean);
+      return `
+                <article class="${cardClass}">
+                    ${item.image ? `<img src="${escapeHtml(item.image)}" alt="${escapeHtml(item.alt || item.title || 'Solution image')}"${imageStyle}>` : ''}
                     <div class="${item.image ? '' : 'card-body'}">
-                        <h3>${escapeHtml(item.title || 'Card')}</h3>
-                        ${renderCardText(item.text)}
-                        ${item.href ? `<a class="text-link" href="${escapeHtml(item.href)}">Learn more</a>` : ''}
+                        ${bodyParts.join('\n                        ')}
                     </div>
-                </article>`).join('');
+                </article>`;
+    }).join('');
+    const sectionCta = module.ctaText && module.ctaHref
+      ? `<div class="section-cta"><a class="${sectionTheme === 'dark' ? 'btn-industrial' : 'btn-solid'}" href="${escapeHtml(module.ctaHref)}">${escapeHtml(module.ctaText)}</a></div>`
+      : '';
     return `
         <section class="section-band ${sectionTheme} cms-module"${sectionId}>
             <div class="container">
                 ${renderModuleHeader(eyebrow, title, text)}
                 <div class="${gridClass}">${cards}
-                </div>
+                </div>${sectionCta ? `\n                ${sectionCta}` : ''}
             </div>
         </section>`;
   }
@@ -245,6 +276,32 @@ function renderPageModule(module, page) {
   }
 
   if (module.type === 'cta') {
+    if (module.variant === 'final-cta') {
+      const buttons = [
+        module.ctaText && module.ctaHref ? `<a class="btn-industrial" href="${escapeHtml(module.ctaHref)}">${escapeHtml(module.ctaText)}</a>` : '',
+        module.secondaryCtaText && module.secondaryCtaHref ? `<a class="btn-outline" href="${escapeHtml(module.secondaryCtaHref)}">${escapeHtml(module.secondaryCtaText)}</a>` : '',
+      ].filter(Boolean).join('');
+      const contacts = (module.contactLinks || [])
+        .filter(item => item && (item.label || item.value))
+        .map(item => {
+          const label = item.label ? `<span class="cta-contact-label">${escapeHtml(item.label)}</span>` : '';
+          const value = item.value ? `<span class="cta-contact-value">${escapeHtml(item.value)}</span>` : '';
+          if (!item.href) return `<span class="cta-contact-item">${label}${value}</span>`;
+          const external = item.external ? ' target="_blank" rel="noopener"' : '';
+          return `<a class="cta-contact-item" href="${escapeHtml(item.href)}"${external}>${label}${value}</a>`;
+        })
+        .join('');
+      return `
+        <section class="cta-panel final-cta cms-module">
+            <div class="container">
+                <div class="final-cta-copy">${eyebrow}${title}${text}
+                    ${buttons ? `<div class="btn-row">${buttons}</div>` : ''}
+                    ${contacts ? `<div class="cta-contact">${contacts}</div>` : ''}
+                </div>
+            </div>
+        </section>`;
+    }
+
     return `
         <section class="cta-panel cms-module">
             <div class="container">

@@ -1504,7 +1504,7 @@
     "ar": "دراسة حالة لتطبيقات آلة الطلاء الصناعي | الأجهزة الطبية، الإلكترونيات، بطاريات الليثيوم، التغليف، المنسوجات وتصنيع أشباه الموصلات"
   },
   "ASRS Warehouse Industry Applications Case Study | How Manufacturing, E-commerce, Pharma &amp; Food Industries Benefit from Automated Storage Systems": {
-    "zh": "ASRS 仓库行业应用案例研究 | 製造业、电商、制药和食品行业如何从自动化存储系统中受益",
+    "zh": "ASRS 仓库行业应用案例研究 | 制造业、电商、制药和食品行业如何从自动化存储系统中受益",
     "es": "Caso de estudio de aplicaciones de la industria de almacenes ASRS | Cómo las industrias de manufactura, comercio electrónico, farmacéutica y alimentaria se benefician de los sistemas de almacenamiento automatizados",
     "fr": "Étude de cas sur les applications industrielles des entrepôts ASRS | Comment les industries manufacturière, du commerce électronique, pharmaceutique et alimentaire bénéficient des systèmes de stockage automatisés",
     "ja": "ASRS倉庫業界の応用事例 | 製造業、Eコマース、医薬品、食品産業が自動倉庫システムから受けるメリット",
@@ -1646,5 +1646,1317 @@
     "ja": "メニュー",
     "ko": "메뉴",
     "ar": "القائمة"
+  },
+  "Industrial Automation & Manufacturing Solutions from China": {
+    "zh": "中国的工业自动化与制造解决方案",
+    "es": "Soluciones de automatización industrial y fabricación procedentes de China",
+    "fr": "Solutions d'automatisation industrielle et de fabrication en provenance de Chine",
+    "ja": "中国の産業オートメーション＆製造ソリューション",
+    "ko": "중국의 산업 자동화 및 제조 솔루션",
+    "ar": "حلول الأتمتة الصناعية والتصنيع من الصين"
+  },
+  "Connecting Global Manufacturers with China's Industrial Solutions": {
+    "zh": "连接全球制造商与中国的工业解决方案",
+    "es": "Conectando a fabricantes globales con soluciones industriales de China",
+    "fr": "Raccorder les fabricants mondiaux aux solutions industrielles chinoises",
+    "ja": "世界のメーカーと中国の産業ソリューションを結ぶ",
+    "ko": "글로벌 제조업체와 중국의 산업 솔루션 연결하기",
+    "ar": "ربط الشركات المصنعة العالمية بحلول الصين الصناعية"
+  },
+  "From individual machines and production equipment to integrated automation systems and factory projects, we help businesses identify the right solutions, connect with qualified Chinese manufacturers and engineering resources, and coordinate project implementation.": {
+    "zh": "从单台设备到集成自动化系统和工厂项目，我们帮助企业识别合适的解决方案，与合格的中国制造商和工程资源建立联系，并协调项目实施。",
+    "es": "Desde máquinas individuales y equipos de producción hasta sistemas integrados de automatización y proyectos de fábrica, ayudamos a las empresas a identificar las soluciones adecuadas, conectarse con fabricantes chinos calificados y recursos de ingeniería, y coordinar la implementación de proyectos.",
+    "fr": "Depuis les machines individuelles et les équipements de production jusqu'aux systèmes d'automatisation intégrés et aux projets d'usine, nous aidons les entreprises à identifier les solutions appropriées, à se connecter avec des fabricants chinois qualifiés et des ressources d'ingénierie, et à coordonner la mise en œuvre des projets.",
+    "ja": "個々の機械や生産設備から統合オートメーションシステムや工場プロジェクトまで、お客様のビジネスに最適なソリューションを特定し、資格のある中国メーカーやエンジニアリングリソースと接続し、プロジェクトの実施を調整します。",
+    "ko": "개별 기계 및 생산 장비에서 통합 자동화 시스템 및 공장 프로젝트에 이르기까지, 우리는 기업이 적합한 솔루션을 식별하고, 자격을 갖춘 중국 제조업체 및 엔지니어링 자원에 연결하며, 프로젝트 구현을 조정하도록 돕습니다.",
+    "ar": "من الآلات الفردية ومعدات الإنتاج إلى أنظمة الأتمتة المتكاملة ومشاريع المصانع، نساعد الشركات على تحديد الحلول المناسبة، الاتصال بالشركات المصنعة الصينية المؤهلة وموارد الهندسة، وتنسيق تنفيذ المشروع."
+  },
+  "Explore Our Solutions": {
+    "zh": "探索我们的解决方案",
+    "es": "Explore nuestras soluciones",
+    "fr": "Découvrez nos solutions",
+    "ja": "当社のソリューションを探る",
+    "ko": "우리의 솔루션 살펴보기",
+    "ar": "استكشف حلولنا"
+  },
+  "Industrial Equipment": {
+    "zh": "工业设备",
+    "es": "Equipos Industriales",
+    "fr": "Équipement industriel",
+    "ja": "産業機器設備",
+    "ko": "산업 장비",
+    "ar": "معدات صناعية"
+  },
+  "Automation Systems": {
+    "zh": "自动化系统",
+    "es": "Sistemas de Automatización",
+    "fr": "Systèmes d'automatisation",
+    "ja": "オートメーションシステム",
+    "ko": "자동화 시스템",
+    "ar": "أنظمة الأتمتة"
+  },
+  "Manufacturing Solutions": {
+    "zh": "制造解决方案",
+    "es": "Soluciones de Fabricación",
+    "fr": "Solutions de fabrication",
+    "ja": "製造ソリューション",
+    "ko": "제조 솔루션",
+    "ar": "حلول التصنيع"
+  },
+  "Project Integration": {
+    "zh": "项目集成",
+    "es": "Integración de proyecto",
+    "fr": "Intégration de projet",
+    "ja": "プロジェクト統合",
+    "ko": "프로젝트 통합",
+    "ar": "تكامل المشروع"
+  },
+  "Our Business": {
+    "zh": "我们的业务",
+    "es": "Nuestro negocio",
+    "fr": "Notre entreprise",
+    "ja": "当社の事業",
+    "ko": "우리의 비즈니스",
+    "ar": "أعمالنا"
+  },
+  "Industrial Equipment and Automation Solutions for Real Manufacturing Needs": {
+    "zh": "满足真实制造需求的工业设备与自动化解决方案",
+    "es": "Equipos industriales y soluciones de automatización para necesidades de fabricación reales",
+    "fr": "Équipement industriel et solutions d'automatisation pour les besoins réels de fabrication",
+    "ja": "実際の製造ニーズに応える産業機器とオートメーションソリューション",
+    "ko": "실제 제조 요구사항을 위한 산업 장비 및 자동화 솔루션",
+    "ar": "معدات صناعية وحلول الأتمتة لتلبية احتياجات التصنيع الحقيقية"
+  },
+  "Every manufacturing operation has different requirements. Whether you need a single machine, an upgraded production line, a warehouse automation system, or support for a larger factory project, we help connect your requirements with practical equipment and engineering solutions from China.": {
+    "zh": "每个制造运营都有不同的需求。无论您需要一台单机、升级的生产线、仓库自动化系统（ASRS）还是支持更大的工厂项目，我们都帮助您将需求与来自中国的实用设备和工程解决方案连接起来。",
+    "es": "Cada operación de fabricación tiene diferentes requisitos. Ya sea que necesite una sola máquina, una línea de producción actualizada, un sistema de automatización de almacén o soporte para un proyecto de fábrica más grande, ayudamos a conectar sus requisitos con equipos prácticos y soluciones de ingeniería de China.",
+    "fr": "Chaque opération de fabrication a des exigences différentes. Que vous ayez besoin d'une machine unique, d'une ligne de production améliorée, d'un système d'automatisation d'entrepôt ou d'un soutien pour un projet d'usine plus vaste, nous aidons à connecter vos exigences avec des équipements pratiques et des solutions d'ingénierie en provenance de Chine.",
+    "ja": "あらゆる製造現場のニーズは異なります。当社では、単一の機械、生産ラインのアップグレード、倉庫の自動化システム、または大規模な工場プロジェクトのサポートなど、様々なニーズに対して、中国の実用的な機器とエンジニアリングソリューションを結び付けるお手伝いをしています。",
+    "ko": "모든 제조 작업에는 서로 다른 요구 사항이 있습니다. 단일 기계, 업그레이드된 생산 라인, 창고 자동화 시스템 또는 대규모 공장 프로젝트에 대한 지원이 필요하든 관계없이 우리는 고객의 요구 사항을 중국의 실용적인 장비 및 엔지니어링 솔루션과 연결해 드립니다.",
+    "ar": "كل عملية تصنيع لها متطلبات مختلفة. سواء كنت تحتاج إلى آلة واحدة، أو خط إنتاج مطور، أو نظام أتمتة مستودع، أو دعم لمشروع مصنع أكبر، نحن نساعد في ربط متطلباتك بمعدات عملية وحلول هندسية من الصين."
+  },
+  "Industrial Machinery & Equipment": {
+    "zh": "工业机械设备",
+    "es": "Maquinaria y equipo industrial",
+    "fr": "Machines et équipements industriels",
+    "ja": "産業機械・設備",
+    "ko": "산업 기계 및 장비",
+    "ar": "الآلات والمعدات الصناعية"
+  },
+  "Machinery and production equipment for manufacturing, processing, packaging, printing, and material handling applications.": {
+    "zh": "用于制造、加工、包装、印刷和物料搬运应用的机械和生产设备。",
+    "es": "Maquinaria y equipo de producción para aplicaciones de fabricación, procesamiento, embalaje, impresión y manipulación de materiales.",
+    "fr": "Équipements et machines pour les applications de fabrication, de traitement, d'emballage, d'impression et de manutention de matériaux.",
+    "ja": "製造業、加工業、包装業、印刷業、物流ハンドリング業向けの機械および生産設備。",
+    "ko": "제조, 가공, 포장, 인쇄 및 자재 취급 응용 분야를 위한 기계 및 생산 장비.",
+    "ar": "معدات الآلات وإنتاج التصنيع للتصنيع، المعالجة، التعبئة، الطباعة، ومناولة المواد."
+  },
+  "Industrial processing machinery": {
+    "zh": "工业加工机械",
+    "es": "Maquinaria de procesamiento industrial",
+    "fr": "Machines de traitement industriel",
+    "ja": "工業処理機械",
+    "ko": "산업 가공 기계",
+    "ar": "معدات الآلات الصناعية للتجهيز"
+  },
+  "Packaging and filling equipment": {
+    "zh": "包装和灌装设备",
+    "es": "Equipos de embalaje y llenado",
+    "fr": "Équipement de conditionnement et de remplissage",
+    "ja": "包装充填設備",
+    "ko": "포장 및 충진 장비",
+    "ar": "معدات التعبئة والتعبئة"
+  },
+  "Printing and converting machinery": {
+    "zh": "印刷与包装加工机械",
+    "es": "Maquinaria de impresión y conversión",
+    "fr": "Machines d'impression et de conversion",
+    "ja": "印刷および加工機械",
+    "ko": "인쇄 및 가공 기계",
+    "ar": "آلات الطباعة والتحويل"
+  },
+  "CNC and industrial processing equipment": {
+    "zh": "数控和工业加工设备",
+    "es": "Equipos de procesamiento industrial y CNC",
+    "fr": "Équipement de traitement industriel et CNC",
+    "ja": "CNCおよび産業用加工機器",
+    "ko": "CNC 및 산업 가공 장비",
+    "ar": "معدات تجهيز CNC والصناعية"
+  },
+  "Material handling equipment": {
+    "zh": "物料搬运设备",
+    "es": "Equipos de manipulación de materiales",
+    "fr": "Équipement de manutention de matériaux",
+    "ja": "資材搬送設備",
+    "ko": "물류 취급 장비",
+    "ar": "معدات مناولة المواد"
+  },
+  "Explore Industrial Machinery": {
+    "zh": "探索工业机械设备",
+    "es": "Explorar Maquinaria Industrial",
+    "fr": "Explorez les machines industrielles",
+    "ja": "産業機械を探る",
+    "ko": "산업 기계 살펴보기",
+    "ar": "استكشف الآلات الصناعية"
+  },
+  "Automation Systems & Smart Warehousing": {
+    "zh": "自动化系统与智能仓储",
+    "es": "Sistemas de Automatización y Almacenamiento Inteligente",
+    "fr": "Systèmes d'automatisation et entreposage intelligent",
+    "ja": "オートメーションシステム＆スマートウェアハウス",
+    "ko": "자동화 시스템 및 스마트 창고 솔루션",
+    "ar": "أنظمة الأتمتة والمستودعات الذكية"
+  },
+  "Integrated automation solutions designed to improve material flow, storage efficiency, production operations, and warehouse management.": {
+    "zh": "旨在优化物料流动、存储效率、生产运营和仓库管理的集成自动化解决方案。",
+    "es": "Soluciones integradas de automatización diseñadas para mejorar el flujo de materiales, la eficiencia de almacenamiento, las operaciones de producción y la gestión de almacenes.",
+    "fr": "Solutions d'automatisation intégrées conçues pour améliorer le flux de matières, l'efficacité de stockage, les opérations de production et la gestion d'entrepôt.",
+    "ja": "資材の流れ、保管効率、製造オペレーション、倉庫管理を改善するために設計された統合オートメーションソリューション。",
+    "ko": "자재 흐름, 저장 효율, 생산 운영 및 창고 관리를 개선하도록 설계된 통합 자동화 솔루션입니다.",
+    "ar": "حلول الأتمتة المتكاملة المصممة لتحسين تدفق المواد، وكفاءة التخزين، وعمليات الإنتاج، وإدارة المستودعات."
+  },
+  "Automated Storage and Retrieval Systems (AS/RS)": {
+    "zh": "自动存取系统（AS/RS）",
+    "es": "Sistemas de Almacenamiento y Recuperación Automatizados (AS/RS)",
+    "fr": "Systèmes de stockage et de récupération automatisés (AS/RS)",
+    "ja": "自動倉庫システム（AS/RS）",
+    "ko": "자동화 저장 및 인출 시스템 (AS/RS)",
+    "ar": "أنظمة التخزين والاسترجاع الآلية (AS/RS)"
+  },
+  "Shuttle and stacker crane systems": {
+    "zh": "穿梭车与堆垛机系统",
+    "es": "Sistemas de lanzadera y grúa apiladora",
+    "fr": "Systèmes de navette et de grue empileuse",
+    "ja": "シャトルおよびスタッカークレーンシステム",
+    "ko": "셔틀 및 스택커 크레인 시스템",
+    "ar": "أنظمة رافعات المكوك و التكديس"
+  },
+  "Conveyor and sorting systems": {
+    "zh": "输送和分拣系统",
+    "es": "Sistemas de transporte y clasificación",
+    "fr": "Systèmes de convoyage et de tri",
+    "ja": "コンベヤー及び選別システム",
+    "ko": "컨베이어 및 분류 시스템",
+    "ar": "أنظمة النقل والفرز"
+  },
+  "AGV and AMR material handling": {
+    "zh": "AGV 和 AMR 物料搬运",
+    "es": "Manipulación de materiales con AGV y AMR",
+    "fr": "Manipulation de matériaux par AGV et AMR",
+    "ja": "AGVおよびAMRによるマテリアルハンドリング",
+    "ko": "AGV 및 AMR 물류 처리",
+    "ar": "مناولة المواد بواسطة AGV و AMR"
+  },
+  "Warehouse Management Systems (WMS) and Warehouse Control Systems (WCS)": {
+    "zh": "仓库管理系统（WMS）和仓库控制系统（WCS）",
+    "es": "Sistemas de Gestión de Almacenes (WMS) y Sistemas de Control de Almacenes (WCS)",
+    "fr": "Systèmes de gestion d'entrepôt (WMS) et Systèmes de contrôle d'entrepôt (WCS)",
+    "ja": "倉庫管理システム（WMS）および倉庫制御システム（WCS）",
+    "ko": "창고 관리 시스템(WMS) 및 창고 제어 시스템(WCS)",
+    "ar": "أنظمة إدارة المستودعات (WMS) وأنظمة التحكم في المستودعات (WCS)"
+  },
+  "Explore Automation Systems": {
+    "zh": "探索自动化系统",
+    "es": "Explorar sistemas de automatización",
+    "fr": "Explorez les systèmes d'automatisation",
+    "ja": "オートメーションシステムの探求",
+    "ko": "자동화 시스템 살펴보기",
+    "ar": "استكشف أنظمة الأتمتة"
+  },
+  "Production Lines & Factory Automation": {
+    "zh": "生产流水线与工厂自动化",
+    "es": "Líneas de Producción y Automatización de Fábrica",
+    "fr": "Lignes de production et automatisation d'usine",
+    "ja": "生産ライン & 工場自動化",
+    "ko": "생산 라인 및 공장 자동화",
+    "ar": "خطوط الإنتاج والأتمتة الصناعية"
+  },
+  "Production equipment and automation systems that help manufacturers improve productivity, process consistency, and operational efficiency.": {
+    "zh": "帮助制造商提高生产力、工艺一致性和运营效率的生产设备和自动化系统。",
+    "es": "Equipos de producción y sistemas de automatización que ayudan a los fabricantes a mejorar la productividad, la consistencia de los procesos y la eficiencia operativa.",
+    "fr": "Équipements de production et systèmes d'automatisation qui aident les fabricants à améliorer leur productivité, la cohérence des processus et l'efficacité opérationnelle.",
+    "ja": "生産性の向上、工程の安定化、運用効率の向上を支援する製造設備と自動化システム。",
+    "ko": "생산성, 공정 일관성 및 운영 효율성을 개선하도록 제조업체를 지원하는 생산 장비 및 자동화 시스템.",
+    "ar": "معدات الإنتاج وأنظمة الأتمتة التي تساعد الشركات المصنعة على تحسين الإنتاجية، وثبات العملية، والكفاءة التشغيلية."
+  },
+  "Automated production lines": {
+    "zh": "自动化生产线",
+    "es": "Líneas de producción automatizadas",
+    "fr": "Lignes de production automatisées",
+    "ja": "自動生産ライン",
+    "ko": "자동화 생산 라인",
+    "ar": "خطوط الإنتاج الأتمتة"
+  },
+  "Robotic automation": {
+    "zh": "机器人自动化",
+    "es": "Automatización robótica",
+    "fr": "Automatisation robotique",
+    "ja": "ロボットオートメーション",
+    "ko": "로봇 자동화",
+    "ar": "الأتمتة الروبوتية"
+  },
+  "Packaging and assembly lines": {
+    "zh": "包装和装配线",
+    "es": "Líneas de embalaje y montaje",
+    "fr": "Lignes de conditionnement et d'assemblage",
+    "ja": "包装および組立ライン",
+    "ko": "포장 및 조립 라인",
+    "ar": "خطوط التعبئة والتجميع"
+  },
+  "Process automation": {
+    "zh": "过程自动化",
+    "es": "Automatización de procesos",
+    "fr": "Automatisation des processus",
+    "ja": "プロセスの自動化",
+    "ko": "공정 자동화",
+    "ar": "الأتمتة العملية"
+  },
+  "Multi-machine production systems": {
+    "zh": "多机生产系统",
+    "es": "Sistemas de producción con múltiples máquinas",
+    "fr": "Systèmes de production multi-machines",
+    "ja": "マルチマシン生産システム",
+    "ko": "다중 기계 생산 시스템",
+    "ar": "أنظمة الإنتاج متعددة الآلات"
+  },
+  "Explore Factory Automation": {
+    "zh": "探索工厂自动化",
+    "es": "Explore la automatización de fábrica",
+    "fr": "Découvrez l'automatisation d'usine",
+    "ja": "工場の自動化を探る",
+    "ko": "공장 자동화 살펴보기",
+    "ar": "استكشف الأتمتة الصناعية"
+  },
+  "Engineering & Project Integration": {
+    "zh": "工程与项目集成",
+    "es": "Ingeniería e Integración de Proyectos",
+    "fr": "Ingénierie & Intégration de Projet",
+    "ja": "エンジニアリング & プロジェクト統合",
+    "ko": "엔지니어링 및 프로젝트 통합",
+    "ar": "الهندسة ودمج المشاريع"
+  },
+  "Support for manufacturers who need more than individual equipment, connecting different suppliers, technologies, and engineering resources into a coordinated project.": {
+    "zh": "为需要集成多台设备、连接不同供应商、技术和工程资源的制造商提供支持，将其整合成一个协调的项目。",
+    "es": "Soporte para fabricantes que necesitan más que equipos individuales, conectando diferentes proveedores, tecnologías y recursos de ingeniería en un proyecto coordinado.",
+    "fr": "Support pour les fabricants qui ont besoin de plus qu'un équipement individuel, reliant différents fournisseurs, technologies et ressources d'ingénierie dans un projet coordonné.",
+    "ja": "個々の機器だけでなく、複数のサプライヤーや技術、エンジニアリングリソースを連携させたプロジェクトを必要とする製造業者のサポート。",
+    "ko": "개별 장비 이상의 것이 필요한 제조업체를 지원하며, 다양한 공급업체, 기술 및 엔지니어링 자원을 하나의 조정된 프로젝트로 연결합니다.",
+    "ar": "دعم لمصنعي الذين يحتاجون إلى أكثر من معدات فردية، ربط مختلف الموردين والتقنيات وموارد الهندسة في مشروع منسق."
+  },
+  "Manufacturing process and requirement analysis": {
+    "zh": "生产过程与需求分析",
+    "es": "Análisis del proceso de fabricación y requisitos",
+    "fr": "Analyse du processus de fabrication et des exigences",
+    "ja": "製造プロセスおよび要件分析",
+    "ko": "제조 공정 및 요구 사항 분석",
+    "ar": "عملية التصنيع وتحليل المتطلبات"
+  },
+  "Equipment selection and technical coordination": {
+    "zh": "设备选型与技术协调",
+    "es": "Selección de equipos y coordinación técnica",
+    "fr": "Sélection de l'équipement et coordination technique",
+    "ja": "機器選定と技術調整",
+    "ko": "장비 선정 및 기술 조정",
+    "ar": "اختيار المعدات والتنسيق الفني"
+  },
+  "Automation solution development": {
+    "zh": "自动化解决方案开发",
+    "es": "Desarrollo de soluciones de automatización",
+    "fr": "Développement de solutions d'automatisation",
+    "ja": "オートメーションソリューションの開発",
+    "ko": "자동화 솔루션 개발",
+    "ar": "تطوير حلول الأتمتة"
+  },
+  "Supplier and engineering resource coordination": {
+    "zh": "供应商和工程资源协调",
+    "es": "Coordinación de recursos de ingeniería y proveedores",
+    "fr": "Coordination des ressources fournisseurs et techniques",
+    "ja": "サプライヤーおよびエンジニアリングリソースの調整",
+    "ko": "공급업체 및 엔지니어링 자원 조정",
+    "ar": "تنسيق موارد الموردين والهندسة"
+  },
+  "Installation, commissioning, and project support": {
+    "zh": "安装、调试和项目支持",
+    "es": "Instalación, puesta en marcha y soporte de proyecto",
+    "fr": "Installation, mise en service et support de projet",
+    "ja": "設置、試運転、およびプロジェクトサポート",
+    "ko": "설치, 시운전, 및 프로젝트 지원",
+    "ar": "التثبيت، التشغيل، ودعم المشروع"
+  },
+  "Explore Project Integration": {
+    "zh": "探索项目集成",
+    "es": "Explorar la integración de proyectos",
+    "fr": "Explorer l'intégration de projet",
+    "ja": "プロジェクト統合を探る",
+    "ko": "프로젝트 통합 살펴보기",
+    "ar": "استكشاف تكامل المشروع"
+  },
+  "What We Bring to Your Project": {
+    "zh": "我们为您的项目带来的价值",
+    "es": "Qué aportamos a su proyecto",
+    "fr": "Ce que nous apportons à votre projet",
+    "ja": "私たちがお客様のプロジェクトに提供するもの",
+    "ko": "우리가 프로젝트에 제공하는 것",
+    "ar": "ما نقدمه لمشروعك"
+  },
+  "From Equipment Sourcing to Integrated Project Solutions": {
+    "zh": "从设备采购到整体项目解决方案",
+    "es": "Desde la adquisición de equipos hasta soluciones de proyectos integrados",
+    "fr": "De l'approvisionnement en équipement aux solutions de projet intégrées",
+    "ja": "機器調達から統合プロジェクトソリューションまで",
+    "ko": "장비 소싱부터 통합 프로젝트 솔루션까지",
+    "ar": "من مصادر المعدات إلى حلول المشاريع المتكاملة"
+  },
+  "Finding a machine is only one part of an industrial project. The right equipment, technical compatibility, supplier capabilities, engineering coordination, and implementation planning all matter.": {
+    "zh": "找到合适的机器只是工业项目的一部分。合适的设备、技术兼容性、供应商能力、工程协调和实施规划都至关重要。",
+    "es": "Encontrar una máquina es solo una parte de un proyecto industrial. El equipo adecuado, la compatibilidad técnica, las capacidades del proveedor, la coordinación de ingeniería y la planificación de implementación son todos importantes.",
+    "fr": "Trouver une machine n'est qu'une partie d'un projet industriel. L'équipement approprié, la compatibilité technique, les capacités du fournisseur, la coordination de l'ingénierie et la planification de la mise en œuvre sont tous des facteurs importants.",
+    "ja": "産業プロジェクトにおいて、機械の発見はその一部に過ぎない。適切な機器、技術的互換性、サプライヤーの能力、エンジニアリング調整、実施計画がすべて重要である。",
+    "ko": "산업 프로젝트에서 기계를 찾는 것은 단지 한 부분일 뿐입니다. 올바른 장비, 기술적 호환성, 공급업체 역량, 엔지니어링 조정, 구현 계획 등 모든 것이 중요합니다.",
+    "ar": "العثور على آلة ما هو جزء واحد فقط من مشروع صناعي. المعدات المناسبة، والتوافق الفني، وقدرات المورد، وتنسيق الهندسة، وتخطيط التنفيذ كلها مهمة."
+  },
+  "13ASRS helps bridge the gap between global manufacturing requirements and China's industrial supply chain.": {
+    "zh": "13ASRS 有助于弥合全球制造业需求与中国工业供应链之间的差距。",
+    "es": "13ASRS ayuda a cerrar la brecha entre los requisitos de fabricación mundiales y la cadena de suministro industrial de China.",
+    "fr": "13ASRS aide à combler le fossé entre les exigences de fabrication mondiales et la chaîne d'approvisionnement industrielle chinoise.",
+    "ja": "13ASRSは、世界的な製造業の要求と中国の産業サプライチェーンとのギャップを埋めるお手伝いをします。",
+    "ko": "13ASRS는 글로벌 제조 요구 사항과 중국의 산업 공급망 간의 격차를 해소하는 데 도움이 됩니다.",
+    "ar": "13ASRS يساعد على سد الفجوة بين متطلبات التصنيع العالمية وسلسلة التوريد الصناعية في الصين."
+  },
+  "Understand Your Requirements": {
+    "zh": "了解您的需求",
+    "es": "Entender sus requisitos",
+    "fr": "Comprendre Vos Exigences",
+    "ja": "ご要望を理解する",
+    "ko": "귀하의 요구 사항 이해",
+    "ar": "فهم متطلباتك"
+  },
+  "We start by understanding your production goals, technical requirements, operating conditions, and project constraints.": {
+    "zh": "我们首先了解您的生产目标、技术要求、运行条件和项目限制。",
+    "es": "Comenzamos comprendiendo sus objetivos de producción, requisitos técnicos, condiciones operativas y limitaciones del proyecto.",
+    "fr": "Nous commençons par comprendre vos objectifs de production, vos exigences techniques, vos conditions d'exploitation et les contraintes de votre projet.",
+    "ja": "お客様の生産目標、技術要件、運用条件、プロジェクト制約を理解することから始めます。",
+    "ko": "생산 목표, 기술 요구 사항, 운영 조건 및 프로젝트 제약 조건을 이해하는 것으로 시작합니다.",
+    "ar": "نبدأ بفهم أهداف إنتاجك، والمتطلبات الفنية، وظروف التشغيل، والقيود الخاصة بالمشروع."
+  },
+  "Identify Equipment & Technology": {
+    "zh": "识别设备与技术",
+    "es": "Identificar Equipo y Tecnología",
+    "fr": "Identifier l'équipement et la technologie",
+    "ja": "機器および技術の特定",
+    "ko": "장비 및 기술 식별",
+    "ar": "تحديد المعدات والتكنولوجيا"
+  },
+  "We help evaluate suitable equipment, technologies, configurations, and potential manufacturing partners.": {
+    "zh": "我们帮助评估合适的设备、技术、配置和潜在的制造合作伙伴。",
+    "es": "Ayudamos a evaluar equipos, tecnologías, configuraciones y posibles socios de fabricación adecuados.",
+    "fr": "Nous aidons à évaluer les équipements, les technologies, les configurations et les partenaires de fabrication potentiels appropriés.",
+    "ja": "適切な機器、技術、構成、潜在的な製造パートナーの評価をお手伝いします。",
+    "ko": "우리는 적합한 장비, 기술, 구성, 그리고 잠재적인 제조 파트너를 평가하는 것을 도와드립니다.",
+    "ar": "نساعد في تقييم المعدات المناسبة، والتقنيات، والتكوينات، والشركاء المحتملين في التصنيع."
+  },
+  "Connect Manufacturing & Engineering Resources": {
+    "zh": "连接制造与工程资源",
+    "es": "Conectar Recursos de Manufactura e Ingeniería",
+    "fr": "Connecter les ressources de fabrication et d'ingénierie",
+    "ja": "製造およびエンジニアリングリソースの接続",
+    "ko": "제조 및 엔지니어링 자원 연결",
+    "ar": "ربط موارد التصنيع والهندسة"
+  },
+  "We coordinate with relevant Chinese manufacturers, equipment suppliers, and engineering teams according to project requirements.": {
+    "zh": "我们根据项目需求，与相关的中国制造商、设备供应商和工程团队进行协调。",
+    "es": "Nos coordinamos con fabricantes chinos relevantes, proveedores de equipos y equipos de ingeniería según los requisitos del proyecto.",
+    "fr": "Nous coordonnons avec les fabricants chinois concernés, les fournisseurs d'équipement et les équipes d'ingénierie selon les exigences du projet.",
+    "ja": "プロジェクト要件に応じて、関連する中国の製造業者、機器サプライヤー、およびエンジニアリングチームと調整します。",
+    "ko": "프로젝트 요구 사항에 따라 관련 중국 제조업체, 장비 공급업체 및 엔지니어링 팀과 협력합니다.",
+    "ar": "تنسق مع الشركات المصنعة الصينية ذات الصلة، وموردي المعدات، والفرق الهندسية وفقًا لمتطلبات المشروع."
+  },
+  "Coordinate Project Implementation": {
+    "zh": "协调项目实施",
+    "es": "Coordinar la Implementación del Proyecto",
+    "fr": "Coordonner la mise en œuvre du projet",
+    "ja": "プロジェクトの実施調整",
+    "ko": "프로젝트 구현 조정",
+    "ar": "تنسيق تنفيذ المشروع"
+  },
+  "For projects within the agreed scope, we support technical communication, manufacturing coordination, installation, commissioning, and project follow-up.": {
+    "zh": "对于协议范围内项目，我们提供技术沟通、制造协调、安装调试及项目后续跟进服务。",
+    "es": "Para proyectos dentro del alcance acordado, brindamos soporte en comunicación técnica, coordinación de fabricación, instalación, puesta en marcha y seguimiento del proyecto.",
+    "fr": "Pour les projets dans le cadre défini et convenu, nous assurons la communication technique, la coordination de la fabrication, l'installation, la mise en service et le suivi du projet.",
+    "ja": "合意された範囲内のプロジェクトについては、技術コミュニケーション、製造調整、設置、試運転、およびプロジェクトフォローアップをサポートいたします。",
+    "ko": "합의된 범위의 프로젝트에 대해, 당사는 기술 커뮤니케이션, 제조 조정, 설치, 시운전 및 프로젝트 사후 관리를 지원합니다.",
+    "ar": "لمشاريع داخل النطاق المتفق عليه، ندعم التواصل الفني، وتنسيق التصنيع، والتركيب، والتكليف، ومتابعة المشروع."
+  },
+  "Support Long-Term Operations": {
+    "zh": "支持长期运营",
+    "es": "Soporte para Operaciones a Largo Plazo",
+    "fr": "Support aux opérations à long terme",
+    "ja": "長期運用のサポート",
+    "ko": "장기 운영 지원",
+    "ar": "دعم العمليات طويلة الأجل"
+  },
+  "We help coordinate technical support, spare parts, equipment improvements, and follow-up requirements through relevant partners.": {
+    "zh": "我们通过相关合作伙伴协调技术支持、备件、设备改进和后续需求。",
+    "es": "Ayudamos a coordinar el soporte técnico, las piezas de repuesto, las mejoras de equipo y los requisitos de seguimiento a través de socios relevantes.",
+    "fr": "Nous aidons à coordonner le support technique, les pièces de rechange, les améliorations d'équipement et les exigences de suivi à travers des partenaires pertinents.",
+    "ja": "当社は、関連するパートナーを通じて、テクニカルサポート、スペアパーツ、機器の改善、およびフォローアップ要件の調整を支援します。",
+    "ko": "관련 파트너를 통해 기술 지원, 예비 부품, 장비 개선 및 후속 요구 사항을 조정하여 도움을 드립니다.",
+    "ar": "نساعد في تنسيق الدعم الفني، قطع الغيار، تحسينات المعدات، ومتطلبات المتابعة من خلال الشركاء ذوي الصلة."
+  },
+  "Solutions Across Different Manufacturing Industries": {
+    "zh": "跨不同制造业的解决方案",
+    "es": "Soluciones en diversas industrias manufactureras",
+    "fr": "Solutions dans différentes industries manufacturières",
+    "ja": "さまざまな製造業におけるソリューション",
+    "ko": "다양한 제조업 분야에 걸친 솔루션",
+    "ar": "حلول عبر مختلف صناعات التصنيع"
+  },
+  "We work across a broad range of industrial applications, connecting equipment and automation technologies with the specific needs of different industries.": {
+    "zh": "我们跨越广泛的工业应用领域，将设备和自动化技术与不同行业的特定需求相结合。",
+    "es": "Trabajamos en una amplia gama de aplicaciones industriales, conectando equipos y tecnologías de automatización con las necesidades específicas de diferentes industrias.",
+    "fr": "Nous intervenons dans un large éventail d'applications industrielles, en reliant les équipements et les technologies d'automatisation aux besoins spécifiques de différentes industries.",
+    "ja": "私たちは、幅広い産業用途にわたって、機器やオートメーション技術をさまざまな業界の特定のニーズと結び付ける仕事を行っています。",
+    "ko": "다양한 산업 분야에서 폭넓은 응용 분야에 걸쳐 일하며, 장비와 자동화 기술을 각 산업의 특정 요구 사항과 연결합니다.",
+    "ar": "نعمل عبر مجموعة واسعة من التطبيقات الصناعية، حيث نقوم بربط المعدات وتقنيات الأتمتة مع الاحتياجات الخاصة لمختلف الصناعات."
+  },
+  "Logistics & Warehousing": {
+    "zh": "物流与仓储",
+    "es": "Logística y Almacenamiento",
+    "fr": "Logistique & Entreposage",
+    "ja": "ロジスティクス & ウェアハウジング",
+    "ko": "물류 및 창고 관리",
+    "ar": "اللوجستيات والمستودعات"
+  },
+  "AS/RS, automated material handling, sorting, conveying, and warehouse management systems.": {
+    "zh": "自动存储与取货系统（AS/RS），自动化物料搬运、分拣、输送和仓库管理系统。",
+    "es": "Sistemas AS/RS, manejo de materiales automatizado, clasificación, transporte y gestión de almacenes.",
+    "fr": "Systèmes AS/RS, manutention automatisée des matériaux, tri, convoyage et systèmes de gestion d'entrepôt.",
+    "ja": "AS/RS、自動マテリアルハンドリング、選別、搬送、および倉庫管理システム。",
+    "ko": "자동화 스토리지/검색 시스템(AS/RS), 자동 자재 취급, 분류, 이송 및 창고 관리 시스템.",
+    "ar": "أنظمة تخزين واسترجاع آلي / AS/RS، مناولة المواد الآلية، الفرز، النقل، وأنظمة إدارة المستودعات."
+  },
+  "Explore applications": {
+    "zh": "探索应用领域",
+    "es": "Explorar aplicaciones",
+    "fr": "Explorer les applications",
+    "ja": "アプリケーションの探索",
+    "ko": "어플리케이션 살펴보기",
+    "ar": "استكشف التطبيقات"
+  },
+  "Processing machinery, filling and packaging equipment, production lines, and warehouse automation.": {
+    "zh": "加工机械，灌装及包装设备，生产线，仓库自动化。",
+    "es": "Máquinas procesadoras, equipos de llenado y embalaje, líneas de producción y automatización de almacenes.",
+    "fr": "Équipement de traitement, machines de remplissage et d'emballage, lignes de production et automatisation d'entrepôt.",
+    "ja": "加工機械、充填・包装機器、生産ライン、倉庫オートメーション。",
+    "ko": "가공 기계, 충전 및 포장 장비, 생산 라인 및 창고 자동화.",
+    "ar": "معدات الآلات التجهيزية، معدات التعبئة و التغليف، خطوط الإنتاج، وأتمتة المستودعات."
+  },
+  "Printing machinery, flexible packaging equipment, bag-making systems, converting lines, and automated material handling.": {
+    "zh": "印刷机械，柔性包装设备，制袋系统，复合生产线，自动化物料搬运系统。",
+    "es": "Maquinaria de impresión, equipo de embalaje flexible, sistemas de fabricación de bolsas, líneas de conversión y manejo automatizado de materiales.",
+    "fr": "Équipement d'impression, équipement d'emballage flexible, systèmes de fabrication de sacs, lignes de conversion et manutention automatisée des matériaux.",
+    "ja": "印刷機械、フレキシブル包装設備、袋製造システム、コンバーティングライン、自動資材搬送システム",
+    "ko": "프린팅 머신리, 유연 포장 장비, 백 메이킹 시스템, 컨버팅 라인, 자동 자재 취급 시스템",
+    "ar": "معدات طباعة, معدات التغليف المرن, أنظمة صنع الأكياس, خطوط التحويل, ومناولة المواد الأتمتة."
+  },
+  "Automotive & Auto Parts": {
+    "zh": "汽车及汽车零部件",
+    "es": "Automoción y componentes de automóviles",
+    "fr": "Automobile et pièces automobiles",
+    "ja": "自動車および自動車部品",
+    "ko": "자동차 및 자동차 부품",
+    "ar": "السيارات وقطع الغيار"
+  },
+  "Production automation, material handling systems, automated storage, assembly solutions, and factory logistics.": {
+    "zh": "生产自动化、物料搬运系统、自动化仓储、装配解决方案和工厂物流。",
+    "es": "Automatización de la producción, sistemas de manipulación de materiales, almacenamiento automatizado, soluciones de montaje y logística de fábrica.",
+    "fr": "Automatisation de la production, systèmes de manutention de matériaux, stockage automatisé, solutions d'assemblage et logistique d'usine.",
+    "ja": "生産オートメーション、資材搬送システム、自動倉庫、組立ソリューション、工場物流。",
+    "ko": "생산 자동화, 자재 취급 시스템, 자동 보관, 조립 솔루션, 공장 물류.",
+    "ar": "الأتمتة الإنتاجية، أنظمة المناولة المواد، التخزين الآلي، حلول التجميع، والخدمات اللوجستية للمصانع."
+  },
+  "Pharmaceutical & Chemical": {
+    "zh": "制药与化工",
+    "es": "Farmacéutica y Química",
+    "fr": "Pharmaceutique et Chimique",
+    "ja": "医薬品・化学品",
+    "ko": "제약 및 화학",
+    "ar": "الصناعات الدوائية والكيميائية"
+  },
+  "Automated storage, material handling, packaging equipment, and production-related automation.": {
+    "zh": "自动化仓储、物料搬运、包装设备及生产相关的自动化。",
+    "es": "Almacenamiento automatizado, manipulación de materiales, equipos de embalaje y automatización relacionada con la producción.",
+    "fr": "Stockage automatisé, manutention de matériel, équipement d'emballage et automatisation liée à la production.",
+    "ja": "自動保管、資材搬送、包装機器、および生産関連のオートメーション。",
+    "ko": "자동화 스토리지, 자재 취급, 포장 장비 및 생산 관련 자동화.",
+    "ar": "التخزين الآلي، مناولة المواد، معدات التغليف، والأتمتة ذات الصلة بالإنتاج."
+  },
+  "Electronics & Electrical Manufacturing": {
+    "zh": "电子电气制造",
+    "es": "Fabricación de Electrónica y Eléctrica",
+    "fr": "Fabrication d'électronique et d'équipements électriques",
+    "ja": "電子機器・電気機器製造",
+    "ko": "전자 및 전기 제조",
+    "ar": "صناعة الإلكترونيات والكهرباء"
+  },
+  "Production equipment, assembly automation, component handling, and intelligent factory solutions.": {
+    "zh": "生产设备、组装自动化、零部件处理和智能工厂解决方案。",
+    "es": "Equipos de producción, automatización de ensamblaje, manipulación de componentes y soluciones de fábrica inteligente.",
+    "fr": "Équipements de production, automatisation d'assemblage, manipulation de composants et solutions d'usine intelligente.",
+    "ja": "生産設備、組立自動化、部品ハンドリング、インテリジェントファクトリーソリューション。",
+    "ko": "생산 장비, 조립 자동화, 부품 핸들링, 지능형 공장 솔루션.",
+    "ar": "معدات الإنتاج، أتمتة التجميع، مناولة المكونات، وحلول المصنع الذكي."
+  },
+  "General Manufacturing": {
+    "zh": "通用制造",
+    "es": "Fabricación General",
+    "fr": "Fabrication générale",
+    "ja": "一般製造業",
+    "ko": "일반 제조업",
+    "ar": "التصنيع العام"
+  },
+  "Industrial machinery, factory upgrades, production line automation, and integrated manufacturing solutions.": {
+    "zh": "工业机械，工厂升级，生产线自动化和集成制造解决方案。",
+    "es": "Maquinaria industrial, mejoras en fábricas, automatización de líneas de producción y soluciones de fabricación integradas.",
+    "fr": "Machines industrielles, mises à niveau d'usine, automatisation de lignes de production et solutions de fabrication intégrées.",
+    "ja": "産業機械、工場アップグレード、生産ラインオートメーション、統合製造ソリューション。",
+    "ko": "산업 기계, 공장 업그레이드, 생산 라인 자동화 및 통합 제조 솔루션.",
+    "ar": "الآلات الصناعية، ترقيات المصانع، أتمتة خطوط الإنتاج، وحلول التصنيع المتكاملة."
+  },
+  "Explore All Industries": {
+    "zh": "探索所有行业",
+    "es": "Explorar Todas Las Industrias",
+    "fr": "Explorer toutes les industries",
+    "ja": "すべての業界を探索する",
+    "ko": "다양한 산업 분야 살펴보기",
+    "ar": "استكشف جميع الصناعات"
+  },
+  "Selected Projects & Applications": {
+    "zh": "精选项目与应用案例",
+    "es": "Proyectos seleccionados y aplicaciones",
+    "fr": "Projets et applications sélectionnés",
+    "ja": "選りすぐりのプロジェクトと適用事例",
+    "ko": "선택된 프로젝트 및 응용 분야",
+    "ar": "المشاريع والتطبيقات المحددة"
+  },
+  "Engineering Solutions for Different Industrial Applications": {
+    "zh": "不同工业应用的工程解决方案",
+    "es": "Soluciones de ingeniería para diferentes aplicaciones industriales",
+    "fr": "Solutions d'ingénierie pour différentes applications industrielles",
+    "ja": "さまざまな産業用途向けのエンジニアリングソリューション",
+    "ko": "다양한 산업 응용 분야를 위한 엔지니어링 솔루션",
+    "ar": "حلول هندسية لتطبيقات صناعية مختلفة"
+  },
+  "Explore selected projects and equipment applications covering automated warehousing, material handling, production automation, and industrial machinery.": {
+    "zh": "探索精选的项目和设备应用，涵盖自动化仓储、物料搬运、生产自动化和工业机械。",
+    "es": "Explore proyectos seleccionados y aplicaciones de equipos que cubren almacenamiento automatizado, manejo de materiales, automatización de producción y maquinaria industrial.",
+    "fr": "Explorez les projets sélectionnés et les applications d'équipement couvrant l'entreposage automatisé, la manutention de matériaux, l'automatisation de la production et les machines industrielles.",
+    "ja": "自動倉庫、物流ハンドリング、生産オートメーション、産業機械に関する様々なプロジェクトや設備の応用事例をご覧ください。",
+    "ko": "자동화 창고, 자재 취급, 생산 자동화 및 산업 기계 분야의 선정된 프로젝트 및 장비 응용 분야를 살펴보십시오.",
+    "ar": "استكشف المشاريع المختارة وتطبيقات المعدات التي تغطي التخزين الآلي، ومناولة المواد، وأتمتة الإنتاج، والآلات الصناعية."
+  },
+  "Automated Storage System for Chemical Industry": {
+    "zh": "化工行业自动化仓储系统",
+    "es": "Sistema de Almacenamiento Automatizado para la Industria Química",
+    "fr": "Système de Stockage Automatisé pour l'Industrie Chimique",
+    "ja": "化学業界向け自動倉庫システム",
+    "ko": "화학 산업용 자동 창고 시스템",
+    "ar": "نظام تخزين آلي لصناعة الكيماويات"
+  },
+  "An automated warehouse solution designed around high-density storage, material handling, and warehouse operation requirements.": {
+    "zh": "围绕高密度存储、物料搬运和仓库运营需求而设计的自动化仓库解决方案。",
+    "es": "Una solución de almacén automatizado diseñada en torno a requisitos de almacenamiento de alta densidad, manipulación de materiales y operación de almacén.",
+    "fr": "Une solution d'entrepôt automatisé conçue autour des exigences de stockage à haute densité, de manutention des matériaux et d'exploitation de l'entrepôt.",
+    "ja": "高密度保管、物品搬送、および倉庫運用要件に合わせて設計された自動倉庫ソリューションです。",
+    "ko": "높은 밀도의 저장, 자재 취급 및 창고 운영 요구 사항에 맞춘 자동화된 창고 솔루션입니다.",
+    "ar": "حل مستودع آلي مصمم حول متطلبات التخزين عالي الكثافة ومناولة المواد وتشغيل المستودع."
+  },
+  "Key Technologies:": {
+    "zh": "关键技术：",
+    "es": "Tecnologías clave:",
+    "fr": "Technologies clés :",
+    "ja": "主要技術:",
+    "ko": "주요 기술:",
+    "ar": "التقنيات الرئيسية:"
+  },
+  "High-bay stacker crane AS/RS": {
+    "zh": "高架堆垛机 AS/RS（自动存取系统）",
+    "es": "AS/RS con grúa apiladora de gran altura",
+    "fr": "AS/RS à grue empileuse grande hauteur",
+    "ja": "高層スタッカークレーンAS/RS",
+    "ko": "고층 스태커 크레인 AS/RS",
+    "ar": "رافعة تكديس عالية الارتفاع نظام تخزين واسترجاع تلقائي"
+  },
+  "Unmanned forklift and RGV transfer": {
+    "zh": "无人叉车与RGV转运",
+    "es": "Montacargas no tripulado y transferencia RGV",
+    "fr": "Chariot élévateur sans conducteur et transfert RGV",
+    "ja": "無人フォークリフトとRGVによる搬送",
+    "ko": "무인 지게차 및 RGV 이송",
+    "ar": "رافعة شوكية غير مألوفة و RGV نقل"
+  },
+  "Warehouse scheduling and control": {
+    "zh": "仓库调度与控制",
+    "es": "Programación y control de almacén",
+    "fr": "Ordonnancement et contrôle d'entrepôt",
+    "ja": "倉庫のスケジューリングと制御",
+    "ko": "창고 일정 관리 및 제어",
+    "ar": "جدولة المستودع والتحكم به"
+  },
+  "View Project": {
+    "zh": "查看项目",
+    "es": "Ver proyecto",
+    "fr": "Voir le projet",
+    "ja": "プロジェクトを表示する",
+    "ko": "프로젝트 보기",
+    "ar": "عرض المشروع"
+  },
+  "Automated Storage for Pharmaceutical Products": {
+    "zh": "医药产品自动化仓储系统",
+    "es": "Almacenamiento automatizado para productos farmacéuticos",
+    "fr": "Stockage Automatique pour Produits Pharmaceutiques",
+    "ja": "医薬品向け自動倉庫システム",
+    "ko": "제약 제품용 자동 창고 시스템",
+    "ar": "التخزين الآلي لمنتجات الأدوية"
+  },
+  "An automated storage application integrating stacker crane technology and warehouse management for controlled material flow and storage operations.": {
+    "zh": "集成堆垛机技术和仓库管理系统，实现物料流动和存储操作的自动化存储应用。",
+    "es": "Una aplicación de almacenamiento automatizado que integra la tecnología de montacargas y la gestión de almacén para un flujo de materiales y operaciones de almacenamiento controlados.",
+    "fr": "Une application de stockage automatisé intégrant la technologie de grue empileuse et la gestion d'entrepôt pour un flux de matières et des opérations de stockage contrôlés.",
+    "ja": "スタッカークレーン技術と倉庫管理システム（WMS）を統合した、制御された資材の流れと保管作業のための自動保管アプリケーション。",
+    "ko": "적재 크레인 기술을 통합하고 창고 관리를 통해 자재 흐름과 보관 작업을 제어하는 자동화된 보관 애플리케이션.",
+    "ar": "تطبيق تخزين آلي يدمج تقنية الرافعة التكديسية وإدارة المستودعات لتدفق المواد وتخزينها بشكل متحكم."
+  },
+  "Stacker crane AS/RS": {
+    "zh": "堆垛机AS/RS",
+    "es": "Montacargas AS/RS",
+    "fr": "Portique de stockage AS/RS",
+    "ja": "スタッカークレーン AS/RS",
+    "ko": "스택커 크레인 AS/RS",
+    "ar": "رافعة التكديس AS/RS"
+  },
+  "Warehouse Management System": {
+    "zh": "仓库管理系统 (WMS)",
+    "es": "Sistema de Gestión de Almacén",
+    "fr": "Système de Gestion d'Entrepôt",
+    "ja": "倉庫管理システム（WMS）",
+    "ko": "창고 관리 시스템",
+    "ar": "نظام إدارة المستودعات"
+  },
+  "Automated storage and retrieval": {
+    "zh": "自动存取系统",
+    "es": "Almacenamiento y recuperación automatizados",
+    "fr": "Stockage et récupération automatisés",
+    "ja": "自動保管・自動取出（ASRS）",
+    "ko": "자동화 저장 및 인출 (ASRS)",
+    "ar": "التخزين والاسترجاع الآلي"
+  },
+  "View Application": {
+    "zh": "查看应用案例",
+    "es": "Ver caso de aplicación",
+    "fr": "Voir le cas d'application",
+    "ja": "適用事例を見る",
+    "ko": "적용 사례 보기",
+    "ar": "عرض حالة التطبيق"
+  },
+  "Automated Material Handling for Smart Factories": {
+    "zh": "智能工厂的自动化物料搬运系统",
+    "es": "Manipulación automática de materiales para fábricas inteligentes",
+    "fr": "Manipulation Automatique de Matériaux pour les Usines Intelligentes",
+    "ja": "スマートファクトリーのための自動資材搬送システム",
+    "ko": "스마트 공장을 위한 자동화 자재 취급 시스템",
+    "ar": "مناولة المواد الأتمتة للمصانع الذكية"
+  },
+  "An integrated material flow application connecting production areas and automated handling equipment.": {
+    "zh": "连接生产区域和自动化搬运设备的综合物料流动应用。",
+    "es": "Una aplicación de flujo de material integrada que conecta áreas de producción y equipo de manipulación automatizada.",
+    "fr": "Une application de flux de matières intégrée reliant les zones de production et les équipements de manutention automatisés.",
+    "ja": "生産エリアと自動搬送機器をつなぐ、統合されたマテリアルフローのアプリケーション。",
+    "ko": "생산 영역과 자동화된 취급 장비를 연결하는 통합 자재 흐름 애플리케이션",
+    "ar": "تطبيق تدفق المواد المتكامل الذي يربط مناطق الإنتاج ومعدات المناولة الآلية."
+  },
+  "AGV / AMR material handling": {
+    "zh": "自动导向车辆/自主移动机器人物料搬运",
+    "es": "Manipulación de materiales con AGV / AMR",
+    "fr": "Manipulation de matériaux par AGV / AMR",
+    "ja": "AGV / AMR 物流ハンドリング",
+    "ko": "AGV / AMR 물류 핸들링",
+    "ar": "مناولة المواد بواسطة AGV / AMR"
+  },
+  "Automated transportation": {
+    "zh": "自动化运输",
+    "es": "Transporte automatizado",
+    "fr": "Transport automatisé",
+    "ja": "自動搬送",
+    "ko": "자동화된 운송",
+    "ar": "النقل الآلي"
+  },
+  "Production logistics coordination": {
+    "zh": "生产物流协调",
+    "es": "Coordinación de logística de producción",
+    "fr": "Coordination de la logistique de production",
+    "ja": "生産物流調整",
+    "ko": "생산 물류 조정",
+    "ar": "تنسيق اللوجستيات الإنتاجية"
+  },
+  "Industrial Packaging & Production Equipment": {
+    "zh": "工业包装及生产设备",
+    "es": "Equipos de producción y embalaje industrial",
+    "fr": "Équipement de production et d'emballage industriel",
+    "ja": "産業用包装・生産設備",
+    "ko": "산업용 포장 및 생산 장비",
+    "ar": "معدات التعبئة والتغليف والإنتاج الصناعي"
+  },
+  "Machinery and production equipment for industrial packaging applications, including printing, bag making, and converting processes.": {
+    "zh": "用于工业包装应用的机械和生产设备，包括印刷、制袋和加工工艺。",
+    "es": "Maquinaria y equipo de producción para aplicaciones de embalaje industrial, incluidos procesos de impresión, fabricación de bolsas y conversión.",
+    "fr": "Équipements et machines pour les applications d'emballage industriel, y compris les procédés d'impression, de fabrication de sacs et de conversion.",
+    "ja": "産業用包装用途向けの機械および生産設備（印刷、袋製造、コンバーティングプロセスを含む）。",
+    "ko": "산업용 포장 응용 분야를 위한 기계 및 생산 장비, 프린팅, 백 메이킹 및 컨버팅 프로세스 포함.",
+    "ar": "معدات الآلات وإنتاج التغليف الصناعي للتطبيقات الصناعية، بما في ذلك عمليات الطباعة وصنع الأكياس والتحويل."
+  },
+  "Printing machinery": {
+    "zh": "印刷机械",
+    "es": "Maquinaria de impresión",
+    "fr": "Machines d'impression",
+    "ja": "印刷機械",
+    "ko": "인쇄 기계",
+    "ar": "آلات الطباعة"
+  },
+  "Bag-making equipment": {
+    "zh": "制袋设备",
+    "es": "Equipo para hacer bolsas",
+    "fr": "Équipement de fabrication de sacs",
+    "ja": "袋製造機",
+    "ko": "백 제조 장비",
+    "ar": "معدات صنع الأكياس"
+  },
+  "Packaging production lines": {
+    "zh": "包装生产线",
+    "es": "Líneas de producción de embalaje",
+    "fr": "Lignes de production d'emballage",
+    "ja": "包装生産ライン",
+    "ko": "포장 생산 라인",
+    "ar": "خطوط إنتاج التغليف"
+  },
+  "Explore All Projects": {
+    "zh": "探索所有项目",
+    "es": "Explorar todos los proyectos",
+    "fr": "Explorer tous les projets",
+    "ja": "すべてのプロジェクトを閲覧する",
+    "ko": "모든 프로젝트 살펴보기",
+    "ar": "استكشف جميع المشاريع"
+  },
+  "Your Industrial Solutions Partner in China": {
+    "zh": "您在中国的工业解决方案合作伙伴",
+    "es": "Su socio de soluciones industriales en China",
+    "fr": "Votre partenaire de solutions industrielles en Chine",
+    "ja": "中国の産業ソリューション パートナー",
+    "ko": "중국의 산업 솔루션 파트너",
+    "ar": "شريكك في الحلول الصناعية في الصين"
+  },
+  "More Than Finding a Supplier. Connecting the Right Resources.": {
+    "zh": "不仅仅是找到供应商，更是连接合适的资源。",
+    "es": "Más que encontrar un proveedor. Conectar los recursos adecuados.",
+    "fr": "Plus qu'une simple recherche de fournisseur. Connecter les bonnes ressources.",
+    "ja": "サプライヤーを探す以上のこと。適切なリソースを繋ぐ。",
+    "ko": "공급업체를 찾는 것을 넘어서. 적합한 자원을 연결합니다.",
+    "ar": "أكثر من مجرد العثور على مورد. ربط الموارد المناسبة."
+  },
+  "Working with China's manufacturing industry offers access to a wide range of equipment, technologies, and engineering capabilities. However, identifying the right suppliers and coordinating different parts of an industrial project can be challenging.": {
+    "zh": "与中国的制造业合作提供了广泛的设备、技术和工程能力。然而，确定合适的供应商和协调工业项目的不同部分可能具有挑战性。",
+    "es": "Trabajar con la industria manufacturera china ofrece acceso a una amplia gama de equipos, tecnologías y capacidades de ingeniería. Sin embargo, identificar a los proveedores adecuados y coordinar las diferentes partes de un proyecto industrial puede ser un desafío.",
+    "fr": "Travailler avec l'industrie manufacturière chinoise offre un accès à un large éventail d'équipements, de technologies et de capacités d'ingénierie. Cependant, l'identification des bons fournisseurs et la coordination des différentes parties d'un projet industriel peuvent être difficiles.",
+    "ja": "中国の製造業と協力することで、幅広い設備、技術、エンジニアリング能力にアクセスできます。しかし、適切なサプライヤーを特定し、産業プロジェクトのさまざまな部分を調整することは容易ではありません。",
+    "ko": "중국의 제조업과 협력하면 다양한 장비, 기술, 엔지니어링 역량을 활용할 수 있습니다. 그러나 적합한 공급업체를 식별하고 산업 프로젝트의 여러 부분을 조율하는 것은 어려울 수 있습니다.",
+    "ar": "العمل مع صناعة التصنيع الصينية يوفر إمكانية الوصول إلى مجموعة واسعة من المعدات والتقنيات وقدرات الهندسة. ومع ذلك، يمكن أن يكون تحديد الموردين المناسبين وتنسيق الأجزاء المختلفة لمشروع صناعي أمرًا صعبًا."
+  },
+  "13ASRS helps make that process more structured and manageable.": {
+    "zh": "13ASRS 有助于使该过程更加结构化和可控。",
+    "es": "13ASRS ayuda a hacer que ese proceso sea más estructurado y manejable.",
+    "fr": "13ASRS aide à rendre ce processus plus structuré et gérable.",
+    "ja": "13ASRSはそのプロセスをより体系的で管理しやすくするのに役立ちます。",
+    "ko": "13ASRS는 프로세스를 더욱 체계적이고 관리하기 쉽게 만들어줍니다.",
+    "ar": "تساعد 13ASRS على جعل تلك العملية أكثر تنظيمًا وقابلية للإدارة."
+  },
+  "Access to China's Manufacturing Resources": {
+    "zh": "获取中国制造业资源",
+    "es": "Acceso a los recursos de fabricación de China",
+    "fr": "Accès aux ressources manufacturières de la Chine",
+    "ja": "中国の製造リソースへのアクセス",
+    "ko": "중국의 제조 자원 접근",
+    "ar": "الوصول إلى موارد التصنيع في الصين"
+  },
+  "Connect with relevant equipment manufacturers, suppliers, and engineering resources across China's industrial ecosystem.": {
+    "zh": "与中国工业生态系统中的相关设备制造商、供应商和工程资源建立联系。",
+    "es": "Conéctese con fabricantes de equipos relevantes, proveedores y recursos de ingeniería en todo el ecosistema industrial de China.",
+    "fr": "Établir des liens avec les fabricants d'équipements, les fournisseurs et les ressources d'ingénierie pertinents à travers l'écosystème industriel chinois.",
+    "ja": "中国の産業エコシステム全体の関連機器メーカー、サプライヤー、エンジニアリングリソースと連携する。",
+    "ko": "중국의 산업 생태계 전반에 걸쳐 관련 장비 제조업체, 공급업체 및 엔지니어링 자원을 연결합니다.",
+    "ar": "تواصل مع مصنعي المعدات ذات الصلة، الموردين، وموارد الهندسة عبر النظام البيئي الصناعي الصيني."
+  },
+  "Equipment and Technical Understanding": {
+    "zh": "设备与技术理解",
+    "es": "Entendimiento de Equipos y Tecnología",
+    "fr": "Équipement et compréhension technique",
+    "ja": "機器と技術の理解",
+    "ko": "장비 및 기술 이해",
+    "ar": "فهم المعدات والتقنيات"
+  },
+  "We focus on understanding equipment applications, technical requirements, and the practical needs behind each project.": {
+    "zh": "我们专注于了解每个项目背后的设备应用、技术要求和实际需求。",
+    "es": "Nos enfocamos en comprender las aplicaciones de los equipos, los requisitos técnicos y las necesidades prácticas detrás de cada proyecto.",
+    "fr": "Nous nous concentrons sur la compréhension des applications d'équipement, des exigences techniques et des besoins pratiques derrière chaque projet.",
+    "ja": "私たちは、各プロジェクトの機器の用途、技術的要件、および実際のニーズを理解することに重点を置いています。",
+    "ko": "우리는 각 프로젝트의 장비 응용, 기술 요구 사항 및 실질적인 요구 사항을 이해하는 데 중점을 둡니다.",
+    "ar": "نركز على فهم تطبيقات المعدات والمتطلبات الفنية والاحتياجات العملية وراء كل مشروع."
+  },
+  "Cross-Industry Experience": {
+    "zh": "跨行业经验",
+    "es": "Experiencia en múltiples industrias",
+    "fr": "Expérience dans plusieurs industries",
+    "ja": "業界を超えた経験",
+    "ko": "다양한 산업 분야 경험",
+    "ar": "خبرة عبر الصناعات"
+  },
+  "Our business covers industrial machinery, warehouse automation, production equipment, packaging systems, and factory automation.": {
+    "zh": "我们的业务涵盖工业机械、仓库自动化、生产设备、包装系统和工厂自动化。",
+    "es": "Nuestro negocio abarca maquinaria industrial, automatización de almacenes, equipo de producción, sistemas de embalaje y automatización de fábrica.",
+    "fr": "Notre activité couvre les machines industrielles, l'automatisation des entrepôts, les équipements de production, les systèmes d'emballage et l'automatisation des usines.",
+    "ja": "当社の事業分野は、産業機械、倉庫オートメーション、生産設備、包装システム、工場オートメーションなど幅広くカバーしています。",
+    "ko": "당사의 사업 분야는 산업 기계, 창고 자동화, 생산 장비, 포장 시스템 및 공장 자동화입니다.",
+    "ar": "يشمل نشاطنا التجاري الآلات الصناعية، وأتمتة المستودعات، ومعدات الإنتاج، وأنظمة التعبئة، وأتمتة المصانع."
+  },
+  "Flexible Project Coordination": {
+    "zh": "灵活的项目协调",
+    "es": "Coordinación flexible de proyectos",
+    "fr": "Coordination de projet flexible",
+    "ja": "柔軟なプロジェクト調整",
+    "ko": "유연한 프로젝트 조정",
+    "ar": "تنسيق مشروع مرن"
+  },
+  "Whether the requirement involves a single machine or multiple systems, we coordinate resources and support according to the actual project scope.": {
+    "zh": "无论需求涉及单台设备还是多系统，我们都根据实际项目范围协调资源并提供支持。",
+    "es": "Ya sea que el requisito implique una sola máquina o múltiples sistemas, coordinamos recursos y soporte de acuerdo con el alcance real del proyecto.",
+    "fr": "Que l'exigence concerne une seule machine ou plusieurs systèmes, nous coordonnons les ressources et le soutien en fonction du périmètre réel du projet.",
+    "ja": "お客様の要件が単一の機械のみか、複数のシステムを必要とする場合でも、実際のプロジェクト範囲に応じてリソースとサポートを調整し、対応いたします。",
+    "ko": "요구 사항이 단일 기계 또는 여러 시스템을 포함하는지 여부에 관계없이 실제 프로젝트 범위에 따라 자원을 조정하고 지원을 제공합니다.",
+    "ar": "سواء كانت المتطلبات تتضمن آلة واحدة أو أنظمة متعددة، نقوم بتنسيق الموارد والدعم وفقًا لنطاق المشروع الفعلي."
+  },
+  "Practical, Application-Oriented Solutions": {
+    "zh": "实用、面向应用的解决方案",
+    "es": "Soluciones prácticas y orientadas a aplicaciones",
+    "fr": "Solutions pratiques et orientées applications",
+    "ja": "実用的なアプリケーション志向のソリューション",
+    "ko": "실용적이고 응용 중심의 솔루션",
+    "ar": "حلول عملية وتطبيقية المنحى"
+  },
+  "We focus on equipment suitability, system compatibility, operational requirements, and realistic implementation.": {
+    "zh": "我们专注于设备适用性、系统兼容性、运营需求和现实可行性实施。",
+    "es": "Nos enfocamos en la idoneidad del equipo, la compatibilidad del sistema, los requisitos operativos y la implementación realista.",
+    "fr": "Nous nous concentrons sur l'adéquation des équipements, la compatibilité des systèmes, les exigences opérationnelles et la mise en œuvre réaliste.",
+    "ja": "機器の適合性、システムの互換性、運用要件、現実的な導入に重点を置いています。",
+    "ko": "우리는 장비의 적합성, 시스템 호환성, 작동 요구 사항 및 현실적인 구현에 중점을 둡니다.",
+    "ar": "نركز على ملاءمة المعدات، توافق النظام، الاحتياجات التشغيلية، والتنفيذ الواقعي."
+  },
+  "Communication Between Global Buyers and Chinese Suppliers": {
+    "zh": "全球买家与中国供应商之间的沟通",
+    "es": "Comunicación entre compradores globales y proveedores chinos",
+    "fr": "Communication entre les acheteurs mondiaux et les fournisseurs chinois",
+    "ja": "グローバルバイヤーと中国のサプライヤー間のコミュニケーション",
+    "ko": "글로벌 구매자와 중국 공급업체 간의 커뮤니케이션",
+    "ar": "التواصل بين المشترين العالميين والموردين الصينيين"
+  },
+  "We help bridge differences in technical communication, supplier coordination, and project follow-up.": {
+    "zh": "我们帮助弥合技术沟通、供应商协调和项目跟进方面的差异。",
+    "es": "Ayudamos a salvar las diferencias en la comunicación técnica, la coordinación con proveedores y el seguimiento de proyectos.",
+    "fr": "Nous aidons à combler les différences dans la communication technique, la coordination des fournisseurs et le suivi des projets.",
+    "ja": "当社は、技術コミュニケーション、サプライヤーとの調整、プロジェクトのフォローアップにおけるギャップを埋めるお手伝いをします。",
+    "ko": "우리는 기술 커뮤니케이션, 공급업체 조율 및 프로젝트 사후 관리의 차이 해소에 도움을 드립니다.",
+    "ar": "نساعد في سد الفجوات في التواصل الفني، وتنسيق الموردين، ومتابعة المشاريع."
+  },
+  "Our Working Process": {
+    "zh": "我们的工作流程",
+    "es": "Nuestro Proceso de Trabajo",
+    "fr": "Notre processus de travail",
+    "ja": "当社の作業プロセス",
+    "ko": "우리의 작업 프로세스",
+    "ar": "عملية العمل الخاصة بنا"
+  },
+  "From Your Requirements to a Practical Industrial Solution": {
+    "zh": "从您的需求到实用的工业解决方案",
+    "es": "De sus requisitos a una solución industrial práctica",
+    "fr": "De vos exigences à une solution industrielle pratique",
+    "ja": "お客様の要件から実用的な産業ソリューションへ",
+    "ko": "고객의 요구사항에서 실제 산업 현장에 적용 가능한 솔루션까지",
+    "ar": "من متطلباتك إلى حل صناعي عملي"
+  },
+  "Every project is different. Our working process is designed to clarify requirements, identify suitable resources, and establish a practical path toward implementation.": {
+    "zh": "每个项目都有所不同。我们的合作流程旨在澄清需求、确定合适的资源，并建立一条切实可行的实施路径。",
+    "es": "Cada proyecto es diferente. Nuestro proceso de trabajo está diseñado para aclarar los requisitos, identificar los recursos adecuados y establecer un camino práctico hacia la implementación.",
+    "fr": "Chaque projet est unique. Notre processus de travail est conçu pour clarifier les exigences, identifier les ressources appropriées et établir un chemin pratique vers la mise en œuvre.",
+    "ja": "すべてのプロジェクトは異なります。当社の作業プロセスは、要件を明確にし、適切なリソースを特定し、実装に向けた実用的な道筋を確立するように設計されています。",
+    "ko": "모든 프로젝트는 고유합니다. 당사의 작업 프로세스는 요구 사항을 명확히 하고, 적합한 자원을 식별하고, 구현을 위한 실용적인 경로를 구축하도록 설계되었습니다.",
+    "ar": "كل مشروع مختلف. عملية العمل لدينا مصممة لتوضيح المتطلبات، تحديد الموارد المناسبة، وإنشاء مسار عملي نحو التنفيذ."
+  },
+  "Requirement Discussion": {
+    "zh": "需求讨论",
+    "es": "Discusión de requisitos",
+    "fr": "Discussion des exigences",
+    "ja": "要件検討",
+    "ko": "요구 사항 논의",
+    "ar": "مناقشة المتطلبات"
+  },
+  "Understand your business objectives, equipment requirements, production processes, and project expectations.": {
+    "zh": "了解您的业务目标、设备需求、生产流程和项目期望。",
+    "es": "Entienda sus objetivos comerciales, requisitos de equipo, procesos de producción y expectativas del proyecto.",
+    "fr": "Comprenez vos objectifs commerciaux, les exigences en matière d'équipement, les processus de production et les attentes du projet.",
+    "ja": "お客様の事業目標、設備要件、生産プロセス、プロジェクトへの期待を理解します。",
+    "ko": "고객사의 비즈니스 목표, 장비 요구 사항, 생산 공정 및 프로젝트 기대치를 이해합니다.",
+    "ar": "فهم أهدافك التجارية، ومتطلبات المعدات، وعمليات الإنتاج، وتوقعات المشروع."
+  },
+  "Solution & Resource Assessment": {
+    "zh": "解决方案与资源评估",
+    "es": "Evaluación de Soluciones y Recursos",
+    "fr": "Évaluation de la solution et des ressources",
+    "ja": "ソリューション＆リソース評価",
+    "ko": "솔루션 및 자원 평가",
+    "ar": "تقييم الحلول والموارد"
+  },
+  "Evaluate potential equipment options, technical approaches, manufacturing resources, and project requirements.": {
+    "zh": "评估潜在的设备选项、技术方法、制造资源和项目需求。",
+    "es": "Evalúe las opciones de equipo potenciales, enfoques técnicos, recursos de fabricación y requisitos del proyecto.",
+    "fr": "Évaluer les options d'équipement potentielles, les approches techniques, les ressources de fabrication et les exigences du projet.",
+    "ja": "潜在的な機器のオプション、技術的アプローチ、製造リソース、およびプロジェクト要件を評価する。",
+    "ko": "잠재적인 장비 옵션, 기술적 접근 방식, 제조 자원 및 프로젝트 요구 사항을 평가합니다.",
+    "ar": "تقييم خيارات المعدات المحتملة والنهج الفنية والموارد التصنيعية ومتطلبات المشروع."
+  },
+  "Technical & Commercial Coordination": {
+    "zh": "技术与商务协调",
+    "es": "Coordinación Técnica y Comercial",
+    "fr": "Coordination technique et commerciale",
+    "ja": "技術および商業調整",
+    "ko": "기술 및 상업 조정",
+    "ar": "تنسيق تقني وتجاري"
+  },
+  "Coordinate technical discussions, equipment specifications, quotations, supplier communication, and project scope.": {
+    "zh": "协调技术讨论、设备规格、报价、供应商沟通和项目范围。",
+    "es": "Coordinar discusiones técnicas, especificaciones de equipo, cotizaciones, comunicación con proveedores y alcance del proyecto.",
+    "fr": "Coordonner les discussions techniques, les spécifications des équipements, les devis, la communication avec les fournisseurs et le périmètre du projet.",
+    "ja": "技術的な議論の調整、機器の仕様、見積もり、サプライヤーとの連絡、およびプロジェクト範囲の調整を行います。",
+    "ko": "기술 토론 조정, 장비 사양, 견적, 공급업체 커뮤니케이션, 프로젝트 범위 관리",
+    "ar": "تنسيق المناقشات الفنية ومواصفات المعدات وعروض الأسعار والتواصل مع الموردين ونطاق المشروع."
+  },
+  "Manufacturing & Project Follow-Up": {
+    "zh": "制造及项目跟进",
+    "es": "Seguimiento de Fabricación y Proyecto",
+    "fr": "Suivi de la fabrication et des projets",
+    "ja": "製造 & プロジェクトフォローアップ",
+    "ko": "제조 및 프로젝트 사후관리",
+    "ar": "التصنيع ومتابعة المشاريع"
+  },
+  "Support manufacturing coordination, progress communication, quality-related follow-up, and other agreed project activities.": {
+    "zh": "支持制造协调、进度沟通、质量相关跟进及其他双方约定的项目活动。",
+    "es": "Apoyar la coordinación de la fabricación, la comunicación del progreso, el seguimiento relacionado con la calidad y otras actividades del proyecto acordadas.",
+    "fr": "Soutenir la coordination de la fabrication, la communication sur les progrès, le suivi lié à la qualité et d'autres activités de projet convenues.",
+    "ja": "製造の調整、進捗状況の連絡、品質関連のフォローアップ、その他合意されたプロジェクト活動をサポートする。",
+    "ko": "제조 조정 지원, 진행 상황 소통, 품질 관련 사후 관리 및 기타 합의된 프로젝트 활동을 지원합니다.",
+    "ar": "دعم تنسيق التصنيع، والتواصل بشأن التقدم، ومتابعة الأنشطة المتعلقة بالجودة، والأنشطة الأخرى المتفق عليها في المشروع."
+  },
+  "Installation & Implementation Support": {
+    "zh": "安装与实施支持",
+    "es": "Soporte de instalación e implementación",
+    "fr": "Support d'installation et de mise en œuvre",
+    "ja": "設置・実装サポート",
+    "ko": "설치 및 구현 지원",
+    "ar": "دعم التركيب والتنفيذ"
+  },
+  "Coordinate installation, commissioning, handover, and follow-up support where included in the project scope.": {
+    "zh": "在项目范围内协调安装、调试、移交和后续支持。",
+    "es": "Coordinar la instalación, puesta en marcha, entrega y soporte de seguimiento donde se incluye en el alcance del proyecto.",
+    "fr": "Coordonner l'installation, la mise en service, la passation et le suivi de support lorsque cela est inclus dans le périmètre du projet.",
+    "ja": "プロジェクトスコープに含まれる場合、設置、試運転、引渡し、およびフォローアップサポートの調整を行う。",
+    "ko": "프로젝트 범위에 포함된 경우 설치 조정, 시운전, 인수인계 및 사후 지원 작업을 수행합니다.",
+    "ar": "تنسيق التركيب، والتكليف، وتسليم المشروع، ودعم المتابعة حيثما تم تضمينه في نطاق المشروع."
+  },
+  "Let's Discuss Your Requirements": {
+    "zh": "让我们讨论您的需求",
+    "es": "Hablemos de sus requisitos",
+    "fr": "Discutons de vos exigences",
+    "ja": "要件についてお話ししましょう",
+    "ko": "귀하의 요구 사항에 대해 논의해 봅시다",
+    "ar": "دعونا نناقش متطلباتك"
+  },
+  "What Are You Planning to Build, Upgrade, or Automate?": {
+    "zh": "您计划建设、升级或自动化什么？",
+    "es": "¿Qué Está Planeando Construir, Mejorar o Automatizar?",
+    "fr": "Qu'est-ce que vous prévoyez de construire, de mettre à niveau ou d'automatiser ?",
+    "ja": "どのようなものを建設し、アップグレードし、または自動化する予定ですか？",
+    "ko": "어떤 시설을 구축, 업그레이드 또는 자동화하시길 원하시나요?",
+    "ar": "ماذا تخطط لبناءه أو تحديثه أو أتمتته؟"
+  },
+  "Whether you are looking for industrial machinery, upgrading an existing production line, planning a warehouse automation system, or developing a larger manufacturing project, we are ready to discuss your requirements and explore suitable solutions from China.": {
+    "zh": "无论您是寻找工业机械、升级现有生产线、规划仓库自动化系统，还是开展更大的制造项目，我们都准备好讨论您的需求，并探索来自中国的合适解决方案。",
+    "es": "Sea que esté buscando maquinaria industrial, mejorando una línea de producción existente, planificando un sistema de automatización de almacén o desarrollando un proyecto de fabricación más grande, estamos listos para discutir sus requisitos y explorar soluciones adecuadas desde China.",
+    "fr": "Que vous cherchiez des machines industrielles, la mise à niveau d'une ligne de production existante, la planification d'un système d'automatisation d'entrepôt ou le développement d'un projet de fabrication plus vaste, nous sommes prêts à discuter de vos besoins et à explorer des solutions adaptées en provenance de Chine.",
+    "ja": "工業機械の導入、既存の生産ラインのアップグレード、倉庫オートメーションシステムの計画、または大規模な製造プロジェクトの開発など、どのようなニーズにも対応できる体制を整えております。中国での適切なソリューションについてご相談ください。",
+    "ko": "산업 기계를 찾고 있거나, 기존 생산 라인을 업그레이드하거나, 창고 자동화 시스템을 계획하거나, 대규모 제조 프로젝트를 개발하는 경우, 당사는 귀사의 요구 사항을 논의하고 중국에서 적합한 솔루션을 탐색할 준비가 되어 있습니다.",
+    "ar": "سواء كنت تبحث عن الآلات الصناعية، أو ترقية خط إنتاج موجود، أو تخطط لنظام أتمتة في المستودعات، أو تطوير مشروع تصنيع أكبر، فنحن مستعدون لمناقشة متطلباتك واستكشاف حلول مناسبة من الصين."
+  },
+  "Tell us about your application, technical requirements, or project objectives. Our team will help identify the next practical steps.": {
+    "zh": "请告诉我们关于您的应用、技术要求或项目目标。我们的团队将帮助确定下一个实际步骤。",
+    "es": "Cuéntenos sobre su aplicación, requisitos técnicos u objetivos del proyecto. Nuestro equipo ayudará a identificar los próximos pasos prácticos.",
+    "fr": "Décrivez-nous votre application, vos exigences techniques ou vos objectifs de projet. Notre équipe vous aidera à identifier les prochaines étapes pratiques.",
+    "ja": "お客様のアプリケーション、技術要件、またはプロジェクト目標についてお聞かせください。当社のチームが、次の実用的なステップを特定するためにサポートいたします。",
+    "ko": "귀사의 애플리케이션, 기술 요구 사항 또는 프로젝트 목표에 대해 알려주십시오. 저희 팀은 다음으로 진행할 실질적인 단계를 식별하는 데 도움을 드릴 것입니다.",
+    "ar": "أخبرونا عن تطبيقكم ومتطلباتكم الفنية أو أهداف مشروعكم. سيقوم فريقنا بمساعدتكم في تحديد الخطوات العملية التالية."
+  },
+  "Contact Our Team": {
+    "zh": "联系我们的团队",
+    "es": "Contáctenos",
+    "fr": "Contactez notre équipe",
+    "ja": "当社チームにお問い合わせください",
+    "ko": "문의하기",
+    "ar": "اتصل بفريقنا"
+  },
+  "Industrial Automation, Equipment & Project Integration": {
+    "zh": "工业自动化、设备及项目集成",
+    "es": "Automatización industrial, equipo e integración de proyectos",
+    "fr": "Automatisation industrielle, équipement et intégration de projet",
+    "ja": "産業オートメーション、機器およびプロジェクト統合",
+    "ko": "산업 자동화, 장비 및 프로젝트 통합",
+    "ar": "الأتمتة الصناعية، المعدات وتكامل المشاريع"
+  },
+  "Connecting Global Manufacturers with China's Industrial Solutions.": {
+    "zh": "连接全球制造商与中国的工业解决方案。",
+    "es": "Conectando a fabricantes globales con soluciones industriales de China.",
+    "fr": "Raccorder les fabricants mondiaux aux solutions industrielles chinoises.",
+    "ja": "世界のメーカーと中国の産業ソリューションをつなげる。",
+    "ko": "글로벌 제조업체와 중국의 산업 솔루션 연결.",
+    "ar": "ربط الشركات المصنعة العالمية بحلول الصين الصناعية."
+  },
+  "Company": {
+    "zh": "公司",
+    "es": "Compañía",
+    "fr": "Entreprise",
+    "ja": "会社",
+    "ko": "회사",
+    "ar": "شركة"
+  },
+  "About Us": {
+    "zh": "关于我们",
+    "es": "Acerca de nosotros",
+    "fr": "À propos de nous",
+    "ja": "当社について",
+    "ko": "회사 소개",
+    "ar": "عنّا"
+  },
+  "Contact Us": {
+    "zh": "联系我们",
+    "es": "Contáctenos",
+    "fr": "Nous contacter",
+    "ja": "お問い合わせ",
+    "ko": "문의하기",
+    "ar": "اتصل بنا"
+  },
+  "High-bay AS/RS aisles with pallet racking and stacker crane storage for bagged chemical products": {
+    "zh": "高架 AS/RS 巷道，配托盘货架和堆垛机，用于存储袋装化工产品",
+    "es": "Pasillos de AS/RS de gran altura con estanterías para paletas y almacenamiento con grúa apiladora para productos químicos en bolsas",
+    "fr": "Allées de stockage ASRS en hauteur avec racks de palettes et stockage par grue empileuse pour produits chimiques en sacs",
+    "ja": "パレットラックとスタッカークレーンによる袋詰め化学製品保管用の高層AS/RS通路",
+    "ko": "팔레트 랙과 스태커 크레인 저장으로 구성된 고층 AS/RS 통로, 포대 화학제품 보관용",
+    "ar": "ممرات عالية الارتفاع لـ AS/RS مع رفوف البليت و تخزين الرافعة الجسرية للمنتجات الكيميائية المعبأة في الأكياس"
+  },
+  "Automated pharmaceutical warehouse with ASRS racking, stacker cranes and mobile robots": {
+    "zh": "自动化药品仓库，采用ASRS货架、堆垛机和移动机器人",
+    "es": "Almacén farmacéutico automatizado con estanterías ASRS, grúas apiladoras y robots móviles",
+    "fr": "Entrepôt pharmaceutique automatisé avec racks ASRS, portiques empileurs et robots mobiles",
+    "ja": "自動化された医薬品倉庫で、ASRSラック、スタッカークレーン、移動ロボットを採用",
+    "ko": "자동화된 의약품 창고로서 ASRS 랙킹, 스택커 크레인 및 모바일 로봇을 갖추고 있습니다.",
+    "ar": "مستودع أدوية أوتوماتيكي مع رفوف ASRS، رافعات تكديس وروبوتات متنقلة"
+  },
+  "Mobile robot transporting a carrier frame inside a factory logistics hall": {
+    "zh": "在工厂物流大厅内运输载具框架的移动机器人",
+    "es": "Robot móvil que transporta un marco portador dentro de un almacén de logística de fábrica",
+    "fr": "Robot mobile transportant un cadre porteur à l'intérieur d'une halle de logistique d'usine",
+    "ja": "工場の物流ホール内でキャリアフレームを運搬する移動ロボット",
+    "ko": "공장 물류 센터 내에서 캐리어 프레임을 운반하는 모바일 로봇",
+    "ar": "روبوت متنقل ينقل إطار حامل داخل قاعة لوجستيات المصنع"
+  },
+  "Kraft paper valve bag production line with printing, tubing and bottom pasting stations": {
+    "zh": "牛皮纸阀口袋生产线，含印刷、制筒和糊底工位",
+    "es": "Línea de producción de bolsas de válvula de papel kraft con estaciones de impresión, tubulación y pegado inferior",
+    "fr": "Ligne de production de sacs à valve en papier kraft avec stations d'impression, de tubage et de collage du fond",
+    "ja": "クラフト紙バルブバッグ製造ライン（印刷、チューブ加工、底部貼付ステーション付）",
+    "ko": "크래프트지 밸브 백 생산 라인 (인쇄, 튜브 형성, 바닥 붙이기 스테이션 포함)",
+    "ar": "خط إنتاج كيس صمام الورق المقوى مع محطات الطباعة والتشكيل واللصق في الأسفل"
+  },
+  "04 / Engineering & Project Integration": {
+    "zh": "04 / 工程与项目集成",
+    "es": "04 / Ingeniería e Integración de Proyectos",
+    "fr": "04 / Ingénierie et intégration de projet",
+    "ja": "04 / エンジニアリング & プロジェクト統合",
+    "ko": "04 / 엔지니어링 및 프로젝트 통합",
+    "ar": "04 / الهندسة ودمج المشاريع"
+  },
+  "Keywords": {
+    "zh": "关键词",
+    "es": "Palabras clave",
+    "fr": "Mots-clés",
+    "ja": "キーワード",
+    "ko": "키워드",
+    "ar": "كلمات مفتاحية"
+  },
+  "Warehouse & logistics": {
+    "zh": "仓库与物流",
+    "es": "Almacén y logística",
+    "fr": "Entrepôt & logistique",
+    "ja": "倉庫・物流",
+    "ko": "창고 및 물류",
+    "ar": "المستودعات والخدمات اللوجستية"
+  },
+  "All articles": {
+    "zh": "所有文章",
+    "es": "Todos los artículos",
+    "fr": "Tous les articles",
+    "ja": "すべての記事",
+    "ko": "모든 기사",
+    "ar": "جميع المقالات"
+  },
+  "Automated Warehouses (ASRS)": {
+    "zh": "自动化仓库（ASRS）",
+    "es": "Almacenes Automatizados (ASRS)",
+    "fr": "Entrepôts automatisés (ASRS)",
+    "ja": "自動倉庫（ASRS）",
+    "ko": "자동 창고 (ASRS)",
+    "ar": "المستودعات الآلية (ASRS)"
+  },
+  "Goods-to-Person & Bin Picking": {
+    "zh": "货物到人与料箱拣选",
+    "es": "Goods-to-Person y picking de cajas",
+    "fr": "Goods-to-Person et picking en bac",
+    "ja": "ピッキング・トゥ・パーソン・ビンピッキング",
+    "ko": "굿즈 투 퍼슨 및 빈 피킹",
+    "ar": "من البضائع إلى الشخص واختيار الصناديق"
+  },
+  "Cold Chain & Pharma Storage": {
+    "zh": "冷链及医药存储",
+    "es": "Almacenamiento de cadena de frío y farmacéutica",
+    "fr": "Stockage de la chaîne du froid et des produits pharmaceutiques",
+    "ja": "コールドチェーン & ファーマストレージ",
+    "ko": "콜드 체인 및 제약 저장",
+    "ar": "تخزين سلسلة التبريد والصيدلانية"
+  },
+  "Chemical & Hazardous Storage": {
+    "zh": "化学品及危险品存储",
+    "es": "Almacenamiento de productos químicos y peligrosos",
+    "fr": "Stockage de produits chimiques et dangereux",
+    "ja": "化学品および危険物保管",
+    "ko": "화학 및 유해 물질 보관",
+    "ar": "تخزين المواد الكيميائية والخطرة"
+  },
+  "Mobile Robots (AGV / AMR / RGV)": {
+    "zh": "移动机器人（AGV / AMR / RGV）",
+    "es": "Robots Móviles (AGV / AMR / RGV)",
+    "fr": "Robots Mobiles (AGV / AMR / RGV)",
+    "ja": "モバイルロボット（AGV / AMR / RGV）",
+    "ko": "모바일 로봇 (AGV / AMR / RGV)",
+    "ar": "الروبوتات المتنقلة (AGV / AMR / RGV)"
+  },
+  "Warehouse Software (WMS / WCS)": {
+    "zh": "仓库软件（WMS / WCS）",
+    "es": "Software de almacén (WMS / WCS)",
+    "fr": "Logiciel d'entrepôt (WMS / WCS)",
+    "ja": "倉庫ソフトウェア（WMS / WCS）",
+    "ko": "창고 소프트웨어 (WMS / WCS)",
+    "ar": "برنامج إدارة المستودعات (WMS / WCS)"
+  },
+  "Production lines": {
+    "zh": "生产线",
+    "es": "Líneas de producción",
+    "fr": "Lignes de production",
+    "ja": "生産ライン",
+    "ko": "생산 라인",
+    "ar": "خطوط الإنتاج"
+  },
+  "Laser Cutting & Metal Processing": {
+    "zh": "激光切割与金属加工",
+    "es": "Corte láser y procesamiento de metales",
+    "fr": "Découpe au laser et traitement des métaux",
+    "ja": "レーザー切断 & 金属加工",
+    "ko": "레이저 절단 및 금속 가공",
+    "ar": "قطع بالليزر وتجهيز المعادن"
+  },
+  "Packaging Lines & Bag Making": {
+    "zh": "包装生产线与制袋",
+    "es": "Líneas de Envasado y Fabricación de Bolsas",
+    "fr": "Lignes de conditionnement et fabrication de sacs",
+    "ja": "包装ライン・袋製造",
+    "ko": "포장 라인 및 백 메이킹",
+    "ar": "خطوط التعبئة وتصنيع الأكياس"
+  },
+  "Electronics & Semiconductor": {
+    "zh": "电子与半导体",
+    "es": "Electrónica y semiconductores",
+    "fr": "Électronique et semi-conducteurs",
+    "ja": "電子機器・半導体",
+    "ko": "전자 및 반도체",
+    "ar": "الإلكترونيات وأشباه الموصلات"
+  },
+  "Beverage Filling & Bottling": {
+    "zh": "饮料灌装及瓶装",
+    "es": "Llenado y embotellado de bebidas",
+    "fr": "Remplissage et embouteillage de boissons",
+    "ja": "飲料充填・瓶詰め",
+    "ko": "음료 충전 및 병입",
+    "ar": "ملء وتعبئة المشروبات"
+  },
+  "Food Processing & Fermentation": {
+    "zh": "食品加工与发酵",
+    "es": "Procesamiento de Alimentos & Fermentación",
+    "fr": "Transformation alimentaire & Fermentation",
+    "ja": "食品加工・発酵",
+    "ko": "식품 가공 및 발효",
+    "ar": "تجهيز الأغذية والتخمير"
+  },
+  "Coating & Printing Lines": {
+    "zh": "涂布及印刷生产线",
+    "es": "Líneas de recubrimiento e impresión",
+    "fr": "Lignes de revêtement et d'impression",
+    "ja": "塗布・印刷ライン",
+    "ko": "코팅 및 인쇄 라인",
+    "ar": "خطوط الطلاء والطباعة"
+  },
+  "Battery & New Energy": {
+    "zh": "电池及新能源",
+    "es": "Batería y nueva energía",
+    "fr": "Batterie & Nouvelle Énergie",
+    "ja": "バッテリー & 新エネルギー",
+    "ko": "배터리 및 신에너지",
+    "ar": "الطاقة البطارية والطاقة الجديدة"
+  },
+  "Motor & Transformer Assembly": {
+    "zh": "电机及变压器装配",
+    "es": "Conjunto de motor y transformador",
+    "fr": "Assemblage moteur & transformateur",
+    "ja": "モーター・トランス組立",
+    "ko": "모터 및 변압기 조립",
+    "ar": "تجميع المحرك والمحول"
+  },
+  "Aluminum Extrusion": {
+    "zh": "铝型材挤出",
+    "es": "Extrusión de aluminio",
+    "fr": "Extrusion d'aluminium",
+    "ja": "アルミニウム押出",
+    "ko": "알루미늄 압출",
+    "ar": "بثق الألومنيوم"
+  },
+  "Paper Cup Production": {
+    "zh": "纸杯生产",
+    "es": "Producción de Tazas de Papel",
+    "fr": "Production de gobelets en papier",
+    "ja": "紙コップ製造",
+    "ko": "종이컵 생산",
+    "ar": "إنتاج الأكواب الورقية"
   }
 }

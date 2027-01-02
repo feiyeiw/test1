@@ -6,29 +6,343 @@ const PAGE_MODULE_SNAPSHOT = {
   "pages": {
     "home": [
       {
-        "id": "home-hero",
-        "type": "hero",
-        "label": "Hero / Home intro",
-        "eyebrow": "13ASRS Industrial Automation",
-        "title": "Industrial Automation Solutions for Warehouses and Factories",
-        "text": "Warehouse automation, smart factory systems, packaging technologies, and industrial manufacturing solutions designed to improve efficiency, productivity, and operational performance.",
         "anchor": "",
         "theme": "",
         "grid": "",
         "variant": "page-hero",
         "image": "",
         "youtubeUrl": "",
-        "ctaText": "",
-        "ctaHref": "",
-        "items": []
+        "ctaText": "Discuss Your Project",
+        "ctaHref": "/contact",
+        "items": [],
+        "id": "home-hero",
+        "type": "hero",
+        "label": "Hero / Home intro",
+        "eyebrow": "Industrial Automation & Manufacturing Solutions from China",
+        "title": "Connecting Global Manufacturers with China's Industrial Solutions",
+        "text": "From individual machines and production equipment to integrated automation systems and factory projects, we help businesses identify the right solutions, connect with qualified Chinese manufacturers and engineering resources, and coordinate project implementation.",
+        "secondaryCtaText": "Explore Our Solutions",
+        "secondaryCtaHref": "/solutions",
+        "highlights": [
+          {
+            "title": "Industrial Equipment",
+            "href": "/solutions#machinery"
+          },
+          {
+            "title": "Automation Systems",
+            "href": "/solutions#asrs"
+          },
+          {
+            "title": "Manufacturing Solutions",
+            "href": "/solutions#factory"
+          },
+          {
+            "title": "Project Integration",
+            "href": "/solutions#integration"
+          }
+        ]
       },
       {
-        "id": "home-core-solutions",
+        "anchor": "",
+        "theme": "soft",
+        "grid": "two",
+        "variant": "",
+        "image": "",
+        "youtubeUrl": "",
+        "ctaText": "",
+        "ctaHref": "",
+        "items": [
+          {
+            "id": "home-business-machinery",
+            "title": "Industrial Machinery & Equipment",
+            "text": "Machinery and production equipment for manufacturing, processing, packaging, printing, and material handling applications.",
+            "href": "/solutions#machinery",
+            "image": "",
+            "alt": "",
+            "bullets": [
+              "Industrial processing machinery",
+              "Packaging and filling equipment",
+              "Printing and converting machinery",
+              "CNC and industrial processing equipment",
+              "Material handling equipment"
+            ],
+            "buttonText": "Explore Industrial Machinery"
+          },
+          {
+            "id": "home-business-automation",
+            "title": "Automation Systems & Smart Warehousing",
+            "text": "Integrated automation solutions designed to improve material flow, storage efficiency, production operations, and warehouse management.",
+            "href": "/solutions#asrs",
+            "image": "",
+            "alt": "",
+            "bullets": [
+              "Automated Storage and Retrieval Systems (AS/RS)",
+              "Shuttle and stacker crane systems",
+              "Conveyor and sorting systems",
+              "AGV and AMR material handling",
+              "Warehouse Management Systems (WMS) and Warehouse Control Systems (WCS)"
+            ],
+            "buttonText": "Explore Automation Systems"
+          },
+          {
+            "id": "home-business-factory",
+            "title": "Production Lines & Factory Automation",
+            "text": "Production equipment and automation systems that help manufacturers improve productivity, process consistency, and operational efficiency.",
+            "href": "/solutions#factory",
+            "image": "",
+            "alt": "",
+            "bullets": [
+              "Automated production lines",
+              "Robotic automation",
+              "Packaging and assembly lines",
+              "Process automation",
+              "Multi-machine production systems"
+            ],
+            "buttonText": "Explore Factory Automation"
+          },
+          {
+            "id": "home-business-integration",
+            "title": "Engineering & Project Integration",
+            "text": "Support for manufacturers who need more than individual equipment, connecting different suppliers, technologies, and engineering resources into a coordinated project.",
+            "href": "/solutions#integration",
+            "image": "",
+            "alt": "",
+            "bullets": [
+              "Manufacturing process and requirement analysis",
+              "Equipment selection and technical coordination",
+              "Automation solution development",
+              "Supplier and engineering resource coordination",
+              "Installation, commissioning, and project support"
+            ],
+            "buttonText": "Explore Project Integration"
+          }
+        ],
+        "id": "home-business",
         "type": "cards",
-        "label": "Core Solutions",
-        "eyebrow": "Core Solutions",
-        "title": "Automation technologies designed to solve real warehouse, production, and material handling challenges.",
-        "text": "Explore integrated solutions across warehousing, manufacturing, packaging, and industrial processing.",
+        "label": "What We Do",
+        "eyebrow": "Our Business",
+        "title": "Industrial Equipment and Automation Solutions for Real Manufacturing Needs",
+        "text": "Every manufacturing operation has different requirements. Whether you need a single machine, an upgraded production line, a warehouse automation system, or support for a larger factory project, we help connect your requirements with practical equipment and engineering solutions from China."
+      },
+      {
+        "anchor": "",
+        "theme": "dark",
+        "grid": "two",
+        "variant": "",
+        "image": "",
+        "youtubeUrl": "",
+        "ctaText": "",
+        "ctaHref": "",
+        "items": [
+          {
+            "id": "home-capability-requirements",
+            "title": "Understand Your Requirements",
+            "text": "We start by understanding your production goals, technical requirements, operating conditions, and project constraints.",
+            "href": "",
+            "image": "",
+            "alt": ""
+          },
+          {
+            "id": "home-capability-technology",
+            "title": "Identify Equipment & Technology",
+            "text": "We help evaluate suitable equipment, technologies, configurations, and potential manufacturing partners.",
+            "href": "",
+            "image": "",
+            "alt": ""
+          },
+          {
+            "id": "home-capability-resources",
+            "title": "Connect Manufacturing & Engineering Resources",
+            "text": "We coordinate with relevant Chinese manufacturers, equipment suppliers, and engineering teams according to project requirements.",
+            "href": "",
+            "image": "",
+            "alt": ""
+          },
+          {
+            "id": "home-capability-implementation",
+            "title": "Coordinate Project Implementation",
+            "text": "For projects within the agreed scope, we support technical communication, manufacturing coordination, installation, commissioning, and project follow-up.",
+            "href": "",
+            "image": "",
+            "alt": ""
+          },
+          {
+            "id": "home-capability-operations",
+            "title": "Support Long-Term Operations",
+            "text": "We help coordinate technical support, spare parts, equipment improvements, and follow-up requirements through relevant partners.",
+            "href": "",
+            "image": "",
+            "alt": "",
+            "wide": true
+          }
+        ],
+        "id": "home-capabilities",
+        "type": "cards",
+        "label": "Our Capabilities",
+        "eyebrow": "What We Bring to Your Project",
+        "title": "From Equipment Sourcing to Integrated Project Solutions",
+        "text": "Finding a machine is only one part of an industrial project. The right equipment, technical compatibility, supplier capabilities, engineering coordination, and implementation planning all matter.\n\n13ASRS helps bridge the gap between global manufacturing requirements and China's industrial supply chain."
+      },
+      {
+        "anchor": "",
+        "theme": "soft",
+        "grid": "four",
+        "variant": "",
+        "image": "",
+        "youtubeUrl": "",
+        "ctaText": "Explore All Industries",
+        "ctaHref": "/industries",
+        "items": [
+          {
+            "id": "home-industry-logistics",
+            "title": "Logistics & Warehousing",
+            "text": "AS/RS, automated material handling, sorting, conveying, and warehouse management systems.",
+            "href": "/industries#ecommerce",
+            "image": "",
+            "alt": "",
+            "buttonText": "Explore applications"
+          },
+          {
+            "id": "home-industry-food",
+            "title": "Food & Beverage",
+            "text": "Processing machinery, filling and packaging equipment, production lines, and warehouse automation.",
+            "href": "/industries#food",
+            "image": "",
+            "alt": "",
+            "buttonText": "Explore applications"
+          },
+          {
+            "id": "home-industry-packaging",
+            "title": "Packaging & Printing",
+            "text": "Printing machinery, flexible packaging equipment, bag-making systems, converting lines, and automated material handling.",
+            "href": "/industries#packaging",
+            "image": "",
+            "alt": "",
+            "buttonText": "Explore applications"
+          },
+          {
+            "id": "home-industry-automotive",
+            "title": "Automotive & Auto Parts",
+            "text": "Production automation, material handling systems, automated storage, assembly solutions, and factory logistics.",
+            "href": "/industries#automotive",
+            "image": "",
+            "alt": "",
+            "buttonText": "Explore applications"
+          },
+          {
+            "id": "home-industry-pharma",
+            "title": "Pharmaceutical & Chemical",
+            "text": "Automated storage, material handling, packaging equipment, and production-related automation.",
+            "href": "/industries#pharmaceutical",
+            "image": "",
+            "alt": "",
+            "buttonText": "Explore applications"
+          },
+          {
+            "id": "home-industry-electronics",
+            "title": "Electronics & Electrical Manufacturing",
+            "text": "Production equipment, assembly automation, component handling, and intelligent factory solutions.",
+            "href": "/industries#electronics",
+            "image": "",
+            "alt": "",
+            "buttonText": "Explore applications"
+          },
+          {
+            "id": "home-industry-general",
+            "title": "General Manufacturing",
+            "text": "Industrial machinery, factory upgrades, production line automation, and integrated manufacturing solutions.",
+            "href": "/industries#manufacturing",
+            "image": "",
+            "alt": "",
+            "buttonText": "Explore applications"
+          }
+        ],
+        "id": "home-industries",
+        "type": "cards",
+        "label": "Industries We Support",
+        "eyebrow": "Industry Applications",
+        "title": "Solutions Across Different Manufacturing Industries",
+        "text": "We work across a broad range of industrial applications, connecting equipment and automation technologies with the specific needs of different industries."
+      },
+      {
+        "anchor": "",
+        "theme": "dark",
+        "grid": "two",
+        "variant": "",
+        "image": "",
+        "youtubeUrl": "",
+        "ctaText": "Explore All Projects",
+        "ctaHref": "/case-studies",
+        "items": [
+          {
+            "id": "home-project-chemical",
+            "title": "Automated Storage System for Chemical Industry",
+            "text": "An automated warehouse solution designed around high-density storage, material handling, and warehouse operation requirements.",
+            "href": "/case/chemical-pallet-asrs-unmanned-forklift-rgv-stacker-crane-case/",
+            "image": "/images/uploads/chemical-high-bay-stacker-racks.jpg",
+            "alt": "High-bay AS/RS aisles with pallet racking and stacker crane storage for bagged chemical products",
+            "listLabel": "Key Technologies:",
+            "bullets": [
+              "High-bay stacker crane AS/RS",
+              "Unmanned forklift and RGV transfer",
+              "Warehouse scheduling and control"
+            ],
+            "buttonText": "View Project"
+          },
+          {
+            "id": "home-project-pharma",
+            "title": "Automated Storage for Pharmaceutical Products",
+            "text": "An automated storage application integrating stacker crane technology and warehouse management for controlled material flow and storage operations.",
+            "href": "/blog/pharmaceutical-warehouse-automation-with-asrs-ensuring-99-9-inventory-accuracy-and-full-traceability/",
+            "image": "/images/uploads/pharma-asrs-warehouse-photo.jpg",
+            "alt": "Automated pharmaceutical warehouse with ASRS racking, stacker cranes and mobile robots",
+            "listLabel": "Key Technologies:",
+            "bullets": [
+              "Stacker crane AS/RS",
+              "Warehouse Management System",
+              "Automated storage and retrieval"
+            ],
+            "buttonText": "View Application"
+          },
+          {
+            "id": "home-project-factory",
+            "title": "Automated Material Handling for Smart Factories",
+            "text": "An integrated material flow application connecting production areas and automated handling equipment.",
+            "href": "/case/stationery-factory-smart-warehouse-upgrade-amr-robot-sorting/",
+            "image": "/images/uploads/stationery-amr-cart-transport.jpg",
+            "alt": "Mobile robot transporting a carrier frame inside a factory logistics hall",
+            "listLabel": "Key Technologies:",
+            "bullets": [
+              "AGV / AMR material handling",
+              "Automated transportation",
+              "Production logistics coordination"
+            ],
+            "buttonText": "View Project"
+          },
+          {
+            "id": "home-project-packaging",
+            "title": "Industrial Packaging & Production Equipment",
+            "text": "Machinery and production equipment for industrial packaging applications, including printing, bag making, and converting processes.",
+            "href": "/case/complete-kraft-paper-valve-bag-making-production-line-printing-tubing-bottom-pasting/",
+            "image": "/images/uploads/kraft-paper-valve-bag-line-photo.jpg",
+            "alt": "Kraft paper valve bag production line with printing, tubing and bottom pasting stations",
+            "listLabel": "Key Technologies:",
+            "bullets": [
+              "Printing machinery",
+              "Bag-making equipment",
+              "Packaging production lines"
+            ],
+            "buttonText": "View Application"
+          }
+        ],
+        "id": "home-projects",
+        "type": "cards",
+        "label": "Project Experience",
+        "eyebrow": "Selected Projects & Applications",
+        "title": "Engineering Solutions for Different Industrial Applications",
+        "text": "Explore selected projects and equipment applications covering automated warehousing, material handling, production automation, and industrial machinery."
+      },
+      {
         "anchor": "",
         "theme": "soft",
         "grid": "three",
@@ -39,80 +353,62 @@ const PAGE_MODULE_SNAPSHOT = {
         "ctaHref": "",
         "items": [
           {
-            "id": "home-core-asrs",
-            "title": "ASRS & Smart Warehouse Solutions",
-            "text": "Shuttle ASRS, stacker crane, miniload, cold storage, conveyors, WMS/WES, and AGV logistics.",
-            "href": "/case-studies?solution=asrs#caseGrid",
+            "id": "home-why-resources",
+            "title": "Access to China's Manufacturing Resources",
+            "text": "Connect with relevant equipment manufacturers, suppliers, and engineering resources across China's industrial ecosystem.",
+            "href": "",
             "image": "",
             "alt": ""
           },
           {
-            "id": "home-core-factory",
-            "title": "Smart Factory Automation",
-            "text": "Automated production lines, robotic automation, intelligent material handling, factory upgrades, and multi-machine systems.",
-            "href": "/case-studies?industry=manufacturing-industrial&solution=conveyor-transport#caseGrid",
+            "id": "home-why-understanding",
+            "title": "Equipment and Technical Understanding",
+            "text": "We focus on understanding equipment applications, technical requirements, and the practical needs behind each project.",
+            "href": "",
             "image": "",
             "alt": ""
           },
           {
-            "id": "home-core-machinery",
-            "title": "Industrial Machinery Solutions",
-            "text": "Printing, packaging, filling, film blowing, bag making, laser equipment, and supporting manufacturing systems.",
-            "href": "/case-studies?industry=manufacturing-industrial#caseGrid",
+            "id": "home-why-experience",
+            "title": "Cross-Industry Experience",
+            "text": "Our business covers industrial machinery, warehouse automation, production equipment, packaging systems, and factory automation.",
+            "href": "",
+            "image": "",
+            "alt": ""
+          },
+          {
+            "id": "home-why-flexible",
+            "title": "Flexible Project Coordination",
+            "text": "Whether the requirement involves a single machine or multiple systems, we coordinate resources and support according to the actual project scope.",
+            "href": "",
+            "image": "",
+            "alt": ""
+          },
+          {
+            "id": "home-why-practical",
+            "title": "Practical, Application-Oriented Solutions",
+            "text": "We focus on equipment suitability, system compatibility, operational requirements, and realistic implementation.",
+            "href": "",
+            "image": "",
+            "alt": ""
+          },
+          {
+            "id": "home-why-communication",
+            "title": "Communication Between Global Buyers and Chinese Suppliers",
+            "text": "We help bridge differences in technical communication, supplier coordination, and project follow-up.",
+            "href": "",
             "image": "",
             "alt": ""
           }
-        ]
+        ],
+        "id": "home-why",
+        "type": "cards",
+        "label": "Why 13ASRS",
+        "eyebrow": "Your Industrial Solutions Partner in China",
+        "title": "More Than Finding a Supplier. Connecting the Right Resources.",
+        "text": "Working with China's manufacturing industry offers access to a wide range of equipment, technologies, and engineering capabilities. However, identifying the right suppliers and coordinating different parts of an industrial project can be challenging.\n\n13ASRS helps make that process more structured and manageable."
       },
       {
-        "id": "home-featured-cases",
-        "type": "cards",
-        "label": "Featured Case Studies",
-        "eyebrow": "Featured Case Studies",
-        "title": "Real Projects. Practical Solutions.",
-        "text": "Explore how manufacturers and logistics operators improve storage capacity, production efficiency, and operational performance through automation technologies.",
-        "anchor": "",
-        "theme": "soft",
-        "grid": "three",
-        "variant": "",
-        "image": "",
-        "youtubeUrl": "",
-        "ctaText": "",
-        "ctaHref": "",
-        "items": [
-          {
-            "id": "home-case-chemical",
-            "title": "Shuttle ASRS Warehouse for Chemical Industry",
-            "text": "Height: 18m\nCapacity: +300%\nThroughput: +60%\nLabor: Reduced",
-            "href": "/case-studies?industry=chemical-petrochemical&solution=asrs#caseGrid",
-            "image": "",
-            "alt": ""
-          },
-          {
-            "id": "home-case-pharma",
-            "title": "Stacker Crane ASRS for Pharmaceutical Storage",
-            "text": "System: Crane ASRS\nTraceability: WMS\nQuality: Controlled\nOperation: 24/7",
-            "href": "/case-studies?industry=pharmaceutical-biotech&solution=asrs#caseGrid",
-            "image": "",
-            "alt": ""
-          },
-          {
-            "id": "home-case-agv",
-            "title": "AGV Logistics for Smart Factory Material Flow",
-            "text": "AGV: Multi-route\nLine Feed: Automated\nSafety: Improved\nHandling: Reduced",
-            "href": "/case-studies?industry=manufacturing-industrial&solution=conveyor-transport#caseGrid",
-            "image": "",
-            "alt": ""
-          }
-        ]
-      },
-      {
-        "id": "home-process",
-        "type": "cards",
-        "label": "Why Automation Projects Succeed",
-        "eyebrow": "Why Automation Projects Succeed",
-        "title": "Project success depends on planning, integration, delivery, reliability, and handover.",
-        "text": "13ASRS focuses on practical automation systems that can be planned, integrated, commissioned, and operated with long-term stability.",
         "anchor": "",
         "theme": "dark",
         "grid": "",
@@ -123,129 +419,84 @@ const PAGE_MODULE_SNAPSHOT = {
         "ctaHref": "",
         "items": [
           {
-            "id": "home-process-design",
-            "title": "Engineering Design",
-            "text": "Practical system planning and layout optimization.",
+            "id": "home-process-requirements",
+            "title": "Requirement Discussion",
+            "text": "Understand your business objectives, equipment requirements, production processes, and project expectations.",
             "href": "",
             "image": "",
             "alt": ""
           },
           {
-            "id": "home-process-integration",
-            "title": "Technology Integration",
-            "text": "Equipment, software, and controls working together.",
+            "id": "home-process-assessment",
+            "title": "Solution & Resource Assessment",
+            "text": "Evaluate potential equipment options, technical approaches, manufacturing resources, and project requirements.",
             "href": "",
             "image": "",
             "alt": ""
           },
           {
-            "id": "home-process-delivery",
-            "title": "Project Delivery",
-            "text": "Installation, commissioning, and acceptance support.",
+            "id": "home-process-coordination",
+            "title": "Technical & Commercial Coordination",
+            "text": "Coordinate technical discussions, equipment specifications, quotations, supplier communication, and project scope.",
             "href": "",
             "image": "",
             "alt": ""
           },
           {
-            "id": "home-process-reliability",
-            "title": "Operational Reliability",
-            "text": "Designed for long-term performance and scalability.",
+            "id": "home-process-followup",
+            "title": "Manufacturing & Project Follow-Up",
+            "text": "Support manufacturing coordination, progress communication, quality-related follow-up, and other agreed project activities.",
             "href": "",
             "image": "",
             "alt": ""
           },
           {
-            "id": "home-process-transfer",
-            "title": "Knowledge Transfer",
-            "text": "Training and operational handover.",
+            "id": "home-process-installation",
+            "title": "Installation & Implementation Support",
+            "text": "Coordinate installation, commissioning, handover, and follow-up support where included in the project scope.",
             "href": "",
             "image": "",
             "alt": ""
           }
-        ]
-      },
-      {
-        "id": "home-proof",
+        ],
+        "id": "home-process",
         "type": "cards",
-        "label": "Why Choose 13ASRS",
-        "eyebrow": "Why Choose 13ASRS",
-        "title": "Why Companies Work With 13ASRS",
-        "text": "",
-        "anchor": "",
-        "theme": "dark",
-        "grid": "",
-        "variant": "proof-list",
-        "image": "",
-        "youtubeUrl": "",
-        "ctaText": "",
-        "ctaHref": "",
-        "items": [
-          {
-            "id": "home-proof-1",
-            "title": "Real Project Experience",
-            "text": "",
-            "href": "",
-            "image": "",
-            "alt": ""
-          },
-          {
-            "id": "home-proof-2",
-            "title": "Engineering Integration",
-            "text": "",
-            "href": "",
-            "image": "",
-            "alt": ""
-          },
-          {
-            "id": "home-proof-3",
-            "title": "Global Manufacturing Resources",
-            "text": "",
-            "href": "",
-            "image": "",
-            "alt": ""
-          },
-          {
-            "id": "home-proof-4",
-            "title": "Warehouse & Factory Automation Expertise",
-            "text": "",
-            "href": "",
-            "image": "",
-            "alt": ""
-          },
-          {
-            "id": "home-proof-5",
-            "title": "Practical Automation Solutions",
-            "text": "",
-            "href": "",
-            "image": "",
-            "alt": ""
-          },
-          {
-            "id": "home-proof-6",
-            "title": "Long-Term Project Support",
-            "text": "",
-            "href": "",
-            "image": "",
-            "alt": ""
-          }
-        ]
+        "label": "How We Work",
+        "eyebrow": "Our Working Process",
+        "title": "From Your Requirements to a Practical Industrial Solution",
+        "text": "Every project is different. Our working process is designed to clarify requirements, identify suitable resources, and establish a practical path toward implementation."
       },
       {
-        "id": "home-cta",
-        "type": "cta",
-        "label": "Business Challenge CTA",
-        "eyebrow": "Business Challenge",
-        "title": "Start with Your Business Challenge",
-        "text": "Whether you're planning a warehouse upgrade, factory automation project, packaging production line, or manufacturing expansion, we can help you explore practical solutions and relevant project references.",
         "anchor": "",
         "theme": "",
         "grid": "",
-        "variant": "",
+        "variant": "final-cta",
         "image": "",
         "youtubeUrl": "",
         "ctaText": "Discuss Your Project",
-        "ctaHref": "contact.html",
-        "items": []
+        "ctaHref": "/contact#contactInquiryForm",
+        "items": [],
+        "id": "home-final-cta",
+        "type": "cta",
+        "label": "Final CTA",
+        "eyebrow": "Let's Discuss Your Requirements",
+        "title": "What Are You Planning to Build, Upgrade, or Automate?",
+        "text": "Whether you are looking for industrial machinery, upgrading an existing production line, planning a warehouse automation system, or developing a larger manufacturing project, we are ready to discuss your requirements and explore suitable solutions from China.\n\nTell us about your application, technical requirements, or project objectives. Our team will help identify the next practical steps.",
+        "secondaryCtaText": "Contact Our Team",
+        "secondaryCtaHref": "/contact",
+        "contactLinks": [
+          {
+            "label": "Email",
+            "value": "pjm@13asrs.com",
+            "href": "mailto:pjm@13asrs.com"
+          },
+          {
+            "label": "WhatsApp",
+            "value": "+86 13519014301",
+            "href": "https://wa.me/8613519014301",
+            "external": true
+          }
+        ]
       }
     ],
     "solutions": [
@@ -262,9 +513,11 @@ const PAGE_MODULE_SNAPSHOT = {
         "variant": "page-hero",
         "image": "",
         "youtubeUrl": "",
-        "ctaText": "",
-        "ctaHref": "",
-        "items": []
+        "ctaText": "Discuss Your Requirements",
+        "ctaHref": "/contact",
+        "items": [],
+        "secondaryCtaText": "See Related Projects",
+        "secondaryCtaHref": "/case-studies"
       },
       {
         "id": "solutions-asrs",
@@ -453,6 +706,64 @@ const PAGE_MODULE_SNAPSHOT = {
         ]
       },
       {
+        "anchor": "integration",
+        "theme": "dark",
+        "grid": "",
+        "variant": "proof-list",
+        "image": "",
+        "youtubeUrl": "",
+        "ctaText": "",
+        "ctaHref": "",
+        "items": [
+          {
+            "id": "solutions-integration-analysis",
+            "title": "Manufacturing process and requirement analysis",
+            "text": "",
+            "href": "",
+            "image": "",
+            "alt": ""
+          },
+          {
+            "id": "solutions-integration-selection",
+            "title": "Equipment selection and technical coordination",
+            "text": "",
+            "href": "",
+            "image": "",
+            "alt": ""
+          },
+          {
+            "id": "solutions-integration-development",
+            "title": "Automation solution development",
+            "text": "",
+            "href": "",
+            "image": "",
+            "alt": ""
+          },
+          {
+            "id": "solutions-integration-suppliers",
+            "title": "Supplier and engineering resource coordination",
+            "text": "",
+            "href": "",
+            "image": "",
+            "alt": ""
+          },
+          {
+            "id": "solutions-integration-installation",
+            "title": "Installation, commissioning, and project support",
+            "text": "",
+            "href": "",
+            "image": "",
+            "alt": ""
+          }
+        ],
+        "id": "solutions-integration",
+        "type": "cards",
+        "label": "Engineering & Project Integration",
+        "eyebrow": "04 / Engineering & Project Integration",
+        "title": "Engineering & Project Integration",
+        "text": "Support for manufacturers who need more than individual equipment, connecting different suppliers, technologies, and engineering resources into a coordinated project."
+      },
+      {
         "id": "solutions-proof",
         "type": "cards",
         "label": "Why Choose 13ASRS",
@@ -532,7 +843,7 @@ const PAGE_MODULE_SNAPSHOT = {
         "image": "",
         "youtubeUrl": "",
         "ctaText": "Discuss Your Project",
-        "ctaHref": "contact.html",
+        "ctaHref": "/contact",
         "items": []
       }
     ],
