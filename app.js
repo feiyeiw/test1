@@ -212,7 +212,9 @@ function initPagePrefetch() {
 
 // DOMContentLoaded coordinator
 document.addEventListener('DOMContentLoaded', async function() {
-    const savedLang = localStorage.getItem('siteLanguage') || 'en';
+    // Static language pages are decided by the URL (i18n.js exposes __pageLanguage);
+    // every other page follows the remembered preference.
+    const savedLang = window.__pageLanguage || localStorage.getItem('siteLanguage') || 'en';
     document.querySelectorAll('#lang-select').forEach(function(el) {
         el.value = savedLang;
     });

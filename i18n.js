@@ -257,11 +257,20 @@ function staticLanguageHref(lang) {
 }
 
 const URL_LANGUAGE = getUrlLanguage();
-const IS_STATIC_LANGUAGE_PAGE = Boolean(URL_LANGUAGE);
+// Every main page ships a static version per language, English included. On those
+// pages the URL decides the language, so a remembered preference must never
+// re-translate them - that is what made "switch to English" look broken.
+const HAS_STATIC_LANGUAGE_PAGE = hasStaticLanguagePage(getBasePath());
+const IS_STATIC_LANGUAGE_PAGE = Boolean(URL_LANGUAGE) || HAS_STATIC_LANGUAGE_PAGE;
 if (URL_LANGUAGE) {
     currentLanguage = URL_LANGUAGE;
     try { localStorage.setItem(LANGUAGE_KEY, URL_LANGUAGE); } catch (e) {}
+} else if (HAS_STATIC_LANGUAGE_PAGE) {
+    currentLanguage = 'en';
 }
+// Other scripts (app.js) must follow the URL on static language pages too.
+// null means "no static version here, follow the remembered preference".
+window.__pageLanguage = IS_STATIC_LANGUAGE_PAGE ? (URL_LANGUAGE || 'en') : null;
 
 const PREWARM_URL = '/translations-runtime.json';
 let PREWARM_MAP = {};       // lang -> Map(en -> translated)
@@ -362,6 +371,10 @@ function getCurrentPageKey() {
     return htmlToJsonKey[filename.toLowerCase()] || null;
 }
 
+// site-upgrade.js declares its own global getCurrentPageKey() and loads after this
+// file, so keep a private reference for the dictionary loader below.
+const getTranslationPageKey = getCurrentPageKey;
+
 function loadTranslationFile(fileName) {
     if (TRANSLATION_CACHE[fileName]) return Promise.resolve(TRANSLATION_CACHE[fileName]);
     const safeFileName = String(fileName || '').trim();
@@ -387,7 +400,7 @@ async function loadTranslations() {
         if (commonData) {
             for (const lang of SUPPORTED_LANGS) mergeTranslationDict(lang, 'common', commonData);
         }
-        const pageKey = getCurrentPageKey();
+        const pageKey = getTranslationPageKey();
         if (pageKey) {
             const pageFile = `translations-${pageKey}.json`;
             const pageData = await loadTranslationFile(pageFile);
@@ -908,6 +921,8 @@ async function switchLanguage(lang) {
 
     // Main pages exist as static language URLs: navigate instead of translating.
     if (hasStaticLanguagePage(getBasePath())) {
+        // Remember the explicit choice so pages without a static language version follow it.
+        try { localStorage.setItem(LANGUAGE_KEY, lang); } catch (e) {}
         if (lang === URL_LANGUAGE || (lang === 'en' && !URL_LANGUAGE)) return;
         window.location.href = staticLanguageHref(lang);
         return;
@@ -955,12 +970,13 @@ function translateRuntimeAttribute(text, lang) {
 function applyRuntimeTranslations(root) {
     // Called by site-upgrade.js and app.js after dynamic DOM updates.
     // Keep synchronous semantics for immediate cached translations, then async for the rest.
-    if (IS_STATIC_LANGUAGE_PAGE) return;
-    try {
-        collectAndApplyCached(currentLanguage);
-        scheduleIncrementalTranslation();
-    } catch (e) {
-        // Never break page rendering due to translation issues
+    if (!IS_STATIC_LANGUAGE_PAGE) {
+        try {
+            collectAndApplyCached(currentLanguage);
+            scheduleIncrementalTranslation();
+        } catch (e) {
+            // Never break page rendering due to translation issues
+        }
     }
     if (typeof window.__refreshActiveNav === 'function') {
         try {
