@@ -59,6 +59,7 @@ const EXTRA_STRINGS = [
   'Next',
   'Get a Quote',
   'Send Your Project Brief',
+  'Menu',
 ];
 
 const LANGUAGE_NAMES = new Set(['English', 'Chinese', 'Spanish', 'French', 'Japanese', 'Korean', 'Arabic']);
@@ -78,8 +79,14 @@ function normalize(value) {
   return String(value || '').replace(/\s+/g, ' ').trim();
 }
 
+function stripSkippedRegions(html) {
+  // Elements marked data-i18n-skip="true" are English-only by design (card keywords,
+  // long-tail lines, article titles and summaries on listing pages).
+  return html.replace(/<([a-z0-9]+)\b[^>]*\bdata-i18n-skip=(["'])true\2[^>]*>[\s\S]*?<\/\1>/gi, ' ');
+}
+
 function extractVisibleStrings(html) {
-  const withoutScripts = html
+  const withoutScripts = stripSkippedRegions(html)
     .replace(/<script[\s\S]*?<\/script>/gi, ' ')
     .replace(/<style[\s\S]*?<\/style>/gi, ' ');
   const text = decodeEntities(withoutScripts.replace(/<[^>]+>/g, '\n'));

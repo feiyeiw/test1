@@ -11,6 +11,9 @@ const BLOG_PAGE_SIZE = 24;
 const SITE_ORIGIN = 'https://13asrs.com';
 
 const CARD_SIZES = '(max-width: 640px) 92vw, (max-width: 1024px) 46vw, 390px';
+const ROW_SIZES = '(max-width: 640px) 132px, (max-width: 1023px) 320px, 391px';
+const CARD_KEYWORDS_PATH = path.join(ROOT, 'content', 'static-posts', 'card-keywords.json');
+const CATEGORY_PAGE_SIZE = 24;
 const FEATURED_SIZES = '(max-width: 900px) 92vw, 620px';
 const SLIDER_SIZES = '(max-width: 640px) 92vw, 520px';
 
@@ -64,6 +67,60 @@ function readImageManifest() {
 }
 
 const IMAGE_MANIFEST = readImageManifest();
+
+function readCardKeywords() {
+  if (!fs.existsSync(CARD_KEYWORDS_PATH)) return {};
+  try {
+    return JSON.parse(fs.readFileSync(CARD_KEYWORDS_PATH, 'utf8'));
+  } catch (error) {
+    console.warn(`Could not read card keywords: ${error.message}`);
+    return {};
+  }
+}
+
+const CARD_KEYWORDS = readCardKeywords();
+
+function getCardKeywords(item) {
+  const entry = CARD_KEYWORDS[item.urlSlug] || CARD_KEYWORDS[item.id] || {};
+  return {
+    keywords: Array.isArray(entry.keywords) ? entry.keywords.filter(Boolean) : [],
+    longTail: Array.isArray(entry.longTail) ? entry.longTail.filter(Boolean) : [],
+  };
+}
+
+function slugify(value) {
+  return String(value || '')
+    .toLowerCase()
+    .replace(/&/g, ' and ')
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '');
+}
+
+function categorySlugOf(item) {
+  return item.blogCategory || slugify(item.blogCategoryLabel || item.category || '');
+}
+
+function categoryHrefOf(item) {
+  const slug = categorySlugOf(item);
+  return slug ? `/blog/category/${slug}/` : '';
+}
+
+function yearMonth(value) {
+  const match = /^(\d{4})-(\d{2})/.exec(String(value || ''));
+  return match ? `${match[1]}-${match[2]}` : '';
+}
+
+function renderKeywordChips(keywords, limit = 3) {
+  const list = keywords.slice(0, limit);
+  if (!list.length) return '';
+  return `<ul class="card-keywords" data-i18n-skip="true" aria-label="Keywords">${list.map(value => `<li>${escapeHtml(value)}</li>`).join('')}</ul>`;
+}
+
+function renderLongTail(longTail, limit = 2) {
+  const list = longTail.slice(0, limit);
+  if (!list.length) return '';
+  return `<p class="card-longtail" data-i18n-skip="true">${list.map(escapeHtml).join(' &middot; ')}</p>`;
+}
 
 function getOutputPath(item) {
   const contentType = item.contentType === 'case' ? 'case' : 'blog';
@@ -156,14 +213,23 @@ function renderMedia(className, item, options = {}) {
 function renderBlogCard(item) {
   const href = escapeHtml(getHref(item));
   const title = escapeHtml(item.title || 'Automation Article');
+  const { keywords, longTail } = getCardKeywords(item);
+  const categoryLabel = item.blogCategoryLabel || item.category || 'Blog';
+  const categoryHref = categoryHrefOf(item);
+  const month = yearMonth(item.date);
+  const categoryMarkup = categoryHref
+    ? `<a class="blog-row-category" href="${categoryHref}">${escapeHtml(categoryLabel)}</a>`
+    : `<span class="blog-row-category">${escapeHtml(categoryLabel)}</span>`;
+
   return `
-                    <article class="blog-index-card" data-static-post-id="${escapeHtml(item.id)}">
-                        ${renderMedia('blog-index-media', item)}
-                        <div class="blog-index-body">
-                            <div class="blog-card-meta"><span>${escapeHtml(item.blogCategoryLabel || item.category || item.solutionLabel || 'Blog')}</span><span>${escapeHtml(item.date || '')}</span></div>
-                            <h3><a href="${href}">${title}</a></h3>
-                            <p>${escapeHtml(excerpt(item))}</p>
-                            <a href="${href}" class="text-link">Read article</a>
+                    <article class="blog-index-card blog-row-card" data-static-post-id="${escapeHtml(item.id)}" data-category="${escapeHtml(categorySlugOf(item))}">
+                        ${renderMedia('blog-row-media', item, { sizes: ROW_SIZES })}
+                        <div class="blog-row-body">
+                            <div class="blog-row-meta">${month ? `<time class="blog-row-date" datetime="${escapeHtml(item.date)}">${month}</time>` : ''}${categoryMarkup}</div>
+                            ${renderKeywordChips(keywords)}
+                            ${renderLongTail(longTail)}
+                            <h3><a href="${href}" data-i18n-skip="true">${title}</a></h3>
+                            <p class="blog-row-excerpt"><span data-i18n-skip="true">${escapeHtml(excerpt(item, 260))}</span></p>
                         </div>
                     </article>`;
 }
@@ -194,21 +260,23 @@ function renderEmptyBlogPanel() {
 
 function renderCaseCard(item) {
   const href = escapeHtml(getHref(item));
-  const title = escapeHtml(item.title || 'Automation Case Study');
-  const technologies = listValues(item.technology || item.technologies).slice(0, 4);
-  const technologyText = technologies.join(', ');
-  const resultText = listValues(item.results || item.result || item.metrics)[0] || '';
-  const action = item.youtubeUrl || item.videoUrl || item.projectVideo ? 'View case and video' : 'View complete case';
+  const rawTitle = item.title || 'Automation Case Study';
+  const title = escapeHtml(rawTitle);
+  const { keywords, longTail } = getCardKeywords(item);
+  const solutionLabel = item.solutionLabel || item.functionLabel || item.category || 'Automation project';
+  const industryLabel = item.industryLabel || item.industry || 'Industry';
+  const country = item.countryLabel || item.country || '';
+  const description = excerpt(item, Math.max(rawTitle.length - 3, 30));
+
   return `
-                    <article class="blog-index-card case-card-filter" data-case-id="${escapeHtml(item.id)}" data-function="${escapeHtml(item.functionCategory || item.function || '')}" data-industry="${escapeHtml(item.industry || '')}" data-solution="${escapeHtml(item.solution || '')}" data-application="${escapeHtml(item.application || '')}" data-technology="${escapeHtml(technologyText)}" data-country="${escapeHtml(item.countryLabel || item.country || '')}">
+                    <article class="blog-index-card case-card-filter" data-case-id="${escapeHtml(item.id)}" data-function="${escapeHtml(item.functionCategory || item.function || '')}" data-industry="${escapeHtml(item.industry || '')}" data-solution="${escapeHtml(item.solution || '')}" data-application="${escapeHtml(item.application || '')}" data-country="${escapeHtml(country)}">
                         ${renderMedia('blog-index-media', item)}
-                        <div class="blog-index-body">
-                            <div class="blog-card-meta"><span>${escapeHtml(item.countryLabel || item.country || item.solutionLabel || item.solution || 'Automation project')}</span><span>${escapeHtml(item.industryLabel || item.industry || 'Industry')}</span></div>
-                            <h3><a href="${href}">${title}</a></h3>
-                            <p>${escapeHtml(excerpt(item))}</p>
-                            <div class="blog-card-meta"><span>${escapeHtml(item.functionLabel || item.functionCategory || item.category || 'Automation Function')}</span><span>${escapeHtml(technologyText || 'Technology')}</span></div>
-${resultText ? `                            <p><strong>${escapeHtml(resultText)}</strong></p>` : ''}
-                            <a class="text-link" href="${href}">${action}</a>
+                        <div class="blog-index-body case-card-body">
+                            <h3><a href="${href}" data-i18n-skip="true">${title}</a></h3>
+                            <div class="blog-card-meta"><span>${escapeHtml(solutionLabel)}</span><span>${escapeHtml(industryLabel)}</span>${country ? `<span class="case-card-country">${escapeHtml(country)}</span>` : ''}</div>
+                            ${renderKeywordChips(keywords, 2)}
+                            ${renderLongTail(longTail)}
+                            <p class="case-card-excerpt"><span data-i18n-skip="true">${escapeHtml(description)}</span></p>
                         </div>
                     </article>`;
 }
@@ -252,10 +320,12 @@ function blogPageHref(pageNumber) {
   return pageNumber <= 1 ? '/blog' : `/blog/page/${pageNumber}/`;
 }
 
-function renderPagination({ pageNumber, totalPages, totalItems, pageStart, pageEnd, basePath }) {
+function renderPagination({ pageNumber, totalPages, totalItems, pageStart, pageEnd, basePath, hrefBuilder }) {
   if (totalPages <= 1) return '';
 
-  const pageHref = page => (basePath === 'blog' ? blogPageHref(page) : `/${basePath}?page=${page}`);
+  const pageHref = page => (typeof hrefBuilder === 'function'
+    ? hrefBuilder(page)
+    : (basePath === 'blog' ? blogPageHref(page) : `/${basePath}?page=${page}`));
   const numbers = [];
   for (let page = 1; page <= totalPages; page += 1) {
     const isCurrent = page === pageNumber;
@@ -300,6 +370,118 @@ function applyBlogPageHead(html, { pageNumber, totalPages }) {
     .replace(/<link rel="canonical" href="[^"]*">/i, `<link rel="canonical" href="${canonical}">${prevLink}${nextLink}`);
 }
 
+function collectBlogCategories(posts) {
+  const map = new Map();
+  for (const item of posts) {
+    const slug = categorySlugOf(item);
+    if (!slug) continue;
+    const label = item.blogCategoryLabel || item.category || slug;
+    const entry = map.get(slug) || { slug, label, count: 0 };
+    entry.count += 1;
+    map.set(slug, entry);
+  }
+  return [...map.values()].sort((a, b) => b.count - a.count || a.label.localeCompare(b.label));
+}
+
+function renderCategoryStrip(categories, activeSlug, totalCount) {
+  const chips = [
+    `<a class="category-chip${activeSlug ? '' : ' is-active'}" href="/blog">All articles<span class="category-chip-count">${totalCount}</span></a>`,
+    ...categories.map(entry => `<a class="category-chip${entry.slug === activeSlug ? ' is-active' : ''}" href="/blog/category/${entry.slug}/">${escapeHtml(entry.label)}<span class="category-chip-count">${entry.count}</span></a>`),
+  ];
+  return `<div class="category-strip blog-decision-categories" id="blogCategoryStrip">${chips.join('')}</div>`;
+}
+
+function applyCategoryPageHead(html, { label, slug, count, pageNumber, totalPages }) {
+  const suffix = pageNumber > 1 ? `page/${pageNumber}/` : '';
+  const canonical = `${SITE_ORIGIN}/blog/category/${slug}/${suffix}`;
+  const title = pageNumber > 1
+    ? `${label} Articles - Page ${pageNumber} of ${totalPages} | 13ASRS`
+    : `${label} Articles | 13ASRS Blog`;
+  const description = `Read ${count} ${label} articles from 13ASRS on warehouse automation, smart factory and industrial machinery projects.`;
+
+  return html
+    .replace(/<title>[\s\S]*?<\/title>/i, `<title>${escapeHtml(title)}</title>`)
+    .replace(/<meta name="description" content="[^"]*">/i, `<meta name="description" content="${escapeHtml(description)}">`)
+    .replace(/<meta property="og:title" content="[^"]*">/i, `<meta property="og:title" content="${escapeHtml(title)}">`)
+    .replace(/<meta property="og:description" content="[^"]*">/i, `<meta property="og:description" content="${escapeHtml(description)}">`)
+    .replace(/<meta property="og:url" content="[^"]*">/i, `<meta property="og:url" content="${canonical}">`)
+    .replace(/<meta name="twitter:title" content="[^"]*">/i, `<meta name="twitter:title" content="${escapeHtml(title)}">`)
+    .replace(/<meta name="twitter:description" content="[^"]*">/i, `<meta name="twitter:description" content="${escapeHtml(description)}">`)
+    .replace(/<link rel="canonical" href="[^"]*">/i, `<link rel="canonical" href="${canonical}">`);
+}
+
+function bakeBlogCategoryPages(posts) {
+  const blogPath = path.join(ROOT, 'blog.html');
+  const template = fs.readFileSync(blogPath, 'utf8');
+  const categories = collectBlogCategories(posts);
+  const categoryRoot = path.join(ROOT, 'blog', 'category');
+  let written = 0;
+
+  for (const category of categories) {
+    const items = posts.filter(item => categorySlugOf(item) === category.slug);
+    const totalPages = Math.max(1, Math.ceil(items.length / CATEGORY_PAGE_SIZE));
+
+    for (let pageNumber = 1; pageNumber <= totalPages; pageNumber += 1) {
+      const start = (pageNumber - 1) * CATEGORY_PAGE_SIZE;
+      const slice = items.slice(start, start + CATEGORY_PAGE_SIZE);
+      let html = template;
+
+      if (/<div\b[^>]*\bid=["']blogCategoryStrip["']/i.test(html)) {
+        html = replaceDivById(html, 'blogCategoryStrip', renderCategoryStrip(categories, category.slug, posts.length));
+      }
+
+      html = replaceDivById(html, 'blogFeaturedContainer', '');
+
+      html = replaceDivById(
+        html,
+        'blogListContainer',
+        `<div class="blog-index-grid blog-row-list" id="blogListContainer" data-static-post-ids="${escapeHtml(slice.map(item => item.id).join(','))}" data-page="${pageNumber}" data-total-pages="${totalPages}" data-category="${escapeHtml(category.slug)}">${slice.map(renderBlogCard).join('')}
+                </div>`
+      );
+
+      const paginationMarkup = renderPagination({
+        pageNumber,
+        totalPages,
+        totalItems: items.length,
+        pageStart: start + 1,
+        pageEnd: start + slice.length,
+        hrefBuilder: page => (page <= 1 ? `/blog/category/${category.slug}/` : `/blog/category/${category.slug}/page/${page}/`),
+      });
+
+      if (/<div\b[^>]*\bid=["']blogPagination["']/i.test(html)) {
+        html = replaceDivById(html, 'blogPagination', `<div id="blogPagination">${paginationMarkup}</div>`);
+      }
+
+      html = applyCategoryPageHead(html, {
+        label: category.label,
+        slug: category.slug,
+        count: items.length,
+        pageNumber,
+        totalPages,
+      });
+      html = html.replace('<h2>Latest Blog Posts</h2>', `<h2>${escapeHtml(category.label)} Articles</h2>`);
+
+      const dir = pageNumber === 1
+        ? path.join(categoryRoot, category.slug)
+        : path.join(categoryRoot, category.slug, 'page', String(pageNumber));
+      fs.mkdirSync(dir, { recursive: true });
+      fs.writeFileSync(path.join(dir, 'index.html'), toRootRelativeAssets(html), 'utf8');
+      written += 1;
+    }
+  }
+
+  if (fs.existsSync(categoryRoot)) {
+    const valid = new Set(categories.map(entry => entry.slug));
+    for (const entry of fs.readdirSync(categoryRoot, { withFileTypes: true })) {
+      if (entry.isDirectory() && !valid.has(entry.name)) {
+        fs.rmSync(path.join(categoryRoot, entry.name), { recursive: true, force: true });
+      }
+    }
+  }
+
+  return { categories: categories.length, pages: written };
+}
+
 function bakeBlogPage(posts) {
   const blogPath = path.join(ROOT, 'blog.html');
   const template = fs.readFileSync(blogPath, 'utf8');
@@ -325,9 +507,15 @@ function bakeBlogPage(posts) {
     });
   }
 
+  const categories = collectBlogCategories(posts);
+
   for (const page of pages) {
     const isFirstPage = page.pageNumber === 1;
     let html = template;
+
+    if (/<div\b[^>]*\bid=["']blogCategoryStrip["']/i.test(html)) {
+      html = replaceDivById(html, 'blogCategoryStrip', renderCategoryStrip(categories, '', posts.length));
+    }
 
     html = replaceDivById(
       html,
@@ -344,7 +532,7 @@ function bakeBlogPage(posts) {
     html = replaceDivById(
       html,
       'blogListContainer',
-      `<div class="blog-index-grid" id="blogListContainer" data-static-post-ids="${escapeHtml(page.gridItems.map(item => item.id).join(','))}" data-page="${page.pageNumber}" data-total-pages="${totalPages}">${gridMarkup}
+      `<div class="blog-index-grid blog-row-list" id="blogListContainer" data-static-post-ids="${escapeHtml(page.gridItems.map(item => item.id).join(','))}" data-page="${page.pageNumber}" data-total-pages="${totalPages}">${gridMarkup}
                 </div>`
     );
 
@@ -418,9 +606,10 @@ function main() {
   const cases = posts.filter(item => item.contentType === 'case');
   const skipHome = process.argv.includes('--skip-home');
   const blogStats = bakeBlogPage(blogs);
+  const categoryStats = bakeBlogCategoryPages(blogs);
   bakeCasePage(cases);
   if (!skipHome) bakeHomeLatestCases(cases);
-  console.log(`Baked ${blogs.length} local blog pages into ${blogStats.totalPages} paginated blog pages and ${cases.length} local case pages into the case index${skipHome ? ' (homepage left untouched)' : ''}.`);
+  console.log(`Baked ${blogs.length} local blog pages into ${blogStats.totalPages} paginated blog pages, ${categoryStats.categories} blog categories into ${categoryStats.pages} category pages, and ${cases.length} local case pages into the case index${skipHome ? ' (homepage left untouched)' : ''}.`);
 }
 
 main();

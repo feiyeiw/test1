@@ -962,6 +962,14 @@ function applyRuntimeTranslations(root) {
     } catch (e) {
         // Never break page rendering due to translation issues
     }
+    if (typeof window.__refreshActiveNav === 'function') {
+        try {
+            window.__refreshActiveNav();
+            setTimeout(window.__refreshActiveNav, 1500);
+        } catch (e) {
+            // Navigation highlight is cosmetic; never break translations.
+        }
+    }
 }
 
 window.translateRuntimeText = translateRuntimeText;

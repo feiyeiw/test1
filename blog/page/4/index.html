@@ -45,256 +45,307 @@
         <section class="section-band soft blog-index-section">
             <div class="container">
                 <div class="section-header blog-index-header"><span class="eyebrow">Published Articles</span><h2>Latest Blog Posts</h2><p>Every article here comes from a real 13ASRS project video or an engineering question our customers ask before they invest, written to be useful whether you are comparing technologies or preparing an RFQ.</p></div>
-                <div class="category-strip blog-decision-categories"><span>Solutions</span><span>Cost &amp; ROI</span><span>Design Guides</span><span>Industry Applications</span><span>Technology Insights</span><span>Project Planning</span><span>Buyer Guides</span><span>Best Practices</span><span>Troubleshooting</span><span>Trends &amp; Innovations</span><span>Compliance &amp; Safety</span><span>Case Insights</span><span>Maintenance &amp; Operations</span><span>Productivity Improvement</span><span>Sustainability &amp; Energy Saving</span></div>
+                <div class="category-strip blog-decision-categories" id="blogCategoryStrip"><a class="category-chip is-active" href="/blog">All articles<span class="category-chip-count">168</span></a><a class="category-chip" href="/blog/category/buyer-guides/">Buyer Guides<span class="category-chip-count">35</span></a><a class="category-chip" href="/blog/category/technology-insights/">Technology Insights<span class="category-chip-count">34</span></a><a class="category-chip" href="/blog/category/design-guides/">Design Guides<span class="category-chip-count">22</span></a><a class="category-chip" href="/blog/category/cost-roi/">Cost &amp; ROI<span class="category-chip-count">17</span></a><a class="category-chip" href="/blog/category/industry-applications/">Industry Applications<span class="category-chip-count">12</span></a><a class="category-chip" href="/blog/category/project-planning/">Project Planning<span class="category-chip-count">9</span></a><a class="category-chip" href="/blog/category/trends-innovations/">Trends &amp; Innovations<span class="category-chip-count">9</span></a><a class="category-chip" href="/blog/category/productivity-improvement/">Productivity Improvement<span class="category-chip-count">8</span></a><a class="category-chip" href="/blog/category/solutions/">Solutions<span class="category-chip-count">7</span></a><a class="category-chip" href="/blog/category/troubleshooting/">Troubleshooting<span class="category-chip-count">7</span></a><a class="category-chip" href="/blog/category/best-practices/">Best Practices<span class="category-chip-count">3</span></a><a class="category-chip" href="/blog/category/case-insights/">Case Insights<span class="category-chip-count">2</span></a><a class="category-chip" href="/blog/category/compliance-safety/">Compliance &amp; Safety<span class="category-chip-count">2</span></a><a class="category-chip" href="/blog/category/asrs-warehouse-automation/">ASRS/Warehouse Automation<span class="category-chip-count">1</span></a></div>
                 
-                <div class="blog-index-grid" id="blogListContainer" data-static-post-ids="how-to-design-a-high-throughput-asrs-warehouse-with-acr-and-amr-robots,how-much-does-a-complete-cartoning-and-case-packing-line-cost-in-2026,how-smart-beverage-factories-use-automation-to-improve-quality-and-traceability,manual-vs-automated-aluminum-extrusion-line-which-one-is-more-efficient-and-profitable,acr-vs-amr-vs-stacker-crane-which-warehouse-automation-system-is-best,chemical-drum-warehouse-automation-full-workflow-explained-step-by-step,how-a-129-000-storage-location-asrs-warehouse-is-designed-layout-engineering-explained,how-does-a-tomato-paste-production-line-work-complete-industrial-process-from-fresh-tomato-to-finished-product,top-20-equipment-required-for-a-complete-lithium-battery-production-line-ev-battery-factory-equipment-guide,how-fast-is-a-ctu-system-throughput-speed-order-fulfillment-analysis,how-to-design-a-complete-packaging-line-for-pharmaceutical-products,how-to-design-a-high-efficiency-aluminum-profile-extrusion-factory-layout-industry-guide-2026,how-536-bins-hour-warehouse-automation-improves-fulfillment-efficiency-by-300,why-stacker-crane-asrs-is-the-best-solution-for-hazardous-material-storage,ctu-goods-to-person-roi-analysis-is-it-worth-the-investment-in-2026,how-a-fully-automated-motor-assembly-line-increased-throughput-by-200-a-smart-factory-case-study,manual-packaging-vs-automated-cartoning-systems-which-saves-more-money,what-is-a-mega-asrs-warehouse-system-structure-cost-real-project-breakdown-50-000-storage-locations-explained,what-machines-are-needed-in-an-aluminum-extrusion-production-line-complete-equipment-breakdown,heavy-load-asrs-system-how-to-handle-1-ton-chemical-drums-safely,how-a-33-acr-18-amr-warehouse-system-works-step-by-step,how-integrated-asrs-systems-increase-warehouse-throughput-by-over-300,tomato-processing-plant-cost-guide-2026-how-much-does-a-fully-automated-production-line-cost,can-an-automatic-cartoning-line-reduce-labor-costs-by-50" data-page="4" data-total-pages="7">
-                    <article class="blog-index-card" data-static-post-id="how-to-design-a-high-throughput-asrs-warehouse-with-acr-and-amr-robots">
-                        <a class="blog-index-media" href="/blog/how-to-design-a-high-throughput-asrs-warehouse-with-acr-and-amr-robots/"><img src="/images/uploads/1782651436682-0-blog4-800.webp" srcset="/images/uploads/1782651436682-0-blog4-480.webp 480w, /images/uploads/1782651436682-0-blog4-800.webp 800w" sizes="(max-width: 640px) 92vw, (max-width: 1024px) 46vw, 390px" width="1672" height="941" loading="lazy" decoding="async" alt="How to Design a High-Throughput ASRS Warehouse with ACR and AMR Robots"></a>
-                        <div class="blog-index-body">
-                            <div class="blog-card-meta"><span>Design Guides</span><span>2026-06-24</span></div>
-                            <h3><a href="/blog/how-to-design-a-high-throughput-asrs-warehouse-with-acr-and-amr-robots/">How to Design a High-Throughput ASRS Warehouse with ACR and AMR Robots</a></h3>
-                            <p>Designing a high-throughput automated warehouse is not simply about adding more robots.
+                <div class="blog-index-grid blog-row-list" id="blogListContainer" data-static-post-ids="how-to-design-a-high-throughput-asrs-warehouse-with-acr-and-amr-robots,how-much-does-a-complete-cartoning-and-case-packing-line-cost-in-2026,how-smart-beverage-factories-use-automation-to-improve-quality-and-traceability,manual-vs-automated-aluminum-extrusion-line-which-one-is-more-efficient-and-profitable,acr-vs-amr-vs-stacker-crane-which-warehouse-automation-system-is-best,chemical-drum-warehouse-automation-full-workflow-explained-step-by-step,how-a-129-000-storage-location-asrs-warehouse-is-designed-layout-engineering-explained,how-does-a-tomato-paste-production-line-work-complete-industrial-process-from-fresh-tomato-to-finished-product,top-20-equipment-required-for-a-complete-lithium-battery-production-line-ev-battery-factory-equipment-guide,how-fast-is-a-ctu-system-throughput-speed-order-fulfillment-analysis,how-to-design-a-complete-packaging-line-for-pharmaceutical-products,how-to-design-a-high-efficiency-aluminum-profile-extrusion-factory-layout-industry-guide-2026,how-536-bins-hour-warehouse-automation-improves-fulfillment-efficiency-by-300,why-stacker-crane-asrs-is-the-best-solution-for-hazardous-material-storage,ctu-goods-to-person-roi-analysis-is-it-worth-the-investment-in-2026,how-a-fully-automated-motor-assembly-line-increased-throughput-by-200-a-smart-factory-case-study,manual-packaging-vs-automated-cartoning-systems-which-saves-more-money,what-is-a-mega-asrs-warehouse-system-structure-cost-real-project-breakdown-50-000-storage-locations-explained,what-machines-are-needed-in-an-aluminum-extrusion-production-line-complete-equipment-breakdown,heavy-load-asrs-system-how-to-handle-1-ton-chemical-drums-safely,how-a-33-acr-18-amr-warehouse-system-works-step-by-step,how-integrated-asrs-systems-increase-warehouse-throughput-by-over-300,tomato-processing-plant-cost-guide-2026-how-much-does-a-fully-automated-production-line-cost,can-an-automatic-cartoning-line-reduce-labor-costs-by-50" data-page="4" data-total-pages="7">
+                    <article class="blog-index-card blog-row-card" data-static-post-id="how-to-design-a-high-throughput-asrs-warehouse-with-acr-and-amr-robots" data-category="design-guides">
+                        <a class="blog-row-media" href="/blog/how-to-design-a-high-throughput-asrs-warehouse-with-acr-and-amr-robots/"><img src="/images/uploads/1782651436682-0-blog4-800.webp" srcset="/images/uploads/1782651436682-0-blog4-480.webp 480w, /images/uploads/1782651436682-0-blog4-800.webp 800w" sizes="(max-width: 640px) 132px, (max-width: 1023px) 320px, 391px" width="1672" height="941" loading="lazy" decoding="async" alt="How to Design a High-Throughput ASRS Warehouse with ACR and AMR Robots"></a>
+                        <div class="blog-row-body">
+                            <div class="blog-row-meta"><time class="blog-row-date" datetime="2026-06-24">2026-06</time><a class="blog-row-category" href="/blog/category/design-guides/">Design Guides</a></div>
+                            <ul class="card-keywords" data-i18n-skip="true" aria-label="Keywords"><li>Core Hardware</li><li>High-density racking system</li><li>Conveyor buffer systems</li></ul>
+                            <p class="card-longtail" data-i18n-skip="true">Core Hardware warehouse &amp; storage &middot; Core Hardware design guide</p>
+                            <h3><a href="/blog/how-to-design-a-high-throughput-asrs-warehouse-with-acr-and-amr-robots/" data-i18n-skip="true">How to Design a High-Throughput ASRS Warehouse with ACR and AMR Robots</a></h3>
+                            <p class="blog-row-excerpt"><span data-i18n-skip="true">Designing a high-throughput automated warehouse is not simply about adding more robots.
 
-A true high-performance ASRS system requires careful coordination ...</p>
-                            <a href="/blog/how-to-design-a-high-throughput-asrs-warehouse-with-acr-and-amr-robots/" class="text-link">Read article</a>
+A true high-performance ASRS system requires careful coordination between warehouse layout design, robot role separation, zoning strategy, and throughput modeling.
+
+This g...</span></p>
                         </div>
                     </article>
-                    <article class="blog-index-card" data-static-post-id="how-much-does-a-complete-cartoning-and-case-packing-line-cost-in-2026">
-                        <a class="blog-index-media" href="/blog/how-much-does-a-complete-cartoning-and-case-packing-line-cost-in-2026/"><img src="/images/uploads/1782566435336-0-1-how-much-does-a-complete-cartoning-and-case-packing-line-cost-in-2026-800.webp" srcset="/images/uploads/1782566435336-0-1-how-much-does-a-complete-cartoning-and-case-packing-line-cost-in-2026-480.webp 480w, /images/uploads/1782566435336-0-1-how-much-does-a-complete-cartoning-and-case-packing-line-cost-in-2026-800.webp 800w" sizes="(max-width: 640px) 92vw, (max-width: 1024px) 46vw, 390px" width="1672" height="941" loading="lazy" decoding="async" alt="How Much Does a Complete Cartoning and Case Packing Line Cost in 2026?"></a>
-                        <div class="blog-index-body">
-                            <div class="blog-card-meta"><span>Cost &amp; ROI</span><span>2026-06-23</span></div>
-                            <h3><a href="/blog/how-much-does-a-complete-cartoning-and-case-packing-line-cost-in-2026/">How Much Does a Complete Cartoning and Case Packing Line Cost in 2026?</a></h3>
-                            <p>Planning to invest in a complete packaging automation system in 2026?
+                    <article class="blog-index-card blog-row-card" data-static-post-id="how-much-does-a-complete-cartoning-and-case-packing-line-cost-in-2026" data-category="cost-roi">
+                        <a class="blog-row-media" href="/blog/how-much-does-a-complete-cartoning-and-case-packing-line-cost-in-2026/"><img src="/images/uploads/1782566435336-0-1-how-much-does-a-complete-cartoning-and-case-packing-line-cost-in-2026-800.webp" srcset="/images/uploads/1782566435336-0-1-how-much-does-a-complete-cartoning-and-case-packing-line-cost-in-2026-480.webp 480w, /images/uploads/1782566435336-0-1-how-much-does-a-complete-cartoning-and-case-packing-line-cost-in-2026-800.webp 800w" sizes="(max-width: 640px) 132px, (max-width: 1023px) 320px, 391px" width="1672" height="941" loading="lazy" decoding="async" alt="How Much Does a Complete Cartoning and Case Packing Line Cost in 2026?"></a>
+                        <div class="blog-row-body">
+                            <div class="blog-row-meta"><time class="blog-row-date" datetime="2026-06-23">2026-06</time><a class="blog-row-category" href="/blog/category/cost-roi/">Cost &amp; ROI</a></div>
+                            <ul class="card-keywords" data-i18n-skip="true" aria-label="Keywords"><li>Standard equipment</li><li>Product Feeding Unit</li><li>Automatic Cartoning Machine</li></ul>
+                            <p class="card-longtail" data-i18n-skip="true">Standard equipment packaging &middot; Standard equipment cost breakdown</p>
+                            <h3><a href="/blog/how-much-does-a-complete-cartoning-and-case-packing-line-cost-in-2026/" data-i18n-skip="true">How Much Does a Complete Cartoning and Case Packing Line Cost in 2026?</a></h3>
+                            <p class="blog-row-excerpt"><span data-i18n-skip="true">Planning to invest in a complete packaging automation system in 2026?
 
 One of the most common questions manufacturers ask is:
 
-“How much does a complete ca...</p>
-                            <a href="/blog/how-much-does-a-complete-cartoning-and-case-packing-line-cost-in-2026/" class="text-link">Read article</a>
-                        </div>
-                    </article>
-                    <article class="blog-index-card" data-static-post-id="how-smart-beverage-factories-use-automation-to-improve-quality-and-traceability">
-                        <a class="blog-index-media" href="/blog/how-smart-beverage-factories-use-automation-to-improve-quality-and-traceability/"><img src="/images/uploads/1785145269441-0-how-to-choose-the-right-beverage-production-line-supplier-for-your-factory-project-800.webp" srcset="/images/uploads/1785145269441-0-how-to-choose-the-right-beverage-production-line-supplier-for-your-factory-project-480.webp 480w, /images/uploads/1785145269441-0-how-to-choose-the-right-beverage-production-line-supplier-for-your-factory-project-800.webp 800w" sizes="(max-width: 640px) 92vw, (max-width: 1024px) 46vw, 390px" width="1672" height="941" loading="lazy" decoding="async" alt="How Smart Beverage Factories Use Automation to Improve Quality and Traceability"></a>
-                        <div class="blog-index-body">
-                            <div class="blog-card-meta"><span>Buyer Guides</span><span>2026-06-23</span></div>
-                            <h3><a href="/blog/how-smart-beverage-factories-use-automation-to-improve-quality-and-traceability/">How Smart Beverage Factories Use Automation to Improve Quality and Traceability</a></h3>
-                            <p>Building a beverage factory is a major industrial investment.
-For factory owners and project managers, choosing the right beverage production line supplier...</p>
-                            <a href="/blog/how-smart-beverage-factories-use-automation-to-improve-quality-and-traceability/" class="text-link">Read article</a>
-                        </div>
-                    </article>
-                    <article class="blog-index-card" data-static-post-id="manual-vs-automated-aluminum-extrusion-line-which-one-is-more-efficient-and-profitable">
-                        <a class="blog-index-media" href="/blog/manual-vs-automated-aluminum-extrusion-line-which-one-is-more-efficient-and-profitable/"><img src="/images/uploads/1782194724715-0-1-800.webp" srcset="/images/uploads/1782194724715-0-1-480.webp 480w, /images/uploads/1782194724715-0-1-800.webp 800w" sizes="(max-width: 640px) 92vw, (max-width: 1024px) 46vw, 390px" width="1125" height="633" loading="lazy" decoding="async" alt="Manual vs Automated Aluminum Extrusion Line: Which One Is More Efficient and Profitable?"></a>
-                        <div class="blog-index-body">
-                            <div class="blog-card-meta"><span>Case Insights</span><span>2026-06-23</span></div>
-                            <h3><a href="/blog/manual-vs-automated-aluminum-extrusion-line-which-one-is-more-efficient-and-profitable/">Manual vs Automated Aluminum Extrusion Line: Which One Is More Efficient and Profitable?</a></h3>
-                            <p>This article compares manual aluminum extrusion production lines with fully automated systems, focusing on efficiency, cost, labor, quality consistency, an...</p>
-                            <a href="/blog/manual-vs-automated-aluminum-extrusion-line-which-one-is-more-efficient-and-profitable/" class="text-link">Read article</a>
-                        </div>
-                    </article>
-                    <article class="blog-index-card" data-static-post-id="acr-vs-amr-vs-stacker-crane-which-warehouse-automation-system-is-best">
-                        <a class="blog-index-media" href="/blog/acr-vs-amr-vs-stacker-crane-which-warehouse-automation-system-is-best/"><img src="/images/uploads/1782652223167-0-blog3-acr-vs-amr-vs-stacker-crane-which-warehouse-automation-system-is-best-800.webp" srcset="/images/uploads/1782652223167-0-blog3-acr-vs-amr-vs-stacker-crane-which-warehouse-automation-system-is-best-480.webp 480w, /images/uploads/1782652223167-0-blog3-acr-vs-amr-vs-stacker-crane-which-warehouse-automation-system-is-best-800.webp 800w" sizes="(max-width: 640px) 92vw, (max-width: 1024px) 46vw, 390px" width="738" height="408" loading="lazy" decoding="async" alt="ACR vs AMR vs Stacker Crane: Which Warehouse Automation System Is Best?"></a>
-                        <div class="blog-index-body">
-                            <div class="blog-card-meta"><span>Technology Insights</span><span>2026-06-22</span></div>
-                            <h3><a href="/blog/acr-vs-amr-vs-stacker-crane-which-warehouse-automation-system-is-best/">ACR vs AMR vs Stacker Crane: Which Warehouse Automation System Is Best?</a></h3>
-                            <p>Choosing the right warehouse automation technology is one of the most critical decisions in modern logistics design.
+“How much does a complete cartoning and case packing line actually cost?”
 
-The three most commonly compared syst...</p>
-                            <a href="/blog/acr-vs-amr-vs-stacker-crane-which-warehouse-automation-system-is-best/" class="text-link">Read article</a>
+The answer depends on production speed, product type, auto...</span></p>
                         </div>
                     </article>
-                    <article class="blog-index-card" data-static-post-id="chemical-drum-warehouse-automation-full-workflow-explained-step-by-step">
-                        <a class="blog-index-media" href="/blog/chemical-drum-warehouse-automation-full-workflow-explained-step-by-step/"><img src="/images/uploads/1782983843739-0-chemical-drum-warehouse-automation-full-workflow-explained-step-by-step-800.webp" srcset="/images/uploads/1782983843739-0-chemical-drum-warehouse-automation-full-workflow-explained-step-by-step-480.webp 480w, /images/uploads/1782983843739-0-chemical-drum-warehouse-automation-full-workflow-explained-step-by-step-800.webp 800w" sizes="(max-width: 640px) 92vw, (max-width: 1024px) 46vw, 390px" width="596" height="335" loading="lazy" decoding="async" alt="Chemical Drum Warehouse Automation: Full Workflow Explained Step by Step"></a>
-                        <div class="blog-index-body">
-                            <div class="blog-card-meta"><span>Project Planning</span><span>2026-06-22</span></div>
-                            <h3><a href="/blog/chemical-drum-warehouse-automation-full-workflow-explained-step-by-step/">Chemical Drum Warehouse Automation: Full Workflow Explained Step by Step</a></h3>
-                            <p>Chemical drum warehouse automation is a highly structured industrial process designed to safely manage hazardous materials, heavy loads, and strict complia...</p>
-                            <a href="/blog/chemical-drum-warehouse-automation-full-workflow-explained-step-by-step/" class="text-link">Read article</a>
+                    <article class="blog-index-card blog-row-card" data-static-post-id="how-smart-beverage-factories-use-automation-to-improve-quality-and-traceability" data-category="buyer-guides">
+                        <a class="blog-row-media" href="/blog/how-smart-beverage-factories-use-automation-to-improve-quality-and-traceability/"><img src="/images/uploads/1785145269441-0-how-to-choose-the-right-beverage-production-line-supplier-for-your-factory-project-800.webp" srcset="/images/uploads/1785145269441-0-how-to-choose-the-right-beverage-production-line-supplier-for-your-factory-project-480.webp 480w, /images/uploads/1785145269441-0-how-to-choose-the-right-beverage-production-line-supplier-for-your-factory-project-800.webp 800w" sizes="(max-width: 640px) 132px, (max-width: 1023px) 320px, 391px" width="1672" height="941" loading="lazy" decoding="async" alt="How Smart Beverage Factories Use Automation to Improve Quality and Traceability"></a>
+                        <div class="blog-row-body">
+                            <div class="blog-row-meta"><time class="blog-row-date" datetime="2026-06-23">2026-06</time><a class="blog-row-category" href="/blog/category/buyer-guides/">Buyer Guides</a></div>
+                            <ul class="card-keywords" data-i18n-skip="true" aria-label="Keywords"><li>beverage factories</li><li>Automation capability directly affects</li><li>📌 Beverage Processing System</li></ul>
+                            <p class="card-longtail" data-i18n-skip="true">beverage factories production lines &middot; beverage factories buying guide</p>
+                            <h3><a href="/blog/how-smart-beverage-factories-use-automation-to-improve-quality-and-traceability/" data-i18n-skip="true">How Smart Beverage Factories Use Automation to Improve Quality and Traceability</a></h3>
+                            <p class="blog-row-excerpt"><span data-i18n-skip="true">Building a beverage factory is a major industrial investment.
+For factory owners and project managers, choosing the right beverage production line supplier is often more important than choosing a single machine.
+A successful beverage manufacturing project requ...</span></p>
                         </div>
                     </article>
-                    <article class="blog-index-card" data-static-post-id="how-a-129-000-storage-location-asrs-warehouse-is-designed-layout-engineering-explained">
-                        <a class="blog-index-media" href="/blog/how-a-129-000-storage-location-asrs-warehouse-is-designed-layout-engineering-explained/"><img src="/images/uploads/1782483350179-0-asrs1-800.webp" srcset="/images/uploads/1782483350179-0-asrs1-480.webp 480w, /images/uploads/1782483350179-0-asrs1-800.webp 800w" sizes="(max-width: 640px) 92vw, (max-width: 1024px) 46vw, 390px" width="625" height="395" loading="lazy" decoding="async" alt="How a 129,000 Storage Location ASRS Warehouse Is Designed: Layout &amp; Engineering Explained"></a>
-                        <div class="blog-index-body">
-                            <div class="blog-card-meta"><span>Project Planning</span><span>2026-06-22</span></div>
-                            <h3><a href="/blog/how-a-129-000-storage-location-asrs-warehouse-is-designed-layout-engineering-explained/">How a 129,000 Storage Location ASRS Warehouse Is Designed: Layout &amp; Engineering Explained</a></h3>
-                            <p>This article explains the engineering and layout design principles behind a 129,000 storage location ASRS warehouse, including 8.6m high rack structures, m...</p>
-                            <a href="/blog/how-a-129-000-storage-location-asrs-warehouse-is-designed-layout-engineering-explained/" class="text-link">Read article</a>
-                        </div>
-                    </article>
-                    <article class="blog-index-card" data-static-post-id="how-does-a-tomato-paste-production-line-work-complete-industrial-process-from-fresh-tomato-to-finished-product">
-                        <a class="blog-index-media" href="/blog/how-does-a-tomato-paste-production-line-work-complete-industrial-process-from-fresh-tomato-to-finished-product/"><img src="/images/uploads/1782285403949-0-tomato-paste-production-line-800.webp" srcset="/images/uploads/1782285403949-0-tomato-paste-production-line-480.webp 480w, /images/uploads/1782285403949-0-tomato-paste-production-line-800.webp 800w" sizes="(max-width: 640px) 92vw, (max-width: 1024px) 46vw, 390px" width="600" height="400" loading="lazy" decoding="async" alt="How Does a Tomato Paste Production Line Work? Complete Industrial Process from Fresh Tomato to Finished Product"></a>
-                        <div class="blog-index-body">
-                            <div class="blog-card-meta"><span>Industry Applications</span><span>2026-06-22</span></div>
-                            <h3><a href="/blog/how-does-a-tomato-paste-production-line-work-complete-industrial-process-from-fresh-tomato-to-finished-product/">How Does a Tomato Paste Production Line Work? Complete Industrial Process from Fresh Tomato to Finished Product</a></h3>
-                            <p>This article explains the complete industrial tomato paste production process, from fresh tomato receiving to washing, crushing, sterilization, filling, pa...</p>
-                            <a href="/blog/how-does-a-tomato-paste-production-line-work-complete-industrial-process-from-fresh-tomato-to-finished-product/" class="text-link">Read article</a>
-                        </div>
-                    </article>
-                    <article class="blog-index-card" data-static-post-id="top-20-equipment-required-for-a-complete-lithium-battery-production-line-ev-battery-factory-equipment-guide">
-                        <a class="blog-index-media" href="/blog/top-20-equipment-required-for-a-complete-lithium-battery-production-line-ev-battery-factory-equipment-guide/"><img src="/images/uploads/1783785904384-0-top-20-equipment-required-for-a-complete-lithium-battery-production-line-800.webp" srcset="/images/uploads/1783785904384-0-top-20-equipment-required-for-a-complete-lithium-battery-production-line-480.webp 480w, /images/uploads/1783785904384-0-top-20-equipment-required-for-a-complete-lithium-battery-production-line-800.webp 800w" sizes="(max-width: 640px) 92vw, (max-width: 1024px) 46vw, 390px" width="1365" height="768" loading="lazy" decoding="async" alt="Top 20 Equipment Required for a Complete Lithium Battery Production Line | EV Battery Factory Equipment Guide"></a>
-                        <div class="blog-index-body">
-                            <div class="blog-card-meta"><span>Technology Insights</span><span>2026-06-22</span></div>
-                            <h3><a href="/blog/top-20-equipment-required-for-a-complete-lithium-battery-production-line-ev-battery-factory-equipment-guide/">Top 20 Equipment Required for a Complete Lithium Battery Production Line | EV Battery Factory Equipment Guide</a></h3>
-                            <p>Understanding the Essential Equipment Behind a Modern Battery Manufacturing Plant
+                    <article class="blog-index-card blog-row-card" data-static-post-id="manual-vs-automated-aluminum-extrusion-line-which-one-is-more-efficient-and-profitable" data-category="case-insights">
+                        <a class="blog-row-media" href="/blog/manual-vs-automated-aluminum-extrusion-line-which-one-is-more-efficient-and-profitable/"><img src="/images/uploads/1782194724715-0-1-800.webp" srcset="/images/uploads/1782194724715-0-1-480.webp 480w, /images/uploads/1782194724715-0-1-800.webp 800w" sizes="(max-width: 640px) 132px, (max-width: 1023px) 320px, 391px" width="1125" height="633" loading="lazy" decoding="async" alt="Manual vs Automated Aluminum Extrusion Line: Which One Is More Efficient and Profitable?"></a>
+                        <div class="blog-row-body">
+                            <div class="blog-row-meta"><time class="blog-row-date" datetime="2026-06-23">2026-06</time><a class="blog-row-category" href="/blog/category/case-insights/">Case Insights</a></div>
+                            <ul class="card-keywords" data-i18n-skip="true" aria-label="Keywords"><li>Induction heating furnace system</li><li>Hydraulic extrusion press</li><li>Servo traction system</li></ul>
+                            <p class="card-longtail" data-i18n-skip="true">Induction heating furnace system production lines &middot; Induction heating furnace system project insights</p>
+                            <h3><a href="/blog/manual-vs-automated-aluminum-extrusion-line-which-one-is-more-efficient-and-profitable/" data-i18n-skip="true">Manual vs Automated Aluminum Extrusion Line: Which One Is More Efficient and Profitable?</a></h3>
+                            <p class="blog-row-excerpt"><span data-i18n-skip="true">This article compares manual aluminum extrusion production lines with fully automated systems, focusing on efficiency, cost, labor, quality consistency, and long-term profitability.
 
-Building a lithium battery factory requires the integration of multiple ...</p>
-                            <a href="/blog/top-20-equipment-required-for-a-complete-lithium-battery-production-line-ev-battery-factory-equipment-guide/" class="text-link">Read article</a>
+It helps manufacturers evaluate whether upgrading to an automated extrusion s...</span></p>
                         </div>
                     </article>
-                    <article class="blog-index-card" data-static-post-id="how-fast-is-a-ctu-system-throughput-speed-order-fulfillment-analysis">
-                        <a class="blog-index-media" href="/blog/how-fast-is-a-ctu-system-throughput-speed-order-fulfillment-analysis/"><img src="/images/uploads/1783317059712-0-how-fast-is-a-ctu-system-throughput-speed-order-fulfillment-analysis-800.webp" srcset="/images/uploads/1783317059712-0-how-fast-is-a-ctu-system-throughput-speed-order-fulfillment-analysis-480.webp 480w, /images/uploads/1783317059712-0-how-fast-is-a-ctu-system-throughput-speed-order-fulfillment-analysis-800.webp 800w" sizes="(max-width: 640px) 92vw, (max-width: 1024px) 46vw, 390px" width="678" height="452" loading="lazy" decoding="async" alt="How Fast Is a CTU System? Throughput, Speed &amp; Order Fulfillment Analysis？"></a>
-                        <div class="blog-index-body">
-                            <div class="blog-card-meta"><span>Industry Applications</span><span>2026-06-21</span></div>
-                            <h3><a href="/blog/how-fast-is-a-ctu-system-throughput-speed-order-fulfillment-analysis/">How Fast Is a CTU System? Throughput, Speed &amp; Order Fulfillment Analysis？</a></h3>
-                            <p>One of the most critical questions in warehouse automation is:
+                    <article class="blog-index-card blog-row-card" data-static-post-id="acr-vs-amr-vs-stacker-crane-which-warehouse-automation-system-is-best" data-category="technology-insights">
+                        <a class="blog-row-media" href="/blog/acr-vs-amr-vs-stacker-crane-which-warehouse-automation-system-is-best/"><img src="/images/uploads/1782652223167-0-blog3-acr-vs-amr-vs-stacker-crane-which-warehouse-automation-system-is-best-800.webp" srcset="/images/uploads/1782652223167-0-blog3-acr-vs-amr-vs-stacker-crane-which-warehouse-automation-system-is-best-480.webp 480w, /images/uploads/1782652223167-0-blog3-acr-vs-amr-vs-stacker-crane-which-warehouse-automation-system-is-best-800.webp 800w" sizes="(max-width: 640px) 132px, (max-width: 1023px) 320px, 391px" width="738" height="408" loading="lazy" decoding="async" alt="ACR vs AMR vs Stacker Crane: Which Warehouse Automation System Is Best?"></a>
+                        <div class="blog-row-body">
+                            <div class="blog-row-meta"><time class="blog-row-date" datetime="2026-06-22">2026-06</time><a class="blog-row-category" href="/blog/category/technology-insights/">Technology Insights</a></div>
+                            <ul class="card-keywords" data-i18n-skip="true" aria-label="Keywords"><li>ACR System</li><li>Autonomous storage robots</li><li>High-density racking system</li></ul>
+                            <p class="card-longtail" data-i18n-skip="true">ACR System warehouse &amp; storage &middot; ACR System technology overview</p>
+                            <h3><a href="/blog/acr-vs-amr-vs-stacker-crane-which-warehouse-automation-system-is-best/" data-i18n-skip="true">ACR vs AMR vs Stacker Crane: Which Warehouse Automation System Is Best?</a></h3>
+                            <p class="blog-row-excerpt"><span data-i18n-skip="true">Choosing the right warehouse automation technology is one of the most critical decisions in modern logistics design.
+
+The three most commonly compared systems are ACR (Autonomous Case/Rack Robots), AMR (Autonomous Mobile Robots), and Stacker Crane ASRS systems...</span></p>
+                        </div>
+                    </article>
+                    <article class="blog-index-card blog-row-card" data-static-post-id="chemical-drum-warehouse-automation-full-workflow-explained-step-by-step" data-category="project-planning">
+                        <a class="blog-row-media" href="/blog/chemical-drum-warehouse-automation-full-workflow-explained-step-by-step/"><img src="/images/uploads/1782983843739-0-chemical-drum-warehouse-automation-full-workflow-explained-step-by-step-800.webp" srcset="/images/uploads/1782983843739-0-chemical-drum-warehouse-automation-full-workflow-explained-step-by-step-480.webp 480w, /images/uploads/1782983843739-0-chemical-drum-warehouse-automation-full-workflow-explained-step-by-step-800.webp 800w" sizes="(max-width: 640px) 132px, (max-width: 1023px) 320px, 391px" width="596" height="335" loading="lazy" decoding="async" alt="Chemical Drum Warehouse Automation: Full Workflow Explained Step by Step"></a>
+                        <div class="blog-row-body">
+                            <div class="blog-row-meta"><time class="blog-row-date" datetime="2026-06-22">2026-06</time><a class="blog-row-category" href="/blog/category/project-planning/">Project Planning</a></div>
+                            <ul class="card-keywords" data-i18n-skip="true" aria-label="Keywords"><li>chemical drum ASRS workflow relies</li><li>Core Hardware</li><li>Heavy-duty stacker crane system</li></ul>
+                            <p class="card-longtail" data-i18n-skip="true">chemical drum ASRS workflow relies warehouse &amp; storage &middot; chemical drum ASRS workflow relies project planning</p>
+                            <h3><a href="/blog/chemical-drum-warehouse-automation-full-workflow-explained-step-by-step/" data-i18n-skip="true">Chemical Drum Warehouse Automation: Full Workflow Explained Step by Step</a></h3>
+                            <p class="blog-row-excerpt"><span data-i18n-skip="true">Chemical drum warehouse automation is a highly structured industrial process designed to safely manage hazardous materials, heavy loads, and strict compliance requirements.
+
+This article provides a complete step-by-step breakdown of the end-to-end automated wo...</span></p>
+                        </div>
+                    </article>
+                    <article class="blog-index-card blog-row-card" data-static-post-id="how-a-129-000-storage-location-asrs-warehouse-is-designed-layout-engineering-explained" data-category="project-planning">
+                        <a class="blog-row-media" href="/blog/how-a-129-000-storage-location-asrs-warehouse-is-designed-layout-engineering-explained/"><img src="/images/uploads/1782483350179-0-asrs1-800.webp" srcset="/images/uploads/1782483350179-0-asrs1-480.webp 480w, /images/uploads/1782483350179-0-asrs1-800.webp 800w" sizes="(max-width: 640px) 132px, (max-width: 1023px) 320px, 391px" width="625" height="395" loading="lazy" decoding="async" alt="How a 129,000 Storage Location ASRS Warehouse Is Designed: Layout &amp; Engineering Explained"></a>
+                        <div class="blog-row-body">
+                            <div class="blog-row-meta"><time class="blog-row-date" datetime="2026-06-22">2026-06</time><a class="blog-row-category" href="/blog/category/project-planning/">Project Planning</a></div>
+                            <ul class="card-keywords" data-i18n-skip="true" aria-label="Keywords"><li>AMR fleet logistics system</li><li>ACR robotic storage system</li><li>WMS warehouse management system</li></ul>
+                            <p class="card-longtail" data-i18n-skip="true">AMR fleet logistics system warehouse &amp; storage &middot; AMR fleet logistics system project planning</p>
+                            <h3><a href="/blog/how-a-129-000-storage-location-asrs-warehouse-is-designed-layout-engineering-explained/" data-i18n-skip="true">How a 129,000 Storage Location ASRS Warehouse Is Designed: Layout &amp; Engineering Explained</a></h3>
+                            <p class="blog-row-excerpt"><span data-i18n-skip="true">This article explains the engineering and layout design principles behind a 129,000 storage location ASRS warehouse, including 8.6m high rack structures, multi-layer storage optimization, and integrated AMR + ACR logistics flow simulation.</span></p>
+                        </div>
+                    </article>
+                    <article class="blog-index-card blog-row-card" data-static-post-id="how-does-a-tomato-paste-production-line-work-complete-industrial-process-from-fresh-tomato-to-finished-product" data-category="industry-applications">
+                        <a class="blog-row-media" href="/blog/how-does-a-tomato-paste-production-line-work-complete-industrial-process-from-fresh-tomato-to-finished-product/"><img src="/images/uploads/1782285403949-0-tomato-paste-production-line-800.webp" srcset="/images/uploads/1782285403949-0-tomato-paste-production-line-480.webp 480w, /images/uploads/1782285403949-0-tomato-paste-production-line-800.webp 800w" sizes="(max-width: 640px) 132px, (max-width: 1023px) 320px, 391px" width="600" height="400" loading="lazy" decoding="async" alt="How Does a Tomato Paste Production Line Work? Complete Industrial Process from Fresh Tomato to Finished Product"></a>
+                        <div class="blog-row-body">
+                            <div class="blog-row-meta"><time class="blog-row-date" datetime="2026-06-22">2026-06</time><a class="blog-row-category" href="/blog/category/industry-applications/">Industry Applications</a></div>
+                            <ul class="card-keywords" data-i18n-skip="true" aria-label="Keywords"><li>Crushing and pulping machine</li><li>Pulp separation system</li><li>Vacuum evaporation concentration system</li></ul>
+                            <p class="card-longtail" data-i18n-skip="true">Crushing and pulping machine for Food &amp; Beverage &middot; Crushing and pulping machine industry applications</p>
+                            <h3><a href="/blog/how-does-a-tomato-paste-production-line-work-complete-industrial-process-from-fresh-tomato-to-finished-product/" data-i18n-skip="true">How Does a Tomato Paste Production Line Work? Complete Industrial Process from Fresh Tomato to Finished Product</a></h3>
+                            <p class="blog-row-excerpt"><span data-i18n-skip="true">This article explains the complete industrial tomato paste production process, from fresh tomato receiving to washing, crushing, sterilization, filling, packaging, and automated warehouse storage.
+
+It is designed for food manufacturers, investors, and factory ...</span></p>
+                        </div>
+                    </article>
+                    <article class="blog-index-card blog-row-card" data-static-post-id="top-20-equipment-required-for-a-complete-lithium-battery-production-line-ev-battery-factory-equipment-guide" data-category="technology-insights">
+                        <a class="blog-row-media" href="/blog/top-20-equipment-required-for-a-complete-lithium-battery-production-line-ev-battery-factory-equipment-guide/"><img src="/images/uploads/1783785904384-0-top-20-equipment-required-for-a-complete-lithium-battery-production-line-800.webp" srcset="/images/uploads/1783785904384-0-top-20-equipment-required-for-a-complete-lithium-battery-production-line-480.webp 480w, /images/uploads/1783785904384-0-top-20-equipment-required-for-a-complete-lithium-battery-production-line-800.webp 800w" sizes="(max-width: 640px) 132px, (max-width: 1023px) 320px, 391px" width="1365" height="768" loading="lazy" decoding="async" alt="Top 20 Equipment Required for a Complete Lithium Battery Production Line | EV Battery Factory Equipment Guide"></a>
+                        <div class="blog-row-body">
+                            <div class="blog-row-meta"><time class="blog-row-date" datetime="2026-06-22">2026-06</time><a class="blog-row-category" href="/blog/category/technology-insights/">Technology Insights</a></div>
+                            <ul class="card-keywords" data-i18n-skip="true" aria-label="Keywords"><li>Business value</li><li>performance factors</li><li>Formation directly affects</li></ul>
+                            <p class="card-longtail" data-i18n-skip="true">Business value production lines &middot; Business value technology overview</p>
+                            <h3><a href="/blog/top-20-equipment-required-for-a-complete-lithium-battery-production-line-ev-battery-factory-equipment-guide/" data-i18n-skip="true">Top 20 Equipment Required for a Complete Lithium Battery Production Line | EV Battery Factory Equipment Guide</a></h3>
+                            <p class="blog-row-excerpt"><span data-i18n-skip="true">Understanding the Essential Equipment Behind a Modern Battery Manufacturing Plant
+
+Building a lithium battery factory requires the integration of multiple specialized manufacturing systems.
+A complete battery production line is not based on one machine.
+It is ...</span></p>
+                        </div>
+                    </article>
+                    <article class="blog-index-card blog-row-card" data-static-post-id="how-fast-is-a-ctu-system-throughput-speed-order-fulfillment-analysis" data-category="industry-applications">
+                        <a class="blog-row-media" href="/blog/how-fast-is-a-ctu-system-throughput-speed-order-fulfillment-analysis/"><img src="/images/uploads/1783317059712-0-how-fast-is-a-ctu-system-throughput-speed-order-fulfillment-analysis-800.webp" srcset="/images/uploads/1783317059712-0-how-fast-is-a-ctu-system-throughput-speed-order-fulfillment-analysis-480.webp 480w, /images/uploads/1783317059712-0-how-fast-is-a-ctu-system-throughput-speed-order-fulfillment-analysis-800.webp 800w" sizes="(max-width: 640px) 132px, (max-width: 1023px) 320px, 391px" width="678" height="452" loading="lazy" decoding="async" alt="How Fast Is a CTU System? Throughput, Speed &amp; Order Fulfillment Analysis？"></a>
+                        <div class="blog-row-body">
+                            <div class="blog-row-meta"><time class="blog-row-date" datetime="2026-06-21">2026-06</time><a class="blog-row-category" href="/blog/category/industry-applications/">Industry Applications</a></div>
+                            <ul class="card-keywords" data-i18n-skip="true" aria-label="Keywords"><li>Core CTU Hardware</li><li>CTU shuttle robot fleet</li><li>High-density storage racks</li></ul>
+                            <p class="card-longtail" data-i18n-skip="true">Core CTU Hardware warehouse &amp; storage &middot; Core CTU Hardware industry applications</p>
+                            <h3><a href="/blog/how-fast-is-a-ctu-system-throughput-speed-order-fulfillment-analysis/" data-i18n-skip="true">How Fast Is a CTU System? Throughput, Speed &amp; Order Fulfillment Analysis？</a></h3>
+                            <p class="blog-row-excerpt"><span data-i18n-skip="true">One of the most critical questions in warehouse automation is:
 
 👉 How fast is a CTU (Case Transfer Unit) Goods-to-Person system in real operations?
 
-CTU s...</p>
-                            <a href="/blog/how-fast-is-a-ctu-system-throughput-speed-order-fulfillment-analysis/" class="text-link">Read article</a>
+CTU systems are designed to maximize picking speed, throughput capacity, and order fulfillment efficiency by e...</span></p>
                         </div>
                     </article>
-                    <article class="blog-index-card" data-static-post-id="how-to-design-a-complete-packaging-line-for-pharmaceutical-products">
-                        <a class="blog-index-media" href="/blog/how-to-design-a-complete-packaging-line-for-pharmaceutical-products/"><img src="/images/uploads/1782566777010-0-2-how-to-design-a-complete-packaging-line-for-pharmaceutical-products-800.webp" srcset="/images/uploads/1782566777010-0-2-how-to-design-a-complete-packaging-line-for-pharmaceutical-products-480.webp 480w, /images/uploads/1782566777010-0-2-how-to-design-a-complete-packaging-line-for-pharmaceutical-products-800.webp 800w" sizes="(max-width: 640px) 92vw, (max-width: 1024px) 46vw, 390px" width="1672" height="941" loading="lazy" decoding="async" alt="How to Design a Complete Packaging Line for Pharmaceutical Products"></a>
-                        <div class="blog-index-body">
-                            <div class="blog-card-meta"><span>Design Guides</span><span>2026-06-21</span></div>
-                            <h3><a href="/blog/how-to-design-a-complete-packaging-line-for-pharmaceutical-products/">How to Design a Complete Packaging Line for Pharmaceutical Products</a></h3>
-                            <p>Designing a pharmaceutical packaging line is not simply about selecting machines.
+                    <article class="blog-index-card blog-row-card" data-static-post-id="how-to-design-a-complete-packaging-line-for-pharmaceutical-products" data-category="design-guides">
+                        <a class="blog-row-media" href="/blog/how-to-design-a-complete-packaging-line-for-pharmaceutical-products/"><img src="/images/uploads/1782566777010-0-2-how-to-design-a-complete-packaging-line-for-pharmaceutical-products-800.webp" srcset="/images/uploads/1782566777010-0-2-how-to-design-a-complete-packaging-line-for-pharmaceutical-products-480.webp 480w, /images/uploads/1782566777010-0-2-how-to-design-a-complete-packaging-line-for-pharmaceutical-products-800.webp 800w" sizes="(max-width: 640px) 132px, (max-width: 1023px) 320px, 391px" width="1672" height="941" loading="lazy" decoding="async" alt="How to Design a Complete Packaging Line for Pharmaceutical Products"></a>
+                        <div class="blog-row-body">
+                            <div class="blog-row-meta"><time class="blog-row-date" datetime="2026-06-21">2026-06</time><a class="blog-row-category" href="/blog/category/design-guides/">Design Guides</a></div>
+                            <ul class="card-keywords" data-i18n-skip="true" aria-label="Keywords"><li>packaging system components</li><li>Primary Packaging Equipment</li><li>Blister Packaging Machine</li></ul>
+                            <p class="card-longtail" data-i18n-skip="true">packaging system components design guide</p>
+                            <h3><a href="/blog/how-to-design-a-complete-packaging-line-for-pharmaceutical-products/" data-i18n-skip="true">How to Design a Complete Packaging Line for Pharmaceutical Products</a></h3>
+                            <p class="blog-row-excerpt"><span data-i18n-skip="true">Designing a pharmaceutical packaging line is not simply about selecting machines.
 
-A successful packaging system must balance production efficiency, produc...</p>
-                            <a href="/blog/how-to-design-a-complete-packaging-line-for-pharmaceutical-products/" class="text-link">Read article</a>
-                        </div>
-                    </article>
-                    <article class="blog-index-card" data-static-post-id="how-to-design-a-high-efficiency-aluminum-profile-extrusion-factory-layout-industry-guide-2026">
-                        <a class="blog-index-media" href="/blog/how-to-design-a-high-efficiency-aluminum-profile-extrusion-factory-layout-industry-guide-2026/"><img src="/images/uploads/1782195172689-0-3-800.webp" srcset="/images/uploads/1782195172689-0-3-480.webp 480w, /images/uploads/1782195172689-0-3-800.webp 800w" sizes="(max-width: 640px) 92vw, (max-width: 1024px) 46vw, 390px" width="1600" height="778" loading="lazy" decoding="async" alt="How to Design a High-Efficiency Aluminum Profile Extrusion Factory Layout? (Industry Guide 2026)"></a>
-                        <div class="blog-index-body">
-                            <div class="blog-card-meta"><span>Design Guides</span><span>2026-06-21</span></div>
-                            <h3><a href="/blog/how-to-design-a-high-efficiency-aluminum-profile-extrusion-factory-layout-industry-guide-2026/">How to Design a High-Efficiency Aluminum Profile Extrusion Factory Layout? (Industry Guide 2026)</a></h3>
-                            <p>This guide explains how to design a high-efficiency aluminum extrusion factory layout for modern smart manufacturing environments.
+A successful packaging system must balance production efficiency, product safety, regulatory compliance, future expansion, and operational costs.
 
-It covers workflow plan...</p>
-                            <a href="/blog/how-to-design-a-high-efficiency-aluminum-profile-extrusion-factory-layout-industry-guide-2026/" class="text-link">Read article</a>
+Poor system design often creat...</span></p>
                         </div>
                     </article>
-                    <article class="blog-index-card" data-static-post-id="how-536-bins-hour-warehouse-automation-improves-fulfillment-efficiency-by-300">
-                        <a class="blog-index-media" href="/blog/how-536-bins-hour-warehouse-automation-improves-fulfillment-efficiency-by-300/"><img src="/images/uploads/1782652903695-0-blog4-how-536-bins-per-hour-warehouse-automation-improves-fulfillment-efficiency-by-300-800.webp" srcset="/images/uploads/1782652903695-0-blog4-how-536-bins-per-hour-warehouse-automation-improves-fulfillment-efficiency-by-300-480.webp 480w, /images/uploads/1782652903695-0-blog4-how-536-bins-per-hour-warehouse-automation-improves-fulfillment-efficiency-by-300-800.webp 800w" sizes="(max-width: 640px) 92vw, (max-width: 1024px) 46vw, 390px" width="564" height="315" loading="lazy" decoding="async" alt="How 536 Bins/Hour Warehouse Automation Improves Fulfillment Efficiency by 300%"></a>
-                        <div class="blog-index-body">
-                            <div class="blog-card-meta"><span>Buyer Guides</span><span>2026-06-20</span></div>
-                            <h3><a href="/blog/how-536-bins-hour-warehouse-automation-improves-fulfillment-efficiency-by-300/">How 536 Bins/Hour Warehouse Automation Improves Fulfillment Efficiency by 300%</a></h3>
-                            <p>Warehouse efficiency is no longer measured only by storage capacity—it is defined by throughput performance, order accuracy, and system scalability.
+                    <article class="blog-index-card blog-row-card" data-static-post-id="how-to-design-a-high-efficiency-aluminum-profile-extrusion-factory-layout-industry-guide-2026" data-category="design-guides">
+                        <a class="blog-row-media" href="/blog/how-to-design-a-high-efficiency-aluminum-profile-extrusion-factory-layout-industry-guide-2026/"><img src="/images/uploads/1782195172689-0-3-800.webp" srcset="/images/uploads/1782195172689-0-3-480.webp 480w, /images/uploads/1782195172689-0-3-800.webp 800w" sizes="(max-width: 640px) 132px, (max-width: 1023px) 320px, 391px" width="1600" height="778" loading="lazy" decoding="async" alt="How to Design a High-Efficiency Aluminum Profile Extrusion Factory Layout? (Industry Guide 2026)"></a>
+                        <div class="blog-row-body">
+                            <div class="blog-row-meta"><time class="blog-row-date" datetime="2026-06-21">2026-06</time><a class="blog-row-category" href="/blog/category/design-guides/">Design Guides</a></div>
+                            <ul class="card-keywords" data-i18n-skip="true" aria-label="Keywords"><li>Induction heating furnace system</li><li>Hydraulic extrusion press system</li><li>Automated quenching equipment</li></ul>
+                            <p class="card-longtail" data-i18n-skip="true">Induction heating furnace system production lines &middot; Induction heating furnace system design guide</p>
+                            <h3><a href="/blog/how-to-design-a-high-efficiency-aluminum-profile-extrusion-factory-layout-industry-guide-2026/" data-i18n-skip="true">How to Design a High-Efficiency Aluminum Profile Extrusion Factory Layout? (Industry Guide 2026)</a></h3>
+                            <p class="blog-row-excerpt"><span data-i18n-skip="true">This guide explains how to design a high-efficiency aluminum extrusion factory layout for modern smart manufacturing environments.
 
-This ...</p>
-                            <a href="/blog/how-536-bins-hour-warehouse-automation-improves-fulfillment-efficiency-by-300/" class="text-link">Read article</a>
+It covers workflow planning, equipment arrangement, material flow optimization, automation integration, and space utilization st...</span></p>
                         </div>
                     </article>
-                    <article class="blog-index-card" data-static-post-id="why-stacker-crane-asrs-is-the-best-solution-for-hazardous-material-storage">
-                        <a class="blog-index-media" href="/blog/why-stacker-crane-asrs-is-the-best-solution-for-hazardous-material-storage/"><img src="/images/uploads/1782985461979-0-why-stacker-crane-asrs-is-the-best-solution-for-hazardous-material-storage-800.webp" srcset="/images/uploads/1782985461979-0-why-stacker-crane-asrs-is-the-best-solution-for-hazardous-material-storage-480.webp 480w, /images/uploads/1782985461979-0-why-stacker-crane-asrs-is-the-best-solution-for-hazardous-material-storage-800.webp 800w" sizes="(max-width: 640px) 92vw, (max-width: 1024px) 46vw, 390px" width="915" height="608" loading="lazy" decoding="async" alt="Why Stacker Crane ASRS Is the Best Solution for Hazardous Material Storage"></a>
-                        <div class="blog-index-body">
-                            <div class="blog-card-meta"><span>Trends &amp; Innovations</span><span>2026-06-20</span></div>
-                            <h3><a href="/blog/why-stacker-crane-asrs-is-the-best-solution-for-hazardous-material-storage/">Why Stacker Crane ASRS Is the Best Solution for Hazardous Material Storage</a></h3>
-                            <p>Hazardous material storage requires the highest level of safety engineering, operational control, and regulatory compliance in industrial logistics.
+                    <article class="blog-index-card blog-row-card" data-static-post-id="how-536-bins-hour-warehouse-automation-improves-fulfillment-efficiency-by-300" data-category="buyer-guides">
+                        <a class="blog-row-media" href="/blog/how-536-bins-hour-warehouse-automation-improves-fulfillment-efficiency-by-300/"><img src="/images/uploads/1782652903695-0-blog4-how-536-bins-per-hour-warehouse-automation-improves-fulfillment-efficiency-by-300-800.webp" srcset="/images/uploads/1782652903695-0-blog4-how-536-bins-per-hour-warehouse-automation-improves-fulfillment-efficiency-by-300-480.webp 480w, /images/uploads/1782652903695-0-blog4-how-536-bins-per-hour-warehouse-automation-improves-fulfillment-efficiency-by-300-800.webp 800w" sizes="(max-width: 640px) 132px, (max-width: 1023px) 320px, 391px" width="564" height="315" loading="lazy" decoding="async" alt="How 536 Bins/Hour Warehouse Automation Improves Fulfillment Efficiency by 300%"></a>
+                        <div class="blog-row-body">
+                            <div class="blog-row-meta"><time class="blog-row-date" datetime="2026-06-20">2026-06</time><a class="blog-row-category" href="/blog/category/buyer-guides/">Buyer Guides</a></div>
+                            <ul class="card-keywords" data-i18n-skip="true" aria-label="Keywords"><li>Core Hardware</li><li>ACR warehouse robots</li><li>High-density racking system</li></ul>
+                            <p class="card-longtail" data-i18n-skip="true">Core Hardware warehouse &amp; storage &middot; Core Hardware buying guide</p>
+                            <h3><a href="/blog/how-536-bins-hour-warehouse-automation-improves-fulfillment-efficiency-by-300/" data-i18n-skip="true">How 536 Bins/Hour Warehouse Automation Improves Fulfillment Efficiency by 300%</a></h3>
+                            <p class="blog-row-excerpt"><span data-i18n-skip="true">Warehouse efficiency is no longer measured only by storage capacity—it is defined by throughput performance, order accuracy, and system scalability.
 
-Tradi...</p>
-                            <a href="/blog/why-stacker-crane-asrs-is-the-best-solution-for-hazardous-material-storage/" class="text-link">Read article</a>
+This case study demonstrates how a 33 ACR + 18 AMR automated warehouse system achieves 536 bins per hour throu...</span></p>
                         </div>
                     </article>
-                    <article class="blog-index-card" data-static-post-id="ctu-goods-to-person-roi-analysis-is-it-worth-the-investment-in-2026">
-                        <a class="blog-index-media" href="/blog/ctu-goods-to-person-roi-analysis-is-it-worth-the-investment-in-2026/"><img src="/images/uploads/1783317484459-0-ctu-goods-to-person-roi-analysis-is-it-worth-the-investment-in-2026-800.webp" srcset="/images/uploads/1783317484459-0-ctu-goods-to-person-roi-analysis-is-it-worth-the-investment-in-2026-480.webp 480w, /images/uploads/1783317484459-0-ctu-goods-to-person-roi-analysis-is-it-worth-the-investment-in-2026-800.webp 800w" sizes="(max-width: 640px) 92vw, (max-width: 1024px) 46vw, 390px" width="225" height="225" loading="lazy" decoding="async" alt="CTU Goods-to-Person ROI Analysis: Is It Worth the Investment in 2026?"></a>
-                        <div class="blog-index-body">
-                            <div class="blog-card-meta"><span>Case Insights</span><span>2026-06-19</span></div>
-                            <h3><a href="/blog/ctu-goods-to-person-roi-analysis-is-it-worth-the-investment-in-2026/">CTU Goods-to-Person ROI Analysis: Is It Worth the Investment in 2026?</a></h3>
-                            <p>One of the most critical questions for warehouse automation investors is:
+                    <article class="blog-index-card blog-row-card" data-static-post-id="why-stacker-crane-asrs-is-the-best-solution-for-hazardous-material-storage" data-category="trends-innovations">
+                        <a class="blog-row-media" href="/blog/why-stacker-crane-asrs-is-the-best-solution-for-hazardous-material-storage/"><img src="/images/uploads/1782985461979-0-why-stacker-crane-asrs-is-the-best-solution-for-hazardous-material-storage-800.webp" srcset="/images/uploads/1782985461979-0-why-stacker-crane-asrs-is-the-best-solution-for-hazardous-material-storage-480.webp 480w, /images/uploads/1782985461979-0-why-stacker-crane-asrs-is-the-best-solution-for-hazardous-material-storage-800.webp 800w" sizes="(max-width: 640px) 132px, (max-width: 1023px) 320px, 391px" width="915" height="608" loading="lazy" decoding="async" alt="Why Stacker Crane ASRS Is the Best Solution for Hazardous Material Storage"></a>
+                        <div class="blog-row-body">
+                            <div class="blog-row-meta"><time class="blog-row-date" datetime="2026-06-20">2026-06</time><a class="blog-row-category" href="/blog/category/trends-innovations/">Trends &amp; Innovations</a></div>
+                            <ul class="card-keywords" data-i18n-skip="true" aria-label="Keywords"><li>Core Hardware</li><li>Explosion-proof industrial racking system</li><li>Sealed conveyor transfer systems</li></ul>
+                            <p class="card-longtail" data-i18n-skip="true">Core Hardware warehouse &amp; storage &middot; Core Hardware trends</p>
+                            <h3><a href="/blog/why-stacker-crane-asrs-is-the-best-solution-for-hazardous-material-storage/" data-i18n-skip="true">Why Stacker Crane ASRS Is the Best Solution for Hazardous Material Storage</a></h3>
+                            <p class="blog-row-excerpt"><span data-i18n-skip="true">Hazardous material storage requires the highest level of safety engineering, operational control, and regulatory compliance in industrial logistics.
 
-👉 Is a CTU (Case Transfer Unit) Goods-to-Person system truly worth the investme...</p>
-                            <a href="/blog/ctu-goods-to-person-roi-analysis-is-it-worth-the-investment-in-2026/" class="text-link">Read article</a>
+Traditional manual warehouse systems (especially forklift-based operations) introduce significant safety risks...</span></p>
                         </div>
                     </article>
-                    <article class="blog-index-card" data-static-post-id="how-a-fully-automated-motor-assembly-line-increased-throughput-by-200-a-smart-factory-case-study">
-                        <a class="blog-index-media" href="/blog/how-a-fully-automated-motor-assembly-line-increased-throughput-by-200-a-smart-factory-case-study/"><img src="/images/uploads/1782129621890-0-1-800.webp" srcset="/images/uploads/1782129621890-0-1-480.webp 480w, /images/uploads/1782129621890-0-1-800.webp 800w" sizes="(max-width: 640px) 92vw, (max-width: 1024px) 46vw, 390px" width="531" height="350" loading="lazy" decoding="async" alt="How a Fully Automated Motor Assembly Line Increased Throughput by 200% – A Smart Factory Case Study"></a>
-                        <div class="blog-index-body">
-                            <div class="blog-card-meta"><span>Technology Insights</span><span>2026-06-19</span></div>
-                            <h3><a href="/blog/how-a-fully-automated-motor-assembly-line-increased-throughput-by-200-a-smart-factory-case-study/">How a Fully Automated Motor Assembly Line Increased Throughput by 200% – A Smart Factory Case Study</a></h3>
-                            <p>This smart manufacturing case study examines how a fully automated motor assembly line transformed traditional manual production into an integrated, high-e...</p>
-                            <a href="/blog/how-a-fully-automated-motor-assembly-line-increased-throughput-by-200-a-smart-factory-case-study/" class="text-link">Read article</a>
-                        </div>
-                    </article>
-                    <article class="blog-index-card" data-static-post-id="manual-packaging-vs-automated-cartoning-systems-which-saves-more-money">
-                        <a class="blog-index-media" href="/blog/manual-packaging-vs-automated-cartoning-systems-which-saves-more-money/"><img src="/images/uploads/1782567169328-0-3-manual-packaging-vs-automated-cartoning-systems-which-saves-more-money-800.webp" srcset="/images/uploads/1782567169328-0-3-manual-packaging-vs-automated-cartoning-systems-which-saves-more-money-480.webp 480w, /images/uploads/1782567169328-0-3-manual-packaging-vs-automated-cartoning-systems-which-saves-more-money-800.webp 800w" sizes="(max-width: 640px) 92vw, (max-width: 1024px) 46vw, 390px" width="1672" height="941" loading="lazy" decoding="async" alt="Manual Packaging vs Automated Cartoning Systems: Which Saves More Money?"></a>
-                        <div class="blog-index-body">
-                            <div class="blog-card-meta"><span>Buyer Guides</span><span>2026-06-19</span></div>
-                            <h3><a href="/blog/manual-packaging-vs-automated-cartoning-systems-which-saves-more-money/">Manual Packaging vs Automated Cartoning Systems: Which Saves More Money?</a></h3>
-                            <p>Many manufacturers planning production upgrades ask the same question:
+                    <article class="blog-index-card blog-row-card" data-static-post-id="ctu-goods-to-person-roi-analysis-is-it-worth-the-investment-in-2026" data-category="case-insights">
+                        <a class="blog-row-media" href="/blog/ctu-goods-to-person-roi-analysis-is-it-worth-the-investment-in-2026/"><img src="/images/uploads/1783317484459-0-ctu-goods-to-person-roi-analysis-is-it-worth-the-investment-in-2026-800.webp" srcset="/images/uploads/1783317484459-0-ctu-goods-to-person-roi-analysis-is-it-worth-the-investment-in-2026-480.webp 480w, /images/uploads/1783317484459-0-ctu-goods-to-person-roi-analysis-is-it-worth-the-investment-in-2026-800.webp 800w" sizes="(max-width: 640px) 132px, (max-width: 1023px) 320px, 391px" width="225" height="225" loading="lazy" decoding="async" alt="CTU Goods-to-Person ROI Analysis: Is It Worth the Investment in 2026?"></a>
+                        <div class="blog-row-body">
+                            <div class="blog-row-meta"><time class="blog-row-date" datetime="2026-06-19">2026-06</time><a class="blog-row-category" href="/blog/category/case-insights/">Case Insights</a></div>
+                            <ul class="card-keywords" data-i18n-skip="true" aria-label="Keywords"><li>Core Hardware</li><li>CTU robotic shuttle fleet</li><li>High-density storage rack system</li></ul>
+                            <p class="card-longtail" data-i18n-skip="true">Core Hardware warehouse &amp; storage &middot; Core Hardware project insights</p>
+                            <h3><a href="/blog/ctu-goods-to-person-roi-analysis-is-it-worth-the-investment-in-2026/" data-i18n-skip="true">CTU Goods-to-Person ROI Analysis: Is It Worth the Investment in 2026?</a></h3>
+                            <p class="blog-row-excerpt"><span data-i18n-skip="true">One of the most critical questions for warehouse automation investors is:
 
-Should we continue using manual packaging, or invest in automated cartoning systems...</p>
-                            <a href="/blog/manual-packaging-vs-automated-cartoning-systems-which-saves-more-money/" class="text-link">Read article</a>
-                        </div>
-                    </article>
-                    <article class="blog-index-card" data-static-post-id="what-is-a-mega-asrs-warehouse-system-structure-cost-real-project-breakdown-50-000-storage-locations-explained">
-                        <a class="blog-index-media" href="/blog/what-is-a-mega-asrs-warehouse-system-structure-cost-real-project-breakdown-50-000-storage-locations-explained/"><img src="/images/uploads/1782047440924-0-blog1-800.webp" srcset="/images/uploads/1782047440924-0-blog1-480.webp 480w, /images/uploads/1782047440924-0-blog1-800.webp 800w" sizes="(max-width: 640px) 92vw, (max-width: 1024px) 46vw, 390px" width="1672" height="941" loading="lazy" decoding="async" alt="What Is a Mega ASRS Warehouse? System Structure, Cost &amp; Real Project Breakdown (50,000 Storage Locations Explained)"></a>
-                        <div class="blog-index-body">
-                            <div class="blog-card-meta"><span>Solutions</span><span>2026-06-19</span></div>
-                            <h3><a href="/blog/what-is-a-mega-asrs-warehouse-system-structure-cost-real-project-breakdown-50-000-storage-locations-explained/">What Is a Mega ASRS Warehouse? System Structure, Cost &amp; Real Project Breakdown (50,000 Storage Locations Explained)</a></h3>
-                            <p>A Mega ASRS warehouse is a large-scale automated storage system designed to manage massive SKU volumes with ultra-high density and intelligent logistics co...</p>
-                            <a href="/blog/what-is-a-mega-asrs-warehouse-system-structure-cost-real-project-breakdown-50-000-storage-locations-explained/" class="text-link">Read article</a>
-                        </div>
-                    </article>
-                    <article class="blog-index-card" data-static-post-id="what-machines-are-needed-in-an-aluminum-extrusion-production-line-complete-equipment-breakdown">
-                        <a class="blog-index-media" href="/blog/what-machines-are-needed-in-an-aluminum-extrusion-production-line-complete-equipment-breakdown/"><img src="/images/uploads/1782195458733-0-6-800.webp" srcset="/images/uploads/1782195458733-0-6-480.webp 480w, /images/uploads/1782195458733-0-6-800.webp 800w" sizes="(max-width: 640px) 92vw, (max-width: 1024px) 46vw, 390px" width="768" height="428" loading="lazy" decoding="async" alt="What Machines Are Needed in an Aluminum Extrusion Production Line? Complete Equipment Breakdown"></a>
-                        <div class="blog-index-body">
-                            <div class="blog-card-meta"><span>Technology Insights</span><span>2026-06-19</span></div>
-                            <h3><a href="/blog/what-machines-are-needed-in-an-aluminum-extrusion-production-line-complete-equipment-breakdown/">What Machines Are Needed in an Aluminum Extrusion Production Line? Complete Equipment Breakdown</a></h3>
-                            <p>This article provides a complete breakdown of all essential machines required in an aluminum extrusion production line, from raw material heating to final ...</p>
-                            <a href="/blog/what-machines-are-needed-in-an-aluminum-extrusion-production-line-complete-equipment-breakdown/" class="text-link">Read article</a>
-                        </div>
-                    </article>
-                    <article class="blog-index-card" data-static-post-id="heavy-load-asrs-system-how-to-handle-1-ton-chemical-drums-safely">
-                        <a class="blog-index-media" href="/blog/heavy-load-asrs-system-how-to-handle-1-ton-chemical-drums-safely/"><img src="/images/uploads/1782986077019-0-heavy-load-asrs-system-how-to-handle-1-ton-chemical-drums-safely-800.webp" srcset="/images/uploads/1782986077019-0-heavy-load-asrs-system-how-to-handle-1-ton-chemical-drums-safely-480.webp 480w, /images/uploads/1782986077019-0-heavy-load-asrs-system-how-to-handle-1-ton-chemical-drums-safely-800.webp 800w" sizes="(max-width: 640px) 92vw, (max-width: 1024px) 46vw, 390px" width="697" height="286" loading="lazy" decoding="async" alt="Heavy Load ASRS System: How to Handle 1 Ton Chemical Drums Safely"></a>
-                        <div class="blog-index-body">
-                            <div class="blog-card-meta"><span>Troubleshooting</span><span>2026-06-18</span></div>
-                            <h3><a href="/blog/heavy-load-asrs-system-how-to-handle-1-ton-chemical-drums-safely/">Heavy Load ASRS System: How to Handle 1 Ton Chemical Drums Safely</a></h3>
-                            <p>Handling 1-ton chemical drums or industrial pallet loads is one of the most demanding challenges in warehouse automation.
+👉 Is a CTU (Case Transfer Unit) Goods-to-Person system truly worth the investment in 2026?
 
-Traditional forklift systems str...</p>
-                            <a href="/blog/heavy-load-asrs-system-how-to-handle-1-ton-chemical-drums-safely/" class="text-link">Read article</a>
-                        </div>
-                    </article>
-                    <article class="blog-index-card" data-static-post-id="how-a-33-acr-18-amr-warehouse-system-works-step-by-step">
-                        <a class="blog-index-media" href="/blog/how-a-33-acr-18-amr-warehouse-system-works-step-by-step/"><img src="/images/uploads/1782653299396-0-blog5-how-a-33-acr-18-amr-warehouse-system-works-step-by-step-800.webp" srcset="/images/uploads/1782653299396-0-blog5-how-a-33-acr-18-amr-warehouse-system-works-step-by-step-480.webp 480w, /images/uploads/1782653299396-0-blog5-how-a-33-acr-18-amr-warehouse-system-works-step-by-step-800.webp 800w" sizes="(max-width: 640px) 92vw, (max-width: 1024px) 46vw, 390px" width="619" height="323" loading="lazy" decoding="async" alt="How a 33 ACR + 18 AMR Warehouse System Works Step by Step"></a>
-                        <div class="blog-index-body">
-                            <div class="blog-card-meta"><span>Troubleshooting</span><span>2026-06-18</span></div>
-                            <h3><a href="/blog/how-a-33-acr-18-amr-warehouse-system-works-step-by-step/">How a 33 ACR + 18 AMR Warehouse System Works Step by Step</a></h3>
-                            <p>A modern automated warehouse system is not a collection of independent robots—it is a fully synchronized logistics execution ecosystem.
+This article provides a full ROI (Return on Investment) analysis, including:
 
-This case explains...</p>
-                            <a href="/blog/how-a-33-acr-18-amr-warehouse-system-works-step-by-step/" class="text-link">Read article</a>
+CAPEX vs OPEX ...</span></p>
                         </div>
                     </article>
-                    <article class="blog-index-card" data-static-post-id="how-integrated-asrs-systems-increase-warehouse-throughput-by-over-300">
-                        <a class="blog-index-media" href="/blog/how-integrated-asrs-systems-increase-warehouse-throughput-by-over-300/"><img src="/images/uploads/1783433113832-0-how-integrated-asrs-systems-increase-warehouse-throughput-by-over-300-800.webp" srcset="/images/uploads/1783433113832-0-how-integrated-asrs-systems-increase-warehouse-throughput-by-over-300-480.webp 480w, /images/uploads/1783433113832-0-how-integrated-asrs-systems-increase-warehouse-throughput-by-over-300-800.webp 800w" sizes="(max-width: 640px) 92vw, (max-width: 1024px) 46vw, 390px" width="600" height="400" loading="lazy" decoding="async" alt="How Integrated ASRS Systems Increase Warehouse Throughput by Over 300%"></a>
-                        <div class="blog-index-body">
-                            <div class="blog-card-meta"><span>Technology Insights</span><span>2026-06-18</span></div>
-                            <h3><a href="/blog/how-integrated-asrs-systems-increase-warehouse-throughput-by-over-300/">How Integrated ASRS Systems Increase Warehouse Throughput by Over 300%</a></h3>
-                            <p>Warehouse throughput has become one of the most important performance indicators for modern logistics operations. As order volumes continue to rise and lab...</p>
-                            <a href="/blog/how-integrated-asrs-systems-increase-warehouse-throughput-by-over-300/" class="text-link">Read article</a>
+                    <article class="blog-index-card blog-row-card" data-static-post-id="how-a-fully-automated-motor-assembly-line-increased-throughput-by-200-a-smart-factory-case-study" data-category="technology-insights">
+                        <a class="blog-row-media" href="/blog/how-a-fully-automated-motor-assembly-line-increased-throughput-by-200-a-smart-factory-case-study/"><img src="/images/uploads/1782129621890-0-1-800.webp" srcset="/images/uploads/1782129621890-0-1-480.webp 480w, /images/uploads/1782129621890-0-1-800.webp 800w" sizes="(max-width: 640px) 132px, (max-width: 1023px) 320px, 391px" width="531" height="350" loading="lazy" decoding="async" alt="How a Fully Automated Motor Assembly Line Increased Throughput by 200% – A Smart Factory Case Study"></a>
+                        <div class="blog-row-body">
+                            <div class="blog-row-meta"><time class="blog-row-date" datetime="2026-06-19">2026-06</time><a class="blog-row-category" href="/blog/category/technology-insights/">Technology Insights</a></div>
+                            <ul class="card-keywords" data-i18n-skip="true" aria-label="Keywords"><li>automated motor assembly line</li><li>motor assembly automation</li><li>smart factory case study</li></ul>
+                            <p class="card-longtail" data-i18n-skip="true">automated motor assembly line for Electronics &amp; Semiconductors &middot; automated motor assembly line technology overview</p>
+                            <h3><a href="/blog/how-a-fully-automated-motor-assembly-line-increased-throughput-by-200-a-smart-factory-case-study/" data-i18n-skip="true">How a Fully Automated Motor Assembly Line Increased Throughput by 200% – A Smart Factory Case Study</a></h3>
+                            <p class="blog-row-excerpt"><span data-i18n-skip="true">This smart manufacturing case study examines how a fully automated motor assembly line transformed traditional manual production into an integrated, high-efficiency system. By combining precision assembly stations, vision inspection, automated testing, and int...</span></p>
                         </div>
                     </article>
-                    <article class="blog-index-card" data-static-post-id="tomato-processing-plant-cost-guide-2026-how-much-does-a-fully-automated-production-line-cost">
-                        <a class="blog-index-media" href="/blog/tomato-processing-plant-cost-guide-2026-how-much-does-a-fully-automated-production-line-cost/"><img src="/images/uploads/1782285761152-0-tomato-paste-production-line2-800.webp" srcset="/images/uploads/1782285761152-0-tomato-paste-production-line2-480.webp 480w, /images/uploads/1782285761152-0-tomato-paste-production-line2-800.webp 800w" sizes="(max-width: 640px) 92vw, (max-width: 1024px) 46vw, 390px" width="630" height="400" loading="lazy" decoding="async" alt="Tomato Processing Plant Cost Guide 2026: How Much Does a Fully Automated Production Line Cost?"></a>
-                        <div class="blog-index-body">
-                            <div class="blog-card-meta"><span>Cost &amp; ROI</span><span>2026-06-18</span></div>
-                            <h3><a href="/blog/tomato-processing-plant-cost-guide-2026-how-much-does-a-fully-automated-production-line-cost/">Tomato Processing Plant Cost Guide 2026: How Much Does a Fully Automated Production Line Cost?</a></h3>
-                            <p>This article provides a detailed cost breakdown of building a fully automated tomato processing plant, including equipment investment, factory setup, autom...</p>
-                            <a href="/blog/tomato-processing-plant-cost-guide-2026-how-much-does-a-fully-automated-production-line-cost/" class="text-link">Read article</a>
-                        </div>
-                    </article>
-                    <article class="blog-index-card" data-static-post-id="can-an-automatic-cartoning-line-reduce-labor-costs-by-50">
-                        <a class="blog-index-media" href="/blog/can-an-automatic-cartoning-line-reduce-labor-costs-by-50/"><img src="/images/uploads/1782567680550-0-4-can-an-automatic-cartoning-line-reduce-labor-costs-by-50-800.webp" srcset="/images/uploads/1782567680550-0-4-can-an-automatic-cartoning-line-reduce-labor-costs-by-50-480.webp 480w, /images/uploads/1782567680550-0-4-can-an-automatic-cartoning-line-reduce-labor-costs-by-50-800.webp 800w" sizes="(max-width: 640px) 92vw, (max-width: 1024px) 46vw, 390px" width="1672" height="941" loading="lazy" decoding="async" alt="Can an Automatic Cartoning Line Reduce Labor Costs by 50%?"></a>
-                        <div class="blog-index-body">
-                            <div class="blog-card-meta"><span>Cost &amp; ROI</span><span>2026-06-17</span></div>
-                            <h3><a href="/blog/can-an-automatic-cartoning-line-reduce-labor-costs-by-50/">Can an Automatic Cartoning Line Reduce Labor Costs by 50%?</a></h3>
-                            <p>Reducing labor costs has become one of the biggest challenges for pharmaceutical, beauty, healthcare, and consumer product manufacturers.
+                    <article class="blog-index-card blog-row-card" data-static-post-id="manual-packaging-vs-automated-cartoning-systems-which-saves-more-money" data-category="buyer-guides">
+                        <a class="blog-row-media" href="/blog/manual-packaging-vs-automated-cartoning-systems-which-saves-more-money/"><img src="/images/uploads/1782567169328-0-3-manual-packaging-vs-automated-cartoning-systems-which-saves-more-money-800.webp" srcset="/images/uploads/1782567169328-0-3-manual-packaging-vs-automated-cartoning-systems-which-saves-more-money-480.webp 480w, /images/uploads/1782567169328-0-3-manual-packaging-vs-automated-cartoning-systems-which-saves-more-money-800.webp 800w" sizes="(max-width: 640px) 132px, (max-width: 1023px) 320px, 391px" width="1672" height="941" loading="lazy" decoding="async" alt="Manual Packaging vs Automated Cartoning Systems: Which Saves More Money?"></a>
+                        <div class="blog-row-body">
+                            <div class="blog-row-meta"><time class="blog-row-date" datetime="2026-06-19">2026-06</time><a class="blog-row-category" href="/blog/category/buyer-guides/">Buyer Guides</a></div>
+                            <ul class="card-keywords" data-i18n-skip="true" aria-label="Keywords"><li>Manual packaging setup</li><li>Packaging tables</li><li>Manual sealing tools</li></ul>
+                            <p class="card-longtail" data-i18n-skip="true">Manual packaging setup buying guide</p>
+                            <h3><a href="/blog/manual-packaging-vs-automated-cartoning-systems-which-saves-more-money/" data-i18n-skip="true">Manual Packaging vs Automated Cartoning Systems: Which Saves More Money?</a></h3>
+                            <p class="blog-row-excerpt"><span data-i18n-skip="true">Many manufacturers planning production upgrades ask the same question:
 
-As labor expense...</p>
-                            <a href="/blog/can-an-automatic-cartoning-line-reduce-labor-costs-by-50/" class="text-link">Read article</a>
+Should we continue using manual packaging, or invest in automated cartoning systems?
+
+Manual operations may appear less expensive at the beginning because of lower equipment investment. Ho...</span></p>
+                        </div>
+                    </article>
+                    <article class="blog-index-card blog-row-card" data-static-post-id="what-is-a-mega-asrs-warehouse-system-structure-cost-real-project-breakdown-50-000-storage-locations-explained" data-category="solutions">
+                        <a class="blog-row-media" href="/blog/what-is-a-mega-asrs-warehouse-system-structure-cost-real-project-breakdown-50-000-storage-locations-explained/"><img src="/images/uploads/1782047440924-0-blog1-800.webp" srcset="/images/uploads/1782047440924-0-blog1-480.webp 480w, /images/uploads/1782047440924-0-blog1-800.webp 800w" sizes="(max-width: 640px) 132px, (max-width: 1023px) 320px, 391px" width="1672" height="941" loading="lazy" decoding="async" alt="What Is a Mega ASRS Warehouse? System Structure, Cost &amp; Real Project Breakdown (50,000 Storage Locations Explained)"></a>
+                        <div class="blog-row-body">
+                            <div class="blog-row-meta"><time class="blog-row-date" datetime="2026-06-19">2026-06</time><a class="blog-row-category" href="/blog/category/solutions/">Solutions</a></div>
+                            <ul class="card-keywords" data-i18n-skip="true" aria-label="Keywords"><li>ASRS warehouse</li><li>mega warehouse automation</li><li>smart warehouse system</li></ul>
+                            <p class="card-longtail" data-i18n-skip="true">ASRS warehouse solution overview</p>
+                            <h3><a href="/blog/what-is-a-mega-asrs-warehouse-system-structure-cost-real-project-breakdown-50-000-storage-locations-explained/" data-i18n-skip="true">What Is a Mega ASRS Warehouse? System Structure, Cost &amp; Real Project Breakdown (50,000 Storage Locations Explained)</a></h3>
+                            <p class="blog-row-excerpt"><span data-i18n-skip="true">A Mega ASRS warehouse is a large-scale automated storage system designed to manage massive SKU volumes with ultra-high density and intelligent logistics coordination.
+
+It integrates advanced automation, AI scheduling, and vertical storage architecture to enabl...</span></p>
+                        </div>
+                    </article>
+                    <article class="blog-index-card blog-row-card" data-static-post-id="what-machines-are-needed-in-an-aluminum-extrusion-production-line-complete-equipment-breakdown" data-category="technology-insights">
+                        <a class="blog-row-media" href="/blog/what-machines-are-needed-in-an-aluminum-extrusion-production-line-complete-equipment-breakdown/"><img src="/images/uploads/1782195458733-0-6-800.webp" srcset="/images/uploads/1782195458733-0-6-480.webp 480w, /images/uploads/1782195458733-0-6-800.webp 800w" sizes="(max-width: 640px) 132px, (max-width: 1023px) 320px, 391px" width="768" height="428" loading="lazy" decoding="async" alt="What Machines Are Needed in an Aluminum Extrusion Production Line? Complete Equipment Breakdown"></a>
+                        <div class="blog-row-body">
+                            <div class="blog-row-meta"><time class="blog-row-date" datetime="2026-06-19">2026-06</time><a class="blog-row-category" href="/blog/category/technology-insights/">Technology Insights</a></div>
+                            <ul class="card-keywords" data-i18n-skip="true" aria-label="Keywords"><li>Induction heating furnace</li><li>Hydraulic extrusion press 500-5000T</li><li>Automated quenching system</li></ul>
+                            <p class="card-longtail" data-i18n-skip="true">Induction heating furnace production lines &middot; Induction heating furnace technology overview</p>
+                            <h3><a href="/blog/what-machines-are-needed-in-an-aluminum-extrusion-production-line-complete-equipment-breakdown/" data-i18n-skip="true">What Machines Are Needed in an Aluminum Extrusion Production Line? Complete Equipment Breakdown</a></h3>
+                            <p class="blog-row-excerpt"><span data-i18n-skip="true">This article provides a complete breakdown of all essential machines required in an aluminum extrusion production line, from raw material heating to final cutting, inspection, and packaging.
+
+It helps manufacturers understand full system configuration, equipme...</span></p>
+                        </div>
+                    </article>
+                    <article class="blog-index-card blog-row-card" data-static-post-id="heavy-load-asrs-system-how-to-handle-1-ton-chemical-drums-safely" data-category="troubleshooting">
+                        <a class="blog-row-media" href="/blog/heavy-load-asrs-system-how-to-handle-1-ton-chemical-drums-safely/"><img src="/images/uploads/1782986077019-0-heavy-load-asrs-system-how-to-handle-1-ton-chemical-drums-safely-800.webp" srcset="/images/uploads/1782986077019-0-heavy-load-asrs-system-how-to-handle-1-ton-chemical-drums-safely-480.webp 480w, /images/uploads/1782986077019-0-heavy-load-asrs-system-how-to-handle-1-ton-chemical-drums-safely-800.webp 800w" sizes="(max-width: 640px) 132px, (max-width: 1023px) 320px, 391px" width="697" height="286" loading="lazy" decoding="async" alt="Heavy Load ASRS System: How to Handle 1 Ton Chemical Drums Safely"></a>
+                        <div class="blog-row-body">
+                            <div class="blog-row-meta"><time class="blog-row-date" datetime="2026-06-18">2026-06</time><a class="blog-row-category" href="/blog/category/troubleshooting/">Troubleshooting</a></div>
+                            <ul class="card-keywords" data-i18n-skip="true" aria-label="Keywords"><li>Core Mechanical Systems</li><li>Anti-sway lifting mechanism</li><li>Industrial conveyor transfer system</li></ul>
+                            <p class="card-longtail" data-i18n-skip="true">Core Mechanical Systems warehouse &amp; storage &middot; Core Mechanical Systems troubleshooting</p>
+                            <h3><a href="/blog/heavy-load-asrs-system-how-to-handle-1-ton-chemical-drums-safely/" data-i18n-skip="true">Heavy Load ASRS System: How to Handle 1 Ton Chemical Drums Safely</a></h3>
+                            <p class="blog-row-excerpt"><span data-i18n-skip="true">Handling 1-ton chemical drums or industrial pallet loads is one of the most demanding challenges in warehouse automation.
+
+Traditional forklift systems struggle with load instability, operator risk, and safety compliance when dealing with such heavy hazardous ...</span></p>
+                        </div>
+                    </article>
+                    <article class="blog-index-card blog-row-card" data-static-post-id="how-a-33-acr-18-amr-warehouse-system-works-step-by-step" data-category="troubleshooting">
+                        <a class="blog-row-media" href="/blog/how-a-33-acr-18-amr-warehouse-system-works-step-by-step/"><img src="/images/uploads/1782653299396-0-blog5-how-a-33-acr-18-amr-warehouse-system-works-step-by-step-800.webp" srcset="/images/uploads/1782653299396-0-blog5-how-a-33-acr-18-amr-warehouse-system-works-step-by-step-480.webp 480w, /images/uploads/1782653299396-0-blog5-how-a-33-acr-18-amr-warehouse-system-works-step-by-step-800.webp 800w" sizes="(max-width: 640px) 132px, (max-width: 1023px) 320px, 391px" width="619" height="323" loading="lazy" decoding="async" alt="How a 33 ACR + 18 AMR Warehouse System Works Step by Step"></a>
+                        <div class="blog-row-body">
+                            <div class="blog-row-meta"><time class="blog-row-date" datetime="2026-06-18">2026-06</time><a class="blog-row-category" href="/blog/category/troubleshooting/">Troubleshooting</a></div>
+                            <ul class="card-keywords" data-i18n-skip="true" aria-label="Keywords"><li>system integrates multiple core technologies</li><li>Core Hardware</li><li>ACR warehouse robots</li></ul>
+                            <p class="card-longtail" data-i18n-skip="true">system integrates multiple core technologies warehouse &amp; storage &middot; system integrates multiple core technologies troubleshooting</p>
+                            <h3><a href="/blog/how-a-33-acr-18-amr-warehouse-system-works-step-by-step/" data-i18n-skip="true">How a 33 ACR + 18 AMR Warehouse System Works Step by Step</a></h3>
+                            <p class="blog-row-excerpt"><span data-i18n-skip="true">A modern automated warehouse system is not a collection of independent robots—it is a fully synchronized logistics execution ecosystem.
+
+This case explains how a 33 ACR + 18 AMR ASRS warehouse system operates step by step, from inbound receiving to outbound di...</span></p>
+                        </div>
+                    </article>
+                    <article class="blog-index-card blog-row-card" data-static-post-id="how-integrated-asrs-systems-increase-warehouse-throughput-by-over-300" data-category="technology-insights">
+                        <a class="blog-row-media" href="/blog/how-integrated-asrs-systems-increase-warehouse-throughput-by-over-300/"><img src="/images/uploads/1783433113832-0-how-integrated-asrs-systems-increase-warehouse-throughput-by-over-300-800.webp" srcset="/images/uploads/1783433113832-0-how-integrated-asrs-systems-increase-warehouse-throughput-by-over-300-480.webp 480w, /images/uploads/1783433113832-0-how-integrated-asrs-systems-increase-warehouse-throughput-by-over-300-800.webp 800w" sizes="(max-width: 640px) 132px, (max-width: 1023px) 320px, 391px" width="600" height="400" loading="lazy" decoding="async" alt="How Integrated ASRS Systems Increase Warehouse Throughput by Over 300%"></a>
+                        <div class="blog-row-body">
+                            <div class="blog-row-meta"><time class="blog-row-date" datetime="2026-06-18">2026-06</time><a class="blog-row-category" href="/blog/category/technology-insights/">Technology Insights</a></div>
+                            <ul class="card-keywords" data-i18n-skip="true" aria-label="Keywords"><li>Intelligent Transportation</li><li>Automated Storage</li><li>Intelligent Software</li></ul>
+                            <p class="card-longtail" data-i18n-skip="true">Intelligent Transportation warehouse &amp; storage &middot; Intelligent Transportation technology overview</p>
+                            <h3><a href="/blog/how-integrated-asrs-systems-increase-warehouse-throughput-by-over-300/" data-i18n-skip="true">How Integrated ASRS Systems Increase Warehouse Throughput by Over 300%</a></h3>
+                            <p class="blog-row-excerpt"><span data-i18n-skip="true">Warehouse throughput has become one of the most important performance indicators for modern logistics operations. As order volumes continue to rise and labor becomes increasingly difficult to recruit, many manufacturers and distribution centers discover that s...</span></p>
+                        </div>
+                    </article>
+                    <article class="blog-index-card blog-row-card" data-static-post-id="tomato-processing-plant-cost-guide-2026-how-much-does-a-fully-automated-production-line-cost" data-category="cost-roi">
+                        <a class="blog-row-media" href="/blog/tomato-processing-plant-cost-guide-2026-how-much-does-a-fully-automated-production-line-cost/"><img src="/images/uploads/1782285761152-0-tomato-paste-production-line2-800.webp" srcset="/images/uploads/1782285761152-0-tomato-paste-production-line2-480.webp 480w, /images/uploads/1782285761152-0-tomato-paste-production-line2-800.webp 800w" sizes="(max-width: 640px) 132px, (max-width: 1023px) 320px, 391px" width="630" height="400" loading="lazy" decoding="async" alt="Tomato Processing Plant Cost Guide 2026: How Much Does a Fully Automated Production Line Cost?"></a>
+                        <div class="blog-row-body">
+                            <div class="blog-row-meta"><time class="blog-row-date" datetime="2026-06-18">2026-06</time><a class="blog-row-category" href="/blog/category/cost-roi/">Cost &amp; ROI</a></div>
+                            <ul class="card-keywords" data-i18n-skip="true" aria-label="Keywords"><li>Crushing and pulping equipment</li><li>Vacuum evaporation system</li><li>Sterilization and retort system</li></ul>
+                            <p class="card-longtail" data-i18n-skip="true">Crushing and pulping equipment for Food &amp; Beverage &middot; Crushing and pulping equipment cost breakdown</p>
+                            <h3><a href="/blog/tomato-processing-plant-cost-guide-2026-how-much-does-a-fully-automated-production-line-cost/" data-i18n-skip="true">Tomato Processing Plant Cost Guide 2026: How Much Does a Fully Automated Production Line Cost?</a></h3>
+                            <p class="blog-row-excerpt"><span data-i18n-skip="true">This article provides a detailed cost breakdown of building a fully automated tomato processing plant, including equipment investment, factory setup, automation systems, and long-term operational costs.
+
+It is designed for investors, food manufacturers, and fa...</span></p>
+                        </div>
+                    </article>
+                    <article class="blog-index-card blog-row-card" data-static-post-id="can-an-automatic-cartoning-line-reduce-labor-costs-by-50" data-category="cost-roi">
+                        <a class="blog-row-media" href="/blog/can-an-automatic-cartoning-line-reduce-labor-costs-by-50/"><img src="/images/uploads/1782567680550-0-4-can-an-automatic-cartoning-line-reduce-labor-costs-by-50-800.webp" srcset="/images/uploads/1782567680550-0-4-can-an-automatic-cartoning-line-reduce-labor-costs-by-50-480.webp 480w, /images/uploads/1782567680550-0-4-can-an-automatic-cartoning-line-reduce-labor-costs-by-50-800.webp 800w" sizes="(max-width: 640px) 132px, (max-width: 1023px) 320px, 391px" width="1672" height="941" loading="lazy" decoding="async" alt="Can an Automatic Cartoning Line Reduce Labor Costs by 50%?"></a>
+                        <div class="blog-row-body">
+                            <div class="blog-row-meta"><time class="blog-row-date" datetime="2026-06-17">2026-06</time><a class="blog-row-category" href="/blog/category/cost-roi/">Cost &amp; ROI</a></div>
+                            <ul class="card-keywords" data-i18n-skip="true" aria-label="Keywords"><li>automatic cartoning line configuration</li><li>Product Feeding Unit</li><li>Automatic Cartoning Machine</li></ul>
+                            <p class="card-longtail" data-i18n-skip="true">automatic cartoning line configuration packaging &middot; automatic cartoning line configuration cost breakdown</p>
+                            <h3><a href="/blog/can-an-automatic-cartoning-line-reduce-labor-costs-by-50/" data-i18n-skip="true">Can an Automatic Cartoning Line Reduce Labor Costs by 50%?</a></h3>
+                            <p class="blog-row-excerpt"><span data-i18n-skip="true">Reducing labor costs has become one of the biggest challenges for pharmaceutical, beauty, healthcare, and consumer product manufacturers.
+
+As labor expenses continue to increase worldwide, many companies are evaluating whether packaging automation can signific...</span></p>
                         </div>
                     </article>
                 </div>

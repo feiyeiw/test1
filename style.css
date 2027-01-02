@@ -1803,7 +1803,7 @@ footer .container,
 
 .proof-list span,
 .proof-list a,
-.category-strip span {
+.category-strip > span {
     position: relative;
     min-height: 58px;
     display: flex;
@@ -1820,7 +1820,7 @@ footer .container,
 .soft .proof-list span,
 .soft .proof-list a,
 .soft .category-strip span,
-.category-strip span {
+.category-strip > span {
     border-color: #dce4ec;
     background: #f6f9fb;
     color: #172232;
@@ -1828,7 +1828,7 @@ footer .container,
 
 .proof-list span::before,
 .proof-list a::before,
-.category-strip span::before {
+.category-strip > span::before {
     content: "";
     position: absolute;
     left: 18px;
@@ -3693,4 +3693,329 @@ header.header-scrolled .logo-slogan {
     color: #4a5a6c;
     background: #f2f7fb;
     border-left: 3px solid #0b5fff;
+}
+
+/* 8. Blog rows, category chips, compact case cards, active nav (2027-01) --- */
+
+/* Blog category chips */
+.blog-decision-categories {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    width: 100%;
+    margin: 0 0 26px;
+    padding: 0;
+}
+
+.category-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 14px;
+    border: 1px solid #d5dfe9;
+    border-radius: 999px;
+    background: #fff;
+    color: #172232;
+    font-size: 13.5px;
+    font-weight: 700;
+    line-height: 1.2;
+    text-decoration: none;
+    transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+.category-chip:hover {
+    border-color: #0b5fff;
+    color: #0b5fff;
+}
+
+.category-chip.is-active {
+    background: #0b1828;
+    border-color: #0b1828;
+    color: #fff;
+}
+
+.category-chip-count {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 22px;
+    padding: 1px 6px;
+    border-radius: 999px;
+    background: #eef3f8;
+    color: #5b6b7c;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.category-chip.is-active .category-chip-count {
+    background: rgba(255, 255, 255, 0.18);
+    color: #fff;
+}
+
+/* Blog list: one row per article, row height = image height */
+.blog-index-grid.blog-row-list {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
+    max-width: 1080px;
+    margin: 0 auto;
+}
+
+.blog-row-card {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    align-items: stretch;
+    height: 220px;
+    border: 1px solid #dce4ec;
+    border-radius: 10px;
+    background: #fff;
+    overflow: hidden;
+}
+
+.blog-row-media {
+    display: block;
+    height: 100%;
+    aspect-ratio: 16 / 9;
+    background: #e8eef4;
+    overflow: hidden;
+}
+
+.blog-row-media img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+.blog-row-body {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    min-width: 0;
+    padding: 14px 20px;
+    overflow: hidden;
+}
+
+.blog-row-meta {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    color: #607286;
+    font-size: 12.5px;
+    font-weight: 800;
+    letter-spacing: 0.4px;
+    text-transform: uppercase;
+}
+
+.blog-row-date {
+    color: #8a9bab;
+}
+
+.blog-row-category {
+    color: #0b5fff;
+    text-decoration: none;
+}
+
+.blog-row-category:hover {
+    text-decoration: underline;
+}
+
+.blog-row-body h3 {
+    margin: 2px 0 0;
+    font-size: 20px;
+    line-height: 1.25;
+    overflow: hidden;
+}
+
+.blog-row-body h3 a {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    overflow: hidden;
+    color: #172232;
+    text-decoration: none;
+}
+
+.blog-row-body h3 a:hover {
+    color: #0b5fff;
+}
+
+.blog-row-excerpt {
+    margin: 0;
+    flex: 1 1 auto;
+    min-height: 0;
+    overflow: hidden;
+    color: #607286;
+    font-size: 14.5px;
+    line-height: 1.55;
+}
+
+.blog-row-excerpt span {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+    overflow: hidden;
+}
+
+/* Keyword chips and long-tail line, shared by blog rows and case cards */
+.card-keywords {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 6px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    overflow: hidden;
+}
+
+.card-keywords li:last-child {
+    flex: 0 1 auto;
+    min-width: 0;
+}
+
+.card-keywords li {
+    flex: 0 0 auto;
+    max-width: 100%;
+    padding: 3px 9px;
+    border: 1px solid #dbe5ee;
+    border-radius: 5px;
+    background: #f4f8fb;
+    color: #3d5266;
+    font-size: 12.5px;
+    font-weight: 600;
+    line-height: 1.35;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.card-longtail {
+    margin: 0;
+    color: #7b8b9c;
+    font-size: 12.5px;
+    line-height: 1.45;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* Compact case cards */
+.case-card-body {
+    gap: 8px;
+    padding: 18px;
+}
+
+.case-card-body h3 {
+    margin: 0;
+    font-size: 19px;
+    line-height: 1.25;
+    overflow: hidden;
+}
+
+.case-card-body h3 a {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    overflow: hidden;
+}
+
+.case-card-body .blog-card-meta {
+    font-size: 12.5px;
+}
+
+.case-card-country {
+    color: #0b5fff;
+}
+
+.blog-index-body .case-card-excerpt {
+    margin: 0;
+    display: block;
+    overflow: hidden;
+    -webkit-line-clamp: none;
+    color: #607286;
+    font-size: 14px;
+    line-height: 1.55;
+}
+
+.case-card-excerpt span {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    overflow: hidden;
+}
+
+/* Active navigation state */
+nav ul li a.active,
+nav.mobile-nav-open ul li a.active {
+    background: #173d61;
+    color: #fff;
+    box-shadow: inset 0 -3px 0 #2f8cff;
+}
+
+.mobile-nav-toggle-label {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+/* Contact inquiry: narrower, centered column */
+.inquiry-panel {
+    max-width: 780px;
+    margin: 0 auto;
+}
+
+@media (max-width: 1023px) {
+    .blog-row-card {
+        height: 180px;
+    }
+
+    .blog-row-body h3 {
+        font-size: 18px;
+    }
+
+    .blog-row-excerpt span {
+        -webkit-line-clamp: 2;
+    }
+}
+
+@media (max-width: 640px) {
+    .blog-row-card {
+        grid-template-columns: 132px minmax(0, 1fr);
+        height: auto;
+        min-height: 120px;
+    }
+
+    .blog-row-media {
+        aspect-ratio: auto;
+    }
+
+    .blog-row-body {
+        gap: 5px;
+        padding: 12px 14px;
+    }
+
+    .blog-row-body h3 {
+        font-size: 16.5px;
+    }
+
+    .blog-row-body h3 a {
+        -webkit-line-clamp: 3;
+    }
+
+    .blog-row-excerpt {
+        font-size: 13.5px;
+    }
+
+    .blog-row-excerpt span {
+        -webkit-line-clamp: 2;
+    }
+
+    .card-keywords li,
+    .card-longtail {
+        font-size: 12px;
+    }
+
+    .case-card-body {
+        padding: 16px;
+    }
 }

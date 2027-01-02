@@ -55,7 +55,7 @@ const RUNTIME_LABELS = [
   'Previous', 'Next', 'Showing', 'of', 'projects', 'articles',
   'Search', 'Search the site', 'Type at least 2 characters to search.',
   'No matches for', 'See all', 'results for', 'All results', 'Case studies',
-  'Blog', 'Pages', 'Case Study', 'Page', 'Popular searches', 'Searching…',
+  'Blog', 'Pages', 'Case Study', 'Page', 'Popular searches', 'Searching…', 'Menu',
   'Article titles and summaries are shown in English.',
 ];
 

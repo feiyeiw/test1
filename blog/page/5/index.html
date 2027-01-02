@@ -45,236 +45,291 @@
         <section class="section-band soft blog-index-section">
             <div class="container">
                 <div class="section-header blog-index-header"><span class="eyebrow">Published Articles</span><h2>Latest Blog Posts</h2><p>Every article here comes from a real 13ASRS project video or an engineering question our customers ask before they invest, written to be useful whether you are comparing technologies or preparing an RFQ.</p></div>
-                <div class="category-strip blog-decision-categories"><span>Solutions</span><span>Cost &amp; ROI</span><span>Design Guides</span><span>Industry Applications</span><span>Technology Insights</span><span>Project Planning</span><span>Buyer Guides</span><span>Best Practices</span><span>Troubleshooting</span><span>Trends &amp; Innovations</span><span>Compliance &amp; Safety</span><span>Case Insights</span><span>Maintenance &amp; Operations</span><span>Productivity Improvement</span><span>Sustainability &amp; Energy Saving</span></div>
+                <div class="category-strip blog-decision-categories" id="blogCategoryStrip"><a class="category-chip is-active" href="/blog">All articles<span class="category-chip-count">168</span></a><a class="category-chip" href="/blog/category/buyer-guides/">Buyer Guides<span class="category-chip-count">35</span></a><a class="category-chip" href="/blog/category/technology-insights/">Technology Insights<span class="category-chip-count">34</span></a><a class="category-chip" href="/blog/category/design-guides/">Design Guides<span class="category-chip-count">22</span></a><a class="category-chip" href="/blog/category/cost-roi/">Cost &amp; ROI<span class="category-chip-count">17</span></a><a class="category-chip" href="/blog/category/industry-applications/">Industry Applications<span class="category-chip-count">12</span></a><a class="category-chip" href="/blog/category/project-planning/">Project Planning<span class="category-chip-count">9</span></a><a class="category-chip" href="/blog/category/trends-innovations/">Trends &amp; Innovations<span class="category-chip-count">9</span></a><a class="category-chip" href="/blog/category/productivity-improvement/">Productivity Improvement<span class="category-chip-count">8</span></a><a class="category-chip" href="/blog/category/solutions/">Solutions<span class="category-chip-count">7</span></a><a class="category-chip" href="/blog/category/troubleshooting/">Troubleshooting<span class="category-chip-count">7</span></a><a class="category-chip" href="/blog/category/best-practices/">Best Practices<span class="category-chip-count">3</span></a><a class="category-chip" href="/blog/category/case-insights/">Case Insights<span class="category-chip-count">2</span></a><a class="category-chip" href="/blog/category/compliance-safety/">Compliance &amp; Safety<span class="category-chip-count">2</span></a><a class="category-chip" href="/blog/category/asrs-warehouse-automation/">ASRS/Warehouse Automation<span class="category-chip-count">1</span></a></div>
                 
-                <div class="blog-index-grid" id="blogListContainer" data-static-post-ids="complete-beverage-manufacturing-process-explained-from-pet-preform-to-finished-product,ctu-warehouse-workflow-explained-from-storage-to-picking-to-dispatch,how-aluminum-extrusion-technology-improves-product-strength-and-precision-engineering-explained,how-does-a-12-000-automated-warehouse-handle-50-000-storage-locations-full-asrs-system-explained,vision-inspection-vs-manual-quality-control-which-one-delivers-better-results-for-motor-assembly,what-machines-are-required-in-a-tomato-paste-production-line-complete-equipment-breakdown,best-asrs-warehouse-solution-for-e-commerce-and-high-sku-distribution-centers,how-wms-mes-integration-powers-real-time-smart-warehouse-operations,warehouse-automation-for-chemical-industry-roi-cost-safety-analysis,asrs-warehouse-design-guide-2026-how-ai-scheduling-systems-improve-1-000-operations-per-hour-efficiency,complete-cartoning-and-case-packing-workflow-explained-step-by-step,energy-saving-in-aluminum-production-how-modern-extrusion-lines-reduce-power-consumption-by-30,from-electric-motors-to-automotive-electronics-how-automated-assembly-lines-are-transforming-manufacturing,how-coating-machines-power-modern-lithium-battery-manufacturing-from-electrode-coating-to-separator-coating,manual-vs-automated-tomato-processing-line-which-production-system-delivers-better-roi,5-major-warehouse-problems-that-asrs-automation-solves-in-large-logistics-centers,high-density-warehouse-design-how-8-6m-racking-systems-double-storage-capacity,how-fully-automatic-paper-cup-production-lines-improve-manufacturing-efficiency,manual-chemical-warehouse-vs-automated-asrs-which-one-is-more-cost-efficient,optical-film-coating-explained-the-technology-behind-lcd-oled-and-flexible-displays,best-packaging-automation-solutions-for-beauty-and-cosmetic-manufacturers,how-aseptic-filling-systems-improve-food-safety-and-shelf-life-in-tomato-processing,how-asrs-warehouse-systems-improve-manufacturing-efficiency-in-automotive-and-electronics-factories,medical-device-coating-technology-improving-biocompatibility-and-drug-delivery-performance" data-page="5" data-total-pages="7">
-                    <article class="blog-index-card" data-static-post-id="complete-beverage-manufacturing-process-explained-from-pet-preform-to-finished-product">
-                        <a class="blog-index-media" href="/blog/complete-beverage-manufacturing-process-explained-from-pet-preform-to-finished-product/"><img src="/images/uploads/1785146087150-0-complete-beverage-manufacturing-process-explained-from-pet-preform-to-finished-product-800.webp" srcset="/images/uploads/1785146087150-0-complete-beverage-manufacturing-process-explained-from-pet-preform-to-finished-product-480.webp 480w, /images/uploads/1785146087150-0-complete-beverage-manufacturing-process-explained-from-pet-preform-to-finished-product-800.webp 800w" sizes="(max-width: 640px) 92vw, (max-width: 1024px) 46vw, 390px" width="1672" height="941" loading="lazy" decoding="async" alt="Complete Beverage Manufacturing Process Explained: From PET Preform to Finished Product"></a>
-                        <div class="blog-index-body">
-                            <div class="blog-card-meta"><span>Productivity Improvement</span><span>2026-06-17</span></div>
-                            <h3><a href="/blog/complete-beverage-manufacturing-process-explained-from-pet-preform-to-finished-product/">Complete Beverage Manufacturing Process Explained: From PET Preform to Finished Product</a></h3>
-                            <p>Understanding the complete beverage manufacturing process is essential for anyone planning to build, upgrade, or optimize a beverage factory.
-A modern beve...</p>
-                            <a href="/blog/complete-beverage-manufacturing-process-explained-from-pet-preform-to-finished-product/" class="text-link">Read article</a>
+                <div class="blog-index-grid blog-row-list" id="blogListContainer" data-static-post-ids="complete-beverage-manufacturing-process-explained-from-pet-preform-to-finished-product,ctu-warehouse-workflow-explained-from-storage-to-picking-to-dispatch,how-aluminum-extrusion-technology-improves-product-strength-and-precision-engineering-explained,how-does-a-12-000-automated-warehouse-handle-50-000-storage-locations-full-asrs-system-explained,vision-inspection-vs-manual-quality-control-which-one-delivers-better-results-for-motor-assembly,what-machines-are-required-in-a-tomato-paste-production-line-complete-equipment-breakdown,best-asrs-warehouse-solution-for-e-commerce-and-high-sku-distribution-centers,how-wms-mes-integration-powers-real-time-smart-warehouse-operations,warehouse-automation-for-chemical-industry-roi-cost-safety-analysis,asrs-warehouse-design-guide-2026-how-ai-scheduling-systems-improve-1-000-operations-per-hour-efficiency,complete-cartoning-and-case-packing-workflow-explained-step-by-step,energy-saving-in-aluminum-production-how-modern-extrusion-lines-reduce-power-consumption-by-30,from-electric-motors-to-automotive-electronics-how-automated-assembly-lines-are-transforming-manufacturing,how-coating-machines-power-modern-lithium-battery-manufacturing-from-electrode-coating-to-separator-coating,manual-vs-automated-tomato-processing-line-which-production-system-delivers-better-roi,5-major-warehouse-problems-that-asrs-automation-solves-in-large-logistics-centers,high-density-warehouse-design-how-8-6m-racking-systems-double-storage-capacity,how-fully-automatic-paper-cup-production-lines-improve-manufacturing-efficiency,manual-chemical-warehouse-vs-automated-asrs-which-one-is-more-cost-efficient,optical-film-coating-explained-the-technology-behind-lcd-oled-and-flexible-displays,best-packaging-automation-solutions-for-beauty-and-cosmetic-manufacturers,how-aseptic-filling-systems-improve-food-safety-and-shelf-life-in-tomato-processing,how-asrs-warehouse-systems-improve-manufacturing-efficiency-in-automotive-and-electronics-factories,medical-device-coating-technology-improving-biocompatibility-and-drug-delivery-performance" data-page="5" data-total-pages="7">
+                    <article class="blog-index-card blog-row-card" data-static-post-id="complete-beverage-manufacturing-process-explained-from-pet-preform-to-finished-product" data-category="productivity-improvement">
+                        <a class="blog-row-media" href="/blog/complete-beverage-manufacturing-process-explained-from-pet-preform-to-finished-product/"><img src="/images/uploads/1785146087150-0-complete-beverage-manufacturing-process-explained-from-pet-preform-to-finished-product-800.webp" srcset="/images/uploads/1785146087150-0-complete-beverage-manufacturing-process-explained-from-pet-preform-to-finished-product-480.webp 480w, /images/uploads/1785146087150-0-complete-beverage-manufacturing-process-explained-from-pet-preform-to-finished-product-800.webp 800w" sizes="(max-width: 640px) 132px, (max-width: 1023px) 320px, 391px" width="1672" height="941" loading="lazy" decoding="async" alt="Complete Beverage Manufacturing Process Explained: From PET Preform to Finished Product"></a>
+                        <div class="blog-row-body">
+                            <div class="blog-row-meta"><time class="blog-row-date" datetime="2026-06-17">2026-06</time><a class="blog-row-category" href="/blog/category/productivity-improvement/">Productivity Improvement</a></div>
+                            <ul class="card-keywords" data-i18n-skip="true" aria-label="Keywords"><li>production system</li><li>Filling technology depends</li><li>filling solutions</li></ul>
+                            <p class="card-longtail" data-i18n-skip="true">production system productivity improvement</p>
+                            <h3><a href="/blog/complete-beverage-manufacturing-process-explained-from-pet-preform-to-finished-product/" data-i18n-skip="true">Complete Beverage Manufacturing Process Explained: From PET Preform to Finished Product</a></h3>
+                            <p class="blog-row-excerpt"><span data-i18n-skip="true">Understanding the complete beverage manufacturing process is essential for anyone planning to build, upgrade, or optimize a beverage factory.
+A modern beverage production system is not only about filling bottles.
+It is a complete manufacturing workflow that co...</span></p>
                         </div>
                     </article>
-                    <article class="blog-index-card" data-static-post-id="ctu-warehouse-workflow-explained-from-storage-to-picking-to-dispatch">
-                        <a class="blog-index-media" href="/blog/ctu-warehouse-workflow-explained-from-storage-to-picking-to-dispatch/"><img src="/images/uploads/1783317919394-0-ctu-warehouse-workflow-explained-from-storage-to-picking-to-dispatch-800.webp" srcset="/images/uploads/1783317919394-0-ctu-warehouse-workflow-explained-from-storage-to-picking-to-dispatch-480.webp 480w, /images/uploads/1783317919394-0-ctu-warehouse-workflow-explained-from-storage-to-picking-to-dispatch-800.webp 800w" sizes="(max-width: 640px) 92vw, (max-width: 1024px) 46vw, 390px" width="640" height="479" loading="lazy" decoding="async" alt="CTU Warehouse Workflow Explained: From Storage to Picking to Dispatch"></a>
-                        <div class="blog-index-body">
-                            <div class="blog-card-meta"><span>Industry Applications</span><span>2026-06-17</span></div>
-                            <h3><a href="/blog/ctu-warehouse-workflow-explained-from-storage-to-picking-to-dispatch/">CTU Warehouse Workflow Explained: From Storage to Picking to Dispatch</a></h3>
-                            <p>Understanding how a CTU (Case Transfer Unit) Goods-to-Person warehouse system works is essential for evaluating automation feasibility and operational effi...</p>
-                            <a href="/blog/ctu-warehouse-workflow-explained-from-storage-to-picking-to-dispatch/" class="text-link">Read article</a>
-                        </div>
-                    </article>
-                    <article class="blog-index-card" data-static-post-id="how-aluminum-extrusion-technology-improves-product-strength-and-precision-engineering-explained">
-                        <a class="blog-index-media" href="/blog/how-aluminum-extrusion-technology-improves-product-strength-and-precision-engineering-explained/"><img src="/images/uploads/1782195707854-0-4-800.webp" srcset="/images/uploads/1782195707854-0-4-480.webp 480w, /images/uploads/1782195707854-0-4-800.webp 800w" sizes="(max-width: 640px) 92vw, (max-width: 1024px) 46vw, 390px" width="1920" height="1280" loading="lazy" decoding="async" alt="How Aluminum Extrusion Technology Improves Product Strength and Precision? (Engineering Explained)"></a>
-                        <div class="blog-index-body">
-                            <div class="blog-card-meta"><span>Industry Applications</span><span>2026-06-17</span></div>
-                            <h3><a href="/blog/how-aluminum-extrusion-technology-improves-product-strength-and-precision-engineering-explained/">How Aluminum Extrusion Technology Improves Product Strength and Precision? (Engineering Explained)</a></h3>
-                            <p>This article explains how aluminum extrusion technology improves material strength, structural precision, and product performance through controlled therma...</p>
-                            <a href="/blog/how-aluminum-extrusion-technology-improves-product-strength-and-precision-engineering-explained/" class="text-link">Read article</a>
-                        </div>
-                    </article>
-                    <article class="blog-index-card" data-static-post-id="how-does-a-12-000-automated-warehouse-handle-50-000-storage-locations-full-asrs-system-explained">
-                        <a class="blog-index-media" href="/blog/how-does-a-12-000-automated-warehouse-handle-50-000-storage-locations-full-asrs-system-explained/"><img src="/images/uploads/1782047698355-0-blog2-800.webp" srcset="/images/uploads/1782047698355-0-blog2-480.webp 480w, /images/uploads/1782047698355-0-blog2-800.webp 800w" sizes="(max-width: 640px) 92vw, (max-width: 1024px) 46vw, 390px" width="800" height="547" loading="lazy" decoding="async" alt="How Does a 12,000㎡ Automated Warehouse Handle 50,000 Storage Locations? Full ASRS System Explained"></a>
-                        <div class="blog-index-body">
-                            <div class="blog-card-meta"><span>Design Guides</span><span>2026-06-17</span></div>
-                            <h3><a href="/blog/how-does-a-12-000-automated-warehouse-handle-50-000-storage-locations-full-asrs-system-explained/">How Does a 12,000㎡ Automated Warehouse Handle 50,000 Storage Locations? Full ASRS System Explained</a></h3>
-                            <p>This project explains how a 12,000㎡ large-scale automated warehouse manages over 50,000 storage locations using an integrated ASRS system.
+                    <article class="blog-index-card blog-row-card" data-static-post-id="ctu-warehouse-workflow-explained-from-storage-to-picking-to-dispatch" data-category="industry-applications">
+                        <a class="blog-row-media" href="/blog/ctu-warehouse-workflow-explained-from-storage-to-picking-to-dispatch/"><img src="/images/uploads/1783317919394-0-ctu-warehouse-workflow-explained-from-storage-to-picking-to-dispatch-800.webp" srcset="/images/uploads/1783317919394-0-ctu-warehouse-workflow-explained-from-storage-to-picking-to-dispatch-480.webp 480w, /images/uploads/1783317919394-0-ctu-warehouse-workflow-explained-from-storage-to-picking-to-dispatch-800.webp 800w" sizes="(max-width: 640px) 132px, (max-width: 1023px) 320px, 391px" width="640" height="479" loading="lazy" decoding="async" alt="CTU Warehouse Workflow Explained: From Storage to Picking to Dispatch"></a>
+                        <div class="blog-row-body">
+                            <div class="blog-row-meta"><time class="blog-row-date" datetime="2026-06-17">2026-06</time><a class="blog-row-category" href="/blog/category/industry-applications/">Industry Applications</a></div>
+                            <ul class="card-keywords" data-i18n-skip="true" aria-label="Keywords"><li>Core Hardware</li><li>CTU robotic shuttle fleet</li><li>High-density storage rack system</li></ul>
+                            <p class="card-longtail" data-i18n-skip="true">Core Hardware warehouse &amp; storage &middot; Core Hardware industry applications</p>
+                            <h3><a href="/blog/ctu-warehouse-workflow-explained-from-storage-to-picking-to-dispatch/" data-i18n-skip="true">CTU Warehouse Workflow Explained: From Storage to Picking to Dispatch</a></h3>
+                            <p class="blog-row-excerpt"><span data-i18n-skip="true">Understanding how a CTU (Case Transfer Unit) Goods-to-Person warehouse system works is essential for evaluating automation feasibility and operational efficiency.
 
-Through AI sche...</p>
-                            <a href="/blog/how-does-a-12-000-automated-warehouse-handle-50-000-storage-locations-full-asrs-system-explained/" class="text-link">Read article</a>
+This article provides a complete step-by-step explanation of the CTU workflow—from incoming stor...</span></p>
                         </div>
                     </article>
-                    <article class="blog-index-card" data-static-post-id="vision-inspection-vs-manual-quality-control-which-one-delivers-better-results-for-motor-assembly">
-                        <a class="blog-index-media" href="/blog/vision-inspection-vs-manual-quality-control-which-one-delivers-better-results-for-motor-assembly/"><img src="/images/uploads/1782130255178-0-2-800.webp" srcset="/images/uploads/1782130255178-0-2-480.webp 480w, /images/uploads/1782130255178-0-2-800.webp 800w" sizes="(max-width: 640px) 92vw, (max-width: 1024px) 46vw, 390px" width="1536" height="1025" loading="lazy" decoding="async" alt="Vision Inspection vs Manual Quality Control: Which One Delivers Better Results for Motor Assembly?"></a>
-                        <div class="blog-index-body">
-                            <div class="blog-card-meta"><span>Buyer Guides</span><span>2026-06-17</span></div>
-                            <h3><a href="/blog/vision-inspection-vs-manual-quality-control-which-one-delivers-better-results-for-motor-assembly/">Vision Inspection vs Manual Quality Control: Which One Delivers Better Results for Motor Assembly?</a></h3>
-                            <p>Quality control in motor assembly has traditionally relied on manual visual inspection, a method that is inherently subjective, inconsistent, and increasin...</p>
-                            <a href="/blog/vision-inspection-vs-manual-quality-control-which-one-delivers-better-results-for-motor-assembly/" class="text-link">Read article</a>
-                        </div>
-                    </article>
-                    <article class="blog-index-card" data-static-post-id="what-machines-are-required-in-a-tomato-paste-production-line-complete-equipment-breakdown">
-                        <a class="blog-index-media" href="/blog/what-machines-are-required-in-a-tomato-paste-production-line-complete-equipment-breakdown/"><img src="/images/uploads/1782287210478-0-tomato-paste-production-line4-800.webp" srcset="/images/uploads/1782287210478-0-tomato-paste-production-line4-480.webp 480w, /images/uploads/1782287210478-0-tomato-paste-production-line4-800.webp 800w" sizes="(max-width: 640px) 92vw, (max-width: 1024px) 46vw, 390px" width="800" height="355" loading="lazy" decoding="async" alt="What Machines Are Required in a Tomato Paste Production Line? Complete Equipment Breakdown"></a>
-                        <div class="blog-index-body">
-                            <div class="blog-card-meta"><span>Buyer Guides</span><span>2026-06-17</span></div>
-                            <h3><a href="/blog/what-machines-are-required-in-a-tomato-paste-production-line-complete-equipment-breakdown/">What Machines Are Required in a Tomato Paste Production Line? Complete Equipment Breakdown</a></h3>
-                            <p>This article provides a complete breakdown of all machines required in a fully automated tomato paste production line, from raw tomato receiving to washing...</p>
-                            <a href="/blog/what-machines-are-required-in-a-tomato-paste-production-line-complete-equipment-breakdown/" class="text-link">Read article</a>
-                        </div>
-                    </article>
-                    <article class="blog-index-card" data-static-post-id="best-asrs-warehouse-solution-for-e-commerce-and-high-sku-distribution-centers">
-                        <a class="blog-index-media" href="/blog/best-asrs-warehouse-solution-for-e-commerce-and-high-sku-distribution-centers/"><img src="/images/uploads/1782653717639-0-blog6-best-asrs-warehouse-solution-for-e-commerce-and-high-sku-distribution-centers-800.webp" srcset="/images/uploads/1782653717639-0-blog6-best-asrs-warehouse-solution-for-e-commerce-and-high-sku-distribution-centers-480.webp 480w, /images/uploads/1782653717639-0-blog6-best-asrs-warehouse-solution-for-e-commerce-and-high-sku-distribution-centers-800.webp 800w" sizes="(max-width: 640px) 92vw, (max-width: 1024px) 46vw, 390px" width="738" height="369" loading="lazy" decoding="async" alt="Best ASRS Warehouse Solution for E-commerce and High SKU Distribution Centers"></a>
-                        <div class="blog-index-body">
-                            <div class="blog-card-meta"><span>Buyer Guides</span><span>2026-06-16</span></div>
-                            <h3><a href="/blog/best-asrs-warehouse-solution-for-e-commerce-and-high-sku-distribution-centers/">Best ASRS Warehouse Solution for E-commerce and High SKU Distribution Centers</a></h3>
-                            <p>E-commerce warehouses and high-SKU distribution centers face extreme operational complexity due to fast-changing demand, large product variety, and high or...</p>
-                            <a href="/blog/best-asrs-warehouse-solution-for-e-commerce-and-high-sku-distribution-centers/" class="text-link">Read article</a>
-                        </div>
-                    </article>
-                    <article class="blog-index-card" data-static-post-id="how-wms-mes-integration-powers-real-time-smart-warehouse-operations">
-                        <a class="blog-index-media" href="/blog/how-wms-mes-integration-powers-real-time-smart-warehouse-operations/"><img src="/images/uploads/1782484113955-0-asrs5-800.webp" srcset="/images/uploads/1782484113955-0-asrs5-480.webp 480w, /images/uploads/1782484113955-0-asrs5-800.webp 800w" sizes="(max-width: 640px) 92vw, (max-width: 1024px) 46vw, 390px" width="1024" height="640" loading="lazy" decoding="async" alt="How WMS + MES Integration Powers Real-Time Smart Warehouse Operations"></a>
-                        <div class="blog-index-body">
-                            <div class="blog-card-meta"><span>Design Guides</span><span>2026-06-16</span></div>
-                            <h3><a href="/blog/how-wms-mes-integration-powers-real-time-smart-warehouse-operations/">How WMS + MES Integration Powers Real-Time Smart Warehouse Operations</a></h3>
-                            <p>This article explains how WMS (Warehouse Management System) and MES (Manufacturing Execution System) integration enables real-time smart warehouse operatio...</p>
-                            <a href="/blog/how-wms-mes-integration-powers-real-time-smart-warehouse-operations/" class="text-link">Read article</a>
-                        </div>
-                    </article>
-                    <article class="blog-index-card" data-static-post-id="warehouse-automation-for-chemical-industry-roi-cost-safety-analysis">
-                        <a class="blog-index-media" href="/blog/warehouse-automation-for-chemical-industry-roi-cost-safety-analysis/"><img src="/images/uploads/1782986865352-0-warehouse-automation-for-chemical-industry-roi-cost-safety-analysis-800.webp" srcset="/images/uploads/1782986865352-0-warehouse-automation-for-chemical-industry-roi-cost-safety-analysis-480.webp 480w, /images/uploads/1782986865352-0-warehouse-automation-for-chemical-industry-roi-cost-safety-analysis-800.webp 800w" sizes="(max-width: 640px) 92vw, (max-width: 1024px) 46vw, 390px" width="1440" height="1080" loading="lazy" decoding="async" alt="Warehouse Automation for Chemical Industry: ROI, Cost &amp; Safety Analysis"></a>
-                        <div class="blog-index-body">
-                            <div class="blog-card-meta"><span>Productivity Improvement</span><span>2026-06-16</span></div>
-                            <h3><a href="/blog/warehouse-automation-for-chemical-industry-roi-cost-safety-analysis/">Warehouse Automation for Chemical Industry: ROI, Cost &amp; Safety Analysis</a></h3>
-                            <p>Chemical industry warehouse automation is no longer just an efficiency upgrade—it is a strategic investment decision involving safety, cost structure optim...</p>
-                            <a href="/blog/warehouse-automation-for-chemical-industry-roi-cost-safety-analysis/" class="text-link">Read article</a>
-                        </div>
-                    </article>
-                    <article class="blog-index-card" data-static-post-id="asrs-warehouse-design-guide-2026-how-ai-scheduling-systems-improve-1-000-operations-per-hour-efficiency">
-                        <a class="blog-index-media" href="/blog/asrs-warehouse-design-guide-2026-how-ai-scheduling-systems-improve-1-000-operations-per-hour-efficiency/"><img src="/images/uploads/1782047947798-0-blog3-800.webp" srcset="/images/uploads/1782047947798-0-blog3-480.webp 480w, /images/uploads/1782047947798-0-blog3-800.webp 800w" sizes="(max-width: 640px) 92vw, (max-width: 1024px) 46vw, 390px" width="800" height="533" loading="lazy" decoding="async" alt="ASRS Warehouse Design Guide 2026: How AI Scheduling Systems Improve 1,000+ Operations Per Hour Efficiency"></a>
-                        <div class="blog-index-body">
-                            <div class="blog-card-meta"><span>Design Guides</span><span>2026-06-15</span></div>
-                            <h3><a href="/blog/asrs-warehouse-design-guide-2026-how-ai-scheduling-systems-improve-1-000-operations-per-hour-efficiency/">ASRS Warehouse Design Guide 2026: How AI Scheduling Systems Improve 1,000+ Operations Per Hour Efficiency</a></h3>
-                            <p>This guide explains how modern ASRS warehouse design integrates AI scheduling systems to achieve over 1,000 operations per hour in large-scale logistics en...</p>
-                            <a href="/blog/asrs-warehouse-design-guide-2026-how-ai-scheduling-systems-improve-1-000-operations-per-hour-efficiency/" class="text-link">Read article</a>
-                        </div>
-                    </article>
-                    <article class="blog-index-card" data-static-post-id="complete-cartoning-and-case-packing-workflow-explained-step-by-step">
-                        <a class="blog-index-media" href="/blog/complete-cartoning-and-case-packing-workflow-explained-step-by-step/"><img src="/images/uploads/1782568013668-0-5-complete-cartoning-and-case-packing-workflow-explained-step-by-step-800.webp" srcset="/images/uploads/1782568013668-0-5-complete-cartoning-and-case-packing-workflow-explained-step-by-step-480.webp 480w, /images/uploads/1782568013668-0-5-complete-cartoning-and-case-packing-workflow-explained-step-by-step-800.webp 800w" sizes="(max-width: 640px) 92vw, (max-width: 1024px) 46vw, 390px" width="1672" height="941" loading="lazy" decoding="async" alt="Complete Cartoning and Case Packing Workflow Explained Step by Step"></a>
-                        <div class="blog-index-body">
-                            <div class="blog-card-meta"><span>Technology Insights</span><span>2026-06-15</span></div>
-                            <h3><a href="/blog/complete-cartoning-and-case-packing-workflow-explained-step-by-step/">Complete Cartoning and Case Packing Workflow Explained Step by Step</a></h3>
-                            <p>A complete cartoning and case packing line combines multiple packaging processes into one automated workflow.
+                    <article class="blog-index-card blog-row-card" data-static-post-id="how-aluminum-extrusion-technology-improves-product-strength-and-precision-engineering-explained" data-category="industry-applications">
+                        <a class="blog-row-media" href="/blog/how-aluminum-extrusion-technology-improves-product-strength-and-precision-engineering-explained/"><img src="/images/uploads/1782195707854-0-4-800.webp" srcset="/images/uploads/1782195707854-0-4-480.webp 480w, /images/uploads/1782195707854-0-4-800.webp 800w" sizes="(max-width: 640px) 132px, (max-width: 1023px) 320px, 391px" width="1920" height="1280" loading="lazy" decoding="async" alt="How Aluminum Extrusion Technology Improves Product Strength and Precision? (Engineering Explained)"></a>
+                        <div class="blog-row-body">
+                            <div class="blog-row-meta"><time class="blog-row-date" datetime="2026-06-17">2026-06</time><a class="blog-row-category" href="/blog/category/industry-applications/">Industry Applications</a></div>
+                            <ul class="card-keywords" data-i18n-skip="true" aria-label="Keywords"><li>Induction heating furnace system</li><li>Hydraulic extrusion press</li><li>Precision die tooling system</li></ul>
+                            <p class="card-longtail" data-i18n-skip="true">Induction heating furnace system production lines &middot; Induction heating furnace system industry applications</p>
+                            <h3><a href="/blog/how-aluminum-extrusion-technology-improves-product-strength-and-precision-engineering-explained/" data-i18n-skip="true">How Aluminum Extrusion Technology Improves Product Strength and Precision? (Engineering Explained)</a></h3>
+                            <p class="blog-row-excerpt"><span data-i18n-skip="true">This article explains how aluminum extrusion technology improves material strength, structural precision, and product performance through controlled thermal, mechanical, and forming processes.
 
-Many manufacturers understand the benefits o...</p>
-                            <a href="/blog/complete-cartoning-and-case-packing-workflow-explained-step-by-step/" class="text-link">Read article</a>
+It provides an engineering-level breakdown of how extrusion parame...</span></p>
                         </div>
                     </article>
-                    <article class="blog-index-card" data-static-post-id="energy-saving-in-aluminum-production-how-modern-extrusion-lines-reduce-power-consumption-by-30">
-                        <a class="blog-index-media" href="/blog/energy-saving-in-aluminum-production-how-modern-extrusion-lines-reduce-power-consumption-by-30/"><img src="/images/uploads/1782202275363-0-2-800.webp" srcset="/images/uploads/1782202275363-0-2-480.webp 480w, /images/uploads/1782202275363-0-2-800.webp 800w" sizes="(max-width: 640px) 92vw, (max-width: 1024px) 46vw, 390px" width="700" height="499" loading="lazy" decoding="async" alt="Energy Saving in Aluminum Production: How Modern Extrusion Lines Reduce Power Consumption by 30%"></a>
-                        <div class="blog-index-body">
-                            <div class="blog-card-meta"><span>Cost &amp; ROI</span><span>2026-06-15</span></div>
-                            <h3><a href="/blog/energy-saving-in-aluminum-production-how-modern-extrusion-lines-reduce-power-consumption-by-30/">Energy Saving in Aluminum Production: How Modern Extrusion Lines Reduce Power Consumption by 30%</a></h3>
-                            <p>This article explains how modern aluminum extrusion production lines achieve significant energy savings through automation, process optimization, and intel...</p>
-                            <a href="/blog/energy-saving-in-aluminum-production-how-modern-extrusion-lines-reduce-power-consumption-by-30/" class="text-link">Read article</a>
-                        </div>
-                    </article>
-                    <article class="blog-index-card" data-static-post-id="from-electric-motors-to-automotive-electronics-how-automated-assembly-lines-are-transforming-manufacturing">
-                        <a class="blog-index-media" href="/blog/from-electric-motors-to-automotive-electronics-how-automated-assembly-lines-are-transforming-manufacturing/"><img src="/images/uploads/1782130707914-0-3-800.webp" srcset="/images/uploads/1782130707914-0-3-480.webp 480w, /images/uploads/1782130707914-0-3-800.webp 800w" sizes="(max-width: 640px) 92vw, (max-width: 1024px) 46vw, 390px" width="1440" height="1080" loading="lazy" decoding="async" alt="From Electric Motors to Automotive Electronics: How Automated Assembly Lines Are Transforming Manufacturing"></a>
-                        <div class="blog-index-body">
-                            <div class="blog-card-meta"><span>Best Practices</span><span>2026-06-15</span></div>
-                            <h3><a href="/blog/from-electric-motors-to-automotive-electronics-how-automated-assembly-lines-are-transforming-manufacturing/">From Electric Motors to Automotive Electronics: How Automated Assembly Lines Are Transforming Manufacturing</a></h3>
-                            <p>The manufacturing landscape for electric motors and automotive electronics is undergoing a fundamental transformation driven by automation, electrification...</p>
-                            <a href="/blog/from-electric-motors-to-automotive-electronics-how-automated-assembly-lines-are-transforming-manufacturing/" class="text-link">Read article</a>
-                        </div>
-                    </article>
-                    <article class="blog-index-card" data-static-post-id="how-coating-machines-power-modern-lithium-battery-manufacturing-from-electrode-coating-to-separator-coating">
-                        <a class="blog-index-media" href="/blog/how-coating-machines-power-modern-lithium-battery-manufacturing-from-electrode-coating-to-separator-coating/"><img src="/images/uploads/1781683238088-0-blog1-800.webp" srcset="/images/uploads/1781683238088-0-blog1-480.webp 480w, /images/uploads/1781683238088-0-blog1-800.webp 800w" sizes="(max-width: 640px) 92vw, (max-width: 1024px) 46vw, 390px" width="600" height="458" loading="lazy" decoding="async" alt="How Coating Machines Power Modern Lithium Battery Manufacturing: From Electrode Coating to Separator Coating"></a>
-                        <div class="blog-index-body">
-                            <div class="blog-card-meta"><span>Solutions</span><span>2026-06-15</span></div>
-                            <h3><a href="/blog/how-coating-machines-power-modern-lithium-battery-manufacturing-from-electrode-coating-to-separator-coating/">How Coating Machines Power Modern Lithium Battery Manufacturing: From Electrode Coating to Separator Coating</a></h3>
-                            <p>The rapid growth of electric vehicles (EVs), energy storage systems (ESS), and consumer electronics has made lithium battery manufacturing one of the faste...</p>
-                            <a href="/blog/how-coating-machines-power-modern-lithium-battery-manufacturing-from-electrode-coating-to-separator-coating/" class="text-link">Read article</a>
-                        </div>
-                    </article>
-                    <article class="blog-index-card" data-static-post-id="manual-vs-automated-tomato-processing-line-which-production-system-delivers-better-roi">
-                        <a class="blog-index-media" href="/blog/manual-vs-automated-tomato-processing-line-which-production-system-delivers-better-roi/"><img src="/images/uploads/1782286077777-0-tomato-sauce-production-line-1-800.webp" srcset="/images/uploads/1782286077777-0-tomato-sauce-production-line-1-480.webp 480w, /images/uploads/1782286077777-0-tomato-sauce-production-line-1-800.webp 800w" sizes="(max-width: 640px) 92vw, (max-width: 1024px) 46vw, 390px" width="630" height="400" loading="lazy" decoding="async" alt="Manual vs Automated Tomato Processing Line: Which Production System Delivers Better ROI?"></a>
-                        <div class="blog-index-body">
-                            <div class="blog-card-meta"><span>Buyer Guides</span><span>2026-06-15</span></div>
-                            <h3><a href="/blog/manual-vs-automated-tomato-processing-line-which-production-system-delivers-better-roi/">Manual vs Automated Tomato Processing Line: Which Production System Delivers Better ROI?</a></h3>
-                            <p>This article compares manual and fully automated tomato processing lines in terms of cost, efficiency, labor requirement, food safety, production stability...</p>
-                            <a href="/blog/manual-vs-automated-tomato-processing-line-which-production-system-delivers-better-roi/" class="text-link">Read article</a>
-                        </div>
-                    </article>
-                    <article class="blog-index-card" data-static-post-id="5-major-warehouse-problems-that-asrs-automation-solves-in-large-logistics-centers">
-                        <a class="blog-index-media" href="/blog/5-major-warehouse-problems-that-asrs-automation-solves-in-large-logistics-centers/"><img src="/images/uploads/1782654744240-0-blog7-5-major-warehouse-problems-that-asrs-automation-solves-in-large-logistics-centers-800.webp" srcset="/images/uploads/1782654744240-0-blog7-5-major-warehouse-problems-that-asrs-automation-solves-in-large-logistics-centers-480.webp 480w, /images/uploads/1782654744240-0-blog7-5-major-warehouse-problems-that-asrs-automation-solves-in-large-logistics-centers-800.webp 800w" sizes="(max-width: 640px) 92vw, (max-width: 1024px) 46vw, 390px" width="500" height="313" loading="lazy" decoding="async" alt="5 Major Warehouse Problems That ASRS Automation Solves in Large Logistics Centers"></a>
-                        <div class="blog-index-body">
-                            <div class="blog-card-meta"><span>Trends &amp; Innovations</span><span>2026-06-14</span></div>
-                            <h3><a href="/blog/5-major-warehouse-problems-that-asrs-automation-solves-in-large-logistics-centers/">5 Major Warehouse Problems That ASRS Automation Solves in Large Logistics Centers</a></h3>
-                            <p>Large logistics centers face increasing operational pressure due to rising order volumes, SKU complexity, and labor instability.
+                    <article class="blog-index-card blog-row-card" data-static-post-id="how-does-a-12-000-automated-warehouse-handle-50-000-storage-locations-full-asrs-system-explained" data-category="design-guides">
+                        <a class="blog-row-media" href="/blog/how-does-a-12-000-automated-warehouse-handle-50-000-storage-locations-full-asrs-system-explained/"><img src="/images/uploads/1782047698355-0-blog2-800.webp" srcset="/images/uploads/1782047698355-0-blog2-480.webp 480w, /images/uploads/1782047698355-0-blog2-800.webp 800w" sizes="(max-width: 640px) 132px, (max-width: 1023px) 320px, 391px" width="800" height="547" loading="lazy" decoding="async" alt="How Does a 12,000㎡ Automated Warehouse Handle 50,000 Storage Locations? Full ASRS System Explained"></a>
+                        <div class="blog-row-body">
+                            <div class="blog-row-meta"><time class="blog-row-date" datetime="2026-06-17">2026-06</time><a class="blog-row-category" href="/blog/category/design-guides/">Design Guides</a></div>
+                            <ul class="card-keywords" data-i18n-skip="true" aria-label="Keywords"><li>automated warehouse</li><li>ASRS system</li><li>high density warehouse</li></ul>
+                            <p class="card-longtail" data-i18n-skip="true">automated warehouse design guide</p>
+                            <h3><a href="/blog/how-does-a-12-000-automated-warehouse-handle-50-000-storage-locations-full-asrs-system-explained/" data-i18n-skip="true">How Does a 12,000㎡ Automated Warehouse Handle 50,000 Storage Locations? Full ASRS System Explained</a></h3>
+                            <p class="blog-row-excerpt"><span data-i18n-skip="true">This project explains how a 12,000㎡ large-scale automated warehouse manages over 50,000 storage locations using an integrated ASRS system.
 
-Traditional warehouse sys...</p>
-                            <a href="/blog/5-major-warehouse-problems-that-asrs-automation-solves-in-large-logistics-centers/" class="text-link">Read article</a>
+Through AI scheduling, high-density storage design, and multi-system coordination, the warehouse achieves high throughpu...</span></p>
                         </div>
                     </article>
-                    <article class="blog-index-card" data-static-post-id="high-density-warehouse-design-how-8-6m-racking-systems-double-storage-capacity">
-                        <a class="blog-index-media" href="/blog/high-density-warehouse-design-how-8-6m-racking-systems-double-storage-capacity/"><img src="/images/uploads/1782484561570-0-asrs5-800.webp" srcset="/images/uploads/1782484561570-0-asrs5-480.webp 480w, /images/uploads/1782484561570-0-asrs5-800.webp 800w" sizes="(max-width: 640px) 92vw, (max-width: 1024px) 46vw, 390px" width="1024" height="640" loading="lazy" decoding="async" alt="High-Density Warehouse Design: How 8.6m Racking Systems Double Storage Capacity"></a>
-                        <div class="blog-index-body">
-                            <div class="blog-card-meta"><span>Buyer Guides</span><span>2026-06-14</span></div>
-                            <h3><a href="/blog/high-density-warehouse-design-how-8-6m-racking-systems-double-storage-capacity/">High-Density Warehouse Design: How 8.6m Racking Systems Double Storage Capacity</a></h3>
-                            <p>This article explains how high-density warehouse design using 8.6m racking systems significantly increases storage capacity, improves vertical space utiliz...</p>
-                            <a href="/blog/high-density-warehouse-design-how-8-6m-racking-systems-double-storage-capacity/" class="text-link">Read article</a>
+                    <article class="blog-index-card blog-row-card" data-static-post-id="vision-inspection-vs-manual-quality-control-which-one-delivers-better-results-for-motor-assembly" data-category="buyer-guides">
+                        <a class="blog-row-media" href="/blog/vision-inspection-vs-manual-quality-control-which-one-delivers-better-results-for-motor-assembly/"><img src="/images/uploads/1782130255178-0-2-800.webp" srcset="/images/uploads/1782130255178-0-2-480.webp 480w, /images/uploads/1782130255178-0-2-800.webp 800w" sizes="(max-width: 640px) 132px, (max-width: 1023px) 320px, 391px" width="1536" height="1025" loading="lazy" decoding="async" alt="Vision Inspection vs Manual Quality Control: Which One Delivers Better Results for Motor Assembly?"></a>
+                        <div class="blog-row-body">
+                            <div class="blog-row-meta"><time class="blog-row-date" datetime="2026-06-17">2026-06</time><a class="blog-row-category" href="/blog/category/buyer-guides/">Buyer Guides</a></div>
+                            <ul class="card-keywords" data-i18n-skip="true" aria-label="Keywords"><li>vision inspection system</li><li>manual quality control</li><li>motor assembly quality</li></ul>
+                            <p class="card-longtail" data-i18n-skip="true">vision inspection system for Electronics &amp; Semiconductors &middot; vision inspection system buying guide</p>
+                            <h3><a href="/blog/vision-inspection-vs-manual-quality-control-which-one-delivers-better-results-for-motor-assembly/" data-i18n-skip="true">Vision Inspection vs Manual Quality Control: Which One Delivers Better Results for Motor Assembly?</a></h3>
+                            <p class="blog-row-excerpt"><span data-i18n-skip="true">Quality control in motor assembly has traditionally relied on manual visual inspection, a method that is inherently subjective, inconsistent, and increasingly inadequate for modern manufacturing demands. This blog post compares vision inspection systems with m...</span></p>
                         </div>
                     </article>
-                    <article class="blog-index-card" data-static-post-id="how-fully-automatic-paper-cup-production-lines-improve-manufacturing-efficiency">
-                        <a class="blog-index-media" href="/blog/how-fully-automatic-paper-cup-production-lines-improve-manufacturing-efficiency/"><img src="/images/uploads/1781872171505-0-blog1-800.webp" srcset="/images/uploads/1781872171505-0-blog1-480.webp 480w, /images/uploads/1781872171505-0-blog1-800.webp 800w" sizes="(max-width: 640px) 92vw, (max-width: 1024px) 46vw, 390px" width="1672" height="941" loading="lazy" decoding="async" alt="How Fully Automatic Paper Cup Production Lines Improve Manufacturing Efficiency"></a>
-                        <div class="blog-index-body">
-                            <div class="blog-card-meta"><span>Industry Applications</span><span>2026-06-14</span></div>
-                            <h3><a href="/blog/how-fully-automatic-paper-cup-production-lines-improve-manufacturing-efficiency/">How Fully Automatic Paper Cup Production Lines Improve Manufacturing Efficiency</a></h3>
-                            <p>As global demand for disposable food packaging, takeaway beverages, and sustainable paper products continues to grow, paper cup manufacturers face increasi...</p>
-                            <a href="/blog/how-fully-automatic-paper-cup-production-lines-improve-manufacturing-efficiency/" class="text-link">Read article</a>
-                        </div>
-                    </article>
-                    <article class="blog-index-card" data-static-post-id="manual-chemical-warehouse-vs-automated-asrs-which-one-is-more-cost-efficient">
-                        <a class="blog-index-media" href="/blog/manual-chemical-warehouse-vs-automated-asrs-which-one-is-more-cost-efficient/"><img src="/images/uploads/1782987343651-0-manual-chemical-warehouse-vs-automated-asrs-which-one-is-more-cost-efficient-800.webp" srcset="/images/uploads/1782987343651-0-manual-chemical-warehouse-vs-automated-asrs-which-one-is-more-cost-efficient-480.webp 480w, /images/uploads/1782987343651-0-manual-chemical-warehouse-vs-automated-asrs-which-one-is-more-cost-efficient-800.webp 800w" sizes="(max-width: 640px) 92vw, (max-width: 1024px) 46vw, 390px" width="1000" height="600" loading="lazy" decoding="async" alt="Manual Chemical Warehouse vs Automated ASRS: Which One Is More Cost Efficient?"></a>
-                        <div class="blog-index-body">
-                            <div class="blog-card-meta"><span>Compliance &amp; Safety</span><span>2026-06-14</span></div>
-                            <h3><a href="/blog/manual-chemical-warehouse-vs-automated-asrs-which-one-is-more-cost-efficient/">Manual Chemical Warehouse vs Automated ASRS: Which One Is More Cost Efficient?</a></h3>
-                            <p>Chemical warehouses traditionally rely on manual forklift operations, human-driven storage systems, and labor-intensive processes.
+                    <article class="blog-index-card blog-row-card" data-static-post-id="what-machines-are-required-in-a-tomato-paste-production-line-complete-equipment-breakdown" data-category="buyer-guides">
+                        <a class="blog-row-media" href="/blog/what-machines-are-required-in-a-tomato-paste-production-line-complete-equipment-breakdown/"><img src="/images/uploads/1782287210478-0-tomato-paste-production-line4-800.webp" srcset="/images/uploads/1782287210478-0-tomato-paste-production-line4-480.webp 480w, /images/uploads/1782287210478-0-tomato-paste-production-line4-800.webp 800w" sizes="(max-width: 640px) 132px, (max-width: 1023px) 320px, 391px" width="800" height="355" loading="lazy" decoding="async" alt="What Machines Are Required in a Tomato Paste Production Line? Complete Equipment Breakdown"></a>
+                        <div class="blog-row-body">
+                            <div class="blog-row-meta"><time class="blog-row-date" datetime="2026-06-17">2026-06</time><a class="blog-row-category" href="/blog/category/buyer-guides/">Buyer Guides</a></div>
+                            <ul class="card-keywords" data-i18n-skip="true" aria-label="Keywords"><li>Crushing and pulping equipment</li><li>Pulp separation system</li><li>Vacuum evaporation concentration system</li></ul>
+                            <p class="card-longtail" data-i18n-skip="true">Crushing and pulping equipment for Food &amp; Beverage &middot; Crushing and pulping equipment buying guide</p>
+                            <h3><a href="/blog/what-machines-are-required-in-a-tomato-paste-production-line-complete-equipment-breakdown/" data-i18n-skip="true">What Machines Are Required in a Tomato Paste Production Line? Complete Equipment Breakdown</a></h3>
+                            <p class="blog-row-excerpt"><span data-i18n-skip="true">This article provides a complete breakdown of all machines required in a fully automated tomato paste production line, from raw tomato receiving to washing, pulping, sterilization, filling, packaging, and warehouse storage.
 
-However, with increasin...</p>
-                            <a href="/blog/manual-chemical-warehouse-vs-automated-asrs-which-one-is-more-cost-efficient/" class="text-link">Read article</a>
+It is designed for food factory inv...</span></p>
                         </div>
                     </article>
-                    <article class="blog-index-card" data-static-post-id="optical-film-coating-explained-the-technology-behind-lcd-oled-and-flexible-displays">
-                        <a class="blog-index-media" href="/blog/optical-film-coating-explained-the-technology-behind-lcd-oled-and-flexible-displays/"><img src="/images/uploads/1781684040577-0-blog2-800.webp" srcset="/images/uploads/1781684040577-0-blog2-480.webp 480w, /images/uploads/1781684040577-0-blog2-800.webp 800w" sizes="(max-width: 640px) 92vw, (max-width: 1024px) 46vw, 390px" width="600" height="458" loading="lazy" decoding="async" alt="Optical Film Coating Explained: The Technology Behind LCD, OLED and Flexible Displays"></a>
-                        <div class="blog-index-body">
-                            <div class="blog-card-meta"><span>Trends &amp; Innovations</span><span>2026-06-14</span></div>
-                            <h3><a href="/blog/optical-film-coating-explained-the-technology-behind-lcd-oled-and-flexible-displays/">Optical Film Coating Explained: The Technology Behind LCD, OLED and Flexible Displays</a></h3>
-                            <p>Modern smartphones, televisions, tablets, laptops, automotive displays, and wearable devices all rely on advanced optical films to achieve superior brightn...</p>
-                            <a href="/blog/optical-film-coating-explained-the-technology-behind-lcd-oled-and-flexible-displays/" class="text-link">Read article</a>
-                        </div>
-                    </article>
-                    <article class="blog-index-card" data-static-post-id="best-packaging-automation-solutions-for-beauty-and-cosmetic-manufacturers">
-                        <a class="blog-index-media" href="/blog/best-packaging-automation-solutions-for-beauty-and-cosmetic-manufacturers/"><img src="/images/uploads/1782568275801-0-6-best-packaging-automation-solutions-for-beauty-and-cosmetic-manufacturers-800.webp" srcset="/images/uploads/1782568275801-0-6-best-packaging-automation-solutions-for-beauty-and-cosmetic-manufacturers-480.webp 480w, /images/uploads/1782568275801-0-6-best-packaging-automation-solutions-for-beauty-and-cosmetic-manufacturers-800.webp 800w" sizes="(max-width: 640px) 92vw, (max-width: 1024px) 46vw, 390px" width="1672" height="941" loading="lazy" decoding="async" alt="Best Packaging Automation Solutions for Beauty and Cosmetic Manufacturers"></a>
-                        <div class="blog-index-body">
-                            <div class="blog-card-meta"><span>Industry Applications</span><span>2026-06-13</span></div>
-                            <h3><a href="/blog/best-packaging-automation-solutions-for-beauty-and-cosmetic-manufacturers/">Best Packaging Automation Solutions for Beauty and Cosmetic Manufacturers</a></h3>
-                            <p>The beauty and cosmetics industry is evolving rapidly.
+                    <article class="blog-index-card blog-row-card" data-static-post-id="best-asrs-warehouse-solution-for-e-commerce-and-high-sku-distribution-centers" data-category="buyer-guides">
+                        <a class="blog-row-media" href="/blog/best-asrs-warehouse-solution-for-e-commerce-and-high-sku-distribution-centers/"><img src="/images/uploads/1782653717639-0-blog6-best-asrs-warehouse-solution-for-e-commerce-and-high-sku-distribution-centers-800.webp" srcset="/images/uploads/1782653717639-0-blog6-best-asrs-warehouse-solution-for-e-commerce-and-high-sku-distribution-centers-480.webp 480w, /images/uploads/1782653717639-0-blog6-best-asrs-warehouse-solution-for-e-commerce-and-high-sku-distribution-centers-800.webp 800w" sizes="(max-width: 640px) 132px, (max-width: 1023px) 320px, 391px" width="738" height="369" loading="lazy" decoding="async" alt="Best ASRS Warehouse Solution for E-commerce and High SKU Distribution Centers"></a>
+                        <div class="blog-row-body">
+                            <div class="blog-row-meta"><time class="blog-row-date" datetime="2026-06-16">2026-06</time><a class="blog-row-category" href="/blog/category/buyer-guides/">Buyer Guides</a></div>
+                            <ul class="card-keywords" data-i18n-skip="true" aria-label="Keywords"><li>e-commerce ASRS systems typically</li><li>Core Hardware</li><li>High-density racking system</li></ul>
+                            <p class="card-longtail" data-i18n-skip="true">e-commerce ASRS systems typically warehouse &amp; storage &middot; e-commerce ASRS systems typically buying guide</p>
+                            <h3><a href="/blog/best-asrs-warehouse-solution-for-e-commerce-and-high-sku-distribution-centers/" data-i18n-skip="true">Best ASRS Warehouse Solution for E-commerce and High SKU Distribution Centers</a></h3>
+                            <p class="blog-row-excerpt"><span data-i18n-skip="true">E-commerce warehouses and high-SKU distribution centers face extreme operational complexity due to fast-changing demand, large product variety, and high order frequency.
 
-Manufacturers face increasing pressure from shorter product life cycles, frequent SKU changes, risi...</p>
-                            <a href="/blog/best-packaging-automation-solutions-for-beauty-and-cosmetic-manufacturers/" class="text-link">Read article</a>
+Traditional warehouse systems are no longer sufficient to handle SKU explosion, fast fulf...</span></p>
                         </div>
                     </article>
-                    <article class="blog-index-card" data-static-post-id="how-aseptic-filling-systems-improve-food-safety-and-shelf-life-in-tomato-processing">
-                        <a class="blog-index-media" href="/blog/how-aseptic-filling-systems-improve-food-safety-and-shelf-life-in-tomato-processing/"><img src="/images/uploads/1782287988811-0-4-800.webp" srcset="/images/uploads/1782287988811-0-4-480.webp 480w, /images/uploads/1782287988811-0-4-800.webp 800w" sizes="(max-width: 640px) 92vw, (max-width: 1024px) 46vw, 390px" width="282" height="179" loading="lazy" decoding="async" alt="How Aseptic Filling Systems Improve Food Safety and Shelf Life in Tomato Processing"></a>
-                        <div class="blog-index-body">
-                            <div class="blog-card-meta"><span>Technology Insights</span><span>2026-06-13</span></div>
-                            <h3><a href="/blog/how-aseptic-filling-systems-improve-food-safety-and-shelf-life-in-tomato-processing/">How Aseptic Filling Systems Improve Food Safety and Shelf Life in Tomato Processing</a></h3>
-                            <p>This article explains how aseptic filling systems improve food safety, extend shelf life, and enhance product stability in tomato paste and tomato-based fo...</p>
-                            <a href="/blog/how-aseptic-filling-systems-improve-food-safety-and-shelf-life-in-tomato-processing/" class="text-link">Read article</a>
+                    <article class="blog-index-card blog-row-card" data-static-post-id="how-wms-mes-integration-powers-real-time-smart-warehouse-operations" data-category="design-guides">
+                        <a class="blog-row-media" href="/blog/how-wms-mes-integration-powers-real-time-smart-warehouse-operations/"><img src="/images/uploads/1782484113955-0-asrs5-800.webp" srcset="/images/uploads/1782484113955-0-asrs5-480.webp 480w, /images/uploads/1782484113955-0-asrs5-800.webp 800w" sizes="(max-width: 640px) 132px, (max-width: 1023px) 320px, 391px" width="1024" height="640" loading="lazy" decoding="async" alt="How WMS + MES Integration Powers Real-Time Smart Warehouse Operations"></a>
+                        <div class="blog-row-body">
+                            <div class="blog-row-meta"><time class="blog-row-date" datetime="2026-06-16">2026-06</time><a class="blog-row-category" href="/blog/category/design-guides/">Design Guides</a></div>
+                            <ul class="card-keywords" data-i18n-skip="true" aria-label="Keywords"><li>WMS warehouse management system</li><li>MES production execution system</li><li>ASRS automated storage system</li></ul>
+                            <p class="card-longtail" data-i18n-skip="true">WMS warehouse management system design guide</p>
+                            <h3><a href="/blog/how-wms-mes-integration-powers-real-time-smart-warehouse-operations/" data-i18n-skip="true">How WMS + MES Integration Powers Real-Time Smart Warehouse Operations</a></h3>
+                            <p class="blog-row-excerpt"><span data-i18n-skip="true">This article explains how WMS (Warehouse Management System) and MES (Manufacturing Execution System) integration enables real-time smart warehouse operations, improving production synchronization, inventory accuracy, and dynamic logistics control in ASRS-based...</span></p>
                         </div>
                     </article>
-                    <article class="blog-index-card" data-static-post-id="how-asrs-warehouse-systems-improve-manufacturing-efficiency-in-automotive-and-electronics-factories">
-                        <a class="blog-index-media" href="/blog/how-asrs-warehouse-systems-improve-manufacturing-efficiency-in-automotive-and-electronics-factories/"><img src="/images/uploads/1781615804961-0-blog1-800.webp" srcset="/images/uploads/1781615804961-0-blog1-480.webp 480w, /images/uploads/1781615804961-0-blog1-800.webp 800w" sizes="(max-width: 640px) 92vw, (max-width: 1024px) 46vw, 390px" width="1672" height="941" loading="lazy" decoding="async" alt="How ASRS Warehouse Systems Improve Manufacturing Efficiency in Automotive and Electronics Factories"></a>
-                        <div class="blog-index-body">
-                            <div class="blog-card-meta"><span>Industry Applications</span><span>2026-06-13</span></div>
-                            <h3><a href="/blog/how-asrs-warehouse-systems-improve-manufacturing-efficiency-in-automotive-and-electronics-factories/">How ASRS Warehouse Systems Improve Manufacturing Efficiency in Automotive and Electronics Factories</a></h3>
-                            <p>、Manufacturing industries such as automotive and electronics are under increasing pressure to reduce labor dependency, improve production speed, and increa...</p>
-                            <a href="/blog/how-asrs-warehouse-systems-improve-manufacturing-efficiency-in-automotive-and-electronics-factories/" class="text-link">Read article</a>
-                        </div>
-                    </article>
-                    <article class="blog-index-card" data-static-post-id="medical-device-coating-technology-improving-biocompatibility-and-drug-delivery-performance">
-                        <a class="blog-index-media" href="/blog/medical-device-coating-technology-improving-biocompatibility-and-drug-delivery-performance/"><img src="/images/uploads/1781684753137-0-blog3-800.webp" srcset="/images/uploads/1781684753137-0-blog3-480.webp 480w, /images/uploads/1781684753137-0-blog3-800.webp 800w" sizes="(max-width: 640px) 92vw, (max-width: 1024px) 46vw, 390px" width="640" height="480" loading="lazy" decoding="async" alt="Medical Device Coating Technology: Improving Biocompatibility and Drug Delivery Performance"></a>
-                        <div class="blog-index-body">
-                            <div class="blog-card-meta"><span>Buyer Guides</span><span>2026-06-13</span></div>
-                            <h3><a href="/blog/medical-device-coating-technology-improving-biocompatibility-and-drug-delivery-performance/">Medical Device Coating Technology: Improving Biocompatibility and Drug Delivery Performance</a></h3>
-                            <p>Medical device coating technology plays a critical role in modern healthcare by enhancing the performance, safety, and effectiveness of medical devices.
+                    <article class="blog-index-card blog-row-card" data-static-post-id="warehouse-automation-for-chemical-industry-roi-cost-safety-analysis" data-category="productivity-improvement">
+                        <a class="blog-row-media" href="/blog/warehouse-automation-for-chemical-industry-roi-cost-safety-analysis/"><img src="/images/uploads/1782986865352-0-warehouse-automation-for-chemical-industry-roi-cost-safety-analysis-800.webp" srcset="/images/uploads/1782986865352-0-warehouse-automation-for-chemical-industry-roi-cost-safety-analysis-480.webp 480w, /images/uploads/1782986865352-0-warehouse-automation-for-chemical-industry-roi-cost-safety-analysis-800.webp 800w" sizes="(max-width: 640px) 132px, (max-width: 1023px) 320px, 391px" width="1440" height="1080" loading="lazy" decoding="async" alt="Warehouse Automation for Chemical Industry: ROI, Cost &amp; Safety Analysis"></a>
+                        <div class="blog-row-body">
+                            <div class="blog-row-meta"><time class="blog-row-date" datetime="2026-06-16">2026-06</time><a class="blog-row-category" href="/blog/category/productivity-improvement/">Productivity Improvement</a></div>
+                            <ul class="card-keywords" data-i18n-skip="true" aria-label="Keywords"><li>chemical warehouse automation system typically</li><li>Core Hardware</li><li>Stacker crane ASRS system</li></ul>
+                            
+                            <h3><a href="/blog/warehouse-automation-for-chemical-industry-roi-cost-safety-analysis/" data-i18n-skip="true">Warehouse Automation for Chemical Industry: ROI, Cost &amp; Safety Analysis</a></h3>
+                            <p class="blog-row-excerpt"><span data-i18n-skip="true">Chemical industry warehouse automation is no longer just an efficiency upgrade—it is a strategic investment decision involving safety, cost structure optimization, and long-term operational scalability.
 
-F...</p>
-                            <a href="/blog/medical-device-coating-technology-improving-biocompatibility-and-drug-delivery-performance/" class="text-link">Read article</a>
+This article provides a full ROI, CAPEX vs OPEX breakdow...</span></p>
+                        </div>
+                    </article>
+                    <article class="blog-index-card blog-row-card" data-static-post-id="asrs-warehouse-design-guide-2026-how-ai-scheduling-systems-improve-1-000-operations-per-hour-efficiency" data-category="design-guides">
+                        <a class="blog-row-media" href="/blog/asrs-warehouse-design-guide-2026-how-ai-scheduling-systems-improve-1-000-operations-per-hour-efficiency/"><img src="/images/uploads/1782047947798-0-blog3-800.webp" srcset="/images/uploads/1782047947798-0-blog3-480.webp 480w, /images/uploads/1782047947798-0-blog3-800.webp 800w" sizes="(max-width: 640px) 132px, (max-width: 1023px) 320px, 391px" width="800" height="533" loading="lazy" decoding="async" alt="ASRS Warehouse Design Guide 2026: How AI Scheduling Systems Improve 1,000+ Operations Per Hour Efficiency"></a>
+                        <div class="blog-row-body">
+                            <div class="blog-row-meta"><time class="blog-row-date" datetime="2026-06-15">2026-06</time><a class="blog-row-category" href="/blog/category/design-guides/">Design Guides</a></div>
+                            <ul class="card-keywords" data-i18n-skip="true" aria-label="Keywords"><li>ASRS design</li><li>AI warehouse</li><li>warehouse scheduling</li></ul>
+                            <p class="card-longtail" data-i18n-skip="true">ASRS design warehouse &amp; storage</p>
+                            <h3><a href="/blog/asrs-warehouse-design-guide-2026-how-ai-scheduling-systems-improve-1-000-operations-per-hour-efficiency/" data-i18n-skip="true">ASRS Warehouse Design Guide 2026: How AI Scheduling Systems Improve 1,000+ Operations Per Hour Efficiency</a></h3>
+                            <p class="blog-row-excerpt"><span data-i18n-skip="true">This guide explains how modern ASRS warehouse design integrates AI scheduling systems to achieve over 1,000 operations per hour in large-scale logistics environments.
+
+It covers system architecture, storage logic, equipment coordination, and optimization strat...</span></p>
+                        </div>
+                    </article>
+                    <article class="blog-index-card blog-row-card" data-static-post-id="complete-cartoning-and-case-packing-workflow-explained-step-by-step" data-category="technology-insights">
+                        <a class="blog-row-media" href="/blog/complete-cartoning-and-case-packing-workflow-explained-step-by-step/"><img src="/images/uploads/1782568013668-0-5-complete-cartoning-and-case-packing-workflow-explained-step-by-step-800.webp" srcset="/images/uploads/1782568013668-0-5-complete-cartoning-and-case-packing-workflow-explained-step-by-step-480.webp 480w, /images/uploads/1782568013668-0-5-complete-cartoning-and-case-packing-workflow-explained-step-by-step-800.webp 800w" sizes="(max-width: 640px) 132px, (max-width: 1023px) 320px, 391px" width="1672" height="941" loading="lazy" decoding="async" alt="Complete Cartoning and Case Packing Workflow Explained Step by Step"></a>
+                        <div class="blog-row-body">
+                            <div class="blog-row-meta"><time class="blog-row-date" datetime="2026-06-15">2026-06</time><a class="blog-row-category" href="/blog/category/technology-insights/">Technology Insights</a></div>
+                            <ul class="card-keywords" data-i18n-skip="true" aria-label="Keywords"><li>packaging line components</li><li>Product Feeding Unit</li><li>Automatic Cartoning Machine</li></ul>
+                            <p class="card-longtail" data-i18n-skip="true">packaging line components technology overview</p>
+                            <h3><a href="/blog/complete-cartoning-and-case-packing-workflow-explained-step-by-step/" data-i18n-skip="true">Complete Cartoning and Case Packing Workflow Explained Step by Step</a></h3>
+                            <p class="blog-row-excerpt"><span data-i18n-skip="true">A complete cartoning and case packing line combines multiple packaging processes into one automated workflow.
+
+Many manufacturers understand the benefits of packaging automation but are less familiar with how the entire process actually works.
+
+This guide expl...</span></p>
+                        </div>
+                    </article>
+                    <article class="blog-index-card blog-row-card" data-static-post-id="energy-saving-in-aluminum-production-how-modern-extrusion-lines-reduce-power-consumption-by-30" data-category="cost-roi">
+                        <a class="blog-row-media" href="/blog/energy-saving-in-aluminum-production-how-modern-extrusion-lines-reduce-power-consumption-by-30/"><img src="/images/uploads/1782202275363-0-2-800.webp" srcset="/images/uploads/1782202275363-0-2-480.webp 480w, /images/uploads/1782202275363-0-2-800.webp 800w" sizes="(max-width: 640px) 132px, (max-width: 1023px) 320px, 391px" width="700" height="499" loading="lazy" decoding="async" alt="Energy Saving in Aluminum Production: How Modern Extrusion Lines Reduce Power Consumption by 30%"></a>
+                        <div class="blog-row-body">
+                            <div class="blog-row-meta"><time class="blog-row-date" datetime="2026-06-15">2026-06</time><a class="blog-row-category" href="/blog/category/cost-roi/">Cost &amp; ROI</a></div>
+                            <ul class="card-keywords" data-i18n-skip="true" aria-label="Keywords"><li>Induction heating furnace system</li><li>Energy-efficient servo motor systems</li><li>Waste heat recovery unit</li></ul>
+                            <p class="card-longtail" data-i18n-skip="true">Induction heating furnace system production lines &middot; Induction heating furnace system cost breakdown</p>
+                            <h3><a href="/blog/energy-saving-in-aluminum-production-how-modern-extrusion-lines-reduce-power-consumption-by-30/" data-i18n-skip="true">Energy Saving in Aluminum Production: How Modern Extrusion Lines Reduce Power Consumption by 30%</a></h3>
+                            <p class="blog-row-excerpt"><span data-i18n-skip="true">This article explains how modern aluminum extrusion production lines achieve significant energy savings through automation, process optimization, and intelligent thermal control systems.
+
+It focuses on how smart manufacturing technologies reduce power consumpt...</span></p>
+                        </div>
+                    </article>
+                    <article class="blog-index-card blog-row-card" data-static-post-id="from-electric-motors-to-automotive-electronics-how-automated-assembly-lines-are-transforming-manufacturing" data-category="best-practices">
+                        <a class="blog-row-media" href="/blog/from-electric-motors-to-automotive-electronics-how-automated-assembly-lines-are-transforming-manufacturing/"><img src="/images/uploads/1782130707914-0-3-800.webp" srcset="/images/uploads/1782130707914-0-3-480.webp 480w, /images/uploads/1782130707914-0-3-800.webp 800w" sizes="(max-width: 640px) 132px, (max-width: 1023px) 320px, 391px" width="1440" height="1080" loading="lazy" decoding="async" alt="From Electric Motors to Automotive Electronics: How Automated Assembly Lines Are Transforming Manufacturing"></a>
+                        <div class="blog-row-body">
+                            <div class="blog-row-meta"><time class="blog-row-date" datetime="2026-06-15">2026-06</time><a class="blog-row-category" href="/blog/category/best-practices/">Best Practices</a></div>
+                            <ul class="card-keywords" data-i18n-skip="true" aria-label="Keywords"><li>automated assembly line</li><li>electric motor assembly</li><li>automotive electronics manufacturing</li></ul>
+                            <p class="card-longtail" data-i18n-skip="true">automated assembly line for Electronics &amp; Semiconductors &middot; automated assembly line best practices</p>
+                            <h3><a href="/blog/from-electric-motors-to-automotive-electronics-how-automated-assembly-lines-are-transforming-manufacturing/" data-i18n-skip="true">From Electric Motors to Automotive Electronics: How Automated Assembly Lines Are Transforming Manufacturing</a></h3>
+                            <p class="blog-row-excerpt"><span data-i18n-skip="true">The manufacturing landscape for electric motors and automotive electronics is undergoing a fundamental transformation driven by automation, electrification, and Industry 4.0 technologies. Automated assembly lines have evolved from simple conveyor-based systems...</span></p>
+                        </div>
+                    </article>
+                    <article class="blog-index-card blog-row-card" data-static-post-id="how-coating-machines-power-modern-lithium-battery-manufacturing-from-electrode-coating-to-separator-coating" data-category="solutions">
+                        <a class="blog-row-media" href="/blog/how-coating-machines-power-modern-lithium-battery-manufacturing-from-electrode-coating-to-separator-coating/"><img src="/images/uploads/1781683238088-0-blog1-800.webp" srcset="/images/uploads/1781683238088-0-blog1-480.webp 480w, /images/uploads/1781683238088-0-blog1-800.webp 800w" sizes="(max-width: 640px) 132px, (max-width: 1023px) 320px, 391px" width="600" height="458" loading="lazy" decoding="async" alt="How Coating Machines Power Modern Lithium Battery Manufacturing: From Electrode Coating to Separator Coating"></a>
+                        <div class="blog-row-body">
+                            <div class="blog-row-meta"><time class="blog-row-date" datetime="2026-06-15">2026-06</time><a class="blog-row-category" href="/blog/category/solutions/">Solutions</a></div>
+                            <ul class="card-keywords" data-i18n-skip="true" aria-label="Keywords"><li>battery coating machine</li><li>electrode coating process</li><li>lithium battery coating line</li></ul>
+                            <p class="card-longtail" data-i18n-skip="true">battery coating machine production lines &middot; battery coating machine solution overview</p>
+                            <h3><a href="/blog/how-coating-machines-power-modern-lithium-battery-manufacturing-from-electrode-coating-to-separator-coating/" data-i18n-skip="true">How Coating Machines Power Modern Lithium Battery Manufacturing: From Electrode Coating to Separator Coating</a></h3>
+                            <p class="blog-row-excerpt"><span data-i18n-skip="true">The rapid growth of electric vehicles (EVs), energy storage systems (ESS), and consumer electronics has made lithium battery manufacturing one of the fastest-growing industrial sectors worldwide.
+
+Among all battery production processes, coating technology is c...</span></p>
+                        </div>
+                    </article>
+                    <article class="blog-index-card blog-row-card" data-static-post-id="manual-vs-automated-tomato-processing-line-which-production-system-delivers-better-roi" data-category="buyer-guides">
+                        <a class="blog-row-media" href="/blog/manual-vs-automated-tomato-processing-line-which-production-system-delivers-better-roi/"><img src="/images/uploads/1782286077777-0-tomato-sauce-production-line-1-800.webp" srcset="/images/uploads/1782286077777-0-tomato-sauce-production-line-1-480.webp 480w, /images/uploads/1782286077777-0-tomato-sauce-production-line-1-800.webp 800w" sizes="(max-width: 640px) 132px, (max-width: 1023px) 320px, 391px" width="630" height="400" loading="lazy" decoding="async" alt="Manual vs Automated Tomato Processing Line: Which Production System Delivers Better ROI?"></a>
+                        <div class="blog-row-body">
+                            <div class="blog-row-meta"><time class="blog-row-date" datetime="2026-06-15">2026-06</time><a class="blog-row-category" href="/blog/category/buyer-guides/">Buyer Guides</a></div>
+                            <ul class="card-keywords" data-i18n-skip="true" aria-label="Keywords"><li>Crushing and pulping equipment</li><li>Vacuum evaporation system</li><li>Sterilization retort system</li></ul>
+                            <p class="card-longtail" data-i18n-skip="true">Crushing and pulping equipment for Food &amp; Beverage &middot; Crushing and pulping equipment buying guide</p>
+                            <h3><a href="/blog/manual-vs-automated-tomato-processing-line-which-production-system-delivers-better-roi/" data-i18n-skip="true">Manual vs Automated Tomato Processing Line: Which Production System Delivers Better ROI?</a></h3>
+                            <p class="blog-row-excerpt"><span data-i18n-skip="true">This article compares manual and fully automated tomato processing lines in terms of cost, efficiency, labor requirement, food safety, production stability, and long-term ROI.
+
+It is designed for food factory owners and investors evaluating whether to upgrade ...</span></p>
+                        </div>
+                    </article>
+                    <article class="blog-index-card blog-row-card" data-static-post-id="5-major-warehouse-problems-that-asrs-automation-solves-in-large-logistics-centers" data-category="trends-innovations">
+                        <a class="blog-row-media" href="/blog/5-major-warehouse-problems-that-asrs-automation-solves-in-large-logistics-centers/"><img src="/images/uploads/1782654744240-0-blog7-5-major-warehouse-problems-that-asrs-automation-solves-in-large-logistics-centers-800.webp" srcset="/images/uploads/1782654744240-0-blog7-5-major-warehouse-problems-that-asrs-automation-solves-in-large-logistics-centers-480.webp 480w, /images/uploads/1782654744240-0-blog7-5-major-warehouse-problems-that-asrs-automation-solves-in-large-logistics-centers-800.webp 800w" sizes="(max-width: 640px) 132px, (max-width: 1023px) 320px, 391px" width="500" height="313" loading="lazy" decoding="async" alt="5 Major Warehouse Problems That ASRS Automation Solves in Large Logistics Centers"></a>
+                        <div class="blog-row-body">
+                            <div class="blog-row-meta"><time class="blog-row-date" datetime="2026-06-14">2026-06</time><a class="blog-row-category" href="/blog/category/trends-innovations/">Trends &amp; Innovations</a></div>
+                            <ul class="card-keywords" data-i18n-skip="true" aria-label="Keywords"><li>ASRS warehouse solutions typically integrate</li><li>Core Hardware</li><li>ACR robotic storage system</li></ul>
+                            <p class="card-longtail" data-i18n-skip="true">ASRS warehouse solutions typically integrate trends</p>
+                            <h3><a href="/blog/5-major-warehouse-problems-that-asrs-automation-solves-in-large-logistics-centers/" data-i18n-skip="true">5 Major Warehouse Problems That ASRS Automation Solves in Large Logistics Centers</a></h3>
+                            <p class="blog-row-excerpt"><span data-i18n-skip="true">Large logistics centers face increasing operational pressure due to rising order volumes, SKU complexity, and labor instability.
+
+Traditional warehouse systems struggle to maintain efficiency, accuracy, and scalability under these conditions.
+
+This article exp...</span></p>
+                        </div>
+                    </article>
+                    <article class="blog-index-card blog-row-card" data-static-post-id="high-density-warehouse-design-how-8-6m-racking-systems-double-storage-capacity" data-category="buyer-guides">
+                        <a class="blog-row-media" href="/blog/high-density-warehouse-design-how-8-6m-racking-systems-double-storage-capacity/"><img src="/images/uploads/1782484561570-0-asrs5-800.webp" srcset="/images/uploads/1782484561570-0-asrs5-480.webp 480w, /images/uploads/1782484561570-0-asrs5-800.webp 800w" sizes="(max-width: 640px) 132px, (max-width: 1023px) 320px, 391px" width="1024" height="640" loading="lazy" decoding="async" alt="High-Density Warehouse Design: How 8.6m Racking Systems Double Storage Capacity"></a>
+                        <div class="blog-row-body">
+                            <div class="blog-row-meta"><time class="blog-row-date" datetime="2026-06-14">2026-06</time><a class="blog-row-category" href="/blog/category/buyer-guides/">Buyer Guides</a></div>
+                            <ul class="card-keywords" data-i18n-skip="true" aria-label="Keywords"><li>6m high-bay racking system</li><li>ACR robotic storage system</li><li>WMS warehouse management system</li></ul>
+                            <p class="card-longtail" data-i18n-skip="true">6m high-bay racking system warehouse &amp; storage &middot; 6m high-bay racking system buying guide</p>
+                            <h3><a href="/blog/high-density-warehouse-design-how-8-6m-racking-systems-double-storage-capacity/" data-i18n-skip="true">High-Density Warehouse Design: How 8.6m Racking Systems Double Storage Capacity</a></h3>
+                            <p class="blog-row-excerpt"><span data-i18n-skip="true">This article explains how high-density warehouse design using 8.6m racking systems significantly increases storage capacity, improves vertical space utilization, and enables 2–5x warehouse efficiency improvement in modern ASRS automation systems.</span></p>
+                        </div>
+                    </article>
+                    <article class="blog-index-card blog-row-card" data-static-post-id="how-fully-automatic-paper-cup-production-lines-improve-manufacturing-efficiency" data-category="industry-applications">
+                        <a class="blog-row-media" href="/blog/how-fully-automatic-paper-cup-production-lines-improve-manufacturing-efficiency/"><img src="/images/uploads/1781872171505-0-blog1-800.webp" srcset="/images/uploads/1781872171505-0-blog1-480.webp 480w, /images/uploads/1781872171505-0-blog1-800.webp 800w" sizes="(max-width: 640px) 132px, (max-width: 1023px) 320px, 391px" width="1672" height="941" loading="lazy" decoding="async" alt="How Fully Automatic Paper Cup Production Lines Improve Manufacturing Efficiency"></a>
+                        <div class="blog-row-body">
+                            <div class="blog-row-meta"><time class="blog-row-date" datetime="2026-06-14">2026-06</time><a class="blog-row-category" href="/blog/category/industry-applications/">Industry Applications</a></div>
+                            <ul class="card-keywords" data-i18n-skip="true" aria-label="Keywords"><li>paper cup production line</li><li>automatic paper cup machine</li><li>paper cup manufacturing automation</li></ul>
+                            <p class="card-longtail" data-i18n-skip="true">paper cup production line industry applications</p>
+                            <h3><a href="/blog/how-fully-automatic-paper-cup-production-lines-improve-manufacturing-efficiency/" data-i18n-skip="true">How Fully Automatic Paper Cup Production Lines Improve Manufacturing Efficiency</a></h3>
+                            <p class="blog-row-excerpt"><span data-i18n-skip="true">As global demand for disposable food packaging, takeaway beverages, and sustainable paper products continues to grow, paper cup manufacturers face increasing pressure to improve production capacity while maintaining consistent quality and reducing operating co...</span></p>
+                        </div>
+                    </article>
+                    <article class="blog-index-card blog-row-card" data-static-post-id="manual-chemical-warehouse-vs-automated-asrs-which-one-is-more-cost-efficient" data-category="compliance-safety">
+                        <a class="blog-row-media" href="/blog/manual-chemical-warehouse-vs-automated-asrs-which-one-is-more-cost-efficient/"><img src="/images/uploads/1782987343651-0-manual-chemical-warehouse-vs-automated-asrs-which-one-is-more-cost-efficient-800.webp" srcset="/images/uploads/1782987343651-0-manual-chemical-warehouse-vs-automated-asrs-which-one-is-more-cost-efficient-480.webp 480w, /images/uploads/1782987343651-0-manual-chemical-warehouse-vs-automated-asrs-which-one-is-more-cost-efficient-800.webp 800w" sizes="(max-width: 640px) 132px, (max-width: 1023px) 320px, 391px" width="1000" height="600" loading="lazy" decoding="async" alt="Manual Chemical Warehouse vs Automated ASRS: Which One Is More Cost Efficient?"></a>
+                        <div class="blog-row-body">
+                            <div class="blog-row-meta"><time class="blog-row-date" datetime="2026-06-14">2026-06</time><a class="blog-row-category" href="/blog/category/compliance-safety/">Compliance &amp; Safety</a></div>
+                            <ul class="card-keywords" data-i18n-skip="true" aria-label="Keywords"><li>Manual Chemical Warehouse System</li><li>Automated ASRS System</li><li>Manual Warehouse</li></ul>
+                            <p class="card-longtail" data-i18n-skip="true">Manual Chemical Warehouse System safety requirements</p>
+                            <h3><a href="/blog/manual-chemical-warehouse-vs-automated-asrs-which-one-is-more-cost-efficient/" data-i18n-skip="true">Manual Chemical Warehouse vs Automated ASRS: Which One Is More Cost Efficient?</a></h3>
+                            <p class="blog-row-excerpt"><span data-i18n-skip="true">Chemical warehouses traditionally rely on manual forklift operations, human-driven storage systems, and labor-intensive processes.
+
+However, with increasing labor costs, stricter safety regulations, and rising efficiency demands, many companies are shifting to...</span></p>
+                        </div>
+                    </article>
+                    <article class="blog-index-card blog-row-card" data-static-post-id="optical-film-coating-explained-the-technology-behind-lcd-oled-and-flexible-displays" data-category="trends-innovations">
+                        <a class="blog-row-media" href="/blog/optical-film-coating-explained-the-technology-behind-lcd-oled-and-flexible-displays/"><img src="/images/uploads/1781684040577-0-blog2-800.webp" srcset="/images/uploads/1781684040577-0-blog2-480.webp 480w, /images/uploads/1781684040577-0-blog2-800.webp 800w" sizes="(max-width: 640px) 132px, (max-width: 1023px) 320px, 391px" width="600" height="458" loading="lazy" decoding="async" alt="Optical Film Coating Explained: The Technology Behind LCD, OLED and Flexible Displays"></a>
+                        <div class="blog-row-body">
+                            <div class="blog-row-meta"><time class="blog-row-date" datetime="2026-06-14">2026-06</time><a class="blog-row-category" href="/blog/category/trends-innovations/">Trends &amp; Innovations</a></div>
+                            <ul class="card-keywords" data-i18n-skip="true" aria-label="Keywords"><li>optical film coating</li><li>polarizer film production</li><li>OLED film manufacturing</li></ul>
+                            <p class="card-longtail" data-i18n-skip="true">optical film coating production lines &middot; optical film coating trends</p>
+                            <h3><a href="/blog/optical-film-coating-explained-the-technology-behind-lcd-oled-and-flexible-displays/" data-i18n-skip="true">Optical Film Coating Explained: The Technology Behind LCD, OLED and Flexible Displays</a></h3>
+                            <p class="blog-row-excerpt"><span data-i18n-skip="true">Modern smartphones, televisions, tablets, laptops, automotive displays, and wearable devices all rely on advanced optical films to achieve superior brightness, color accuracy, contrast, and viewing angles.
+
+These optical films are manufactured through highly p...</span></p>
+                        </div>
+                    </article>
+                    <article class="blog-index-card blog-row-card" data-static-post-id="best-packaging-automation-solutions-for-beauty-and-cosmetic-manufacturers" data-category="industry-applications">
+                        <a class="blog-row-media" href="/blog/best-packaging-automation-solutions-for-beauty-and-cosmetic-manufacturers/"><img src="/images/uploads/1782568275801-0-6-best-packaging-automation-solutions-for-beauty-and-cosmetic-manufacturers-800.webp" srcset="/images/uploads/1782568275801-0-6-best-packaging-automation-solutions-for-beauty-and-cosmetic-manufacturers-480.webp 480w, /images/uploads/1782568275801-0-6-best-packaging-automation-solutions-for-beauty-and-cosmetic-manufacturers-800.webp 800w" sizes="(max-width: 640px) 132px, (max-width: 1023px) 320px, 391px" width="1672" height="941" loading="lazy" decoding="async" alt="Best Packaging Automation Solutions for Beauty and Cosmetic Manufacturers"></a>
+                        <div class="blog-row-body">
+                            <div class="blog-row-meta"><time class="blog-row-date" datetime="2026-06-13">2026-06</time><a class="blog-row-category" href="/blog/category/industry-applications/">Industry Applications</a></div>
+                            <ul class="card-keywords" data-i18n-skip="true" aria-label="Keywords"><li>Primary packaging systems</li><li>Bottle Filling Machine</li><li>Tube Filling Machine</li></ul>
+                            <p class="card-longtail" data-i18n-skip="true">Primary packaging systems industry applications</p>
+                            <h3><a href="/blog/best-packaging-automation-solutions-for-beauty-and-cosmetic-manufacturers/" data-i18n-skip="true">Best Packaging Automation Solutions for Beauty and Cosmetic Manufacturers</a></h3>
+                            <p class="blog-row-excerpt"><span data-i18n-skip="true">The beauty and cosmetics industry is evolving rapidly.
+
+Manufacturers face increasing pressure from shorter product life cycles, frequent SKU changes, rising labor costs, and higher customer expectations for packaging quality.
+
+Traditional packaging operations...</span></p>
+                        </div>
+                    </article>
+                    <article class="blog-index-card blog-row-card" data-static-post-id="how-aseptic-filling-systems-improve-food-safety-and-shelf-life-in-tomato-processing" data-category="technology-insights">
+                        <a class="blog-row-media" href="/blog/how-aseptic-filling-systems-improve-food-safety-and-shelf-life-in-tomato-processing/"><img src="/images/uploads/1782287988811-0-4-800.webp" srcset="/images/uploads/1782287988811-0-4-480.webp 480w, /images/uploads/1782287988811-0-4-800.webp 800w" sizes="(max-width: 640px) 132px, (max-width: 1023px) 320px, 391px" width="282" height="179" loading="lazy" decoding="async" alt="How Aseptic Filling Systems Improve Food Safety and Shelf Life in Tomato Processing"></a>
+                        <div class="blog-row-body">
+                            <div class="blog-row-meta"><time class="blog-row-date" datetime="2026-06-13">2026-06</time><a class="blog-row-category" href="/blog/category/technology-insights/">Technology Insights</a></div>
+                            <ul class="card-keywords" data-i18n-skip="true" aria-label="Keywords"><li>Aseptic filling machine</li><li>UHT sterilization system</li><li>Sterile buffer tank</li></ul>
+                            <p class="card-longtail" data-i18n-skip="true">Aseptic filling machine for Food &amp; Beverage &middot; Aseptic filling machine technology overview</p>
+                            <h3><a href="/blog/how-aseptic-filling-systems-improve-food-safety-and-shelf-life-in-tomato-processing/" data-i18n-skip="true">How Aseptic Filling Systems Improve Food Safety and Shelf Life in Tomato Processing</a></h3>
+                            <p class="blog-row-excerpt"><span data-i18n-skip="true">This article explains how aseptic filling systems improve food safety, extend shelf life, and enhance product stability in tomato paste and tomato-based food production.
+
+It is designed for food manufacturers, packaging engineers, and factory investors seeking...</span></p>
+                        </div>
+                    </article>
+                    <article class="blog-index-card blog-row-card" data-static-post-id="how-asrs-warehouse-systems-improve-manufacturing-efficiency-in-automotive-and-electronics-factories" data-category="industry-applications">
+                        <a class="blog-row-media" href="/blog/how-asrs-warehouse-systems-improve-manufacturing-efficiency-in-automotive-and-electronics-factories/"><img src="/images/uploads/1781615804961-0-blog1-800.webp" srcset="/images/uploads/1781615804961-0-blog1-480.webp 480w, /images/uploads/1781615804961-0-blog1-800.webp 800w" sizes="(max-width: 640px) 132px, (max-width: 1023px) 320px, 391px" width="1672" height="941" loading="lazy" decoding="async" alt="How ASRS Warehouse Systems Improve Manufacturing Efficiency in Automotive and Electronics Factories"></a>
+                        <div class="blog-row-body">
+                            <div class="blog-row-meta"><time class="blog-row-date" datetime="2026-06-13">2026-06</time><a class="blog-row-category" href="/blog/category/industry-applications/">Industry Applications</a></div>
+                            <ul class="card-keywords" data-i18n-skip="true" aria-label="Keywords"><li>ASRS manufacturing system</li><li>automotive warehouse automation</li><li>electronics factory automation</li></ul>
+                            <p class="card-longtail" data-i18n-skip="true">ASRS manufacturing system warehouse &amp; storage &middot; ASRS manufacturing system industry applications</p>
+                            <h3><a href="/blog/how-asrs-warehouse-systems-improve-manufacturing-efficiency-in-automotive-and-electronics-factories/" data-i18n-skip="true">How ASRS Warehouse Systems Improve Manufacturing Efficiency in Automotive and Electronics Factories</a></h3>
+                            <p class="blog-row-excerpt"><span data-i18n-skip="true">、Manufacturing industries such as automotive and electronics are under increasing pressure to reduce labor dependency, improve production speed, and increase material traceability.
+
+ASRS (Automated Storage and Retrieval Systems) plays a critical role in solvin...</span></p>
+                        </div>
+                    </article>
+                    <article class="blog-index-card blog-row-card" data-static-post-id="medical-device-coating-technology-improving-biocompatibility-and-drug-delivery-performance" data-category="buyer-guides">
+                        <a class="blog-row-media" href="/blog/medical-device-coating-technology-improving-biocompatibility-and-drug-delivery-performance/"><img src="/images/uploads/1781684753137-0-blog3-800.webp" srcset="/images/uploads/1781684753137-0-blog3-480.webp 480w, /images/uploads/1781684753137-0-blog3-800.webp 800w" sizes="(max-width: 640px) 132px, (max-width: 1023px) 320px, 391px" width="640" height="480" loading="lazy" decoding="async" alt="Medical Device Coating Technology: Improving Biocompatibility and Drug Delivery Performance"></a>
+                        <div class="blog-row-body">
+                            <div class="blog-row-meta"><time class="blog-row-date" datetime="2026-06-13">2026-06</time><a class="blog-row-category" href="/blog/category/buyer-guides/">Buyer Guides</a></div>
+                            <ul class="card-keywords" data-i18n-skip="true" aria-label="Keywords"><li>medical device coating</li><li>catheter coating</li><li>drug eluting stent coating</li></ul>
+                            <p class="card-longtail" data-i18n-skip="true">medical device coating production lines &middot; medical device coating buying guide</p>
+                            <h3><a href="/blog/medical-device-coating-technology-improving-biocompatibility-and-drug-delivery-performance/" data-i18n-skip="true">Medical Device Coating Technology: Improving Biocompatibility and Drug Delivery Performance</a></h3>
+                            <p class="blog-row-excerpt"><span data-i18n-skip="true">Medical device coating technology plays a critical role in modern healthcare by enhancing the performance, safety, and effectiveness of medical devices.
+
+From catheters and guidewires to drug-eluting stents and implantable devices, advanced coating systems ena...</span></p>
                         </div>
                     </article>
                 </div>

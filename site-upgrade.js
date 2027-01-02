@@ -91,15 +91,53 @@ function isPlaceholderBlog(blog) {
     return /tiandikaili|asdascawfq|wwwwww|test blog|测试/.test(text);
 }
 
+function getNavSectionKey(pathname) {
+    let value = String(pathname || '/');
+    value = value.replace(/^\/(zh|es|fr|ja|ko|ar)(\/|$)/, '/');
+    value = value.replace(/\.html?$/i, '');
+    value = value.replace(/\/+$/, '') || '/';
+    if (value === '/' || value === '/index') return 'home';
+    const segment = value.split('/').filter(Boolean)[0];
+    const sections = {
+        solutions: 'solutions',
+        industries: 'industries',
+        'case-studies': 'case-studies',
+        case: 'case-studies',
+        blog: 'blog',
+        about: 'about',
+        contact: 'contact',
+    };
+    return sections[segment] || segment;
+}
+
 function setActiveNavigation() {
-    const current = window.location.pathname.split('/').pop() || 'index.html';
-    const activeTarget = current;
-    document.querySelectorAll('nav a[href]').forEach(link => {
+    const currentKey = getNavSectionKey(window.location.pathname);
+    const header = document.querySelector('header');
+    if (!header) return;
+
+    let activeLabel = '';
+    header.querySelectorAll('nav ul a[href]').forEach(link => {
         const href = link.getAttribute('href');
-        if (href === activeTarget) {
-            link.classList.add('active');
+        if (!href || /^(https?:|mailto:|tel:|#|javascript:)/i.test(href)) return;
+        let linkPath;
+        try {
+            linkPath = new URL(href, window.location.origin).pathname;
+        } catch (error) {
+            return;
         }
+        if (getNavSectionKey(linkPath) !== currentKey) return;
+        link.classList.add('active');
+        link.setAttribute('aria-current', 'page');
+        const item = link.closest('li');
+        if (item) item.classList.add('active');
+        if (!activeLabel) activeLabel = link.textContent.trim();
     });
+
+    const toggleLabel = header.querySelector('.mobile-nav-toggle-label');
+    if (toggleLabel) {
+        const menuWord = (window.SITE_LABELS && window.SITE_LABELS.Menu) || 'Menu';
+        toggleLabel.textContent = activeLabel ? `${menuWord} \u00b7 ${activeLabel}` : menuWord;
+    }
 }
 
 function upgradeFooter() {
@@ -975,10 +1013,40 @@ function initStickyHeader() {
     update();
 }
 
+function fitRowExcerpts() {
+    const boxes = document.querySelectorAll('.blog-row-excerpt');
+    if (!boxes.length) return;
+    boxes.forEach(function (box) {
+        const span = box.querySelector('span');
+        if (!span) return;
+        const lineHeight = parseFloat(window.getComputedStyle(span).lineHeight) || 20;
+        const lines = Math.floor((box.clientHeight + 1) / lineHeight);
+        if (lines <= 0) {
+            span.style.display = 'none';
+            return;
+        }
+        span.style.display = '-webkit-box';
+        span.style.webkitLineClamp = String(lines);
+    });
+}
+
+let fitExcerptsTimer = null;
+function scheduleFitRowExcerpts() {
+    if (fitExcerptsTimer) window.clearTimeout(fitExcerptsTimer);
+    fitExcerptsTimer = window.setTimeout(fitRowExcerpts, 180);
+}
+
+window.__refreshActiveNav = setActiveNavigation;
+
 document.addEventListener('DOMContentLoaded', function() {
     initResponsiveNav();
     initStickyHeader();
     setActiveNavigation();
     upgradeFooter();
+    fitRowExcerpts();
+    if (document.fonts && document.fonts.ready && typeof document.fonts.ready.then === 'function') {
+        document.fonts.ready.then(fitRowExcerpts);
+    }
+    window.addEventListener('resize', scheduleFitRowExcerpts);
     window.pageModulesReady = renderPageModules().then(() => renderLatestCases('latestBlogGrid', 6));
 });

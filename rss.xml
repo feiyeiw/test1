@@ -5,7 +5,7 @@
     <link>https://13asrs.com/</link>
     <description>Latest industrial automation blog posts, case studies, and news from 13ASRS.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 02 Jan 2027 03:49:47 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 06:39:54 GMT</lastBuildDate>
     <atom:link href="https://13asrs.com/rss.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>3D Laser Trimming and Hole Cutting of Stamped Metal Parts: Fixturing, Datums and Accuracy</title>
@@ -54,6 +54,41 @@
       <link>https://13asrs.com/blog/bin-pool-sizing-real-time-wms-bin-tracking-warehouse/</link>
       <guid isPermaLink="true">https://13asrs.com/blog/bin-pool-sizing-real-time-wms-bin-tracking-warehouse/</guid>
       <description>Size physical tote and bin pools separately from rack locations and design event-driven WMS bin tracking for high-SKU goods-to-person warehouses.</description>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Industrial Knowledge for Better Automation Decisions.</title>
+      <link>https://13asrs.com/blog/category/best-practices/</link>
+      <guid isPermaLink="true">https://13asrs.com/blog/category/best-practices/</guid>
+      <description>Read 3 Best Practices articles from 13ASRS on warehouse automation, smart factory and industrial machinery projects.</description>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Industrial Knowledge for Better Automation Decisions.</title>
+      <link>https://13asrs.com/blog/category/buyer-guides/</link>
+      <guid isPermaLink="true">https://13asrs.com/blog/category/buyer-guides/</guid>
+      <description>Read 35 Buyer Guides articles from 13ASRS on warehouse automation, smart factory and industrial machinery projects.</description>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Industrial Knowledge for Better Automation Decisions.</title>
+      <link>https://13asrs.com/blog/category/design-guides/</link>
+      <guid isPermaLink="true">https://13asrs.com/blog/category/design-guides/</guid>
+      <description>Read 22 Design Guides articles from 13ASRS on warehouse automation, smart factory and industrial machinery projects.</description>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Industrial Knowledge for Better Automation Decisions.</title>
+      <link>https://13asrs.com/blog/category/project-planning/</link>
+      <guid isPermaLink="true">https://13asrs.com/blog/category/project-planning/</guid>
+      <description>Read 9 Project Planning articles from 13ASRS on warehouse automation, smart factory and industrial machinery projects.</description>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Industrial Knowledge for Better Automation Decisions.</title>
+      <link>https://13asrs.com/blog/category/technology-insights/</link>
+      <guid isPermaLink="true">https://13asrs.com/blog/category/technology-insights/</guid>
+      <description>Read 34 Technology Insights articles from 13ASRS on warehouse automation, smart factory and industrial machinery projects.</description>
       <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -323,6 +358,20 @@
       <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>Industrial Knowledge for Better Automation Decisions.</title>
+      <link>https://13asrs.com/blog/category/industry-applications/</link>
+      <guid isPermaLink="true">https://13asrs.com/blog/category/industry-applications/</guid>
+      <description>Read 12 Industry Applications articles from 13ASRS on warehouse automation, smart factory and industrial machinery projects.</description>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Industrial Knowledge for Better Automation Decisions.</title>
+      <link>https://13asrs.com/blog/category/troubleshooting/</link>
+      <guid isPermaLink="true">https://13asrs.com/blog/category/troubleshooting/</guid>
+      <description>Read 7 Troubleshooting articles from 13ASRS on warehouse automation, smart factory and industrial machinery projects.</description>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Cold Storage Automation: Envelope, Energy and Cold-Soak Commissioning</title>
       <link>https://13asrs.com/blog/cold-storage-automation-envelope-energy-and-cold-soak-commissioning/</link>
       <guid isPermaLink="true">https://13asrs.com/blog/cold-storage-automation-envelope-energy-and-cold-soak-commissioning/</guid>
@@ -442,6 +491,13 @@
       <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>Industrial Knowledge for Better Automation Decisions.</title>
+      <link>https://13asrs.com/blog/category/cost-roi/</link>
+      <guid isPermaLink="true">https://13asrs.com/blog/category/cost-roi/</guid>
+      <description>Read 17 Cost &amp; ROI articles from 13ASRS on warehouse automation, smart factory and industrial machinery projects.</description>
+      <pubDate>Wed, 05 Aug 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>How Much Does a Mini Load ASRS Cost? Complete Investment Guide for Automated Bin Storage Systems</title>
       <link>https://13asrs.com/blog/how-much-does-a-mini-load-asrs-cost-complete-investment-guide-for-automated-bin-storage-systems/</link>
       <guid isPermaLink="true">https://13asrs.com/blog/how-much-does-a-mini-load-asrs-cost-complete-investment-guide-for-automated-bin-storage-systems/</guid>
@@ -531,6 +587,13 @@
       <guid isPermaLink="true">https://13asrs.com/case/4-aisle-mini-load-asrs-warehouse-high-sku-automated-storage-and-goods-to-person-picking-solution/</guid>
       <description>A 4-aisle mini load ASRS case study: automated bin storage, conveyor and sorting integration, goods-to-person picking and WMS/WCS control for high SKU sites.</description>
       <pubDate>Fri, 10 Jul 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Industrial Knowledge for Better Automation Decisions.</title>
+      <link>https://13asrs.com/blog/category/compliance-safety/</link>
+      <guid isPermaLink="true">https://13asrs.com/blog/category/compliance-safety/</guid>
+      <description>Read 2 Compliance &amp; Safety articles from 13ASRS on warehouse automation, smart factory and industrial machinery projects.</description>
+      <pubDate>Thu, 09 Jul 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Manual vs Automated Beverage Manufacturing: Which Production Model Wins ?</title>
@@ -694,6 +757,13 @@
       <pubDate>Fri, 26 Jun 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>Industrial Knowledge for Better Automation Decisions.</title>
+      <link>https://13asrs.com/blog/category/solutions/</link>
+      <guid isPermaLink="true">https://13asrs.com/blog/category/solutions/</guid>
+      <description>Read 7 Solutions articles from 13ASRS on warehouse automation, smart factory and industrial machinery projects.</description>
+      <pubDate>Fri, 26 Jun 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>How Much Does a 33 ACR + 18 AMR Automated Warehouse Cost in 2026?</title>
       <link>https://13asrs.com/blog/how-much-does-a-33-acr-18-amr-automated-warehouse-cost-in-2026/</link>
       <guid isPermaLink="true">https://13asrs.com/blog/how-much-does-a-33-acr-18-amr-automated-warehouse-cost-in-2026/</guid>
@@ -755,6 +825,13 @@
       <guid isPermaLink="true">https://13asrs.com/case/tomato-paste-canned-tomato-production-line-fully-automated-food-processing-filling-packaging-asrs-system/</guid>
       <description>This case study presents a fully automated tomato processing production line covering fresh tomato washing, sorting, pulping, concentration, sterilization...</description>
       <pubDate>Wed, 24 Jun 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Industrial Knowledge for Better Automation Decisions.</title>
+      <link>https://13asrs.com/blog/category/case-insights/</link>
+      <guid isPermaLink="true">https://13asrs.com/blog/category/case-insights/</guid>
+      <description>Read 2 Case Insights articles from 13ASRS on warehouse automation, smart factory and industrial machinery projects.</description>
+      <pubDate>Tue, 23 Jun 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>How Much Does a Complete Cartoning and Case Packing Line Cost in 2026?</title>
@@ -855,6 +932,13 @@
       <pubDate>Sun, 21 Jun 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>Industrial Knowledge for Better Automation Decisions.</title>
+      <link>https://13asrs.com/blog/category/trends-innovations/</link>
+      <guid isPermaLink="true">https://13asrs.com/blog/category/trends-innovations/</guid>
+      <description>Read 9 Trends &amp; Innovations articles from 13ASRS on warehouse automation, smart factory and industrial machinery projects.</description>
+      <pubDate>Sat, 20 Jun 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>How 536 Bins/Hour Warehouse Automation Improves Fulfillment Efficiency by 300%</title>
       <link>https://13asrs.com/blog/how-536-bins-hour-warehouse-automation-improves-fulfillment-efficiency-by-300/</link>
       <guid isPermaLink="true">https://13asrs.com/blog/how-536-bins-hour-warehouse-automation-improves-fulfillment-efficiency-by-300/</guid>
@@ -904,6 +988,13 @@
       <pubDate>Fri, 19 Jun 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>Industrial Knowledge for Better Automation Decisions.</title>
+      <link>https://13asrs.com/blog/category/technology-insights/page/2/</link>
+      <guid isPermaLink="true">https://13asrs.com/blog/category/technology-insights/page/2/</guid>
+      <description>Read 34 Technology Insights articles from 13ASRS on warehouse automation, smart factory and industrial machinery projects.</description>
+      <pubDate>Thu, 18 Jun 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Heavy Load ASRS System: How to Handle 1 Ton Chemical Drums Safely</title>
       <link>https://13asrs.com/blog/heavy-load-asrs-system-how-to-handle-1-ton-chemical-drums-safely/</link>
       <guid isPermaLink="true">https://13asrs.com/blog/heavy-load-asrs-system-how-to-handle-1-ton-chemical-drums-safely/</guid>
@@ -936,6 +1027,13 @@
       <link>https://13asrs.com/blog/can-an-automatic-cartoning-line-reduce-labor-costs-by-50/</link>
       <guid isPermaLink="true">https://13asrs.com/blog/can-an-automatic-cartoning-line-reduce-labor-costs-by-50/</guid>
       <description>Reducing labor costs has become one of the biggest challenges for pharmaceutical, beauty, healthcare, and consumer product manufacturers. As labor expenses...</description>
+      <pubDate>Wed, 17 Jun 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Industrial Knowledge for Better Automation Decisions.</title>
+      <link>https://13asrs.com/blog/category/productivity-improvement/</link>
+      <guid isPermaLink="true">https://13asrs.com/blog/category/productivity-improvement/</guid>
+      <description>Read 8 Productivity Improvement articles from 13ASRS on warehouse automation, smart factory and industrial machinery projects.</description>
       <pubDate>Wed, 17 Jun 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -1076,6 +1174,13 @@
       <link>https://13asrs.com/blog/5-major-warehouse-problems-that-asrs-automation-solves-in-large-logistics-centers/</link>
       <guid isPermaLink="true">https://13asrs.com/blog/5-major-warehouse-problems-that-asrs-automation-solves-in-large-logistics-centers/</guid>
       <description>Large logistics centers face increasing operational pressure due to rising order volumes, SKU complexity, and labor instability. Traditional warehouse...</description>
+      <pubDate>Sun, 14 Jun 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Industrial Knowledge for Better Automation Decisions.</title>
+      <link>https://13asrs.com/blog/category/buyer-guides/page/2/</link>
+      <guid isPermaLink="true">https://13asrs.com/blog/category/buyer-guides/page/2/</guid>
+      <description>Read 35 Buyer Guides articles from 13ASRS on warehouse automation, smart factory and industrial machinery projects.</description>
       <pubDate>Sun, 14 Jun 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -1385,6 +1490,13 @@
       <guid isPermaLink="true">https://13asrs.com/blog/uv-sterilization-in-paper-cup-production-why-hygiene-matters-in-food-packaging/</guid>
       <description>Learn how UV sterilization systems ensure hygiene in paper cup production, reduce contamination risks, and meet food packaging safety standards in modern...</description>
       <pubDate>Mon, 08 Jun 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Industrial Knowledge for Better Automation Decisions.</title>
+      <link>https://13asrs.com/blog/category/asrs-warehouse-automation/</link>
+      <guid isPermaLink="true">https://13asrs.com/blog/category/asrs-warehouse-automation/</guid>
+      <description>Read 1 ASRS/Warehouse Automation articles from 13ASRS on warehouse automation, smart factory and industrial machinery projects.</description>
+      <pubDate>Sat, 06 Jun 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>End-to-End Layout of a Fully Automatic Electronics Packaging Factory (Reel &amp; Tray System for Semiconductor and Electronics Manufacturing)</title>
