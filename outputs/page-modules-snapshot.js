@@ -483,20 +483,7 @@ const PAGE_MODULE_SNAPSHOT = {
         "title": "What Are You Planning to Build, Upgrade, or Automate?",
         "text": "Whether you are looking for industrial machinery, upgrading an existing production line, planning a warehouse automation system, or developing a larger manufacturing project, we are ready to discuss your requirements and explore suitable solutions from China.\n\nTell us about your application, technical requirements, or project objectives. Our team will help identify the next practical steps.",
         "secondaryCtaText": "Contact Our Team",
-        "secondaryCtaHref": "/contact",
-        "contactLinks": [
-          {
-            "label": "Email",
-            "value": "pjm@13asrs.com",
-            "href": "mailto:pjm@13asrs.com"
-          },
-          {
-            "label": "WhatsApp",
-            "value": "+86 13519014301",
-            "href": "https://wa.me/8613519014301",
-            "external": true
-          }
-        ]
+        "secondaryCtaHref": "/contact"
       }
     ],
     "solutions": [

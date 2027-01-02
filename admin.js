@@ -926,7 +926,7 @@ window.initAdminPage = async function() {
                             "title": "Automated Storage for Pharmaceutical Products",
                             "text": "An automated storage application integrating stacker crane technology and warehouse management for controlled material flow and storage operations.",
                             "href": "/blog/pharmaceutical-warehouse-automation-with-asrs-ensuring-99-9-inventory-accuracy-and-full-traceability/",
-                            "image": "/images/uploads/1781616699780-0-blog3.png",
+                            "image": "/images/uploads/pharma-asrs-warehouse-photo.jpg",
                             "alt": "Automated pharmaceutical warehouse with ASRS racking, stacker cranes and mobile robots",
                             "listLabel": "Key Technologies:",
                             "bullets": [
@@ -956,7 +956,7 @@ window.initAdminPage = async function() {
                             "title": "Industrial Packaging & Production Equipment",
                             "text": "Machinery and production equipment for industrial packaging applications, including printing, bag making, and converting processes.",
                             "href": "/case/complete-kraft-paper-valve-bag-making-production-line-printing-tubing-bottom-pasting/",
-                            "image": "/images/uploads/kraft-paper-valve-bag-line-cover.jpg",
+                            "image": "/images/uploads/kraft-paper-valve-bag-line-photo.jpg",
                             "alt": "Kraft paper valve bag production line with printing, tubing and bottom pasting stations",
                             "listLabel": "Key Technologies:",
                             "bullets": [
@@ -964,8 +964,7 @@ window.initAdminPage = async function() {
                                 "Bag-making equipment",
                                 "Packaging production lines"
                             ],
-                            "buttonText": "View Application",
-                            "imagePosition": "center bottom"
+                            "buttonText": "View Application"
                         }
                     ],
                     "id": "home-projects",
@@ -1116,22 +1115,9 @@ window.initAdminPage = async function() {
                     "title": "What Are You Planning to Build, Upgrade, or Automate?",
                     "text": "Whether you are looking for industrial machinery, upgrading an existing production line, planning a warehouse automation system, or developing a larger manufacturing project, we are ready to discuss your requirements and explore suitable solutions from China.\n\nTell us about your application, technical requirements, or project objectives. Our team will help identify the next practical steps.",
                     "secondaryCtaText": "Contact Our Team",
-                    "secondaryCtaHref": "/contact",
-                    "contactLinks": [
-                        {
-                            "label": "Email",
-                            "value": "pjm@13asrs.com",
-                            "href": "mailto:pjm@13asrs.com"
-                        },
-                        {
-                            "label": "WhatsApp",
-                            "value": "+86 13519014301",
-                            "href": "https://wa.me/8613519014301",
-                            "external": true
-                        }
-                    ]
+                    "secondaryCtaHref": "/contact"
                 }
-            ]            ;
+            ];
         }
 
         if (page === 'industries') {

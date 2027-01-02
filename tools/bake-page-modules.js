@@ -294,10 +294,9 @@ function renderPageModule(module, page) {
       return `
         <section class="cta-panel final-cta cms-module">
             <div class="container">
-                <div class="final-cta-copy">${eyebrow}${title}${text}
-                    ${buttons ? `<div class="btn-row">${buttons}</div>` : ''}
-                    ${contacts ? `<div class="cta-contact">${contacts}</div>` : ''}
+                <div class="final-cta-copy">${eyebrow}${title}${text}${contacts ? `\n                    <div class="cta-contact">${contacts}</div>` : ''}
                 </div>
+                ${buttons ? `<div class="btn-row">${buttons}</div>` : ''}
             </div>
         </section>`;
     }

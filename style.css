@@ -4267,17 +4267,28 @@ nav.mobile-nav-open ul li a.active {
     transform: translateY(-2px);
 }
 
-/* Final CTA: stacked copy, two buttons, contact links */
+/* Final CTA: copy on the left, the two buttons stacked on the right */
 .final-cta .container {
-    display: block;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 48px;
+    align-items: center;
 }
 
 .final-cta-copy {
-    max-width: 860px;
+    max-width: none;
+}
+
+.final-cta p {
+    max-width: none;
 }
 
 .final-cta .btn-row {
-    margin-top: 28px;
+    margin-top: 0;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 14px;
+    min-width: 260px;
 }
 
 .cta-contact {
@@ -4352,6 +4363,20 @@ a.cta-contact-item:hover {
 }
 
 @media (max-width: 980px) {
+    .final-cta .container {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+
+    .final-cta .btn-row {
+        min-width: 0;
+        width: 100%;
+    }
+
+    .final-cta .btn-row a {
+        width: 100%;
+    }
+
     .footer-grid {
         grid-template-columns: 1fr;
         gap: 28px;
@@ -4382,4 +4407,26 @@ a.cta-contact-item:hover {
         flex-direction: column;
         gap: 10px;
     }
+}
+
+/* 2027-01-02 follow-up: homepage headers use the full width, language dropdown fix */
+
+/* Homepage section headers: stop wrapping early and leaving the right side empty */
+.home-page .section-header {
+    max-width: 1100px;
+}
+
+.home-page .section-header h2 {
+    font-size: clamp(30px, 3.5vw, 46px);
+}
+
+.home-page .section-header p {
+    max-width: 1000px;
+}
+
+/* Language dropdown: the native option list is painted on a light surface, so the
+   options need their own dark text instead of inheriting the header's light text */
+.language-selector select option {
+    background-color: #fff;
+    color: #07111f;
 }
