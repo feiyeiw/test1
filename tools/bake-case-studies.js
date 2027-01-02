@@ -193,6 +193,10 @@ function main() {
   const homeCases = sortLatestCases(cases).slice(0, HOME_LATEST_LIMIT);
   const homeHtmlPath = path.resolve(options.homeOutput);
   let homeHtml = fs.readFileSync(homeHtmlPath, 'utf8');
+  if (!/\bid=["']latestBlogGrid["']/.test(homeHtml)) {
+    console.log(`Homepage has no #latestBlogGrid (Latest Case Studies section removed) - skipped ${options.homeOutput}`);
+    return;
+  }
   const nextHomeLatest = `<div class="card-grid" id="latestBlogGrid" data-static-case-ids="${escapeHtml(homeCases.map(item => item.id).join(','))}">${renderLatestCaseSlider(homeCases)}
                 </div>`;
 

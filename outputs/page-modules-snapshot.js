@@ -165,23 +165,6 @@ const PAGE_MODULE_SNAPSHOT = {
         ]
       },
       {
-        "id": "home-knowledge",
-        "type": "dynamic",
-        "label": "Latest Case Studies",
-        "eyebrow": "Latest Case Studies",
-        "title": "Recently published automation cases from real warehouse and factory projects.",
-        "text": "Browse the newest ASRS, smart factory, packaging automation, cold storage, and industrial manufacturing cases published from 13MACHINE/13ASRS.",
-        "anchor": "",
-        "theme": "soft",
-        "grid": "",
-        "variant": "latest-blog",
-        "image": "",
-        "youtubeUrl": "",
-        "ctaText": "Browse all case studies",
-        "ctaHref": "/case-studies",
-        "items": []
-      },
-      {
         "id": "home-proof",
         "type": "cards",
         "label": "Why Choose 13ASRS",

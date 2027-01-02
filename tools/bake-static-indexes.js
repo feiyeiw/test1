@@ -691,6 +691,10 @@ function bakeHomeLatestCases(posts) {
   const homePath = path.join(ROOT, 'index.html');
   if (!fs.existsSync(homePath)) return;
   let html = fs.readFileSync(homePath, 'utf8');
+  if (!/\bid=["']latestBlogGrid["']/.test(html)) {
+    console.log('Homepage has no #latestBlogGrid (Latest Case Studies section removed) - skipped.');
+    return;
+  }
   const latest = posts.slice(0, HOME_LATEST_LIMIT);
   html = replaceDivById(html, 'latestBlogGrid', `<div class="card-grid" id="latestBlogGrid" data-static-case-ids="${escapeHtml(latest.map(item => item.id).join(','))}">${renderLatestCaseSlider(latest)}
                 </div>`);
