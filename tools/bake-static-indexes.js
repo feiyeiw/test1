@@ -5,7 +5,14 @@ const path = require('path');
 
 const ROOT = path.resolve(__dirname, '..');
 const DRAFT_DIR = path.join(ROOT, 'content', 'static-posts', 'generated');
+const MANIFEST_PATH = path.join(ROOT, 'content', 'static-posts', 'image-manifest.json');
 const HOME_LATEST_LIMIT = 6;
+const BLOG_PAGE_SIZE = 24;
+const SITE_ORIGIN = 'https://13asrs.com';
+
+const CARD_SIZES = '(max-width: 640px) 92vw, (max-width: 1024px) 46vw, 390px';
+const FEATURED_SIZES = '(max-width: 900px) 92vw, 620px';
+const SLIDER_SIZES = '(max-width: 640px) 92vw, 520px';
 
 function escapeHtml(value) {
   return String(value || '').replace(/[&<>"']/g, char => ({
@@ -45,6 +52,18 @@ function getCover(item) {
   const imgMatch = String(item.contentHtml || item.content || '').match(/<img[^>]+src=["']([^"']+)["'][^>]*>/i);
   return imgMatch ? imgMatch[1] : '';
 }
+
+function readImageManifest() {
+  if (!fs.existsSync(MANIFEST_PATH)) return {};
+  try {
+    return JSON.parse(fs.readFileSync(MANIFEST_PATH, 'utf8'));
+  } catch (error) {
+    console.warn(`Could not read image manifest: ${error.message}`);
+    return {};
+  }
+}
+
+const IMAGE_MANIFEST = readImageManifest();
 
 function getOutputPath(item) {
   const contentType = item.contentType === 'case' ? 'case' : 'blog';
@@ -111,11 +130,27 @@ function replaceDivById(html, id, nextMarkup) {
   throw new Error(`Could not find ${id} closing tag.`);
 }
 
-function renderMedia(className, item) {
+/**
+ * Emits a responsive, lazy-loaded cover image.
+ * Falls back to the original file when no WebP variant exists (remote covers, legacy assets).
+ */
+function renderMedia(className, item, options = {}) {
   const cover = getCover(item);
   if (!cover) return '';
+  const { eager = false, sizes = CARD_SIZES } = options;
   const title = escapeHtml(item.title || '13ASRS article');
-  return `<a class="${className}" href="${escapeHtml(getHref(item))}"><img src="${escapeHtml(cover)}" alt="${title}"></a>`;
+  const href = escapeHtml(getHref(item));
+  const entry = IMAGE_MANIFEST[cover];
+  const variants = entry && entry.variants ? entry.variants : null;
+  const loading = eager ? 'loading="eager" fetchpriority="high"' : 'loading="lazy"';
+
+  if (variants && variants[480] && variants[800]) {
+    const srcset = `/${variants[480]} 480w, /${variants[800]} 800w`;
+    const dimensions = entry.w && entry.h ? ` width="${entry.w}" height="${entry.h}"` : '';
+    return `<a class="${className}" href="${href}"><img src="/${variants[800]}" srcset="${srcset}" sizes="${sizes}"${dimensions} ${loading} decoding="async" alt="${title}"></a>`;
+  }
+
+  return `<a class="${className}" href="${href}"><img src="${escapeHtml(cover)}" ${loading} decoding="async" alt="${title}"></a>`;
 }
 
 function renderBlogCard(item) {
@@ -138,7 +173,7 @@ function renderFeaturedBlog(item) {
   const href = escapeHtml(getHref(item));
   const title = escapeHtml(item.title || 'Automation Article');
   return `<article class="blog-featured-card" data-static-post-id="${escapeHtml(item.id)}">
-                    ${renderMedia('blog-featured-media', item)}
+                    ${renderMedia('blog-featured-media', item, { eager: true, sizes: FEATURED_SIZES })}
                     <div class="blog-featured-body">
                         <h3><a href="${href}">${title}</a></h3>
                         <p>${escapeHtml(excerpt(item, 150))}</p>
@@ -165,10 +200,10 @@ function renderCaseCard(item) {
   const resultText = listValues(item.results || item.result || item.metrics)[0] || '';
   const action = item.youtubeUrl || item.videoUrl || item.projectVideo ? 'View case and video' : 'View complete case';
   return `
-                    <article class="blog-index-card case-card-filter" data-case-id="${escapeHtml(item.id)}" data-function="${escapeHtml(item.functionCategory || item.function || '')}" data-industry="${escapeHtml(item.industry || '')}" data-solution="${escapeHtml(item.solution || '')}" data-application="${escapeHtml(item.application || '')}" data-technology="${escapeHtml(technologyText)}">
+                    <article class="blog-index-card case-card-filter" data-case-id="${escapeHtml(item.id)}" data-function="${escapeHtml(item.functionCategory || item.function || '')}" data-industry="${escapeHtml(item.industry || '')}" data-solution="${escapeHtml(item.solution || '')}" data-application="${escapeHtml(item.application || '')}" data-technology="${escapeHtml(technologyText)}" data-country="${escapeHtml(item.countryLabel || item.country || '')}">
                         ${renderMedia('blog-index-media', item)}
                         <div class="blog-index-body">
-                            <div class="blog-card-meta"><span>${escapeHtml(item.countryLabel || item.country || 'Project')}</span><span>${escapeHtml(item.industryLabel || item.industry || 'Industry')}</span></div>
+                            <div class="blog-card-meta"><span>${escapeHtml(item.countryLabel || item.country || item.solutionLabel || item.solution || 'Automation project')}</span><span>${escapeHtml(item.industryLabel || item.industry || 'Industry')}</span></div>
                             <h3><a href="${href}">${title}</a></h3>
                             <p>${escapeHtml(excerpt(item))}</p>
                             <div class="blog-card-meta"><span>${escapeHtml(item.functionLabel || item.functionCategory || item.category || 'Automation Function')}</span><span>${escapeHtml(technologyText || 'Technology')}</span></div>
@@ -184,7 +219,7 @@ function renderLatestCaseSlider(items) {
     const title = escapeHtml(item.title || 'Automation Case Study');
     return `
             <article class="latest-case-card" data-case-id="${escapeHtml(item.id)}">
-                ${renderMedia('latest-case-media', item)}
+                ${renderMedia('latest-case-media', item, { eager: index === 0, sizes: SLIDER_SIZES })}
                 <div class="latest-case-body">
                     <span class="eyebrow">${escapeHtml(item.industryLabel || item.industry || item.category || 'Case Study')}</span>
                     <h3><a href="${href}">${title}</a></h3>
@@ -213,17 +248,147 @@ function renderLatestCaseSlider(items) {
         </div>`;
 }
 
+function blogPageHref(pageNumber) {
+  return pageNumber <= 1 ? '/blog' : `/blog/page/${pageNumber}/`;
+}
+
+function renderPagination({ pageNumber, totalPages, totalItems, pageStart, pageEnd, basePath }) {
+  if (totalPages <= 1) return '';
+
+  const pageHref = page => (basePath === 'blog' ? blogPageHref(page) : `/${basePath}?page=${page}`);
+  const numbers = [];
+  for (let page = 1; page <= totalPages; page += 1) {
+    const isCurrent = page === pageNumber;
+    numbers.push(`<li>${isCurrent
+      ? `<span class="pagination-number is-current" aria-current="page">${page}</span>`
+      : `<a class="pagination-number" href="${pageHref(page)}">${page}</a>`}</li>`);
+  }
+
+  const prev = pageNumber > 1
+    ? `<a class="pagination-step" href="${pageHref(pageNumber - 1)}" rel="prev">Previous</a>`
+    : '<span class="pagination-step is-disabled" aria-hidden="true">Previous</span>';
+  const next = pageNumber < totalPages
+    ? `<a class="pagination-step" href="${pageHref(pageNumber + 1)}" rel="next">Next</a>`
+    : '<span class="pagination-step is-disabled" aria-hidden="true">Next</span>';
+
+  return `<nav class="pagination-bar" aria-label="Pagination">
+                    <p class="pagination-summary">Showing ${pageStart}&ndash;${pageEnd} of ${totalItems} articles</p>
+                    <div class="pagination-controls">${prev}
+                        <ol class="pagination-list">${numbers.join('')}</ol>
+                        ${next}</div>
+                </nav>`;
+}
+
+function toRootRelativeAssets(html) {
+  return html.replace(/\b(src|href)="([^"]+)"/g, (match, attribute, value) => {
+    if (/^(?:https?:|mailto:|tel:|#|\/\/|data:)/i.test(value)) return match;
+    if (value.startsWith('/')) return match;
+    return `${attribute}="/${value}"`;
+  });
+}
+
+function applyBlogPageHead(html, { pageNumber, totalPages }) {
+  if (pageNumber <= 1) return html;
+
+  const canonical = `${SITE_ORIGIN}${blogPageHref(pageNumber)}`;
+  const title = `Blog Page ${pageNumber} of ${totalPages} | ASRS & Smart Factory Insights | 13ASRS`;
+  const prevLink = pageNumber > 1 ? `\n    <link rel="prev" href="${SITE_ORIGIN}${blogPageHref(pageNumber - 1)}">` : '';
+  const nextLink = pageNumber < totalPages ? `\n    <link rel="next" href="${SITE_ORIGIN}${blogPageHref(pageNumber + 1)}">` : '';
+
+  return html
+    .replace(/<title>[\s\S]*?<\/title>/i, `<title>${escapeHtml(title)}</title>`)
+    .replace(/<link rel="canonical" href="[^"]*">/i, `<link rel="canonical" href="${canonical}">${prevLink}${nextLink}`);
+}
+
 function bakeBlogPage(posts) {
   const blogPath = path.join(ROOT, 'blog.html');
-  let html = fs.readFileSync(blogPath, 'utf8');
+  const template = fs.readFileSync(blogPath, 'utf8');
   const [featured, ...rest] = posts;
-  html = replaceDivById(html, 'blogFeaturedContainer', `<div id="blogFeaturedContainer" class="blog-featured-slot">${renderFeaturedBlog(featured)}</div>`);
-  const gridMarkup = rest.length
-    ? rest.map(renderBlogCard).join('')
-    : (featured ? `<div class="blog-single-note"><h3>More articles are coming</h3><p>This local article is live. New generated blog pages will appear here.</p></div>` : renderEmptyBlogPanel());
-  html = replaceDivById(html, 'blogListContainer', `<div class="blog-index-grid" id="blogListContainer" data-static-post-ids="${escapeHtml(posts.map(item => item.id).join(','))}">${gridMarkup}
-                </div>`);
-  fs.writeFileSync(blogPath, html, 'utf8');
+  const totalItems = posts.length;
+
+  const firstPageGridCount = Math.max(BLOG_PAGE_SIZE - 1, 1);
+  const remainingAfterFirst = Math.max(rest.length - firstPageGridCount, 0);
+  const totalPages = 1 + Math.ceil(remainingAfterFirst / BLOG_PAGE_SIZE);
+
+  const pages = [];
+  for (let pageNumber = 1; pageNumber <= totalPages; pageNumber += 1) {
+    const sliceStart = pageNumber === 1 ? 0 : firstPageGridCount + (pageNumber - 2) * BLOG_PAGE_SIZE;
+    const sliceEnd = pageNumber === 1 ? firstPageGridCount : sliceStart + BLOG_PAGE_SIZE;
+    const gridItems = rest.slice(sliceStart, sliceEnd);
+    const offset = pageNumber === 1 ? 0 : 1;
+    pages.push({
+      pageNumber,
+      gridItems,
+      // Page 1 also shows the featured article, which is article #1 overall.
+      pageStart: pageNumber === 1 ? 1 : offset + sliceStart + 1,
+      pageEnd: pageNumber === 1 ? 1 + gridItems.length : offset + sliceStart + gridItems.length,
+    });
+  }
+
+  for (const page of pages) {
+    const isFirstPage = page.pageNumber === 1;
+    let html = template;
+
+    html = replaceDivById(
+      html,
+      'blogFeaturedContainer',
+      isFirstPage && featured
+        ? `<div id="blogFeaturedContainer" class="blog-featured-slot">${renderFeaturedBlog(featured)}</div>`
+        : ''
+    );
+
+    const gridMarkup = page.gridItems.length
+      ? page.gridItems.map(renderBlogCard).join('')
+      : (featured ? `<div class="blog-single-note"><h3>More articles are coming</h3><p>This local article is live. New generated blog pages will appear here.</p></div>` : renderEmptyBlogPanel());
+
+    html = replaceDivById(
+      html,
+      'blogListContainer',
+      `<div class="blog-index-grid" id="blogListContainer" data-static-post-ids="${escapeHtml(page.gridItems.map(item => item.id).join(','))}" data-page="${page.pageNumber}" data-total-pages="${totalPages}">${gridMarkup}
+                </div>`
+    );
+
+    const paginationMarkup = renderPagination({
+      pageNumber: page.pageNumber,
+      totalPages,
+      totalItems,
+      pageStart: page.pageStart,
+      pageEnd: page.pageEnd,
+      basePath: 'blog',
+    });
+
+    if (/<div\b[^>]*\bid=["']blogPagination["']/i.test(html)) {
+      html = replaceDivById(html, 'blogPagination', `<div id="blogPagination">${paginationMarkup}</div>`);
+    } else if (paginationMarkup) {
+      html = html.replace(/(<div class="blog-index-grid" id="blogListContainer")/i, `${paginationMarkup}\n                $1`);
+    }
+
+    if (isFirstPage) {
+      fs.writeFileSync(blogPath, html, 'utf8');
+      continue;
+    }
+
+    const pageDir = path.join(ROOT, 'blog', 'page', String(page.pageNumber));
+    fs.mkdirSync(pageDir, { recursive: true });
+    fs.writeFileSync(
+      path.join(pageDir, 'index.html'),
+      toRootRelativeAssets(applyBlogPageHead(html, { pageNumber: page.pageNumber, totalPages })),
+      'utf8'
+    );
+  }
+
+  // Remove stale pagination directories left by earlier runs with more pages.
+  const pageRoot = path.join(ROOT, 'blog', 'page');
+  if (fs.existsSync(pageRoot)) {
+    for (const entry of fs.readdirSync(pageRoot, { withFileTypes: true })) {
+      const number = Number(entry.name);
+      if (entry.isDirectory() && Number.isFinite(number) && number > totalPages) {
+        fs.rmSync(path.join(pageRoot, entry.name), { recursive: true, force: true });
+      }
+    }
+  }
+
+  return { totalPages, totalItems };
 }
 
 function bakeCasePage(posts) {
@@ -232,7 +397,7 @@ function bakeCasePage(posts) {
   const gridMarkup = posts.length
     ? posts.map(renderCaseCard).join('')
     : `<div class="blog-single-note"><h3>No local case pages yet</h3><p>Generate a case page in the local Studio and it will appear here.</p></div>`;
-  html = replaceDivById(html, 'caseGrid', `<div class="blog-index-grid case-index-grid" id="caseGrid" data-static-case-ids="${escapeHtml(posts.map(item => item.id).join(','))}">${gridMarkup}
+  html = replaceDivById(html, 'caseGrid', `<div class="blog-index-grid case-index-grid" id="caseGrid" data-static-case-ids="${escapeHtml(posts.map(item => item.id).join(','))}" data-total-cases="${posts.length}">${gridMarkup}
                 </div>`);
   fs.writeFileSync(casePath, html, 'utf8');
 }
@@ -252,10 +417,10 @@ function main() {
   const blogs = posts.filter(item => item.contentType !== 'case');
   const cases = posts.filter(item => item.contentType === 'case');
   const skipHome = process.argv.includes('--skip-home');
-  bakeBlogPage(blogs);
+  const blogStats = bakeBlogPage(blogs);
   bakeCasePage(cases);
   if (!skipHome) bakeHomeLatestCases(cases);
-  console.log(`Baked ${blogs.length} local blog pages and ${cases.length} local case pages into indexes${skipHome ? ' (homepage left untouched)' : ''}.`);
+  console.log(`Baked ${blogs.length} local blog pages into ${blogStats.totalPages} paginated blog pages and ${cases.length} local case pages into the case index${skipHome ? ' (homepage left untouched)' : ''}.`);
 }
 
 main();

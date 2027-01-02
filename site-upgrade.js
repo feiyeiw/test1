@@ -953,8 +953,31 @@ function initResponsiveNav() {
     });
 }
 
+function initStickyHeader() {
+    const header = document.querySelector('header');
+    if (!header || header.dataset.stickyInit === '1') return;
+    header.dataset.stickyInit = '1';
+    header.classList.add('header-sticky');
+
+    let ticking = false;
+    const update = () => {
+        if (window.scrollY > 40) header.classList.add('header-scrolled');
+        else header.classList.remove('header-scrolled');
+        ticking = false;
+    };
+
+    window.addEventListener('scroll', () => {
+        if (ticking) return;
+        ticking = true;
+        window.requestAnimationFrame(update);
+    }, { passive: true });
+
+    update();
+}
+
 document.addEventListener('DOMContentLoaded', function() {
     initResponsiveNav();
+    initStickyHeader();
     setActiveNavigation();
     upgradeFooter();
     window.pageModulesReady = renderPageModules().then(() => renderLatestCases('latestBlogGrid', 6));

@@ -1569,7 +1569,7 @@ nav ul li a.active {
 .home-page .page-hero {
     background:
         linear-gradient(90deg, rgba(7, 17, 31, 0.9), rgba(7, 17, 31, 0.55)),
-        url("hero-home-automation-factory.png") center/cover no-repeat;
+        url("images/hero-home-1600.webp") center/cover no-repeat;
 }
 
 .solutions-page .page-hero {
@@ -3188,4 +3188,509 @@ footer .container,
     .blog-main-column table {
         max-width: 100%;
     }
+}
+
+/* =====================================================================
+   2027-01 audit upgrades
+   1. sticky header + header CTA   2. header search   3. list pagination
+   4. case spec table             5. anchor offset for the sticky header
+   ===================================================================== */
+
+/* 1. Sticky header ---------------------------------------------------- */
+header.header-sticky {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+header.header-scrolled {
+    box-shadow: 0 10px 28px rgba(4, 12, 24, 0.32);
+}
+
+header.header-scrolled .header-main {
+    padding: 6px 0;
+}
+
+header.header-scrolled .logo-slogan {
+    display: none;
+}
+
+.header-cta {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 40px;
+    padding: 8px 18px;
+    font-size: 14px;
+    font-weight: 800;
+    letter-spacing: 0.3px;
+    color: #06111f;
+    background: #fff;
+    border: 1px solid #fff;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.header-cta:hover {
+    background: #d9ecfb;
+    border-color: #d9ecfb;
+}
+
+/* 2. Header search ---------------------------------------------------- */
+.header-search {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.header-search-input {
+    width: 190px;
+    min-height: 40px;
+    padding: 8px 12px;
+    font-size: 14px;
+    color: #dbe7f1;
+    background: #102136;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 2px;
+    transition: width 0.2s ease, background-color 0.2s ease;
+}
+
+.header-search-input::placeholder {
+    color: #8fa3b6;
+}
+
+.header-search-input:focus {
+    width: 260px;
+    background: #0d1c2e;
+    border-color: var(--industrial-accent);
+    outline: none;
+}
+
+.header-search-mobile {
+    display: none;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    color: #dbe7f1;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    background: #102136;
+    text-decoration: none;
+}
+
+.search-results-panel {
+    position: absolute;
+    top: calc(100% + 10px);
+    right: 0;
+    width: min(540px, 92vw);
+    max-height: min(70vh, 560px);
+    overflow-y: auto;
+    background: #fff;
+    color: #172232;
+    border: 1px solid #dce4ec;
+    box-shadow: 0 22px 48px rgba(4, 12, 24, 0.24);
+    z-index: 1200;
+    text-align: left;
+}
+
+.search-results-panel[hidden] {
+    display: none;
+}
+
+.search-result-item {
+    display: block;
+    padding: 12px 16px;
+    border-bottom: 1px solid #edf2f7;
+    text-decoration: none;
+    color: inherit;
+}
+
+.search-result-item:hover,
+.search-result-item.is-active {
+    background: #f2f7fb;
+}
+
+.search-result-meta {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 0.6px;
+    text-transform: uppercase;
+    color: #5b6b7d;
+    margin-bottom: 4px;
+}
+
+.search-result-badge {
+    padding: 1px 6px;
+    background: #07111f;
+    color: #fff;
+}
+
+.search-result-badge.is-case {
+    background: #0b5fff;
+}
+
+.search-result-title {
+    display: block;
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 1.35;
+    color: #07111f;
+}
+
+.search-result-snippet {
+    display: block;
+    margin-top: 4px;
+    font-size: 13px;
+    line-height: 1.5;
+    color: #4a5a6c;
+}
+
+.search-results-panel mark,
+.search-page mark {
+    background: #ffe58a;
+    color: inherit;
+    padding: 0 2px;
+}
+
+.search-results-footer {
+    display: block;
+    padding: 10px 16px;
+    font-size: 13px;
+    font-weight: 700;
+    color: #0b5fff;
+    background: #f8fafc;
+    text-decoration: none;
+}
+
+.search-results-empty {
+    padding: 18px 16px;
+    font-size: 14px;
+    color: #5b6b7d;
+}
+
+/* 3. List pagination -------------------------------------------------- */
+.pagination-bar {
+    margin-top: 36px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    align-items: center;
+    width: 100%;
+}
+
+.pagination-summary {
+    margin: 0;
+    font-size: 14px;
+    color: #5b6b7d;
+}
+
+.pagination-controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+    justify-content: center;
+}
+
+.pagination-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.pagination-number,
+.pagination-step {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 42px;
+    min-height: 42px;
+    padding: 0 14px;
+    font-size: 14px;
+    font-weight: 700;
+    color: #172232;
+    background: #fff;
+    border: 1px solid #d5dfe9;
+    text-decoration: none;
+}
+
+.pagination-number:hover,
+.pagination-step:hover {
+    border-color: #07111f;
+}
+
+.pagination-number.is-current {
+    background: #07111f;
+    border-color: #07111f;
+    color: #fff;
+}
+
+.pagination-step.is-disabled {
+    opacity: 0.45;
+    pointer-events: none;
+}
+
+.case-pagination-host {
+    width: 100%;
+}
+
+/* 4. Case spec table -------------------------------------------------- */
+.spec-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 0;
+    font-size: 15px;
+    background: #fff;
+}
+
+.spec-table th,
+.spec-table td {
+    padding: 11px 14px;
+    border-bottom: 1px solid #e2e8f0;
+    text-align: left;
+    vertical-align: top;
+}
+
+.spec-table th {
+    width: 32%;
+    font-weight: 700;
+    color: #33475c;
+    background: #f6f9fc;
+}
+
+.spec-table tr:last-child th,
+.spec-table tr:last-child td {
+    border-bottom: 0;
+}
+
+.spec-figure-list {
+    margin: 0;
+    padding-left: 18px;
+}
+
+.spec-figure-list li {
+    margin-bottom: 4px;
+}
+
+.spec-note {
+    margin: 10px 0 0;
+    font-size: 13px;
+    color: #5b6b7d;
+}
+
+/* 5. Anchor offset + sidebar offset for the sticky header -------------- */
+.article-section,
+.blog-content h2,
+.blog-content h3 {
+    scroll-margin-top: 140px;
+}
+
+.blog-sidebar {
+    top: 132px;
+}
+
+@media (max-width: 980px) {
+    .header-cta {
+        display: none;
+    }
+
+    .header-search-input {
+        display: none;
+    }
+
+    .header-search-mobile {
+        display: inline-flex;
+    }
+
+    .blog-sidebar {
+        top: 0;
+    }
+}
+
+[dir="rtl"] .search-results-panel {
+    right: auto;
+    left: 0;
+    text-align: right;
+}
+
+/* 6. Search page + header search label ------------------------------- */
+.header-search-label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    padding: 0;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+.search-page-section {
+    padding: 44px 0 80px;
+}
+
+.search-page-form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    max-width: 780px;
+    margin-top: 26px;
+}
+
+.search-page-input {
+    flex: 1 1 320px;
+    min-height: 54px;
+    padding: 12px 16px;
+    font-size: 17px;
+    color: #07111f;
+    background: #fff;
+    border: 1px solid #c9d6e2;
+    border-radius: 2px;
+}
+
+.search-page-input:focus {
+    outline: none;
+    border-color: var(--industrial-accent);
+}
+
+.search-page-submit {
+    min-height: 54px;
+    padding: 0 30px;
+    font-size: 16px;
+    font-weight: 800;
+    color: #fff;
+    background: #07111f;
+    border: 1px solid #07111f;
+    border-radius: 2px;
+    cursor: pointer;
+}
+
+.search-page-submit:hover {
+    background: #0b5fff;
+    border-color: #0b5fff;
+}
+
+.search-page-summary {
+    margin: 0 0 14px;
+    font-size: 15px;
+    color: #4a5a6c;
+}
+
+.search-page-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 22px;
+}
+
+.search-page-filters[hidden] {
+    display: none;
+}
+
+.search-filter-chip {
+    padding: 8px 14px;
+    font-size: 13px;
+    font-weight: 700;
+    color: #172232;
+    background: #fff;
+    border: 1px solid #d5dfe9;
+    cursor: pointer;
+}
+
+.search-filter-chip span {
+    font-weight: 500;
+    color: #5b6b7d;
+}
+
+.search-filter-chip.is-current {
+    color: #fff;
+    background: #07111f;
+    border-color: #07111f;
+}
+
+.search-filter-chip.is-current span {
+    color: #c9d6e2;
+}
+
+.search-page-results {
+    max-width: 880px;
+    border-top: 1px solid #e6edf4;
+}
+
+.search-page-results .search-result-item {
+    padding: 18px 4px;
+}
+
+.search-page-results .search-result-title {
+    font-size: 18px;
+}
+
+.search-page-results .search-result-snippet {
+    font-size: 14px;
+}
+
+.search-page-empty {
+    border: 1px solid #e6edf4;
+    background: #f8fafc;
+}
+
+.search-page-empty p {
+    margin: 0 0 8px;
+}
+
+.search-page-help {
+    max-width: 880px;
+    margin-top: 48px;
+    padding-top: 28px;
+    border-top: 1px solid #e6edf4;
+}
+
+.search-page-help h2 {
+    margin: 0 0 14px;
+    font-size: 20px;
+}
+
+.search-page-suggestions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.search-page-suggestions a {
+    padding: 7px 13px;
+    font-size: 13px;
+    font-weight: 700;
+    color: #172232;
+    background: #f2f7fb;
+    border: 1px solid #dbe7f1;
+    text-decoration: none;
+}
+
+.search-page-suggestions a:hover {
+    border-color: #0b5fff;
+    color: #0b5fff;
+}
+
+.search-page-note {
+    margin-top: 18px;
+    font-size: 14px;
+    color: #4a5a6c;
+}
+
+/* 7. Language pages ------------------------------------------------- */
+.i18n-note {
+    margin: 0 0 18px;
+    padding: 10px 14px;
+    font-size: 14px;
+    line-height: 1.5;
+    color: #4a5a6c;
+    background: #f2f7fb;
+    border-left: 3px solid #0b5fff;
 }

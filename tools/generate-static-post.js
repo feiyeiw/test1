@@ -2,6 +2,15 @@
 
 const fs = require('fs');
 const path = require('path');
+const {
+  detectTopic,
+  resolveSectionLabels,
+  resolveSectionOrder,
+  applySectionPlan,
+  renderSpecTableHtml,
+  extractSpecRows,
+  buildTaxonomyRows,
+} = require('./lib/post-enhancements');
 
 const DEFAULT_INPUT = path.join('content', 'static-posts', 'static-post.json');
 const DEFAULT_OUT_DIR = '.';
@@ -791,6 +800,8 @@ function renderStructuredData(post, canonicalUrl, cover, keywords, category) {
   };
   if (imageUrl) article.image = imageUrl;
   if (keywords.length) article.keywords = keywords.join(', ');
+  const locationName = post.countryLabel || post.country;
+  if (isCase && locationName) article.contentLocation = { '@type': 'Place', name: String(locationName) };
 
   const collectionUrl = `${SITE_ORIGIN}${isCase ? '/case-studies' : '/blog'}`;
   const graph = {
@@ -832,6 +843,7 @@ function renderStaticPost(post, relatedLookup, internalLinks) {
     ['Industry', post.industryLabel || post.industry],
     ['Function', post.functionLabel || post.functionCategory],
     ['Application', post.applicationLabel || post.application],
+    ['Location', post.countryLabel || post.country],
   ].filter(([, value]) => value);
   const projectGalleryHtml = renderProjectGallery(post.projectImages, prefix);
   const seoKeywords = splitLines(post.seoKeywords || post.keywords);
@@ -847,6 +859,28 @@ function renderStaticPost(post, relatedLookup, internalLinks) {
     { id: 'equipment-list', source: 'equipment-list', title: 'Equipment List', html: renderListSection('Equipment List', post.equipmentList, 'equipment-list') },
     ...renderOrderedBodySections(post.contentHtml, prefix).map(section => ({ ...section, source: 'body' })),
   ].filter(section => section.html);
+
+  // Tailor headings and order to the actual subject of this article.
+  const topic = detectTopic(post);
+  articleSections = applySectionPlan(articleSections, {
+    order: resolveSectionOrder(post, topic, isCase),
+    ...resolveSectionLabels(post, topic, isCase),
+  });
+
+  if (isCase) {
+    const numericRows = extractSpecRows(post);
+    const taxonomyRows = buildTaxonomyRows(post);
+    const hasEnough = numericRows.length >= 2 || (numericRows.length >= 1 && taxonomyRows.length >= 3);
+    if (hasEnough) {
+      articleSections.unshift({
+        id: 'key-parameters',
+        source: 'spec',
+        title: 'Key Parameters',
+        html: renderSpecTableHtml(numericRows, taxonomyRows),
+      });
+    }
+  }
+
   const linkResult = applyApprovedInternalLinks(articleSections, post, internalLinks);
   articleSections = linkResult.sections;
   if (linkResult.unresolved.length) {

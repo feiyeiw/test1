@@ -6,6 +6,10 @@ const CleanCSS = require('clean-css');
 const { generateSitemap } = require('./tools/generate-sitemap');
 const { generateRss } = require('./tools/generate-rss');
 const { generateLlms } = require('./tools/generate-llms');
+// Side-effect requires: rebuild the language pages and the search index.
+// The language pages must exist before the sitemap is generated.
+require('./tools/generate-language-pages');
+require('./tools/generate-search-index');
 
 console.log('Starting build process...');
 
@@ -55,7 +59,7 @@ const excludeFiles = [
 
 // Directories to exclude
 const excludeDirs = ['.git', 'node_modules', '.claude', 'dist'];
-const preservedStaticDirs = ['blog', 'case', 'cases', 'images', 'videos'];
+const preservedStaticDirs = ['blog', 'case', 'cases', 'images', 'videos', 'zh', 'es', 'fr', 'ja', 'ko', 'ar'];
 const preservedRootFiles = new Set(['_headers', '_redirects']);
 const CLOUDFLARE_PAGES_MAX_FILE_BYTES = 25 * 1024 * 1024;
 
@@ -159,7 +163,7 @@ async function copyFiles(srcDir, destDir) {
 
         if (preservedRootFiles.has(entry.name) ||
             parsedPath.ext === '.html' || parsedPath.ext === '.txt' || parsedPath.ext === '.xml' ||
-            (parsedPath.ext === '.json' && parsedPath.name.startsWith('translations-'))) {
+            (parsedPath.ext === '.json' && (parsedPath.name.startsWith('translations-') || entry.name === 'search-index.json'))) {
           // HTML, robots.txt, sitemap.xml, and translation files keep original names
           finalFileName = entry.name;
           finalDestPath = path.join(destDir, finalFileName);
@@ -274,6 +278,39 @@ function updateHtmlFiles(distDir, fileMap) {
   }
 }
 
+function injectArticleHeaderUpgrades(distDir) {
+  const files = getFilesRecursive(distDir, ['.html']);
+  let ctaAdded = 0;
+  let scriptAdded = 0;
+
+  for (const filePath of files) {
+    const relativePath = path.relative(distDir, filePath).replace(/\\/g, '/');
+    if (!/^(blog|case)\/[^/]+\/index\.html$/.test(relativePath)) continue;
+
+    let content = fs.readFileSync(filePath, 'utf8');
+    let updated = false;
+
+    if (!content.includes('class="header-cta"') && content.includes('<div class="header-actions">')) {
+      content = content.replace(
+        '<div class="header-actions">',
+        '<div class="header-actions"><a class="header-cta" href="/contact">Get a Quote</a>',
+      );
+      ctaAdded += 1;
+      updated = true;
+    }
+
+    if (!content.includes('site-search.js')) {
+      content = content.replace('</body>', '    <script src="/site-search.js" defer></script>\n</body>');
+      scriptAdded += 1;
+      updated = true;
+    }
+
+    if (updated) fs.writeFileSync(filePath, content, 'utf8');
+  }
+
+  console.log(`Article header upgrades: ${ctaAdded} CTA links, ${scriptAdded} search scripts injected`);
+}
+
 function normalizeStaticPostLogoReferences(distDir) {
   const files = getFilesRecursive(distDir, ['.html']);
   const logoImg = '<img src="/logo.jpg?v=20260710" alt="13ASRS" onerror="this.replaceWith(document.createTextNode(\'13ASRS\'))">';
@@ -359,6 +396,9 @@ function verifyStaticPostAssets(distDir) {
   // Copy files from current directory to dist
   console.log('Copying static files...');
   const fileMap = await copyFiles('.', distDir);
+
+  // Add header CTA + site search to article pages before references are hashed
+  injectArticleHeaderUpgrades(distDir);
 
   // Update HTML files with hashed file names
   console.log('Updating HTML files with hashed file names...');

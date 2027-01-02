@@ -223,6 +223,46 @@ for (const [gk, gm] of Object.entries(UI_GLOSSARY)) {
 const SUPPORTED_LANGS = ['en', 'zh', 'es', 'fr', 'ja', 'ko', 'ar'];
 if (!SUPPORTED_LANGS.includes(currentLanguage)) currentLanguage = 'en';
 
+// ---------------------------------------------------------------------------
+// Static language URLs (/es/, /ar/, ...).
+// Pages under a language prefix are translated at build time, so the runtime
+// engine must not translate them again; the selector simply navigates between
+// the language URLs of the same page.
+// ---------------------------------------------------------------------------
+const URL_LANG_PREFIX_RE = /^\/(zh|es|fr|ja|ko|ar)(?=\/|$)/;
+const STATIC_LANG_PAGES = new Set(['', 'about', 'solutions', 'industries', 'case-studies', 'blog', 'contact', 'asrs-cost', 'search']);
+
+function getUrlLanguage() {
+    const match = URL_LANG_PREFIX_RE.exec(window.location.pathname || '');
+    return match ? match[1] : '';
+}
+
+function getBasePath() {
+    const pathname = window.location.pathname || '/';
+    return pathname.replace(URL_LANG_PREFIX_RE, '') || '/';
+}
+
+function hasStaticLanguagePage(basePath) {
+    const clean = String(basePath || '/').replace(/^\/+|\/+$/g, '');
+    if (clean === '') return true;
+    if (clean.includes('/')) return false;
+    return STATIC_LANG_PAGES.has(clean);
+}
+
+function staticLanguageHref(lang) {
+    const base = getBasePath();
+    const suffix = base === '/' ? '/' : base;
+    const target = lang === 'en' ? suffix : '/' + lang + suffix;
+    return target + (window.location.search || '') + (window.location.hash || '');
+}
+
+const URL_LANGUAGE = getUrlLanguage();
+const IS_STATIC_LANGUAGE_PAGE = Boolean(URL_LANGUAGE);
+if (URL_LANGUAGE) {
+    currentLanguage = URL_LANGUAGE;
+    try { localStorage.setItem(LANGUAGE_KEY, URL_LANGUAGE); } catch (e) {}
+}
+
 const PREWARM_URL = '/translations-runtime.json';
 let PREWARM_MAP = {};       // lang -> Map(en -> translated)
 let PREWARM_PROMISE = null;
@@ -840,6 +880,7 @@ function applyCurrentLanguageToDom(lang) {
 function translatePage() {
     document.documentElement.classList.remove('i18n-pending');
     applyCurrentLanguageToDom(currentLanguage);
+    if (IS_STATIC_LANGUAGE_PAGE) return;
 
     // Legacy data-i18n support (for elements/pages that do define keys)
     const dict = translations[currentLanguage];
@@ -864,6 +905,14 @@ function translatePage() {
 async function switchLanguage(lang) {
     lang = String(lang || 'en').toLowerCase();
     if (!SUPPORTED_LANGS.includes(lang)) lang = 'en';
+
+    // Main pages exist as static language URLs: navigate instead of translating.
+    if (hasStaticLanguagePage(getBasePath())) {
+        if (lang === URL_LANGUAGE || (lang === 'en' && !URL_LANGUAGE)) return;
+        window.location.href = staticLanguageHref(lang);
+        return;
+    }
+
     currentLanguage = lang;
     langSwitchEpoch++;
     pendingPassRequest = false;
@@ -906,6 +955,7 @@ function translateRuntimeAttribute(text, lang) {
 function applyRuntimeTranslations(root) {
     // Called by site-upgrade.js and app.js after dynamic DOM updates.
     // Keep synchronous semantics for immediate cached translations, then async for the rest.
+    if (IS_STATIC_LANGUAGE_PAGE) return;
     try {
         collectAndApplyCached(currentLanguage);
         scheduleIncrementalTranslation();
@@ -918,6 +968,7 @@ window.translateRuntimeText = translateRuntimeText;
 window.applyRuntimeTranslations = applyRuntimeTranslations;
 
 function startTranslationObserver() {
+    if (IS_STATIC_LANGUAGE_PAGE) return;
     if (observerStarted || !document.body || typeof MutationObserver === 'undefined') return;
     observerStarted = true;
     let moDebounceTimer = null;
@@ -949,7 +1000,9 @@ function startTranslationObserver() {
 // Initialize as early as possible (script is loaded with defer)
 applyCurrentLanguageToDom(currentLanguage);
 document.documentElement.classList.remove('i18n-pending');
-if (document.readyState === 'loading') {
+if (IS_STATIC_LANGUAGE_PAGE) {
+    // Already translated at build time — nothing to do.
+} else if (document.readyState === 'loading') {
     document.addEventListener('DOMContentLoaded', () => {
         startTranslationObserver();
         if (currentLanguage !== 'en') {

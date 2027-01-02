@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-3XYWJNXE4Z"></script>
+    <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-3XYWJNXE4Z');</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>搜索 13ASRS | 系统, 案例研究和技术指南</title>
+    <meta name="description" content="在 13asrs.com 上搜索每篇 ASRS 案例研究、自动化指南和解决方案页面，以找到您需要的系统、设备或项目参考资料。">
+    <meta name="robots" content="noindex, follow">
+    <link rel="canonical" href="https://13asrs.com/zh/search">
+    <link rel="stylesheet" href="/style.css">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="13ASRS">
+    <meta property="og:title" content="搜索 13ASRS | 系统, 案例研究和技术指南">
+    <meta property="og:description" content="在13ASRS的各种案例研究和文章中，找到您需要的自动化系统、设备参考或技术指南。">
+    <meta property="og:url" content="https://13asrs.com/zh/search">
+    <meta property="og:image" content="https://13asrs.com/images/og/index.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="搜索 13ASRS | 系统, 案例研究和技术指南">
+    <meta name="twitter:description" content="在13ASRS的各种案例研究和文章中，找到您需要的自动化系统、设备参考或技术指南。">
+    <meta name="twitter:image" content="https://13asrs.com/images/og/index.jpg">
+    <!-- i18n:hreflang -->
+    <link rel="alternate" hreflang="en" href="https://13asrs.com/search">
+    <link rel="alternate" hreflang="zh" href="https://13asrs.com/zh/search">
+    <link rel="alternate" hreflang="es" href="https://13asrs.com/es/search">
+    <link rel="alternate" hreflang="fr" href="https://13asrs.com/fr/search">
+    <link rel="alternate" hreflang="ja" href="https://13asrs.com/ja/search">
+    <link rel="alternate" hreflang="ko" href="https://13asrs.com/ko/search">
+    <link rel="alternate" hreflang="ar" href="https://13asrs.com/ar/search">
+    <link rel="alternate" hreflang="x-default" href="https://13asrs.com/search">
+    <!-- /i18n:hreflang -->
+</head>
+<body class="search-page">
+    <header>
+        <div class="header-main">
+            <div class="container">
+                <div class="logo-brand">
+                    <div class="logo"><a href="/zh/"><img src="/logo.jpg" alt="13ASRS"></a></div>
+                    <span class="logo-slogan"><span class="slogan-line1">工业自动化解决方案</span><span class="slogan-line2">智能仓库与工厂一体化</span></span>
+                </div>
+                <div class="header-actions"><a class="header-cta" href="/zh/contact">获取报价</a>
+                    <div class="language-selector">
+                        <select id="lang-select" onchange="switchLanguage(this.value)"><option value="en">English</option><option value="zh">Chinese</option><option value="es">Spanish</option><option value="fr">French</option><option value="ja">Japanese</option><option value="ko">Korean</option><option value="ar">Arabic</option></select>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <nav><div class="container"><ul><li><a href="/zh/">家</a></li><li><a href="/zh/solutions">解决方案</a></li><li><a href="/zh/industries">行业</a></li><li><a href="/zh/case-studies">案例研究</a></li><li><a href="/zh/blog">博客</a></li><li><a href="/zh/about">关于</a></li><li><a href="/zh/contact">接触</a></li></ul></div></nav>
+    </header>
+
+    <section class="page-hero cms-module">
+        <div class="container">
+            <span class="eyebrow">搜索</span>
+            <h1>搜索系统、项目与指南</h1>
+            <p>搜索 13asrs.com 网站上的所有案例研究、技术指南和解决方案页面。结果按照标题、关键词、摘要和全文进行排名。</p>
+            <form class="search-page-form" role="search" action="/search" method="get">
+                <label class="header-search-label" for="searchPageInput">搜索站点</label>
+                <input class="search-page-input" id="searchPageInput" type="search" name="q" placeholder="For example, pallet ASRS, bag palletizing, and cold storage shuttle becomes 例如，托盘式ASRS，袋装码垛，冷藏穿梭式 Here is the translation: 托盘式ASRS，袋装码垛，冷藏穿梭式" autocomplete="off" spellcheck="false" aria-label="搜索站点">
+                <button class="search-page-submit" type="submit">搜索</button>
+            </form>
+        </div>
+    </section>
+
+    <section class="search-page-section">
+        <div class="container">
+            <p class="search-page-summary" id="searchPageSummary">请输入至少2个字符进行搜索。</p>
+            <p class="i18n-note">搜索索引涵盖了英文文章和页面。</p>
+            <div class="search-page-filters" id="searchPageFilters" hidden></div>
+            <div class="search-page-results" id="searchPageResults"></div>
+
+            <div class="search-page-help">
+                <h2>热门搜索</h2>
+                <div class="search-page-suggestions">
+                    <a href="/zh/search?q=ASRS%20cost">ASRS 成本</a>
+                    <a href="/zh/search?q=shuttle%20ASRS">穿梭式ASRS</a>
+                    <a href="/zh/search?q=stacker%20crane">堆垛机</a>
+                    <a href="/zh/search?q=bag%20palletizing%20robot">袋装托盘化机器人</a>
+                    <a href="/zh/search?q=cold%20storage%20automation">冷藏自动化</a>
+                    <a href="/zh/search?q=conveyor%20system">输送系统</a>
+                    <a href="/zh/search?q=packaging%20machine">包装机</a>
+                    <a href="/zh/search?q=pallet%20warehouse">托盘仓库</a>
+                </div>
+                <p class="search-page-note">您在寻找什么？ <a href="/zh/contact">请将项目简介发送给我们</a> 我们将带着技术评估和匹配的参考资料回来。</p>
+            </div>
+        </div>
+    </section>
+
+    <footer><div class="container"><div class="footer-content"><div class="footer-logo"><img src="/logo.jpg" alt="13ASRS"></div><div class="footer-links"><a href="/zh/solutions">解决方案</a><a href="/zh/industries">行业</a><a href="/zh/case-studies">案例研究</a><a href="/zh/blog">博客</a></div></div><div class="footer-bottom"><p>邮箱：pjm@13asrs.com | 网站：13asrs.com | 地址：深圳，佛山，南京，温州，济宁</p><p>© 2026 13ASRS。版权所有。</p></div></div></footer>
+    <script src="/utils.js" defer></script><script src="/i18n.js" defer></script><script src="/site-upgrade.js" defer></script><script src="/app.js" defer></script>
+    <script src="/site-search.js" defer></script>
+    <script>window.SITE_LABELS={"Previous":"上一页","Next":"下一页","Showing":"显示中","of":"的","projects":"项目","articles":"文章","Search":"搜索","Search the site":"搜索站点","Type at least 2 characters to search.":"请输入至少2个字符进行搜索。","No matches for":"未找到匹配项","See all":"查看全部","results for":"结果为","All results":"所有结果","Case studies":"案例研究","Blog":"博客","Pages":"页面","Case Study":"案例研究","Page":"页面","Popular searches":"热门搜索","Searching…":"搜索中…","Article titles and summaries are shown in English.":"文章标题和摘要以英文显示。"};</script>
+</body>
+</html>

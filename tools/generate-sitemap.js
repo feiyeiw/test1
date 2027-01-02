@@ -28,6 +28,10 @@ const DISALLOWED_PATHS = new Set([
   '/login.html',
 ]);
 
+const LANGUAGE_CODES = ['zh', 'es', 'fr', 'ja', 'ko', 'ar'];
+const LANGUAGE_PREFIX_RE = /^\/(zh|es|fr|ja|ko|ar)(\/|$)/;
+const HREFLANG_PAGES = new Set(['', 'about', 'solutions', 'industries', 'case-studies', 'blog', 'contact', 'asrs-cost']);
+
 const ROOT_PRIORITY = {
   '/': '1.0',
   '/solutions': '0.9',
@@ -102,20 +106,58 @@ function getLastMod(filePath, publicPath, existingLastMods) {
   return fs.statSync(filePath).mtime.toISOString().slice(0, 10);
 }
 
+function getBasePath(publicPath) {
+  return publicPath.replace(LANGUAGE_PREFIX_RE, '/') || '/';
+}
+
+function isLanguageVariant(publicPath) {
+  return LANGUAGE_PREFIX_RE.test(publicPath);
+}
+
+function isHreflangPage(publicPath) {
+  const base = getBasePath(publicPath);
+  const clean = base.replace(/^\/+|\/+$/g, '');
+  if (clean.includes('/')) return false;
+  return HREFLANG_PAGES.has(clean);
+}
+
+function buildAlternates(publicPath) {
+  if (!isHreflangPage(publicPath)) return [];
+  const base = getBasePath(publicPath);
+  const suffix = base === '/' ? '/' : base;
+  const entries = [['en', suffix], ...LANGUAGE_CODES.map(code => [code, `/${code}${suffix}`])];
+  return entries.map(([hreflang, pathname]) => (
+    `    <xhtml:link rel="alternate" hreflang="${hreflang}" href="${escapeXml(SITE_ORIGIN + pathname)}" />`
+  )).concat([
+    `    <xhtml:link rel="alternate" hreflang="x-default" href="${escapeXml(SITE_ORIGIN + suffix)}" />`,
+  ]);
+}
+
+function isNoIndex(filePath) {
+  try {
+    const html = fs.readFileSync(filePath, 'utf8');
+    return /<meta[^>]+name=["']robots["'][^>]+content=["'][^"']*noindex/i.test(html);
+  } catch {
+    return false;
+  }
+}
+
 function getChangeFreq(publicPath) {
-  if (publicPath === '/' || publicPath === '/blog' || publicPath === '/case-studies') {
+  const base = getBasePath(publicPath);
+  if (base === '/' || base === '/blog' || base === '/case-studies') {
     return 'weekly';
   }
-  if (publicPath.startsWith('/blog/') || publicPath.startsWith('/case/')) {
+  if (base.startsWith('/blog/') || base.startsWith('/case/')) {
     return 'weekly';
   }
   return 'monthly';
 }
 
 function getPriority(publicPath) {
-  if (ROOT_PRIORITY[publicPath]) return ROOT_PRIORITY[publicPath];
-  if (publicPath.startsWith('/blog/') || publicPath.startsWith('/case/')) return '0.8';
-  if (publicPath.startsWith('/case-')) return '0.7';
+  const base = getBasePath(publicPath);
+  if (ROOT_PRIORITY[base]) return ROOT_PRIORITY[base];
+  if (base.startsWith('/blog/') || base.startsWith('/case/')) return '0.8';
+  if (base.startsWith('/case-')) return '0.7';
   return '0.6';
 }
 
@@ -168,12 +210,20 @@ function generateSitemap() {
     const publicPath = getCanonicalPath(filePath);
     if (!publicPath || DISALLOWED_PATHS.has(publicPath)) continue;
     if (!publicPath.startsWith('/')) continue;
+    if (isNoIndex(filePath)) continue;
 
     const existing = urlsByPath.get(publicPath);
     const lastmod = getLastMod(filePath, publicPath, existingLastMods);
     if (!existing || lastmod > existing.lastmod) {
       urlsByPath.set(publicPath, { publicPath, lastmod });
     }
+  }
+
+  // Language variants share the lastmod of their English source page.
+  for (const entry of urlsByPath.values()) {
+    if (!isLanguageVariant(entry.publicPath)) continue;
+    const base = urlsByPath.get(getBasePath(entry.publicPath));
+    if (base && base.lastmod) entry.lastmod = base.lastmod;
   }
 
   const urls = [...urlsByPath.values()].sort((a, b) => {
@@ -189,11 +239,12 @@ function generateSitemap() {
       `    <lastmod>${lastmod}</lastmod>`,
       `    <changefreq>${getChangeFreq(publicPath)}</changefreq>`,
       `    <priority>${getPriority(publicPath)}</priority>`,
+      ...buildAlternates(publicPath),
       '  </url>',
     ].join('\n');
   }).join('\n');
 
-  const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${body}\n</urlset>\n`;
+  const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${body}\n</urlset>\n`;
   fs.writeFileSync(OUTPUT, xml, 'utf8');
   console.log(`Generated sitemap.xml with ${urls.length} URLs.`);
 }

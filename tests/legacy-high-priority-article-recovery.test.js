@@ -165,6 +165,16 @@ test('recovered articles have canonical index entries and static CMS protection'
   const caseIndex = fs.readFileSync(path.join(ROOT, 'case-studies.html'), 'utf8');
   const runtime = fs.readFileSync(path.join(ROOT, 'site-upgrade.js'), 'utf8');
 
+  // The blog index is paginated: /blog plus /blog/page/N/. Cards may live on any page.
+  const blogPageDir = path.join(ROOT, 'blog', 'page');
+  const blogPaginated = fs.existsSync(blogPageDir)
+    ? fs.readdirSync(blogPageDir)
+      .filter(name => /^\d+$/.test(name))
+      .sort((a, b) => Number(a) - Number(b))
+      .map(name => fs.readFileSync(path.join(blogPageDir, name, 'index.html'), 'utf8'))
+    : [];
+  const blogIndexAll = [blogIndex, ...blogPaginated].join('\n');
+
   assert.match(blogIndex, /<main\b[^>]*data-static-page-modules="true"[^>]*>/i);
   assert.match(caseIndex, /<main\b[^>]*data-static-page-modules="true"[^>]*>/i);
   assert.match(runtime, /if\s*\(main\.dataset\.staticPageModules\s*===\s*'true'\)[\s\S]*?await hydrateDynamicModules\(page\);[\s\S]*?return;/);
@@ -172,7 +182,7 @@ test('recovered articles have canonical index entries and static CMS protection'
   for (const recovery of RECOVERIES) {
     const source = JSON.parse(fs.readFileSync(path.join(ROOT, recovery.sourcePath), 'utf8'));
     const isBlog = recovery.contentType === 'blog';
-    const index = isBlog ? blogIndex : caseIndex;
+    const index = isBlog ? blogIndexAll : caseIndex;
     const idAttribute = isBlog ? 'data-static-post-id' : 'data-case-id';
     const card = findIndexCard(index, idAttribute, source.urlSlug);
     const canonicalPath = `/${recovery.outputPath.replace(/\/index\.html$/, '/')}`;
@@ -182,7 +192,7 @@ test('recovered articles have canonical index entries and static CMS protection'
     assert.ok(hrefs.includes(canonicalPath), `index card must link directly to ${canonicalPath}`);
     if (isBlog) {
       assert.ok(card.includes(source.category), 'blog card must keep the source category');
-      assert.match(blogIndex, new RegExp(`data-static-post-ids="[^"]*${source.urlSlug}[^"]*"`));
+      assert.match(blogIndexAll, new RegExp(`data-static-post-ids="[^"]*${source.urlSlug}[^"]*"`));
     } else {
       assert.match(card, new RegExp(`data-industry="${source.industry}"`));
       assert.match(card, new RegExp(`data-solution="${source.solution}"`));
