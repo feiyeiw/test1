@@ -13,6 +13,11 @@ const SITE_ORIGIN = 'https://13asrs.com';
 const CARD_SIZES = '(max-width: 640px) 92vw, (max-width: 1024px) 46vw, 390px';
 const ROW_SIZES = '(max-width: 640px) 132px, (max-width: 1023px) 320px, 391px';
 const CARD_KEYWORDS_PATH = path.join(ROOT, 'content', 'static-posts', 'card-keywords.json');
+const SCENARIOS_PATH = path.join(ROOT, 'content', 'static-posts', 'blog-scenarios.json');
+const SCENARIO_GROUP_LABELS = {
+  warehouse: 'Warehouse & logistics',
+  production: 'Production lines',
+};
 const CATEGORY_PAGE_SIZE = 24;
 const FEATURED_SIZES = '(max-width: 900px) 92vw, 620px';
 const SLIDER_SIZES = '(max-width: 640px) 92vw, 520px';
@@ -96,8 +101,39 @@ function slugify(value) {
     .replace(/^-+|-+$/g, '');
 }
 
+let scenarioCache = null;
+
+function getScenarios() {
+  if (scenarioCache) return scenarioCache;
+  try {
+    scenarioCache = JSON.parse(fs.readFileSync(SCENARIOS_PATH, 'utf8'));
+  } catch (error) {
+    scenarioCache = { categories: [], posts: {} };
+  }
+  return scenarioCache;
+}
+
+function scenarioOf(item) {
+  const data = getScenarios();
+  const posts = data.posts || {};
+  return posts[item.urlSlug] || posts[normalizeSlug(item.urlSlug, item.fileName)] || null;
+}
+
 function categorySlugOf(item) {
+  const scenario = scenarioOf(item);
+  if (scenario && scenario.slug) return scenario.slug;
   return item.blogCategory || slugify(item.blogCategoryLabel || item.category || '');
+}
+
+function categoryLabelOf(item) {
+  const scenario = scenarioOf(item);
+  if (scenario && scenario.label) return scenario.label;
+  return item.blogCategoryLabel || item.category || '';
+}
+
+function categoryDefinition(slug) {
+  const data = getScenarios();
+  return (data.categories || []).find(entry => entry.slug === slug) || null;
 }
 
 function categoryHrefOf(item) {
@@ -214,7 +250,7 @@ function renderBlogCard(item) {
   const href = escapeHtml(getHref(item));
   const title = escapeHtml(item.title || 'Automation Article');
   const { keywords, longTail } = getCardKeywords(item);
-  const categoryLabel = item.blogCategoryLabel || item.category || 'Blog';
+  const categoryLabel = categoryLabelOf(item) || 'Blog';
   const categoryHref = categoryHrefOf(item);
   const month = yearMonth(item.date);
   const categoryMarkup = categoryHref
@@ -371,33 +407,87 @@ function applyBlogPageHead(html, { pageNumber, totalPages }) {
 }
 
 function collectBlogCategories(posts) {
+  const counts = new Map();
+  for (const item of posts) {
+    const slug = categorySlugOf(item);
+    if (!slug) continue;
+    counts.set(slug, (counts.get(slug) || 0) + 1);
+  }
+
+  const definitions = getScenarios().categories || [];
+  if (definitions.length) {
+    const ordered = definitions
+      .map(entry => ({
+        slug: entry.slug,
+        label: entry.label,
+        group: entry.group || 'other',
+        blurb: entry.blurb || '',
+        count: counts.get(entry.slug) || 0,
+      }))
+      .filter(entry => entry.count > 0);
+
+    const known = new Set(ordered.map(entry => entry.slug));
+    for (const [slug, count] of counts) {
+      if (known.has(slug)) continue;
+      const sample = posts.find(item => categorySlugOf(item) === slug);
+      ordered.push({ slug, label: categoryLabelOf(sample) || slug, group: 'other', blurb: '', count });
+    }
+    return ordered;
+  }
+
   const map = new Map();
   for (const item of posts) {
     const slug = categorySlugOf(item);
     if (!slug) continue;
-    const label = item.blogCategoryLabel || item.category || slug;
-    const entry = map.get(slug) || { slug, label, count: 0 };
+    const label = categoryLabelOf(item) || slug;
+    const entry = map.get(slug) || { slug, label, group: 'other', blurb: '', count: 0 };
     entry.count += 1;
     map.set(slug, entry);
   }
   return [...map.values()].sort((a, b) => b.count - a.count || a.label.localeCompare(b.label));
 }
 
-function renderCategoryStrip(categories, activeSlug, totalCount) {
-  const chips = [
-    `<a class="category-chip${activeSlug ? '' : ' is-active'}" href="/blog">All articles <span class="category-chip-count">${totalCount}</span></a>`,
-    ...categories.map(entry => `<a class="category-chip${entry.slug === activeSlug ? ' is-active' : ''}" href="/blog/category/${entry.slug}/">${escapeHtml(entry.label)} <span class="category-chip-count">${entry.count}</span></a>`),
-  ];
-  return `<div class="category-strip blog-decision-categories" id="blogCategoryStrip">${chips.join('')}</div>`;
+function renderCategoryChip(entry, activeSlug) {
+  const active = entry.slug === activeSlug ? ' is-active' : '';
+  return `<a class="category-chip${active}" href="/blog/category/${entry.slug}/">${escapeHtml(entry.label)} <span class="category-chip-count">${entry.count}</span></a>`;
 }
 
-function applyCategoryPageHead(html, { label, slug, count, pageNumber, totalPages }) {
+function renderCategoryStrip(categories, activeSlug, totalCount) {
+  const allChip = `<a class="category-chip${activeSlug ? '' : ' is-active'}" href="/blog">All articles <span class="category-chip-count">${totalCount}</span></a>`;
+  const groups = new Map();
+
+  for (const entry of categories) {
+    const key = entry.group || 'other';
+    if (!groups.has(key)) groups.set(key, []);
+    groups.get(key).push(entry);
+  }
+
+  const groupOrder = ['warehouse', 'production'];
+  const orderedKeys = [...groupOrder.filter(key => groups.has(key)), ...[...groups.keys()].filter(key => !groupOrder.includes(key))];
+
+  const groupMarkup = orderedKeys.map((key, index) => {
+    const label = SCENARIO_GROUP_LABELS[key] || 'Other';
+    const chips = groups.get(key).map(entry => renderCategoryChip(entry, activeSlug));
+    if (index === 0) chips.unshift(allChip);
+    return `<div class="category-group"><span class="category-group-label">${escapeHtml(label)}</span><div class="category-group-chips">${chips.join('')}</div></div>`;
+  });
+
+  if (!groupMarkup.length) {
+    return `<div class="category-strip blog-decision-categories" id="blogCategoryStrip"><div class="category-group"><span class="category-group-label">Articles</span><div class="category-group-chips">${allChip}</div></div></div>`;
+  }
+
+  return `<div class="category-strip blog-decision-categories" id="blogCategoryStrip">${groupMarkup.join('')}</div>`;
+}
+
+function applyCategoryPageHead(html, { label, slug, count, pageNumber, totalPages, blurb }) {
   const suffix = pageNumber > 1 ? `page/${pageNumber}/` : '';
   const canonical = `${SITE_ORIGIN}/blog/category/${slug}/${suffix}`;
   const title = pageNumber > 1
     ? `${label} Articles - Page ${pageNumber} of ${totalPages} | 13ASRS`
     : `${label} Articles | 13ASRS Blog`;
-  const description = `Read ${count} ${label} articles from 13ASRS on warehouse automation, smart factory and industrial machinery projects.`;
+  const description = blurb
+    ? `${count} ${label} articles from 13ASRS. ${blurb}`
+    : `Read ${count} ${label} articles from 13ASRS on warehouse automation, smart factory and industrial machinery projects.`;
 
   return html
     .replace(/<title>[\s\S]*?<\/title>/i, `<title>${escapeHtml(title)}</title>`)
@@ -458,8 +548,15 @@ function bakeBlogCategoryPages(posts) {
         count: items.length,
         pageNumber,
         totalPages,
+        blurb: category.blurb,
       });
       html = html.replace('<h2>Latest Blog Posts</h2>', `<h2>${escapeHtml(category.label)} Articles</h2>`);
+      if (category.blurb) {
+        html = html.replace(
+          /<p>Every article here comes from a real 13ASRS project video[\s\S]*?<\/p>/i,
+          `<p>${escapeHtml(category.blurb)}</p>`
+        );
+      }
 
       const dir = pageNumber === 1
         ? path.join(categoryRoot, category.slug)

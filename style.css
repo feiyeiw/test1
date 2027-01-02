@@ -1819,7 +1819,7 @@ footer .container,
 
 .soft .proof-list span,
 .soft .proof-list a,
-.soft .category-strip span,
+.soft .category-strip > span,
 .category-strip > span {
     border-color: #dce4ec;
     background: #f6f9fb;
@@ -4017,5 +4017,74 @@ nav.mobile-nav-open ul li a.active {
 
     .case-card-body {
         padding: 16px;
+    }
+}
+
+/* 9. Blog scenario groups (2027-01): chips grouped by project type */
+.blog-decision-categories {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+    width: 100%;
+    margin: 0 0 26px;
+    padding: 0;
+}
+
+.category-chip {
+    white-space: nowrap;
+}
+
+.category-group {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    min-width: 0;
+}
+
+.category-group-label {
+    flex: 0 0 138px;
+    margin: 0;
+    padding: 8px 10px;
+    border: 0;
+    border-radius: 6px;
+    background: #f1f5f9;
+    color: #4a5c6e;
+    font-size: 11.5px;
+    font-weight: 800;
+    letter-spacing: 0.9px;
+    line-height: 1.35;
+    text-transform: uppercase;
+}
+
+.category-group-chips {
+    display: flex;
+    flex: 1 1 auto;
+    flex-wrap: wrap;
+    gap: 10px;
+    min-width: 0;
+    max-width: 100%;
+}
+
+@media (max-width: 640px) {
+    .category-group {
+        flex-direction: column;
+        gap: 6px;
+    }
+
+    .category-group-label {
+        flex: none;
+        padding: 6px 10px;
+    }
+
+    .category-group-chips {
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        padding-bottom: 6px;
+        scrollbar-width: thin;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .category-group-chips .category-chip {
+        flex: 0 0 auto;
     }
 }

@@ -77,6 +77,22 @@ function buildDoc(post) {
   const outputPath = path.join(ROOT, contentType, slug, 'index.html');
   if (!fs.existsSync(outputPath)) return null;
 
+const SCENARIOS_PATH = path.join(ROOT, 'content', 'static-posts', 'blog-scenarios.json');
+let scenarioMap = null;
+
+function scenarioLabel(post) {
+  if (post.contentType !== 'blog') return '';
+  if (!scenarioMap) {
+    try {
+      scenarioMap = JSON.parse(fs.readFileSync(SCENARIOS_PATH, 'utf8')).posts || {};
+    } catch (error) {
+      scenarioMap = {};
+    }
+  }
+  const entry = scenarioMap[post.urlSlug];
+  return entry ? entry.label : '';
+}
+
   const bodySource = [post.summary, post.challenge, post.solutionDetail, post.layoutWorkflow, post.contentHtml]
     .filter(Boolean)
     .join(' ');
@@ -92,7 +108,7 @@ function buildDoc(post) {
     t: String(post.title || '').trim(),
     u: `/${contentType}/${slug}/`,
     k: contentType,
-    c: String(post.blogCategoryLabel || post.category || post.solutionLabel || '').trim(),
+    c: String(scenarioLabel(post) || post.blogCategoryLabel || post.category || post.solutionLabel || '').trim(),
     i: String(post.industryLabel || post.industry || '').trim(),
     d: String(post.date || '').trim(),
     s: stripHtml(post.summary || '').slice(0, 320),

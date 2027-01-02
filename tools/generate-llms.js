@@ -29,6 +29,22 @@ function cleanInline(text, maxLen) {
   return s;
 }
 
+const SCENARIOS_PATH = path.join(ROOT, 'content', 'static-posts', 'blog-scenarios.json');
+let scenarioMap = null;
+
+function scenarioLabel(post) {
+  if (String(post.contentType || '') !== 'blog') return '';
+  if (!scenarioMap) {
+    try {
+      scenarioMap = JSON.parse(fs.readFileSync(SCENARIOS_PATH, 'utf8')).posts || {};
+    } catch (error) {
+      scenarioMap = {};
+    }
+  }
+  const entry = scenarioMap[post.urlSlug];
+  return entry ? entry.label : '';
+}
+
 function loadPosts(contentType) {
   if (!fs.existsSync(GENERATED_DIR)) return [];
   return fs
@@ -42,7 +58,7 @@ function loadPosts(contentType) {
         title: cleanInline(p.title, 180),
         url: `${SITE}/${contentType}/${slug}/`,
         summary: cleanInline(p.summary || p.seoDescription || '', 180),
-        group: cleanInline(p.blogCategoryLabel || p.category || p.industryLabel || 'Articles', 60),
+        group: cleanInline(scenarioLabel(p) || p.blogCategoryLabel || p.category || p.industryLabel || 'Articles', 60),
         date: String(p.date || p.datePublished || ''),
       };
     })
