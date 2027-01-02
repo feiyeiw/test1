@@ -22,8 +22,8 @@
   "blogCategory": "buyer-guides",
   "blogCategoryLabel": "Buyer Guides",
   "coverImage": "images/uploads/asrs-testing-laboratory-cover.jpg",
-  "seoTitle": "ASRS FAT and SAT Acceptance Test Checklist | 13ASRS",
-  "seoDescription": "A practical FAT and SAT checklist for automated warehouse buyers: what to test at the factory, what only your site can prove, and what to put in the contract.",
+  "seoTitle": "ASRS FAT and SAT: Acceptance Testing Checklist | 13ASRS",
+  "seoDescription": "Two Tests, Two Different Jobs Factory acceptance testing and site acceptance testing are often treated as paperwork.",
   "summary": "Two Tests, Two Different Jobs\n\nFactory acceptance testing and site acceptance testing are often treated as paperwork. In an automated warehouse project they are the only structured opportunity to convert a supplier's promises into recorded measurements, and the only stage where fixing a problem is still cheap.\n\nThe two stages are not interchangeable. A factory test bay can prove the machine envelope: rated speed, rated load, positioning, settling time, safety functions and control behaviour under controlled conditions. It cannot reproduce your floor, your ambient conditions, your pallet population or your order profile.\n\nA site test can prove system performance with your real building and your real stock, but by then the equipment is installed, the store may be full, and changes are expensive.\n\nThis guide sets out what belongs in each stage, what to measure, and how to write acceptance items so that they are enforceable rather than aspirational. It is written for buyers evaluating stacker crane, shuttle and mixed-fleet systems, and it draws on what a supplier test programme actually looks like inside an ASRS test centre.",
   "technology": [
     "What Each Stage Can and Cannot Prove",

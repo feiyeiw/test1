@@ -23,7 +23,7 @@
   "date": "2027-01-01",
   "tocEnabled": true,
   "seoTitle": "Bin Pool Sizing and Real-Time WMS Bin Tracking | 13ASRS",
-  "seoDescription": "Size physical tote and bin pools separately from rack locations and design event-driven WMS bin tracking for high-SKU goods-to-person warehouses.",
+  "seoDescription": "In a high-SKU bin warehouse, physical tote or bin pool size is not the same number as rack bin locations.",
   "keywords": [
     "bin pool sizing warehouse",
     "tote pool calculation WMS",

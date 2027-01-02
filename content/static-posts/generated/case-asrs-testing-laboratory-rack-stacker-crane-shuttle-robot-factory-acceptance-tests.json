@@ -8,15 +8,15 @@
   "country": "",
   "countryLabel": "",
   "industry": "manufacturing-industrial",
-  "industryLabel": "Manufacturing / Industrial",
+  "industryLabel": "Manufacturing & Industrial",
   "solution": "asrs",
-  "solutionLabel": "ASRS / Automated Storage & Retrieval Systems",
+  "solutionLabel": "AS/RS & Automated Storage",
   "category": "ASRS / Automated Storage & Retrieval Systems",
   "youtubeUrl": "https://www.youtube.com/watch?v=PgqLBefABaA",
   "author": "13ASRS",
   "date": "2026-12-31",
-  "seoTitle": "ASRS Testing Laboratory | Rack, Crane and Shuttle Tests | 13ASRS",
-  "seoDescription": "Inside an ASRS test centre: rack load tests, crane positioning and vibration trials, shuttle scheduling runs, and what buyers should ask suppliers for.",
+  "seoTitle": "Inside an ASRS Testing Laboratory | 13ASRS",
+  "seoDescription": "How ASRS Equipment Is Tested Before It Reaches Your Site Most buyers compare automated warehouse proposals on price, capacity and delivery time.",
   "keywords": [
     "ASRS testing laboratory",
     "ASRS factory acceptance test",
@@ -99,5 +99,19 @@
   "projectImages": [],
   "contentHtml": "<h2>Project Overview</h2>\n<p>The video is a walkthrough of the experimental testing area inside an intelligent warehouse automation factory. It is organised into distinct zones rather than one open floor, and each zone is labelled by what it validates.</p>\n<p>The main sequence shows a numbered white shuttle robot running on track inside blue racking, carried on a yellow lifting carriage, with a large wall display beside it showing live test dashboards under a testing-in-progress indicator. A second shuttle, also numbered, is shown on a separate test run.</p>\n<p>Inset views show the rack testing area with blue and orange racking and a yellow mast inside it, and the stacker crane testing bay where a mast stands within yellow safety railing in an enclosed test cell.</p>\n<p>According to the publisher, engineers continuously test rack systems, stacker cranes and shuttle robots under real operating conditions in this area, and the stated purpose is to refine the systems before they enter real industrial projects.</p>\n<h2>What Each Test Zone Validates</h2>\n<p>Rack testing: structural stability and load performance. This is the zone that answers whether the erected structure behaves as designed under rated load, including deflection and connection behaviour on a real assembly.</p>\n<p>Stacker crane testing: positioning accuracy, high-speed operation and vibration stability. These three are tested together because they interact. Accuracy at rest tells you little; what matters is where the carriage ends up after a fast travel and hoist, and how long it takes to stop moving.</p>\n<p>Shuttle robot testing: dense transport simulation, scheduling and obstacle avoidance. The stated aim is to reproduce a crowded warehouse rather than a clean single-car demo, because fleet behaviour is where throughput is won or lost.</p>\n<p>Intelligent logistics experiments: the control layer. This is where allocation, sequencing and recovery logic are exercised, and where a buyer can ask to see what happens when something goes wrong on purpose.</p>\n<h2>FAT and SAT: What Buyers Should Ask For</h2>\n<p>In general engineering practice, factory acceptance testing is performed at the supplier's works before shipment, and site acceptance testing is performed after installation at the buyer's facility. They are complementary, not interchangeable.</p>\n<p>Factory acceptance is good at proving the machine envelope: rated speed, rated load, positioning, settling, safety functions and control behaviour under controlled conditions. It is also the last point at which changes are cheap.</p>\n<p>Site acceptance is the only place where the real building, real floor, real ambient conditions and real pallet population can be tested. Throughput against your actual order profile belongs here.</p>\n<p>A practical purchase contract therefore lists acceptance items in two columns, states the tolerance and measurement method for each, and names which stage proves it. Contracts that simply say \"system to achieve agreed performance\" are the ones that end in disputes.</p>\n<h2>Questions Worth Asking on a Supplier Visit</h2>\n<p>Can I see a run at rated speed with my own load samples, and can I keep the recorded results?</p>\n<p>How is positioning measured, and what is the settling time before a load may be placed?</p>\n<p>Can I see several shuttle cars sharing a level and queueing at a lift, rather than one car on a clean track?</p>\n<p>What happens if one car faults or one lane is blocked? Can we trigger that now and watch the recovery?</p>\n<p>Which control version is being tested, and will the same version be shipped?</p>\n<p>Which items can only be proven on my site, and how will the factory baseline be used for comparison?</p>\n<h2>Frequently Asked Questions</h2>\n<p>Does a factory test guarantee my project will hit its throughput target?<br>No. A factory test proves the equipment envelope and control behaviour. Achieved throughput also depends on your lane plan, SKU distribution, order profile and building. This is why peak sustained rate should be a site acceptance item with your real data.</p>\n<p>Why does vibration matter so much for a stacker crane?<br>Because residual sway at the target position forces the system to wait before placing a load. That waiting time is paid on every cycle, so it quietly reduces throughput even when travel and hoist speeds look impressive on paper.</p>\n<p>Can cold-store equipment be validated at room temperature?<br>Only partially. Mechanical envelope can be checked, but low-temperature behaviour of lubricants, batteries, cables and condensation cannot. Cold projects need explicit low-temperature provisions in the acceptance plan.</p>\n<p>Is witnessing tests remotely acceptable?<br>It is common and workable if the run is recorded, the instrumentation is visible, and the results are issued as a document you retain. What matters is evidence you can compare against later, not physical presence.</p>\n<h2>Conclusion / Next Step</h2>\n<p>A test bay is the cheapest place in an automated warehouse project to discover a problem. The buyer's leverage is highest before shipment, the equipment is accessible, and changes are still a factory task rather than a site shutdown.</p>\n<p>If you are evaluating suppliers, ask for the test programme and the acceptance item list as part of the quotation, not after the order. It is a reasonable request, and the quality of the answer tells you a great deal about how the project will be run.</p>\n<p>13ASRS can walk you through the relevant test zones for your equipment scope and prepare an acceptance item list for your project, so that factory and site testing are agreed before you commit.</p>",
   "coverLinkTarget": "/case-studies?solution=asrs#caseGrid",
-  "coverLinkAlt": "Browse more ASRS and automated warehouse case studies"
+  "coverLinkAlt": "Browse more ASRS and automated warehouse case studies",
+  "functionCategory": "warehouse-automation",
+  "functionLabel": "AS/RS & Warehouse Automation",
+  "application": "inspection-testing",
+  "applicationLabel": "Inspection, Testing & FAT",
+  "solutions": [
+    "asrs"
+  ],
+  "solutionLabels": [
+    "AS/RS & Automated Storage"
+  ],
+  "businessLine": "asrs-warehouse-automation",
+  "businessLineLabel": "AS/RS & Warehouse Automation",
+  "projectStatus": "engineering-reference",
+  "projectStatusLabel": "Engineering Reference"
 }

@@ -23,7 +23,7 @@
   "date": "2027-01-01",
   "tocEnabled": true,
   "seoTitle": "Fermentation Process Control Explained | 13ASRS",
-  "seoDescription": "How automated fermentation workshops control temperature, pressure, agitation and timing through PLC recipes, sensor loops and central SCADA monitoring.",
+  "seoDescription": "An engineering explanation of automated fermentation process control: how sensors, PLC control loops and programmable recipes manage temperature.",
   "keywords": [
     "fermentation process control",
     "fermentation temperature control automation",

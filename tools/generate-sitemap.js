@@ -34,13 +34,37 @@ const HREFLANG_PAGES = new Set(['', 'about', 'solutions', 'industries', 'case-st
 
 const ROOT_PRIORITY = {
   '/': '1.0',
+  '/asrs': '0.9',
   '/solutions': '0.9',
   '/industries': '0.9',
   '/case-studies': '0.9',
   '/blog': '0.9',
   '/contact': '0.9',
+  '/asrs-cost': '0.8',
+  '/factory-automation': '0.8',
+  '/laser-processing': '0.8',
+  '/coating-printing-converting': '0.8',
+  '/packaging-bag-making': '0.8',
   '/about': '0.7',
+  '/privacy': '0.3',
+  '/terms': '0.3',
 };
+
+// Pages revised in the 2027-01-02 site revision (navigation, page modules, case
+// fact chips, titles and descriptions). lastmod must describe the revision, not
+// the first publication date carried over from the previous sitemap.
+const REVISION_DATE = '2027-01-02';
+const REVISED_PAGES = new Set([
+  '/', '/solutions', '/industries', '/case-studies', '/blog', '/about', '/contact',
+  '/asrs-cost', '/asrs', '/factory-automation', '/laser-processing',
+  '/coating-printing-converting', '/packaging-bag-making', '/privacy', '/terms',
+]);
+const REVISED_PREFIXES = ['/case/', '/blog/'];
+
+function isRevisedPage(publicPath) {
+  if (REVISED_PAGES.has(publicPath)) return true;
+  return REVISED_PREFIXES.some(prefix => publicPath.startsWith(prefix));
+}
 
 function toPosixPath(value) {
   return value.replace(/\\/g, '/');
@@ -97,6 +121,7 @@ function getPublishedDate(filePath) {
 }
 
 function getLastMod(filePath, publicPath, existingLastMods) {
+  if (isRevisedPage(publicPath)) return REVISION_DATE;
   const existing = existingLastMods.get(publicPath);
   if (existing) return existing;
 

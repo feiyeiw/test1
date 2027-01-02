@@ -21,8 +21,8 @@
   "youtubeUrl": "https://www.youtube.com/watch?v=0ikCu8n9Vso",
   "author": "13ASRS",
   "date": "2026-06-21",
-  "seoTitle": "How Fast Is a CTU System? Throughput, Speed & Order Fulfillment Analysis？",
-  "seoDescription": "One of the most critical questions in warehouse automation is:\n\n👉 How fast is a CTU (Case Transfer Unit) Goods-to-Person system in real operations?\n\nCTU systems are designed to maximize picking speed, throughput capacity, and order fulfillment efficiency by eliminating walking time and optimizing robot-driven retrieval.\n\nThis article provides a technical breakdown of CTU performance in terms of:\n\nThroughput (bins/hour or orders/hour)\nPicking station speed\nRobot cycle time\nSystem scalability under load\nReal-world fulfillment performance",
+  "seoTitle": "How Fast Is a CTU System? Throughput, Speed | 13ASRS",
+  "seoDescription": "One of the most critical questions in warehouse automation is: 👉 How fast is a CTU (Case Transfer Unit) Goods-to-Person system in real operations?",
   "keywords": [],
   "technology": [
     "A CTU system achieves high-speed performance through coordinated components:",

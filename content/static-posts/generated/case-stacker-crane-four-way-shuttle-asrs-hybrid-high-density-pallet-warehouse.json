@@ -10,13 +10,13 @@
   "industry": "food-beverage",
   "industryLabel": "Food & Beverage",
   "solution": "asrs",
-  "solutionLabel": "ASRS / Automated Storage & Retrieval Systems",
+  "solutionLabel": "AS/RS & Automated Storage",
   "category": "ASRS / Automated Storage & Retrieval Systems",
   "youtubeUrl": "https://www.youtube.com/watch?v=DKAC17EFD28",
   "author": "13ASRS",
   "date": "2026-12-31",
-  "seoTitle": "Stacker Crane + Four-Way Shuttle ASRS | Hybrid Warehouse | 13ASRS",
-  "seoDescription": "See how a stacker crane aisle and a four-way shuttle block combine in one high-density pallet ASRS, which industries fit it, and what to check before buying.",
+  "seoTitle": "Stacker Crane + Four-Way Shuttle ASRS | 13ASRS",
+  "seoDescription": "Stacker Crane and Four-Way Shuttle Working in One Warehouse Most automated pallet warehouses are built around one handling technology.",
   "keywords": [
     "stacker crane shuttle ASRS",
     "four-way shuttle pallet warehouse",
@@ -99,5 +99,21 @@
   "projectImages": [],
   "contentHtml": "<h2>Project Overview</h2>\n<p>The video is a short walkthrough of a running high-density pallet warehouse. It opens in the high-bay block, where tall blue racking runs the length of the building and red stacker crane masts stand in the aisles between them.</p>\n<p>The camera then follows pallet loads through the system. Shrink-wrapped bottled water sits on pallets at the transfer stations, and stacked cartons on blue plastic pallets move along roller conveyors at the rack face.</p>\n<p>The last section of the footage moves into the shuttle block, which is enclosed by yellow safety mesh. Close-up shots show blue four-way shuttle cars on the lane rails, with their wheel sets clearly visible as a car positions itself under a blue pallet. The on-screen caption labels the installation as an intelligent high-density warehouse.</p>\n<h2>Which Industries Fit This Warehouse</h2>\n<p>The publisher of this video lists food, beverage, daily consumer goods, chemicals, pharmaceutical logistics and industrial manufacturing as the target sectors. Those are the intended markets for the configuration, not a claim that this particular installation serves all of them.</p>\n<p>The reason these sectors appear together is that they share a storage profile: a limited number of SKUs produced or received in large batches, palletised in a consistent format, and shipped in full-pallet or full-layer quantities. That profile is exactly what deep shuttle lanes reward.</p>\n<p>Beverage and food<br>Bottled water, soft drinks and packaged food generate many identical pallets per SKU, which is the cleanest case for deep-lane storage. The bottled water pallets in this footage are a direct example.</p>\n<p>Daily consumer goods<br>High-volume FMCG lines produce the same pattern, although promotional packaging and seasonal variants add SKU changes that the lane plan has to absorb.</p>\n<p>Chemicals and pharmaceutical logistics<br>Both sectors palletise in batch quantities, but they add regulatory constraints on segregation, traceability and temperature. Cold storage projects in particular use shuttle density to reduce the refrigerated volume that has to be built and cooled.</p>\n<p>Industrial manufacturing<br>Finished goods stores between production and dispatch behave like a batch warehouse, which suits the same architecture; component stores with many slow-moving SKUs usually do not.</p>\n<h2>What to Check Before You Buy</h2>\n<p>Ask for the lane depth calculation, not just the pallet count. A quotation showing an impressive number of pallet positions is meaningless without the average lane depth and the resulting rehandling rate for your order profile.</p>\n<p>Ask how the two layers are decoupled. The buffer positions at the conveyor interface determine whether a crane and a shuttle can work independently, and they are the first thing to look at when comparing two hybrid proposals.</p>\n<p>Ask what pallet standard the system assumes. Deep-lane shuttles are sensitive to pallet dimensions, board condition and deflection under load, so the pallet specification belongs in the contract.</p>\n<p>Ask how the system behaves at peak. Average throughput is easy to quote; the useful figure is sustained pallets per hour at the inbound and outbound stations during your busiest shift, with the lane plan you actually have.</p>\n<h2>Conclusion / Next Step</h2>\n<p>A hybrid crane and shuttle warehouse is not a compromise between two systems. It is a way to give each part of your inventory the storage geometry that suits it, and to keep the expensive lifting equipment and the dense storage lanes independent of each other.</p>\n<p>If you are comparing a hybrid layout against a crane-only or shuttle-only proposal, the comparison is worth doing on the same basis: identical SKU data, identical peak rates and identical pallet assumptions. Otherwise the difference you see is in the assumptions, not in the equipment.</p>\n<p>Send your pallet dimensions and weights, SKU list with pallets per SKU, inbound and outbound peak rates and the clear building height, and 13ASRS can prepare a lane and aisle layout with an investment estimate for your site.</p>",
   "coverLinkTarget": "/case-studies?solution=asrs#caseGrid",
-  "coverLinkAlt": "Browse more ASRS and automated warehouse case studies"
+  "coverLinkAlt": "Browse more ASRS and automated warehouse case studies",
+  "functionCategory": "warehouse-automation",
+  "functionLabel": "AS/RS & Warehouse Automation",
+  "application": "warehouse-storage",
+  "applicationLabel": "Warehouse Storage & Retrieval",
+  "solutions": [
+    "asrs",
+    "material-pallet-handling"
+  ],
+  "solutionLabels": [
+    "AS/RS & Automated Storage",
+    "Material & Pallet Handling"
+  ],
+  "businessLine": "asrs-warehouse-automation",
+  "businessLineLabel": "AS/RS & Warehouse Automation",
+  "projectStatus": "application-overview",
+  "projectStatusLabel": "Application Overview"
 }

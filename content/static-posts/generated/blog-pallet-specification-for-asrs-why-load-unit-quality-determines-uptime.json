@@ -22,8 +22,8 @@
   "blogCategory": "troubleshooting",
   "blogCategoryLabel": "Troubleshooting",
   "coverImage": "images/uploads/heavy-duty-high-bay-stacker-crane-cover.jpg",
-  "seoTitle": "Pallet Specification for ASRS and System Uptime | 13ASRS",
-  "seoDescription": "How pallet deflection, broken boards, protruding nails and overhang cause ASRS faults, and how to specify, check and manage load units for reliable automation.",
+  "seoTitle": "Pallet Specification for ASRS | 13ASRS",
+  "seoDescription": "The Cheapest Component Decides Whether the System Runs An automated warehouse contains expensive machines, sophisticated software and a structure.",
   "summary": "The Cheapest Component Decides Whether the System Runs\n\nAn automated warehouse contains expensive machines, sophisticated software and a structure engineered to tight tolerances. All of it depends on a wooden or plastic platform that costs very little and is often bought by a different department on price.\n\nLoad handling equipment is designed around a defined load unit. When the actual pallet differs from that definition, the machine does not adapt; it faults, or worse, it succeeds and leaves a load in a condition that fails later.\n\nThis guide explains which pallet properties actually matter for automation, how each one produces a specific class of fault, what to specify and check, and why the pallet standard belongs in the automation contract rather than in a purchasing footnote.",
   "technology": [
     "Load Unit Properties That Automation Depends On",

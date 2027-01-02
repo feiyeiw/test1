@@ -10,19 +10,19 @@
   "industry": "all-industries",
   "industryLabel": "All Industries",
   "solution": "asrs",
-  "solutionLabel": "ASRS / Automated Storage & Retrieval Systems",
+  "solutionLabel": "AS/RS & Automated Storage",
   "functionCategory": "warehouse-automation",
-  "functionLabel": "Warehouse Automation",
+  "functionLabel": "AS/RS & Warehouse Automation",
   "application": "warehouse-storage",
-  "applicationLabel": "Warehouse & Storage",
+  "applicationLabel": "Warehouse Storage & Retrieval",
   "blogCategory": "case-insights",
   "blogCategoryLabel": "Case Insights",
   "category": "Case Insights",
   "youtubeUrl": "https://www.youtube.com/watch?v=fuoB44M-zAQ",
   "author": "13ASRS",
   "date": "2026-06-16",
-  "seoTitle": "ASRS Warehouse Industry Applications | Manufacturing, E-commerce, Pharma & Food Automation Solutions",
-  "seoDescription": "Explore how ASRS warehouse systems improve efficiency in manufacturing, e-commerce, pharmaceuticals, and food industries through automation, high-density storage, and intelligent warehouse management systems.",
+  "seoTitle": "ASRS Warehouse Industry Applications Case Study | 13ASRS",
+  "seoDescription": "As global supply chains face rising labor costs, inventory pressure, and faster delivery expectations, Automated Storage and Retrieval Systems (ASRS) are.",
   "keywords": [
     "ASRS warehouse system",
     "automated storage and retrieval system",
@@ -107,5 +107,15 @@
   ],
   "contentHtml": "<h2>Project Overview</h2>\n<p>Automated Storage and Retrieval Systems (ASRS) are reshaping global logistics infrastructure across multiple industries.</p>\n<p>From automotive manufacturing to pharmaceutical distribution and e-commerce fulfillment centers, ASRS provides a unified solution for high-density storage, fast retrieval, and intelligent inventory control.</p>\n<p>This case study explores how ASRS is applied across four key industries and why it has become a critical investment for modern supply chain transformation.</p>\n<h2>Key Points</h2>\n<ul>\n  <li>1.ASRS is not industry-specific—it is a universal logistics infrastructure</li>\n  <li>2.Each industry requires customized system configuration</li>\n  <li>3.Warehouse efficiency is directly tied to automation level</li>\n  <li>4.WMS software is the “brain” of the entire system</li>\n  <li>5.High-density storage is the key driver of ROI</li>\n  <li>6.Integration with AGV and conveyor systems increases system throughput</li>\n</ul>\n<h2>Implementation & Workflow</h2>\n<p>The ASRS deployment process typically follows:</p>\n<p>1.Requirement Analysis   Industry type, throughput, storage volume2.System Design   Rack layout, crane configuration, automation level3.Equipment Installation   Stacker cranes, conveyors, WMS integration4.Software Integration   ERP/WMS/MES connectivity5.Testing &amp; Commissioning   Load testing and cycle optimization6.Production Launch   Full-scale automated warehouse operation</p>\n<h2>Customer Value & Results</h2>\n<p>Customers adopting ASRS systems achieve:</p>\n<p>1.Significant reduction in manual warehouse labor2.Faster and more reliable order processing3.Improved inventory transparency and traceability4.Scalable warehouse architecture for future growth5.Reduced operational risks in high-value industries6.Higher competitiveness in global supply chains</p>\n<h2>Conclusion</h2>\n<p>ASRS technology is becoming a core infrastructure for modern industrial logistics across manufacturing, e-commerce, pharmaceuticals, and food industries.</p>\n<p>As demand for automation continues to grow, companies that adopt ASRS early gain significant advantages in efficiency, scalability, and cost control.</p>\n<p>If you are planning to upgrade your warehouse or build a new automated logistics system, ASRS provides a proven, scalable, and industry-ready solution for long-term growth.</p>",
   "coverLinkTarget": "/case/goods-to-person-ctu-warehouse-replace-manual-picking-completely/",
-  "coverLinkAlt": "Goods-to-person picking station with CTU warehouse system"
+  "coverLinkAlt": "Goods-to-person picking station with CTU warehouse system",
+  "solutions": [
+    "asrs"
+  ],
+  "solutionLabels": [
+    "AS/RS & Automated Storage"
+  ],
+  "businessLine": "asrs-warehouse-automation",
+  "businessLineLabel": "AS/RS & Warehouse Automation",
+  "projectStatus": "application-overview",
+  "projectStatusLabel": "Application Overview"
 }

@@ -7,22 +7,22 @@
   "coverImage": "images/uploads/1782482603734-0-case-can-108-amrs-46-acrs-replace-manual-picking-high-density-asrs-automation-case-study.png",
   "country": "",
   "countryLabel": "",
-  "industry": "all-industries",
-  "industryLabel": "All Industries",
+  "industry": "ecommerce-fulfillment",
+  "industryLabel": "E-commerce Fulfillment",
   "solution": "asrs",
-  "solutionLabel": "ASRS / Automated Storage & Retrieval Systems",
+  "solutionLabel": "AS/RS & Automated Storage",
   "functionCategory": "warehouse-automation",
-  "functionLabel": "Warehouse Automation",
+  "functionLabel": "AS/RS & Warehouse Automation",
   "application": "warehouse-storage",
-  "applicationLabel": "Warehouse & Storage",
+  "applicationLabel": "Warehouse Storage & Retrieval",
   "blogCategory": "case-insights",
   "blogCategoryLabel": "Case Insights",
   "category": "Case Insights",
   "youtubeUrl": "https://www.youtube.com/watch?v=h_D1NGyi3Es",
   "author": "13ASRS",
   "date": "2026-06-26",
-  "seoTitle": "Can 108 AMRs + 46 ACRs Replace Manual Picking? High-Density ASRS Automation Case Study",
-  "seoDescription": "This case study presents a large-scale high-density ASRS warehouse system using 108 AMRs and 46 ACR robots to achieve over 129,000 storage locations, transforming traditional manual picking into fully automated goods-to-person logistics.",
+  "seoTitle": "Can 108 AMRs + 46 ACRs Replace Manual Picking? | 13ASRS",
+  "seoDescription": "This case study presents a large-scale high-density ASRS warehouse system using 108 AMRs and 46 ACR robots to achieve over 129,000 storage locations.",
   "keywords": [],
   "technology": [
     "Automated Storage and Retrieval System (ASRS)",
@@ -93,5 +93,17 @@
   ],
   "contentHtml": "<h2>Project Overview</h2>\n<p>12.1 This project demonstrates a next-generation ASRS warehouse system<br>12.2 It replaces manual picking with fully automated goods-to-person logistics<br>12.3 The system is designed for high SKU, high throughput warehouse environments</p>\n<h2>Key Points</h2>\n<ul>\n  <li>13.1 AMRs handle horizontal logistics movement</li>\n  <li>13.2 ACR robots handle vertical storage and retrieval</li>\n  <li>13.3 System enables fully automated picking workflow</li>\n  <li>13.4 High-density design maximizes warehouse space</li>\n  <li>13.5 WMS ensures real-time inventory control</li>\n  <li>13.6 MES connects warehouse with production demand</li>\n  <li>13.7 Automation significantly reduces labor dependency</li>\n</ul>\n<h2>Implementation & Workflow</h2>\n<p>14.1 Warehouse capacity and SKU analysis<br>14.2 AMR + ACR system architecture design<br>14.3 Rack structure engineering (8.6m high-density layout)<br>14.4 WMS and MES system integration<br>14.5 Robot fleet deployment and calibration<br>14.6 Dynamic routing algorithm configuration<br>14.7 System testing and simulation<br>14.8 Full warehouse commissioning and optimization</p>\n<h2>Customer Value & Results</h2>\n<p>15.1 Significant reduction in manual labor dependency<br>15.2 Massive improvement in picking efficiency<br>15.3 Higher warehouse space utilization rate<br>15.4 Improved order accuracy and traceability<br>15.5 Scalable system for large warehouse expansion<br>15.6 Reduced long-term operational cost<br>15.7 Higher logistics performance stability<br>15.8 Strong ROI for large-scale automation investment</p>\n<h2>Conclusion</h2>\n<p>16.1 AMR + ACR hybrid ASRS systems represent the future of warehouse automation<br>16.2 They enable true goods-to-person logistics at industrial scale</p>\n<p>If you are planning a warehouse automation project, we can support you with:</p>\n<p>16.3 ASRS system design and engineering<br>16.4 AMR + ACR integration planning<br>16.5 Warehouse layout optimization<br>16.6 Investment cost estimation (USD 800K–3M+)<br>16.7 ROI analysis and feasibility study<br>16.8 Turnkey project delivery</p>",
   "coverLinkTarget": "/case/goods-to-person-ctu-warehouse-replace-manual-picking-completely/",
-  "coverLinkAlt": "Goods-to-person picking station with CTU warehouse system"
+  "coverLinkAlt": "Goods-to-person picking station with CTU warehouse system",
+  "solutions": [
+    "asrs",
+    "robotics-integration"
+  ],
+  "solutionLabels": [
+    "AS/RS & Automated Storage",
+    "Robotics Integration"
+  ],
+  "businessLine": "asrs-warehouse-automation",
+  "businessLineLabel": "AS/RS & Warehouse Automation",
+  "projectStatus": "application-overview",
+  "projectStatusLabel": "Application Overview"
 }

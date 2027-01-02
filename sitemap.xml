@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://13asrs.com/</loc>
-    <lastmod>2026-07-26</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://13asrs.com/" />
@@ -16,7 +16,7 @@
   </url>
   <url>
     <loc>https://13asrs.com/about</loc>
-    <lastmod>2026-08-11</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://13asrs.com/about" />
@@ -30,7 +30,7 @@
   </url>
   <url>
     <loc>https://13asrs.com/ar/</loc>
-    <lastmod>2026-07-26</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://13asrs.com/" />
@@ -44,7 +44,7 @@
   </url>
   <url>
     <loc>https://13asrs.com/ar/about</loc>
-    <lastmod>2026-08-11</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://13asrs.com/about" />
@@ -58,9 +58,9 @@
   </url>
   <url>
     <loc>https://13asrs.com/ar/asrs-cost</loc>
-    <lastmod>2026-09-19</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
+    <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://13asrs.com/asrs-cost" />
     <xhtml:link rel="alternate" hreflang="zh" href="https://13asrs.com/zh/asrs-cost" />
     <xhtml:link rel="alternate" hreflang="es" href="https://13asrs.com/es/asrs-cost" />
@@ -72,7 +72,7 @@
   </url>
   <url>
     <loc>https://13asrs.com/ar/blog</loc>
-    <lastmod>2026-08-11</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://13asrs.com/blog" />
@@ -86,7 +86,7 @@
   </url>
   <url>
     <loc>https://13asrs.com/ar/case-studies</loc>
-    <lastmod>2026-08-11</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://13asrs.com/case-studies" />
@@ -100,7 +100,7 @@
   </url>
   <url>
     <loc>https://13asrs.com/ar/contact</loc>
-    <lastmod>2026-08-11</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://13asrs.com/contact" />
@@ -114,7 +114,7 @@
   </url>
   <url>
     <loc>https://13asrs.com/ar/industries</loc>
-    <lastmod>2026-08-11</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://13asrs.com/industries" />
@@ -128,7 +128,7 @@
   </url>
   <url>
     <loc>https://13asrs.com/ar/solutions</loc>
-    <lastmod>2026-08-11</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://13asrs.com/solutions" />
@@ -142,9 +142,9 @@
   </url>
   <url>
     <loc>https://13asrs.com/asrs-cost</loc>
-    <lastmod>2026-09-19</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
+    <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://13asrs.com/asrs-cost" />
     <xhtml:link rel="alternate" hreflang="zh" href="https://13asrs.com/zh/asrs-cost" />
     <xhtml:link rel="alternate" hreflang="es" href="https://13asrs.com/es/asrs-cost" />
@@ -155,8 +155,14 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://13asrs.com/asrs-cost" />
   </url>
   <url>
+    <loc>https://13asrs.com/asrs/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://13asrs.com/blog</loc>
-    <lastmod>2026-08-11</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://13asrs.com/blog" />
@@ -170,181 +176,181 @@
   </url>
   <url>
     <loc>https://13asrs.com/blog/3d-laser-trimming-and-hole-cutting-of-stamped-parts/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/5-axis-vs-3-axis-laser-cutting-for-formed-3d-parts/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/5-common-packaging-problems-pharmaceutical-companies-face-and-how-automation-solves-them/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/5-key-steps-to-successfully-implement-an-automated-motor-assembly-line-in-your-factory/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/5-major-warehouse-problems-that-asrs-automation-solves-in-large-logistics-centers/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/5-warehouse-bottlenecks-that-an-integrated-asrs-system-can-eliminate/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/6000w-5-axis-laser-processing-center-evaluation-guide/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/abc-analysis-sku-velocity-slotting-high-sku-warehouses/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/acr-vs-amr-vs-stacker-crane-which-warehouse-automation-system-is-best/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/agv-vs-amr-warehouse-pallet-transport-asrs-handover-guide/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/aluminum-extrusion-line-upgrade-guide-how-to-modernize-old-production-lines-without-full-replacement/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/amr-fleet-management-system-how-108-robots-are-coordinated-in-real-time/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/amr-vs-acr-in-asrs-systems-which-robot-type-improves-warehouse-efficiency-more/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/amr-vs-rgv-vs-stacker-crane-what-does-each-robot-actually-do-in-an-automated-warehouse/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/aseptic-filling-vs-traditional-filling-which-technology-is-better-for-beverage-production/</loc>
-    <lastmod>2026-06-26</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/asrs-factory-acceptance-and-site-acceptance-testing-checklist-for-buyers/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/asrs-vs-traditional-warehouse-systems-cost-roi-and-performance-comparison-for-industrial-buyers/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/asrs-warehouse-design-guide-2026-how-ai-scheduling-systems-improve-1-000-operations-per-hour-efficiency/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/asrs-warehouse-roi-analysis-why-automation-pays-back-faster-than-traditional-warehousing/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/bag-making-heat-sealing-window-temperature-pressure-dwell/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/battery-manufacturing-automation-manual-production-vs-smart-battery-factory-which-model-creates-better-roi/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/best-asrs-warehouse-solution-for-e-commerce-and-high-sku-distribution-centers/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/best-packaging-automation-solutions-for-beauty-and-cosmetic-manufacturers/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/best-warehouse-automation-solution-for-manufacturing-amr-rgv-asrs-integration/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/beverage-production-line-cost-how-much-investment-is-needed-to-build-a-bottling-factory/</loc>
-    <lastmod>2026-07-26</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/bin-pool-sizing-real-time-wms-bin-tracking-warehouse/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/blow-fill-cap-technology-explained-why-beverage-factories-are-moving-toward-integrated-production/</loc>
-    <lastmod>2026-07-15</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/can-an-automatic-cartoning-line-reduce-labor-costs-by-50/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/can-asrs-reduce-labor-risk-in-chemical-warehouses-by-70/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/can-ctu-systems-replace-100-manual-picking-in-modern-warehouses/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -452,535 +458,535 @@
   </url>
   <url>
     <loc>https://13asrs.com/blog/chemical-drum-warehouse-automation-full-workflow-explained-step-by-step/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/choosing-the-right-coating-machine-slot-die-vs-gravure-vs-comma-coating-systems/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/choosing-the-right-paper-cup-production-line-speed-automation-level-and-packaging-requirements/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/cip-cleaning-in-fermentation-workshops-sanitary-piping-guide/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/cold-storage-automation-envelope-energy-and-cold-soak-commissioning/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/common-coating-defects-and-how-to-prevent-them-in-industrial-production/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/complete-beverage-manufacturing-process-explained-from-pet-preform-to-finished-product/</loc>
-    <lastmod>2026-06-17</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/complete-cartoning-and-case-packing-workflow-explained-step-by-step/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/complete-high-frequency-transformer-manufacturing-process-explained/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/ctu-goods-to-person-roi-analysis-is-it-worth-the-investment-in-2026/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/ctu-vs-amr-vs-asrs-which-goods-to-person-system-is-best-for-warehouses/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/ctu-warehouse-design-guide-how-to-build-a-high-density-goods-to-person-system/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/ctu-warehouse-workflow-explained-from-storage-to-picking-to-dispatch/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/deep-lane-storage-design-how-to-calculate-lane-depth-and-rehandling-rate/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/dual-station-structural-steel-laser-loading-and-contour-detection/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/e-commerce-fulfillment-automation-how-asrs-systems-enable-fast-order-processing-and-high-volume-warehousing/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/electronic-line-shaft-vs-mechanical-shaft-gravure-presses/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/end-to-end-layout-of-a-fully-automatic-electronics-packaging-factory-reel-tray-system-for-semiconductor-and-electronics-manufacturing/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/energy-saving-in-aluminum-production-how-modern-extrusion-lines-reduce-power-consumption-by-30/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/estimate-pallet-storage-capacity-building-length-clear-height/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/fermentation-process-control-temperature-pressure-agitation-automation/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/fermentation-tank-capacity-vs-filling-line-speed-matching/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/food-beverage-cold-storage-automation-how-asrs-systems-handle-perishable-goods-efficiently/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/from-electric-motors-to-automotive-electronics-how-automated-assembly-lines-are-transforming-manufacturing/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/goods-to-person-picking-system-explained-how-automated-warehouses-improve-order-efficiency/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/gravure-color-registration-control-at-high-speed/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/gravure-vs-flexographic-printing-for-flexible-packaging/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/heavy-load-asrs-system-how-to-handle-1-ton-chemical-drums-safely/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/high-density-asrs-storage-system-explained-how-to-store-45-000-skus-in-one-intelligent-warehouse/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/high-density-warehouse-design-how-8-6m-racking-systems-double-storage-capacity/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/how-536-bins-hour-warehouse-automation-improves-fulfillment-efficiency-by-300/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/how-a-129-000-storage-location-asrs-warehouse-is-designed-layout-engineering-explained/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/how-a-33-acr-18-amr-warehouse-system-works-step-by-step/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/how-a-fully-automated-motor-assembly-line-increased-throughput-by-200-a-smart-factory-case-study/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/how-aluminum-extrusion-technology-improves-product-strength-and-precision-engineering-explained/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/how-aseptic-filling-systems-improve-food-safety-and-shelf-life-in-tomato-processing/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/how-asrs-automated-warehouses-improve-food-factory-logistics-and-inventory-management/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/how-asrs-warehouse-systems-improve-manufacturing-efficiency-in-automotive-and-electronics-factories/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/how-automated-packaging-and-palletizing-systems-reduce-labor-in-food-manufacturing/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/how-beverage-factories-reduce-production-cost-through-automation/</loc>
-    <lastmod>2026-07-02</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/how-coating-machines-power-modern-lithium-battery-manufacturing-from-electrode-coating-to-separator-coating/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/how-does-a-12-000-automated-warehouse-handle-50-000-storage-locations-full-asrs-system-explained/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/how-does-a-tomato-paste-production-line-work-complete-industrial-process-from-fresh-tomato-to-finished-product/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/how-ev-charger-manufacturers-scale-production-with-automated-transformer-lines/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/how-factory-automation-improves-quality-and-roi-in-transformer-manufacturing/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/how-fast-is-a-ctu-system-throughput-speed-order-fulfillment-analysis/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/how-fully-automatic-paper-cup-production-lines-improve-manufacturing-efficiency/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/how-integrated-asrs-systems-increase-warehouse-throughput-by-over-300/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/how-mes-controls-labeling-and-traceability-in-reel-tray-packaging-systems/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/how-much-does-a-33-acr-18-amr-automated-warehouse-cost-in-2026/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/how-much-does-a-chemical-drum-asrs-warehouse-cost/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/how-much-does-a-complete-asrs-warehouse-system-cost/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/how-much-does-a-complete-cartoning-and-case-packing-line-cost-in-2026/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/how-much-does-a-complete-ev-battery-production-line-cost-battery-factory-investment-guide/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/how-much-does-a-ctu-goods-to-person-warehouse-cost-in-2026/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/how-much-does-a-fully-automatic-reel-tray-packaging-line-cost-semiconductor-electronics-vacuum-packaging-system-pricing-guide/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/how-much-does-a-mini-load-asrs-cost-complete-investment-guide-for-automated-bin-storage-systems/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/how-smart-beverage-factories-use-automation-to-improve-quality-and-traceability/</loc>
-    <lastmod>2026-06-23</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/how-smart-factories-improve-traceability-in-electronic-component-manufacturing/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/how-to-build-a-modern-beverage-factory-with-an-automated-production-line/</loc>
-    <lastmod>2026-07-26</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/how-to-build-an-automated-cold-storage-warehouse-shuttle-asrs-cold-warehouse-project-guide/</loc>
-    <lastmod>2026-06-06</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/how-to-build-an-automated-high-frequency-transformer-factory-for-high-volume-production/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/how-to-calculate-asrs-throughput-stacker-crane-cycle-time-and-dual-command/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/how-to-design-a-200-reel-hour-high-speed-electronics-packaging-line/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/how-to-design-a-complete-asrs-warehouse-workflow-with-amr-rgv-stacker-cranes/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/how-to-design-a-complete-packaging-line-for-pharmaceutical-products/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/how-to-design-a-high-efficiency-aluminum-profile-extrusion-factory-layout-industry-guide-2026/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/how-to-design-a-high-sku-automated-warehouse-with-mini-load-asrs/</loc>
-    <lastmod>2026-07-06</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/how-to-design-a-high-throughput-asrs-warehouse-with-acr-and-amr-robots/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/how-to-design-a-safe-chemical-storage-warehouse-with-stacker-crane-asrs-system/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/how-to-design-an-automated-warehouse-for-thousands-of-skus/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/how-to-plan-a-lithium-battery-factory-from-zero-complete-battery-factory-layout-guide/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/how-to-reduce-labor-costs-in-transformer-manufacturing-without-sacrificing-quality/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/how-to-write-an-asrs-rfq-and-compare-warehouse-automation-quotations/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/how-wms-mes-integration-powers-real-time-smart-warehouse-operations/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/indoor-to-outdoor-warehouse-automation-closing-the-inter-building-manual-gap/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/industry-4-0-in-motor-manufacturing-how-smart-assembly-lines-are-shaping-the-future-of-production/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/is-a-fully-automated-asrs-warehouse-worth-the-investment-roi-cost-long-term-benefits/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/manual-chemical-warehouse-vs-automated-asrs-which-one-is-more-cost-efficient/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/manual-packaging-vs-automated-cartoning-systems-which-saves-more-money/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/manual-vs-automated-aluminum-extrusion-line-which-one-is-more-efficient-and-profitable/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/manual-vs-automated-beverage-manufacturing-which-production-model-wins/</loc>
-    <lastmod>2026-07-09</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/manual-vs-automated-tomato-processing-line-which-production-system-delivers-better-roi/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/manual-vs-automated-transformer-production-which-manufacturing-model-wins-in-2026/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/medical-device-coating-technology-improving-biocompatibility-and-drug-delivery-performance/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/mini-load-asrs-vs-traditional-warehouse-why-high-sku-warehouses-are-moving-toward-automation/</loc>
-    <lastmod>2026-07-30</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/multi-aisle-stacker-crane-fleet-and-conveyor-coordination/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/online-coating-thickness-measurement-and-quality-monitoring/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/optical-film-coating-explained-the-technology-behind-lcd-oled-and-flexible-displays/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1022,301 +1028,301 @@
   </url>
   <url>
     <loc>https://13asrs.com/blog/pallet-shuttle-vs-stacker-crane-how-to-choose-your-asrs-architecture/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/pallet-specification-for-asrs-why-load-unit-quality-determines-uptime/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/paper-cup-machine-cost-guide-investment-roi-and-factory-planning/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/paper-cup-manufacturing-process-explained-from-paper-roll-to-finished-cup/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/pharmaceutical-warehouse-automation-with-asrs-ensuring-99-9-inventory-accuracy-and-full-traceability/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/phased-warehouse-automation-how-to-automate-without-stopping-production/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/pvdc-high-barrier-film-coating-oxygen-and-moisture-barrier-guide/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/roi-analysis-of-an-automated-motor-assembly-line-labor-savings-quality-improvement-and-payback-period/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/roll-to-roll-coating-technology-the-foundation-of-high-speed-industrial-manufacturing/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/servo-film-feeding-and-registration-in-bag-making-machines/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/single-deep-vs-double-deep-stacker-cranes-selection-guide/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/sliding-contact-power-vs-battery-power-warehouse-robots-24-7/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/smart-aluminum-factory-how-iot-and-automation-improve-extrusion-production-efficiency/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/smart-food-factory-how-iot-and-automation-improve-tomato-processing-efficiency/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/smart-logistics-system-design-how-ai-and-asrs-integration-create-zero-delay-warehouse-operations/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/smart-warehouse-case-study-how-129-000-storage-locations-transform-supply-chain-efficiency/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/solar-panel-factory-warehouse-automation-intralogistics-design-for-pv-plants/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/sorting-packing-workstation-capacity-calculation-warehouse-automation/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/stacker-crane-vs-forklift-which-is-safer-for-chemical-drum-handling/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/structural-steel-laser-cutting-vs-sawing-drilling-coping/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/tekla-model-import-to-steel-laser-cutting-workflow/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/three-side-seal-vs-center-seal-vs-quad-seal-bag-guide/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/three-way-rotating-fork-stacker-cranes-for-asrs-warehouses/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/tomato-paste-juice-sauce-and-canned-food-production-lines-which-processing-system-fits-your-factory/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/tomato-processing-plant-cost-guide-2026-how-much-does-a-fully-automated-production-line-cost/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/top-20-equipment-required-for-a-complete-lithium-battery-production-line-ev-battery-factory-equipment-guide/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/top-automation-equipment-used-in-modern-transformer-factories/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/transformer-production-line-cost-what-should-manufacturers-budget/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/turnkey-beverage-factory-project-from-concept-design-to-production-delivery/</loc>
-    <lastmod>2026-06-08</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/two-way-vs-four-way-pallet-shuttle-asrs-layout-throughput/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/unmanned-forklift-vs-rgv-vs-chain-conveyor-pallet-asrs-infeed/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/uv-sterilization-in-paper-cup-production-why-hygiene-matters-in-food-packaging/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/vision-inspection-systems-in-paper-cup-manufacturing-how-defect-detection-improves-product-quality/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/vision-inspection-vs-manual-quality-control-which-one-delivers-better-results-for-motor-assembly/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/wall-mounted-rail-bin-robots-floor-amrs-hybrid-tote-automation/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/warehouse-automation-architecture-explained-how-wms-wcs-amr-rgv-and-asrs-work-together/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/warehouse-automation-case-study-how-a-mega-asrs-system-reduced-labor-and-increased-efficiency-by-65/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/warehouse-automation-for-chemical-industry-roi-cost-safety-analysis/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/web-tension-control-in-precision-coating-line-zones/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/what-is-a-mega-asrs-warehouse-system-structure-cost-real-project-breakdown-50-000-storage-locations-explained/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/what-is-reel-tray-packaging-automation-in-electronics-manufacturing/</loc>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/what-is-the-difference-between-acr-amr-and-asrs-systems-in-modern-warehouses/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/what-machines-are-needed-in-an-aluminum-extrusion-production-line-complete-equipment-breakdown/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/what-machines-are-required-in-a-tomato-paste-production-line-complete-equipment-breakdown/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/what-should-you-consider-before-investing-in-an-automated-packaging-line/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/why-multi-axis-winding-machines-are-transforming-high-frequency-transformer-manufacturing/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/why-stacker-crane-asrs-is-the-best-solution-for-hazardous-material-storage/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/why-vacuum-seal-failure-happens-in-reel-and-tray-packaging-and-how-to-prevent-it-in-high-precision-electronics-manufacturing-lines/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/blog/wms-putaway-dynamic-storage-location-assignment-strategies/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/case-studies</loc>
-    <lastmod>2026-08-11</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://13asrs.com/case-studies" />
@@ -1330,271 +1336,277 @@
   </url>
   <url>
     <loc>https://13asrs.com/case/15000-sku-bin-robot-warehouse-16-sorting-stations-case/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/case/4-aisle-mini-load-asrs-warehouse-high-sku-automated-storage-and-goods-to-person-picking-solution/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/case/5-axis-6000w-laser-machining-center-3d-parts-case/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/case/5-axis-structural-steel-laser-cutting-machine-case/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/case/536-bins-hour-mega-warehouse-automation-case-33-acr-18-amr-intelligent-asrs-system/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/case/8-color-gravure-printing-press-400m-min-case-study/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/case/aluminum-profile-extrusion-production-line-case-study-fully-automated-smart-manufacturing-system-for-industrial-aluminum-processing/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/case/asrs-testing-laboratory-rack-stacker-crane-shuttle-robot-factory-acceptance-tests/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/case/asrs-warehouse-industry-applications-case-study-how-manufacturing-e-commerce-pharma-food-industries-benefit-from-automated-storage-systems/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/case/automated-cold-storage-warehouse-four-way-shuttle-robots-cross-layer-lifts/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/case/automated-conveyor-system-for-beverage-production-line-smart-factory-material-handling-solution/</loc>
-    <lastmod>2026-07-26</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/case/automated-fermentation-workshop-filling-and-packaging-line/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/case/automated-waste-sorting-plant-smart-recycling-solutions-for-household-construction-electro/</loc>
-    <lastmod>2026-05-14</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/case/automatic-truck-loading-system-3-minute-full-truck-unloading-with-agv-conveyor/</loc>
-    <lastmod>2026-06-10</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/case/can-108-amrs-46-acrs-replace-manual-picking-high-density-asrs-automation-case-study/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/case/chemical-pallet-asrs-unmanned-forklift-rgv-stacker-crane-case/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/case/cold-storage-asrs-upgrade-case-study-7-000-pallet-positions-at-25-c-automated-warehouse/</loc>
-    <lastmod>2026-05-23</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/case/complete-asrs-workflow-case-study-amr-rgv-stacker-crane-integrated-warehouse-automation-system/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/case/complete-cartoning-case-packing-line-for-pharmaceutical-beauty-health-daily-care-industries/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/case/complete-ev-battery-production-line-turnkey-lithium-battery-smart-factory-automation-solution/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/case/complete-kraft-paper-valve-bag-making-production-line-printing-tubing-bottom-pasting/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/case/freeze-dried-food-processing-plant-project-reducing-product-loss-between-loading-vacuum-dr/</loc>
-    <lastmod>2026-06-09</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/case/fully-automated-motor-assembly-line-complete-industrial-case-study/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/case/fully-automatic-paper-cup-production-line-intelligent-cup-forming-inspection-sterilization-and-packaging-system/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/case/fully-automatic-reel-tray-vacuum-packaging-line-with-mes-integration-and-smart-traceability-system/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/case/goods-to-person-ctu-warehouse-replace-manual-picking-completely/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/case/heavy-duty-asrs-for-chemical-drums-how-stacker-cranes-handle-extreme-loads/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/case/heavy-duty-high-bay-asrs-high-speed-stacker-crane-cycle-time-throughput/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/case/high-frequency-transformer-automated-production-line-multi-axis-smart-manufacturing-solution/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/case/high-speed-three-side-seal-bag-making-machine-case/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/case/how-does-a-42-stacker-crane-asrs-warehouse-work-large-scale-automated-storage-and-retrieva/</loc>
-    <lastmod>2026-05-20</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/case/industrial-bioreactor-system-case-study-automated-fermentation-engineering-for-food-biotec/</loc>
-    <lastmod>2026-06-09</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/case/industrial-coating-machine-applications-case-study-medical-devices-electronics-lithium-batteries-packaging-textile-semiconductor-manufacturing/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/case/mega-asrs-warehouse-case-study-12-000-system-with-50-000-storage-locations-1-000-tasks-hour/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/case/miniload-asrs-bin-warehouse-how-automated-tote-logistics-works/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/case/mobile-shelf-amr-goods-to-person-picking-case-study/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/case/pallet-shuttle-asrs-cross-layer-lift-universal-high-density-warehouse-design/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/case/printing-warehouse-asrs-retrofit-1280-pallet-positions-case/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/case/pvdc-precision-coating-machine-high-barrier-film-case/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/case/solar-industry-smart-warehouse-4-automated-logistics-projects-pv-manufacturing/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/case/stacker-crane-four-way-shuttle-asrs-hybrid-high-density-pallet-warehouse/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/case/stationery-factory-smart-warehouse-upgrade-amr-robot-sorting/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/case/tomato-paste-canned-tomato-production-line-fully-automated-food-processing-filling-packaging-asrs-system/</loc>
-    <lastmod>2026-07-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://13asrs.com/case/wall-mounted-flying-bin-asrs-wallbot-case-sliding-contact-power/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://13asrs.com/coating-printing-converting/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://13asrs.com/contact</loc>
-    <lastmod>2026-08-11</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://13asrs.com/contact" />
@@ -1608,7 +1620,7 @@
   </url>
   <url>
     <loc>https://13asrs.com/es/</loc>
-    <lastmod>2026-07-26</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://13asrs.com/" />
@@ -1622,7 +1634,7 @@
   </url>
   <url>
     <loc>https://13asrs.com/es/about</loc>
-    <lastmod>2026-08-11</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://13asrs.com/about" />
@@ -1636,9 +1648,9 @@
   </url>
   <url>
     <loc>https://13asrs.com/es/asrs-cost</loc>
-    <lastmod>2026-09-19</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
+    <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://13asrs.com/asrs-cost" />
     <xhtml:link rel="alternate" hreflang="zh" href="https://13asrs.com/zh/asrs-cost" />
     <xhtml:link rel="alternate" hreflang="es" href="https://13asrs.com/es/asrs-cost" />
@@ -1650,7 +1662,7 @@
   </url>
   <url>
     <loc>https://13asrs.com/es/blog</loc>
-    <lastmod>2026-08-11</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://13asrs.com/blog" />
@@ -1664,7 +1676,7 @@
   </url>
   <url>
     <loc>https://13asrs.com/es/case-studies</loc>
-    <lastmod>2026-08-11</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://13asrs.com/case-studies" />
@@ -1678,7 +1690,7 @@
   </url>
   <url>
     <loc>https://13asrs.com/es/contact</loc>
-    <lastmod>2026-08-11</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://13asrs.com/contact" />
@@ -1692,7 +1704,7 @@
   </url>
   <url>
     <loc>https://13asrs.com/es/industries</loc>
-    <lastmod>2026-08-11</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://13asrs.com/industries" />
@@ -1706,7 +1718,7 @@
   </url>
   <url>
     <loc>https://13asrs.com/es/solutions</loc>
-    <lastmod>2026-08-11</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://13asrs.com/solutions" />
@@ -1719,8 +1731,14 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://13asrs.com/solutions" />
   </url>
   <url>
+    <loc>https://13asrs.com/factory-automation/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://13asrs.com/fr/</loc>
-    <lastmod>2026-07-26</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://13asrs.com/" />
@@ -1734,7 +1752,7 @@
   </url>
   <url>
     <loc>https://13asrs.com/fr/about</loc>
-    <lastmod>2026-08-11</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://13asrs.com/about" />
@@ -1748,9 +1766,9 @@
   </url>
   <url>
     <loc>https://13asrs.com/fr/asrs-cost</loc>
-    <lastmod>2026-09-19</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
+    <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://13asrs.com/asrs-cost" />
     <xhtml:link rel="alternate" hreflang="zh" href="https://13asrs.com/zh/asrs-cost" />
     <xhtml:link rel="alternate" hreflang="es" href="https://13asrs.com/es/asrs-cost" />
@@ -1762,7 +1780,7 @@
   </url>
   <url>
     <loc>https://13asrs.com/fr/blog</loc>
-    <lastmod>2026-08-11</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://13asrs.com/blog" />
@@ -1776,7 +1794,7 @@
   </url>
   <url>
     <loc>https://13asrs.com/fr/case-studies</loc>
-    <lastmod>2026-08-11</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://13asrs.com/case-studies" />
@@ -1790,7 +1808,7 @@
   </url>
   <url>
     <loc>https://13asrs.com/fr/contact</loc>
-    <lastmod>2026-08-11</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://13asrs.com/contact" />
@@ -1804,7 +1822,7 @@
   </url>
   <url>
     <loc>https://13asrs.com/fr/industries</loc>
-    <lastmod>2026-08-11</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://13asrs.com/industries" />
@@ -1818,7 +1836,7 @@
   </url>
   <url>
     <loc>https://13asrs.com/fr/solutions</loc>
-    <lastmod>2026-08-11</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://13asrs.com/solutions" />
@@ -1832,7 +1850,7 @@
   </url>
   <url>
     <loc>https://13asrs.com/industries</loc>
-    <lastmod>2026-08-11</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://13asrs.com/industries" />
@@ -1846,7 +1864,7 @@
   </url>
   <url>
     <loc>https://13asrs.com/ja/</loc>
-    <lastmod>2026-07-26</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://13asrs.com/" />
@@ -1860,7 +1878,7 @@
   </url>
   <url>
     <loc>https://13asrs.com/ja/about</loc>
-    <lastmod>2026-08-11</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://13asrs.com/about" />
@@ -1874,9 +1892,9 @@
   </url>
   <url>
     <loc>https://13asrs.com/ja/asrs-cost</loc>
-    <lastmod>2026-09-19</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
+    <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://13asrs.com/asrs-cost" />
     <xhtml:link rel="alternate" hreflang="zh" href="https://13asrs.com/zh/asrs-cost" />
     <xhtml:link rel="alternate" hreflang="es" href="https://13asrs.com/es/asrs-cost" />
@@ -1888,7 +1906,7 @@
   </url>
   <url>
     <loc>https://13asrs.com/ja/blog</loc>
-    <lastmod>2026-08-11</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://13asrs.com/blog" />
@@ -1902,7 +1920,7 @@
   </url>
   <url>
     <loc>https://13asrs.com/ja/case-studies</loc>
-    <lastmod>2026-08-11</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://13asrs.com/case-studies" />
@@ -1916,7 +1934,7 @@
   </url>
   <url>
     <loc>https://13asrs.com/ja/contact</loc>
-    <lastmod>2026-08-11</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://13asrs.com/contact" />
@@ -1930,7 +1948,7 @@
   </url>
   <url>
     <loc>https://13asrs.com/ja/industries</loc>
-    <lastmod>2026-08-11</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://13asrs.com/industries" />
@@ -1944,7 +1962,7 @@
   </url>
   <url>
     <loc>https://13asrs.com/ja/solutions</loc>
-    <lastmod>2026-08-11</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://13asrs.com/solutions" />
@@ -1958,7 +1976,7 @@
   </url>
   <url>
     <loc>https://13asrs.com/ko/</loc>
-    <lastmod>2026-07-26</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://13asrs.com/" />
@@ -1972,7 +1990,7 @@
   </url>
   <url>
     <loc>https://13asrs.com/ko/about</loc>
-    <lastmod>2026-08-11</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://13asrs.com/about" />
@@ -1986,9 +2004,9 @@
   </url>
   <url>
     <loc>https://13asrs.com/ko/asrs-cost</loc>
-    <lastmod>2026-09-19</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
+    <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://13asrs.com/asrs-cost" />
     <xhtml:link rel="alternate" hreflang="zh" href="https://13asrs.com/zh/asrs-cost" />
     <xhtml:link rel="alternate" hreflang="es" href="https://13asrs.com/es/asrs-cost" />
@@ -2000,7 +2018,7 @@
   </url>
   <url>
     <loc>https://13asrs.com/ko/blog</loc>
-    <lastmod>2026-08-11</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://13asrs.com/blog" />
@@ -2014,7 +2032,7 @@
   </url>
   <url>
     <loc>https://13asrs.com/ko/case-studies</loc>
-    <lastmod>2026-08-11</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://13asrs.com/case-studies" />
@@ -2028,7 +2046,7 @@
   </url>
   <url>
     <loc>https://13asrs.com/ko/contact</loc>
-    <lastmod>2026-08-11</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://13asrs.com/contact" />
@@ -2042,7 +2060,7 @@
   </url>
   <url>
     <loc>https://13asrs.com/ko/industries</loc>
-    <lastmod>2026-08-11</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://13asrs.com/industries" />
@@ -2056,7 +2074,7 @@
   </url>
   <url>
     <loc>https://13asrs.com/ko/solutions</loc>
-    <lastmod>2026-08-11</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://13asrs.com/solutions" />
@@ -2067,10 +2085,28 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://13asrs.com/ko/solutions" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://13asrs.com/ar/solutions" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://13asrs.com/solutions" />
+  </url>
+  <url>
+    <loc>https://13asrs.com/laser-processing/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://13asrs.com/packaging-bag-making/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://13asrs.com/privacy/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://13asrs.com/solutions</loc>
-    <lastmod>2026-08-11</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://13asrs.com/solutions" />
@@ -2083,8 +2119,14 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://13asrs.com/solutions" />
   </url>
   <url>
+    <loc>https://13asrs.com/terms/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://13asrs.com/zh/</loc>
-    <lastmod>2026-07-26</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://13asrs.com/" />
@@ -2098,7 +2140,7 @@
   </url>
   <url>
     <loc>https://13asrs.com/zh/about</loc>
-    <lastmod>2026-08-11</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://13asrs.com/about" />
@@ -2112,9 +2154,9 @@
   </url>
   <url>
     <loc>https://13asrs.com/zh/asrs-cost</loc>
-    <lastmod>2026-09-19</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
+    <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://13asrs.com/asrs-cost" />
     <xhtml:link rel="alternate" hreflang="zh" href="https://13asrs.com/zh/asrs-cost" />
     <xhtml:link rel="alternate" hreflang="es" href="https://13asrs.com/es/asrs-cost" />
@@ -2126,7 +2168,7 @@
   </url>
   <url>
     <loc>https://13asrs.com/zh/blog</loc>
-    <lastmod>2026-08-11</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://13asrs.com/blog" />
@@ -2140,7 +2182,7 @@
   </url>
   <url>
     <loc>https://13asrs.com/zh/case-studies</loc>
-    <lastmod>2026-08-11</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://13asrs.com/case-studies" />
@@ -2154,7 +2196,7 @@
   </url>
   <url>
     <loc>https://13asrs.com/zh/contact</loc>
-    <lastmod>2026-08-11</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://13asrs.com/contact" />
@@ -2168,7 +2210,7 @@
   </url>
   <url>
     <loc>https://13asrs.com/zh/industries</loc>
-    <lastmod>2026-08-11</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://13asrs.com/industries" />
@@ -2182,7 +2224,7 @@
   </url>
   <url>
     <loc>https://13asrs.com/zh/solutions</loc>
-    <lastmod>2026-08-11</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://13asrs.com/solutions" />

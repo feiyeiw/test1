@@ -22,8 +22,8 @@
   "author": "13ASRS",
   "date": "2027-01-01",
   "tocEnabled": true,
-  "seoTitle": "WMS Putaway and Dynamic Location Assignment Guide | 13ASRS",
-  "seoDescription": "Learn how WMS dynamic storage location assignment works using inventory status, product category, throughput priority and storage strategy.",
+  "seoTitle": "WMS Putaway Strategies | 13ASRS",
+  "seoDescription": "WMS putaway is the decision process that turns an inbound pallet or bin into a reserved storage location and a physical transport task.",
   "keywords": [
     "WMS putaway strategy",
     "dynamic storage location assignment",

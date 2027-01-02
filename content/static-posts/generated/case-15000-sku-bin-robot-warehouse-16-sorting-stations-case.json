@@ -10,18 +10,18 @@
   "industry": "ecommerce-fulfillment",
   "industryLabel": "E-commerce Fulfillment",
   "functionCategory": "warehouse-automation",
-  "functionLabel": "High-SKU Bin Robotics",
+  "functionLabel": "AS/RS & Warehouse Automation",
   "application": "warehouse-storage",
-  "applicationLabel": "Goods-to-Person Fulfillment",
+  "applicationLabel": "Warehouse Storage & Retrieval",
   "solution": "asrs",
-  "solutionLabel": "ASRS / Automated Storage & Retrieval Systems",
+  "solutionLabel": "AS/RS & Automated Storage",
   "category": "ASRS / Automated Storage & Retrieval Systems",
   "youtubeUrl": "https://youtu.be/VNkFlB_bNT4",
   "author": "13ASRS",
   "date": "2027-01-01",
   "tocEnabled": true,
-  "seoTitle": "15,000 SKU Bin Robot Warehouse Case | 13ASRS",
-  "seoDescription": "8,000 sqm warehouse with 180+ bin robots, 80,000 bin locations, 16 sorting stations, 1,500 bins/h flow and 99.9% accuracy reported.",
+  "seoTitle": "15,000-SKU Automated Warehouse Case | 13ASRS",
+  "seoDescription": "An 8,000 square meter high-SKU automated warehouse reported to combine 180+ bin-handling robots, 80,000 bin locations, 16 sorting workstations and 2.",
   "keywords": [
     "15000 SKU warehouse automation",
     "180 bin robots warehouse",
@@ -92,5 +92,17 @@
     }
   ],
   "coverLinkTarget": "",
-  "coverLinkAlt": "15,000-SKU Automated Warehouse Case: 180+ Bin Robots and 16 Sorting Stations"
+  "coverLinkAlt": "15,000-SKU Automated Warehouse Case: 180+ Bin Robots and 16 Sorting Stations",
+  "solutions": [
+    "asrs",
+    "robotics-integration"
+  ],
+  "solutionLabels": [
+    "AS/RS & Automated Storage",
+    "Robotics Integration"
+  ],
+  "businessLine": "asrs-warehouse-automation",
+  "businessLineLabel": "AS/RS & Warehouse Automation",
+  "projectStatus": "application-overview",
+  "projectStatusLabel": "Application Overview"
 }

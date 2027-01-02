@@ -22,8 +22,8 @@
   "author": "13ASRS",
   "date": "2027-01-01",
   "tocEnabled": true,
-  "seoTitle": "Sorting and Packing Workstation Capacity Calculation | 13ASRS",
-  "seoDescription": "Calculate sorting and packing station capacity from bins/h targets, cycle time and utilization with illustrative 16-station and 1,500-bin/h examples.",
+  "seoTitle": "How to Calculate Sorting and Packing Workstation | 13ASRS",
+  "seoDescription": "Goods-to-person robots can bring bins to workstations at high speed, yet order output still depends on how fast sorting and packing stations process.",
   "keywords": [
     "sorting station capacity calculation",
     "packing workstation sizing",

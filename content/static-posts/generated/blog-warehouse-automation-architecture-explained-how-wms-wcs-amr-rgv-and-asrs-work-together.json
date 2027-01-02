@@ -21,8 +21,8 @@
   "youtubeUrl": "https://www.youtube.com/watch?v=BoHIrhbTc80",
   "author": "13ASRS",
   "date": "2026-06-09",
-  "seoTitle": "Warehouse Automation Architecture Explained: How WMS, WCS, AMR, RGV and ASRS Work Together",
-  "seoDescription": "Modern warehouse automation is no longer about purchasing individual robots or installing an Automated Storage and Retrieval System (ASRS). The real value comes from building a fully integrated warehouse automation architecture, where software, robots, control systems, and storage equipment communicate seamlessly in real time.\n\nMany companies understand what an AMR, RGV, or Stacker Crane does individually, but few understand how WMS, WCS, PLC, SCADA, and warehouse equipment work together as one intelligent system. Without this understanding, automation projects often suffer from poor system integration, inefficient workflows, and underutilized equipment.\n\nThis guide explains the complete warehouse automation architecture from the software layer to the equipment layer, illustrating how Warehouse Management Systems (WMS), Warehouse Control Systems (WCS), Programmable Logic Controllers (PLC), SCADA platforms, AMRs, RGVs, and Stacker Crane ASRS systems interact to create a highly efficient, scalable, and intelligent warehouse.\n\nWhether you are designing a new automated warehouse or evaluating an existing automation project, understanding this architecture is essential for making informed technical and investment decisions.",
+  "seoTitle": "Warehouse Automation Architecture Explained | 13ASRS",
+  "seoDescription": "Modern warehouse automation is no longer about purchasing individual robots or installing an Automated Storage and Retrieval System (ASRS).",
   "keywords": [],
   "technology": [
     "A complete warehouse automation architecture consists of four interconnected layers.",

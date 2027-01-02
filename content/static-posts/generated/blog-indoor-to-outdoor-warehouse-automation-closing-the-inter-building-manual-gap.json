@@ -23,7 +23,7 @@
   "blogCategoryLabel": "Technology Insights",
   "coverImage": "images/uploads/solar-industry-smart-warehouse-4-projects-cover.jpg",
   "seoTitle": "Indoor to Outdoor Warehouse Automation | 13ASRS",
-  "seoDescription": "Why the manual yard leg between buildings caps your automated warehouse, and how outdoor autonomous vehicles, handover points and traceability close the gap.",
+  "seoDescription": "The Manual Leg in the Middle of an Automated Chain Many factories have excellent automation inside each building and a manual truck moving material.",
   "summary": "The Manual Leg in the Middle of an Automated Chain\n\nMany factories have excellent automation inside each building and a manual truck moving material between them. The indoor systems are fast, the yard leg is not, and the plant feels the slowest leg.\n\nThat gap does more than add minutes. It sets the real cycle time, concentrates damage risk at the least controlled point in the chain, breaks traceability unless someone scans manually, and keeps a driver and a vehicle in the cost base that the automation business case assumed would disappear.\n\nThis guide explains why the inter-building leg is usually the highest-return place to automate next, what outdoor-capable vehicles must handle that indoor robots never face, how to design the handover points at each door, and what to state explicitly about weather, surfaces and manual traffic so the system is honest about its limits.",
   "technology": [
     "What Changes When Automation Goes Outside",

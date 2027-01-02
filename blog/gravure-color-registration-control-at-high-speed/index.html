@@ -1,170 +1,151 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-3XYWJNXE4Z"></script>
-    <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag('js', new Date());
-        gtag('config', 'G-3XYWJNXE4Z');
-    </script>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Gravure Color Registration Control Guide | 13ASRS</title>
-    <meta name="description" content="How gravure color registration control works at high press speeds: register marks, optical sensors, web tension stability and closed-loop phase correction.">
-    <meta name="keywords" content="gravure color registration control, rotogravure auto register system, high speed printing registration accuracy, register mark sensor gravure">
-    <meta property="og:type" content="article">
-    <meta property="og:title" content="Gravure Color Registration Control Guide | 13ASRS">
-    <meta property="og:description" content="How gravure color registration control works at high press speeds: register marks, optical sensors, web tension stability and closed-loop phase correction.">
-    <meta property="og:url" content="https://13asrs.com/blog/gravure-color-registration-control-at-high-speed/">
-    <meta property="og:image" content="https://13asrs.com/images/uploads/blog-yt9-b11-cover.jpg">
-    <meta property="article:published_time" content="2027-01-01">
-    <meta name="twitter:card" content="summary_large_image">
-    <link rel="canonical" href="https://13asrs.com/blog/gravure-color-registration-control-at-high-speed/">
-    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","@id":"https://13asrs.com/blog/gravure-color-registration-control-at-high-speed/#article","headline":"Gravure Color Registration Control at High Speed: Marks, Sensors and Closed-Loop Correction","description":"How gravure color registration control works at high press speeds: register marks, optical sensors, web tension stability and closed-loop phase correction.","mainEntityOfPage":{"@type":"WebPage","@id":"https://13asrs.com/blog/gravure-color-registration-control-at-high-speed/"},"datePublished":"2027-01-01","dateModified":"2027-01-01","author":{"@type":"Person","name":"13MACHINE"},"publisher":{"@type":"Organization","name":"13ASRS","url":"https://13asrs.com","logo":{"@type":"ImageObject","url":"https://13asrs.com/logo.jpg"}},"articleSection":"Technology Insights","image":"https://13asrs.com/images/uploads/blog-yt9-b11-cover.jpg","keywords":"gravure color registration control, rotogravure auto register system, high speed printing registration accuracy, register mark sensor gravure"},{"@type":"BreadcrumbList","@id":"https://13asrs.com/blog/gravure-color-registration-control-at-high-speed/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://13asrs.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://13asrs.com/blog"},{"@type":"ListItem","position":3,"name":"Gravure Color Registration Control at High Speed: Marks, Sensors and Closed-Loop Correction","item":"https://13asrs.com/blog/gravure-color-registration-control-at-high-speed/"}]}]}</script>
-    <link rel="stylesheet" href="/style.css">
+ <script async src="https://www.googletagmanager.com/gtag/js?id=G-3XYWJNXE4Z"></script>
+ <script>
+ window.dataLayer = window.dataLayer || [];
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Date());
+ gtag('config', 'G-3XYWJNXE4Z');
+ </script>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>Gravure Color Registration Control at High Speed | 13ASRS</title>
+ <meta name="description" content="A technical explanation of high-speed gravure color registration control, covering register mark layout, optical sensor scanning, web tension.">
+ <meta name="keywords" content="gravure color registration control, rotogravure auto register system, high speed printing registration accuracy, register mark sensor gravure">
+ <meta property="og:type" content="article">
+ <meta property="og:title" content="Gravure Color Registration Control at High Speed | 13ASRS">
+ <meta property="og:description" content="A technical explanation of high-speed gravure color registration control, covering register mark layout, optical sensor scanning, web tension.">
+ <meta property="og:url" content="https://13asrs.com/blog/gravure-color-registration-control-at-high-speed/">
+ <meta property="og:image" content="https://13asrs.com/images/uploads/blog-yt9-b11-cover.jpg">
+ <meta property="article:published_time" content="2027-01-01">
+ <meta name="twitter:card" content="summary_large_image">
+ <link rel="canonical" href="https://13asrs.com/blog/gravure-color-registration-control-at-high-speed/">
+ <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","@id":"https://13asrs.com/blog/gravure-color-registration-control-at-high-speed/#article","headline":"Gravure Color Registration Control at High Speed: Marks, Sensors and Closed-Loop Correction","description":"How gravure color registration control works at high press speeds: register marks, optical sensors, web tension stability and closed-loop phase correction.","mainEntityOfPage":{"@type":"WebPage","@id":"https://13asrs.com/blog/gravure-color-registration-control-at-high-speed/"},"datePublished":"2027-01-01","dateModified":"2027-01-01","author":{"@type":"Organization","name":"13MACHINE"},"publisher":{"@type":"Organization","name":"13ASRS","url":"https://13asrs.com","logo":{"@type":"ImageObject","url":"https://13asrs.com/images/logo-13asrs.png"}},"articleSection":"Technology Insights","image":"https://13asrs.com/images/uploads/blog-yt9-b11-cover.jpg","keywords":"gravure color registration control, rotogravure auto register system, high speed printing registration accuracy, register mark sensor gravure"},{"@type":"BreadcrumbList","@id":"https://13asrs.com/blog/gravure-color-registration-control-at-high-speed/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://13asrs.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://13asrs.com/blog"},{"@type":"ListItem","position":3,"name":"Gravure Color Registration Control at High Speed: Marks, Sensors and Closed-Loop Correction","item":"https://13asrs.com/blog/gravure-color-registration-control-at-high-speed/"}]}]}</script>
+ <link rel="stylesheet" href="/style.css">
 </head>
 <body class="static-post-page static-blog-page">
-    <header>
-        <div class="header-main">
-            <div class="container">
-                <div class="logo-brand">
-                    <div class="logo"><a href="/"><img src="/logo.jpg?v=20260710" alt="13ASRS" onerror="this.replaceWith(document.createTextNode('13ASRS'))"></a></div>
-                    <span class="logo-slogan">
-                        <span class="slogan-line1">Industrial Automation Solutions</span>
-                        <span class="slogan-line2">Smart warehouse and factory integration</span>
-                    </span>
-                </div>
-                <div class="header-actions">
-                    <div class="language-selector">
-                        <select id="lang-select" onchange="switchLanguage(this.value)">
-                            <option value="en">English</option>
-                            <option value="zh">Chinese</option>
-                            <option value="es">Spanish</option>
-                            <option value="fr">French</option>
-                            <option value="ja">Japanese</option>
-                            <option value="ko">Korean</option>
-                            <option value="ar">Arabic</option>
-                        </select>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <nav>
-            <div class="container">
-                <ul>
-                    <li><a href="/">Home</a></li>
-                    <li><a href="/solutions">Solutions</a></li>
-                    <li><a href="/industries">Industries</a></li>
-                    <li><a href="/case-studies">Case Studies</a></li>
-                    <li><a href="/blog">Blog</a></li>
-                    <li><a href="/about">About</a></li>
-                    <li><a href="/contact">Contact</a></li>
-                </ul>
-            </div>
-        </nav>
-    </header>
+ <header>
+ <div class="header-main">
+ <div class="container">
+ <div class="logo-brand">
+ <div class="logo"><a href="/" aria-label="13ASRS home"><img src="/images/logo-13asrs-light.png" alt="13ASRS" width="385" height="160"></a></div>
+ <span class="logo-slogan"><span class="slogan-line1">AS/RS &amp; Industrial Automation Solutions</span><span class="slogan-line2">Automated warehousing as our core</span></span>
+ </div>
+ <div class="header-actions"><a class="header-cta" href="/contact">Discuss Your Project</a>
+ <div class="language-selector"><select id="lang-select" onchange="switchLanguage(this.value)"><option value="en">English</option><option value="zh">Chinese</option><option value="es">Spanish</option><option value="fr">French</option><option value="ja">Japanese</option><option value="ko">Korean</option><option value="ar">Arabic</option></select></div>
+ </div>
+ </div>
+ </div>
+ <nav><div class="container"><ul><li><a href="/">Home</a></li><li class="nav-has-dropdown"><a href="/solutions">Solutions<svg class="nav-caret" width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2.5 4.5L6 8l3.5-3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a><ul class="nav-dropdown"><li><a href="/asrs/">AS/RS &amp; Warehouse Automation</a></li><li><a href="/factory-automation/">Factory &amp; Production Automation</a></li><li><a href="/laser-processing/">Laser Processing &amp; Metal Fabrication</a></li><li><a href="/coating-printing-converting/">Coating, Printing &amp; Converting</a></li><li><a href="/packaging-bag-making/">Packaging &amp; Bag Making Equipment</a></li><li><a href="/asrs-cost">AS/RS Cost &amp; Investment Guide</a></li><li class="nav-dropdown-all"><a href="/solutions">All solutions overview</a></li></ul></li><li><a href="/industries">Industries</a></li><li><a href="/case-studies">Case Studies</a></li><li><a href="/blog">Insights</a></li><li><a href="/about">About</a></li><li><a href="/contact">Contact</a></li></ul></div></nav>
+ </header>
 
-    <main>
-        <section class="blog-detail-upgrade">
-            <div class="container">
-                <article class="blog-shell">
-                    <div class="blog-hero-card">
-                        <div class="blog-hero-copy">
-                            <a href="/blog" class="back-link">Back to Blog</a>
-                            <div class="blog-meta-row">
-                                <span>2027-01-01</span>
-                                <span>Technology Insights</span>
-                                <span>13MACHINE</span>
-                            </div>
-                            <h1 class="blog-title">Gravure Color Registration Control at High Speed: Marks, Sensors and Closed-Loop Correction</h1>
-                            <div class="project-fact-chips"><span><strong>Industry</strong>Packaging &amp; Printing</span><span><strong>Function</strong>Packaging Automation</span><span><strong>Application</strong>Packaging</span></div>
-                        </div>
-                        
-                        <figure class="blog-cover-frame">
-                            <img class="blog-cover" src="../../images/uploads/blog-yt9-b11-cover.jpg" alt="Gravure Color Registration Control at High Speed: Marks, Sensors and Closed-Loop Correction">
-                        </figure>
-                    </div>
+ <main>
+ <section class="blog-detail-upgrade">
+ <div class="container">
+ <article class="blog-shell">
+ <div class="blog-hero-card">
+ <div class="blog-hero-copy">
+ <a href="/blog" class="back-link">Back to Blog</a>
+ <div class="blog-meta-row">
+ <span>2027-01-01</span>
+ <span>Technology Insights</span>
+ <span>13MACHINE</span>
+ </div>
+ <h1 class="blog-title">Gravure Color Registration Control at High Speed: Marks, Sensors and Closed-Loop Correction</h1>
+ <div class="project-fact-chips"><span><strong>Industry</strong>Packaging &amp; Printing</span><span><strong>Function</strong>Packaging Automation</span><span><strong>Application</strong>Packaging</span></div>
+ </div>
+ 
+ <figure class="blog-cover-frame">
+ <img class="blog-cover" src="../../images/uploads/blog-yt9-b11-cover.jpg" alt="Gravure Color Registration Control at High Speed: Marks, Sensors and Closed-Loop Correction">
+ </figure>
+ </div>
 
-                    <div class="blog-article-layout">
-                        <aside class="blog-sidebar">
-                            <section class="article-side-panel">
-                                <h2>Table of Contents</h2>
-                                <nav class="toc-list"><a href="#summary">At a Glance</a><a href="#technology">Machine Configuration</a><a href="#challenge">The Challenge</a><a href="#solution">Recommended Approach</a><a href="#workflow-layout">Process &amp; Layout</a><a href="#results-roi">Key Takeaways</a><a href="#equipment-list">Equipment Involved</a><a href="#project-overview-opening">Overview</a><a href="#key-points">Key Points</a><a href="#implementation-workflow">How It Works</a><a href="#customer-value-results">Results &amp; Value</a><a href="#conclusion-next-step">Conclusion</a></nav>
-                            </section>
-                            <section class="article-side-panel">
-                                <h2>Article Info</h2>
-                                <div class="article-facts">
-                                    <span>Published</span><strong>2027-01-01</strong>
-                                    <span>Author</span><strong>13MACHINE</strong>
-                                    <span>Category</span><strong>Technology Insights</strong>
-                                </div>
-                            </section>
-                        </aside>
+ <div class="blog-article-layout">
+ <aside class="blog-sidebar">
+ <section class="article-side-panel">
+ <h2>Table of Contents</h2>
+ <nav class="toc-list"><a href="#summary">At a Glance</a><a href="#technology">Machine Configuration</a><a href="#challenge">The Challenge</a><a href="#solution">Recommended Approach</a><a href="#workflow-layout">Process &amp; Layout</a><a href="#results-roi">Key Takeaways</a><a href="#equipment-list">Equipment Involved</a><a href="#project-overview-opening">Overview</a><a href="#key-points">Key Points</a><a href="#implementation-workflow">How It Works</a><a href="#customer-value-results">Results &amp; Value</a><a href="#conclusion-next-step">Conclusion</a></nav>
+ </section>
+ <section class="article-side-panel">
+ <h2>Article Info</h2>
+ <div class="article-facts">
+ <span>Published</span><strong>2027-01-01</strong>
+ <span>Author</span><strong>13MACHINE</strong>
+ <span>Category</span><strong>Technology Insights</strong>
+ </div>
+ </section>
+ </aside>
 
-                        <div class="blog-main-column">
-                            <div class="video-frame blog-video-frame"><iframe src="https://www.youtube.com/embed/eXiB814ihOA" title="Gravure Color Registration Control at High Speed: Marks, Sensors and Closed-Loop Correction" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
-                            <section class="article-section" id="summary"><h2>At a Glance</h2><div class="blog-content"><p>A technical explanation of high-speed gravure color registration control, covering register mark layout, optical sensor scanning, web tension and temperature influences, and closed-loop phase correction on servo-driven presses.</p></div></section>
-                            <section class="article-section" id="technology"><h2>Machine Configuration</h2><ul class="static-detail-list"><li>Register marks and lateral position marks: Small printed reference marks positioned on the web give optical sensors a repeatable reference point to compare against ideal color-to-color spacing.</li><li>High-speed optical register sensors: Photoelectric or camera-based register heads detect passing marks at press speeds and convert timing or position signals into length error measurements.</li><li>Phase shift correction in servo drives: Closed-loop register controllers command small angular phase corrections to individual unit servos to move print position without changing average speed.</li><li>Web tension and thermal compensation: Stable tension between units and controlled dryer heat limit web elongation, which would otherwise pull register marks out of alignment.</li></ul></section>
-                            <section class="article-section" id="challenge"><h2>The Challenge</h2><div class="blog-content"><p>In an 8-color gravure press, the web travels through eight separate print units, inter-unit dryers and dozens of rollers before reaching rewind. Even if every cylinder has the exact same circumference, the film web itself stretches slightly under tension, expands or shrinks with temperature change in dryers, and responds to any slip or tension surge by shifting position. At publisher-stated speeds up to 400 m/min on the source machine, even a tiny phase error repeated every cylinder revolution quickly becomes visible blur in fine text or color-to-color outlines.</p></div></section>
-                            <section class="article-section" id="solution"><h2>Recommended Approach</h2><div class="blog-content"><p>Modern gravure presses maintain color-to-color register through closed-loop automatic register control rather than manual eye-balling of magnifying glass patterns. Optical sensors positioned after print units detect printed register marks on the running web and compare measured spacing against the target repeat distance. When deviation exceeds a narrow deadband, the controller calculates a correction and applies a brief phase advance or retard to the relevant servo-driven cylinder until mark spacing returns to target.</p><p>On shaftless electronic line shaft machines, this correction is executed electronically by servo phase shift, allowing precise small adjustments without changing the physical mechanical ratio of a line shaft. Automatic register systems also handle initial preset at job start by positioning cylinder phase from stored job data or pre-mark sensors so initial register is found quickly.</p></div></section>
-                            <section class="article-section" id="workflow-layout"><h2>Process &amp; Layout</h2><div class="blog-content"><p>Operators mount cylinders corresponding to the color sequence and enter or load job-specific cylinder repeat length and register sensor positions. As the web threads through the press and speed increases to production range, register sensors are positioned over the running register marks either manually on a touch slider or automatically from job coordinates. The auto register system locks onto the signal once marks are clearly detected.</p></div></section>
-                            <section class="article-section" id="results-roi"><h2>Key Takeaways</h2><ul class="static-detail-list"><li>Cleaner multi-color alignment: Closed-loop phase correction keeps color-to-color spacing stable over extended high-speed production runs.</li><li>Faster startup locking: Automatic register preset and correction shorten the time needed to reach sellable print quality after threading.</li><li>Reduced film waste on job starts: Reaching target register in shorter web lengths lowers the volume of startup waste rolls.</li><li>Consistent register data visibility: Per-unit error displays on the HMI let operators spot developing drift before it reaches reject levels.</li></ul></section>
-                            <section class="article-section" id="equipment-list"><h2>Equipment Involved</h2><ul class="static-detail-list"><li>Optical register mark sensors with high-response scanning heads</li><li>Register control unit or PLC module with phase correction algorithms</li><li>Servo drives on gravure cylinders supporting dynamic phase offset commands</li><li>Closed-loop inter-unit web tension control zones and chill rollers</li><li>HMI register interface displaying real-time error per color unit and auto/manual mode</li></ul></section>
-                            <section class="article-section" id="project-overview-opening"><h2>Overview</h2><div class="blog-content"><p>Auto register adjustment and <a class="contextual-internal-link" data-internal-link="blog" href="/blog/electronic-line-shaft-vs-mechanical-shaft-gravure-presses/">electronic line shaft</a> synchronization are both highlighted in the source video of the <a class="contextual-internal-link" data-internal-link="case" href="/case/8-color-gravure-printing-press-400m-min-case-study/">8-color gravure</a> press. The press cover artwork lists a stated registration precision of plus or minus 0.10 mm — a nameplate specification that depends on sensor placement, film behavior and ink drying as much as on controller response.</p>
+ <div class="blog-main-column">
+ <div class="video-frame blog-video-frame"><iframe src="https://www.youtube.com/embed/eXiB814ihOA" title="Gravure Color Registration Control at High Speed: Marks, Sensors and Closed-Loop Correction" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+ <section class="article-section" id="summary"><h2>At a Glance</h2><div class="blog-content"><p>A technical explanation of high-speed gravure color registration control, covering register mark layout, optical sensor scanning, web tension and temperature influences, and closed-loop phase correction on servo-driven presses.</p></div></section>
+ <section class="article-section" id="technology"><h2>Machine Configuration</h2><ul class="static-detail-list"><li>Register marks and lateral position marks: Small printed reference marks positioned on the web give optical sensors a repeatable reference point to compare against ideal color-to-color spacing.</li><li>High-speed optical register sensors: Photoelectric or camera-based register heads detect passing marks at press speeds and convert timing or position signals into length error measurements.</li><li>Phase shift correction in servo drives: Closed-loop register controllers command small angular phase corrections to individual unit servos to move print position without changing average speed.</li><li>Web tension and thermal compensation: Stable tension between units and controlled dryer heat limit web elongation, which would otherwise pull register marks out of alignment.</li></ul></section>
+ <section class="article-section" id="challenge"><h2>The Challenge</h2><div class="blog-content"><p>In an 8-color gravure press, the web travels through eight separate print units, inter-unit dryers and dozens of rollers before reaching rewind. Even if every cylinder has the exact same circumference, the film web itself stretches slightly under tension, expands or shrinks with temperature change in dryers, and responds to any slip or tension surge by shifting position. At publisher-stated speeds up to 400 m/min on the source machine, even a tiny phase error repeated every cylinder revolution quickly becomes visible blur in fine text or color-to-color outlines.</p></div></section>
+ <section class="article-section" id="solution"><h2>Recommended Approach</h2><div class="blog-content"><p>Modern gravure presses maintain color-to-color register through closed-loop automatic register control rather than manual eye-balling of magnifying glass patterns. Optical sensors positioned after print units detect printed register marks on the running web and compare measured spacing against the target repeat distance. When deviation exceeds a narrow deadband, the controller calculates a correction and applies a brief phase advance or retard to the relevant servo-driven cylinder until mark spacing returns to target.</p><p>On shaftless electronic line shaft machines, this correction is executed electronically by servo phase shift, allowing precise small adjustments without changing the physical mechanical ratio of a line shaft. Automatic register systems also handle initial preset at job start by positioning cylinder phase from stored job data or pre-mark sensors so initial register is found quickly.</p></div></section>
+ <section class="article-section" id="workflow-layout"><h2>Process &amp; Layout</h2><div class="blog-content"><p>Operators mount cylinders corresponding to the color sequence and enter or load job-specific cylinder repeat length and register sensor positions. As the web threads through the press and speed increases to production range, register sensors are positioned over the running register marks either manually on a touch slider or automatically from job coordinates. The auto register system locks onto the signal once marks are clearly detected.</p></div></section>
+ <section class="article-section" id="results-roi"><h2>Key Takeaways</h2><ul class="static-detail-list"><li>Cleaner multi-color alignment: Closed-loop phase correction keeps color-to-color spacing stable over extended high-speed production runs.</li><li>Faster startup locking: Automatic register preset and correction shorten the time needed to reach sellable print quality after threading.</li><li>Reduced film waste on job starts: Reaching target register in shorter web lengths lowers the volume of startup waste rolls.</li><li>Consistent register data visibility: Per-unit error displays on the HMI let operators spot developing drift before it reaches reject levels.</li></ul></section>
+ <section class="article-section" id="equipment-list"><h2>Equipment Involved</h2><ul class="static-detail-list"><li>Optical register mark sensors with high-response scanning heads</li><li>Register control unit or PLC module with phase correction algorithms</li><li>Servo drives on gravure cylinders supporting dynamic phase offset commands</li><li>Closed-loop inter-unit web tension control zones and chill rollers</li><li>HMI register interface displaying real-time error per color unit and auto/manual mode</li></ul></section>
+ <section class="article-section" id="project-overview-opening"><h2>Overview</h2><div class="blog-content"><p>Auto register adjustment and <a class="contextual-internal-link" data-internal-link="blog" href="/blog/electronic-line-shaft-vs-mechanical-shaft-gravure-presses/">electronic line shaft</a> synchronization are both highlighted in the source video of the <a class="contextual-internal-link" data-internal-link="case" href="/case/8-color-gravure-printing-press-400m-min-case-study/">8-color gravure</a> press. The press cover artwork lists a stated registration precision of plus or minus 0.10 mm — a nameplate specification that depends on sensor placement, film behavior and ink drying as much as on controller response.</p>
 <p>Color registration refers to the relative alignment of different color layers on the substrate. A registration error of a fraction of a millimeter may be acceptable on coarse solid backgrounds but very noticeable on fine black outlines over light tint colors.</p></div></section>
-                            <section class="article-section" id="key-points"><h2>Key Points</h2><div class="blog-content"><p>Longitudinal (circumferential) register and lateral (sideways) register are controlled differently. Longitudinal errors are corrected by shifting cylinder angular phase; lateral errors caused by web sideways drift are corrected by lateral register mechanisms or web guiding rather than cylinder rotation.</p>
+ <section class="article-section" id="key-points"><h2>Key Points</h2><div class="blog-content"><p>Longitudinal (circumferential) register and lateral (sideways) register are controlled differently. Longitudinal errors are corrected by shifting cylinder angular phase; lateral errors caused by web sideways drift are corrected by lateral register mechanisms or web guiding rather than cylinder rotation.</p>
 <p>Cumulative register error between non-adjacent colors can occur even if each adjacent pair looks acceptable at one moment. Good register software monitors reference alignment to a master reference or target positions so corrections converge cleanly without oscillating between units.</p></div></section>
-                            <section class="article-section" id="implementation-workflow"><h2>How It Works</h2><div class="blog-content"><p>During press commissioning and acceptance testing, run registration stability checks over extended running periods including acceleration, deceleration and roll change splices, not only a short ideal sample. Web splice bumps passing through tension zones are classic moments where register briefly wanders, and buyers should verify how quickly the auto register recovers.</p>
+ <section class="article-section" id="implementation-workflow"><h2>How It Works</h2><div class="blog-content"><p>During press commissioning and acceptance testing, run registration stability checks over extended running periods including acceleration, deceleration and roll change splices, not only a short ideal sample. Web splice bumps passing through tension zones are classic moments where register briefly wanders, and buyers should verify how quickly the auto register recovers.</p>
 <p>Preventive maintenance of register systems focuses on keeping optical sensor lenses clean from ink mist and dust and verifying sensor lighting contrast against different substrate colors. A dirty lens or faded light source reduces signal reliability and causes unnecessary phase corrections.</p></div></section>
-                            <section class="article-section" id="customer-value-results"><h2>Results &amp; Value</h2><div class="blog-content"><p>Consistent color registration protects brand appearance, reduces edge waste on narrow-web finishing after printing and cuts startup rejects before a job reaches full speed. On multi-color packaging with tight graphic alignment, stable register also lowers customer quality claims tied to blurry fine text or barcodes.</p>
+ <section class="article-section" id="customer-value-results"><h2>Results &amp; Value</h2><div class="blog-content"><p>Consistent color registration protects brand appearance, reduces edge waste on narrow-web finishing after printing and cuts startup rejects before a job reaches full speed. On multi-color packaging with tight graphic alignment, stable register also lowers customer quality claims tied to blurry fine text or barcodes.</p>
 <p>When evaluating press register specifications, ask the press supplier to demonstrate register accuracy on your actual substrate film at realistic machine speeds, and confirm what film repeat length and cylinder circumference tolerances their quoted accuracy assumes.</p></div></section>
-                            <section class="article-section" id="conclusion-next-step"><h2>Conclusion</h2><div class="blog-content"><p>Gravure color registration at high speed is maintained by a closed loop of register marks, optical sensors, stable web tension control and rapid cylinder phase correction. <a class="contextual-internal-link" data-internal-link="case" href="/case/printing-warehouse-asrs-retrofit-1280-pallet-positions-case/">Electronic line shaft</a> servo drives make this loop faster and cleaner to control than purely mechanical correction mechanisms.</p>
+ <section class="article-section" id="conclusion-next-step"><h2>Conclusion</h2><div class="blog-content"><p>Gravure color registration at high speed is maintained by a closed loop of register marks, optical sensors, stable web tension control and rapid cylinder phase correction. <a class="contextual-internal-link" data-internal-link="case" href="/case/printing-warehouse-asrs-retrofit-1280-pallet-positions-case/">Electronic line shaft</a> servo drives make this loop faster and cleaner to control than purely mechanical correction mechanisms.</p>
 <p>Contact 13ASRS to discuss <a class="contextual-internal-link" data-internal-link="blog" href="/blog/gravure-vs-flexographic-printing-for-flexible-packaging/">gravure press</a> drive and register control options for your packaging printing projects.</p></div></section>
-                            <section class="article-section" id="related-projects">
-                                <h2>Related Case Studies</h2>
-                                <div class="related-grid"><a class="related-card" href="/case/8-color-gravure-printing-press-400m-min-case-study/"><span class="eyebrow">Recommended</span><h3>8-Color Gravure Printing Press Case: Shaftless Electronic Line Shaft Production at Stated 400 m/min</h3><p>Explore a relevant 13ASRS reference before planning your project.</p></a><a class="related-card" href="/case/printing-warehouse-asrs-retrofit-1280-pallet-positions-case/"><span class="eyebrow">Recommended</span><h3>Printing Warehouse ASRS Retrofit: 1,280 New Pallet Locations in a 55m Building</h3><p>Explore a relevant 13ASRS reference before planning your project.</p></a><a class="related-card" href="/case/15000-sku-bin-robot-warehouse-16-sorting-stations-case/"><span class="eyebrow">Recommended</span><h3>15,000-SKU Automated Warehouse Case: 180+ Bin Robots and 16 Sorting Stations</h3><p>Explore a relevant 13ASRS reference before planning your project.</p></a></div>
-                            </section>
-                            <section class="article-section">
-                                <h2>Related Blog</h2>
-                                <div class="related-grid"><a class="related-card" href="/blog/electronic-line-shaft-vs-mechanical-shaft-gravure-presses/"><span class="eyebrow">Recommended</span><h3>Electronic Line Shaft vs Mechanical Line Shaft Gravure Presses: Setup, Registration and Waste</h3><p>Explore a relevant 13ASRS reference before planning your project.</p></a><a class="related-card" href="/blog/gravure-vs-flexographic-printing-for-flexible-packaging/"><span class="eyebrow">Recommended</span><h3>Gravure vs Flexographic Printing for Flexible Packaging: Cylinder Cost, Run Length and Ink Choice</h3><p>Explore a relevant 13ASRS reference before planning your project.</p></a><a class="related-card" href="/blog/5-common-packaging-problems-pharmaceutical-companies-face-and-how-automation-solves-them/"><span class="eyebrow">Recommended</span><h3>5 Common Packaging Problems Pharmaceutical Companies Face and How Automation Solves Them</h3><p>Explore a relevant 13ASRS reference before planning your project.</p></a></div>
-                            </section>
-                            <div class="blog-cta">
-                                <div>
-                                    <span class="eyebrow">Business Challenge</span>
-                                    <h2>Start with Your Business Challenge</h2>
-                                    <p>Tell us about your warehouse, factory, or production requirements. We'll help you explore practical automation solutions and relevant project references.</p>
-                                </div>
-                                <a class="btn-industrial" href="/contact">Discuss Your Project</a>
-                            </div>
-                        </div>
-                    </div>
-                </article>
-            </div>
-        </section>
-    </main>
+ <section class="article-section" id="related-projects">
+ <h2>Related Case Studies</h2>
+ <div class="related-grid"><a class="related-card" href="/case/8-color-gravure-printing-press-400m-min-case-study/"><span class="eyebrow">Recommended</span><h3>8-Color Gravure Printing Press Case: Shaftless Electronic Line Shaft Production at Stated 400 m/min</h3><p>Explore a relevant 13ASRS reference before planning your project.</p></a><a class="related-card" href="/case/printing-warehouse-asrs-retrofit-1280-pallet-positions-case/"><span class="eyebrow">Recommended</span><h3>Printing Warehouse ASRS Retrofit: 1,280 New Pallet Locations in a 55m Building</h3><p>Explore a relevant 13ASRS reference before planning your project.</p></a><a class="related-card" href="/case/15000-sku-bin-robot-warehouse-16-sorting-stations-case/"><span class="eyebrow">Recommended</span><h3>15,000-SKU Automated Warehouse Case: 180+ Bin Robots and 16 Sorting Stations</h3><p>Explore a relevant 13ASRS reference before planning your project.</p></a></div>
+ </section>
+ <section class="article-section">
+ <h2>Related Blog</h2>
+ <div class="related-grid"><a class="related-card" href="/blog/electronic-line-shaft-vs-mechanical-shaft-gravure-presses/"><span class="eyebrow">Recommended</span><h3>Electronic Line Shaft vs Mechanical Line Shaft Gravure Presses: Setup, Registration and Waste</h3><p>Explore a relevant 13ASRS reference before planning your project.</p></a><a class="related-card" href="/blog/gravure-vs-flexographic-printing-for-flexible-packaging/"><span class="eyebrow">Recommended</span><h3>Gravure vs Flexographic Printing for Flexible Packaging: Cylinder Cost, Run Length and Ink Choice</h3><p>Explore a relevant 13ASRS reference before planning your project.</p></a><a class="related-card" href="/blog/5-common-packaging-problems-pharmaceutical-companies-face-and-how-automation-solves-them/"><span class="eyebrow">Recommended</span><h3>5 Common Packaging Problems Pharmaceutical Companies Face and How Automation Solves Them</h3><p>Explore a relevant 13ASRS reference before planning your project.</p></a></div>
+ </section>
+ <div class="blog-cta">
+ <div>
+ <span class="eyebrow">Business Challenge</span>
+ <h2>Start with Your Business Challenge</h2>
+ <p>Tell us about your warehouse, factory, or production requirements. We'll help you explore practical automation solutions and relevant project references.</p>
+ </div>
+ <a class="btn-industrial" href="/contact">Discuss Your Project</a>
+ </div>
+ </div>
+ </div>
+ </article>
+ </div>
+ </section>
+ </main>
 
-    <footer>
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-logo"><img src="/logo.jpg?v=20260710" alt="13ASRS" onerror="this.replaceWith(document.createTextNode('13ASRS'))"></div>
-                <div class="footer-links">
-                    <a href="/solutions">Solutions</a>
-                    <a href="/case-studies">Case Studies</a>
-                    <a href="/blog">Blog</a>
-                    <a href="/contact">Contact</a>
-                </div>
-            </div>
-            <div class="footer-bottom">
-                <p>Email: pjm@13asrs.com | Website: 13asrs.com</p>
-                <p>&copy; 2026 13ASRS. All rights reserved.</p>
-            </div>
-        </div>
-    </footer>
+ <footer>
+ <div class="container">
+ <div class="footer-content">
+ <div class="footer-grid">
+ <div class="footer-brand">
+ <div class="footer-logo"><img src="/images/logo-13asrs-light.png" alt="13ASRS" width="385" height="160" loading="lazy"></div>
+ <p class="footer-tagline">AS/RS &amp; Industrial Automation Solutions</p>
+ <p class="footer-blurb">Automated warehousing as our core. Industrial solutions beyond. We connect global manufacturers with manufacturing and engineering resources in China.</p>
+ </div>
+ <div class="footer-columns">
+ <div><h3>Solutions</h3><a href="/asrs/">AS/RS &amp; Warehouse Automation</a><a href="/factory-automation/">Factory &amp; Production Automation</a><a href="/laser-processing/">Laser Processing &amp; Metal Fabrication</a><a href="/coating-printing-converting/">Coating, Printing &amp; Converting</a><a href="/packaging-bag-making/">Packaging &amp; Bag Making Equipment</a></div>
+ <div><h3>Industries</h3><a href="/industries#ecommerce">Warehouse &amp; Logistics</a><a href="/industries#manufacturing">Manufacturing</a><a href="/industries#food">Food &amp; Beverage</a><a href="/industries#automotive">Automotive</a><a href="/industries#electronics">Electronics</a><a href="/industries#packaging">Packaging &amp; Flexible Materials</a></div>
+ <div><h3>Resources</h3><a href="/case-studies">Case Studies</a><a href="/blog">Insights</a><a href="/asrs-cost">AS/RS Cost Guide</a><a href="https://www.youtube.com/channel/UCg4UaJdHvit-Ny9QNRPD7Mw" target="_blank" rel="noopener">YouTube</a></div>
+ <div><h3>Company</h3><a href="/about">About</a><a href="/contact">Contact</a><a href="/privacy/">Privacy Policy</a><a href="/terms/">Terms</a></div>
+ </div>
+ </div>
+ </div>
+ <div class="footer-bottom">
+ <p class="footer-contact"><span>Website: 13asrs.com</span></p>
+ <p>&copy; 2027 13ASRS. All rights reserved.</p>
+ </div>
+ </div>
+ </footer>
 
-    <script src="/utils.js" defer></script>
-    <script src="/i18n.js" defer></script>
-    <script src="/site-upgrade.js" defer></script>
-    <script src="/app.js" defer></script>
+ <script src="/utils.js" defer></script>
+ <script src="/i18n.js" defer></script>
+ <script src="/site-upgrade.js" defer></script>
+ <script src="/app.js" defer></script>
 </body>
 </html>

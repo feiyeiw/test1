@@ -59,8 +59,10 @@ const excludeFiles = [
 
 // Directories to exclude
 const excludeDirs = ['.git', 'node_modules', '.claude', 'dist'];
-const preservedStaticDirs = ['blog', 'case', 'cases', 'images', 'videos', 'zh', 'es', 'fr', 'ja', 'ko', 'ar'];
-const preservedRootFiles = new Set(['_headers', '_redirects']);
+const preservedStaticDirs = ['blog', 'case', 'cases', 'images', 'videos', 'zh', 'es', 'fr', 'ja', 'ko', 'ar',
+  // Standalone business and legal pages added in the 2027-01-02 revision.
+  'asrs', 'factory-automation', 'laser-processing', 'coating-printing-converting', 'packaging-bag-making', 'privacy', 'terms'];
+const preservedRootFiles = new Set(['_headers', '_redirects', 'favicon.ico']);
 const CLOUDFLARE_PAGES_MAX_FILE_BYTES = 25 * 1024 * 1024;
 
 function shouldSkipForPagesLimit(filePath) {

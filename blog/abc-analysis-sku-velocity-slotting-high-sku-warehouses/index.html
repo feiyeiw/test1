@@ -1,172 +1,153 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-3XYWJNXE4Z"></script>
-    <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag('js', new Date());
-        gtag('config', 'G-3XYWJNXE4Z');
-    </script>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ABC Analysis and SKU Velocity Slotting Guide | 13ASRS</title>
-    <meta name="description" content="How to calculate SKU velocity for ABC analysis, avoid unit-vs-line confusion, set re-slotting rules and apply ABC in AMR and goods-to-person warehouses.">
-    <meta name="keywords" content="ABC analysis warehouse, SKU velocity slotting, high-SKU warehouse slotting, Pareto pick frequency, dynamic slotting WMS, goods-to-person ABC zoning">
-    <meta property="og:type" content="article">
-    <meta property="og:title" content="ABC Analysis and SKU Velocity Slotting Guide | 13ASRS">
-    <meta property="og:description" content="How to calculate SKU velocity for ABC analysis, avoid unit-vs-line confusion, set re-slotting rules and apply ABC in AMR and goods-to-person warehouses.">
-    <meta property="og:url" content="https://13asrs.com/blog/abc-analysis-sku-velocity-slotting-high-sku-warehouses/">
-    <meta property="og:image" content="https://13asrs.com/images/uploads/blog-abc-velocity-slotting-cover-v2.jpg">
-    <meta property="article:published_time" content="2027-01-01">
-    <meta name="twitter:card" content="summary_large_image">
-    <link rel="canonical" href="https://13asrs.com/blog/abc-analysis-sku-velocity-slotting-high-sku-warehouses/">
-    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","@id":"https://13asrs.com/blog/abc-analysis-sku-velocity-slotting-high-sku-warehouses/#article","headline":"ABC Analysis and SKU Velocity Slotting for High-SKU Warehouses","description":"How to calculate SKU velocity for ABC analysis, avoid unit-vs-line confusion, set re-slotting rules and apply ABC in AMR and goods-to-person warehouses.","mainEntityOfPage":{"@type":"WebPage","@id":"https://13asrs.com/blog/abc-analysis-sku-velocity-slotting-high-sku-warehouses/"},"datePublished":"2027-01-01","dateModified":"2027-01-01","author":{"@type":"Organization","name":"13ASRS"},"publisher":{"@type":"Organization","name":"13ASRS","url":"https://13asrs.com","logo":{"@type":"ImageObject","url":"https://13asrs.com/logo.jpg"}},"articleSection":"Technology Insights","image":"https://13asrs.com/images/uploads/blog-abc-velocity-slotting-cover-v2.jpg","keywords":"ABC analysis warehouse, SKU velocity slotting, high-SKU warehouse slotting, Pareto pick frequency, dynamic slotting WMS, goods-to-person ABC zoning"},{"@type":"BreadcrumbList","@id":"https://13asrs.com/blog/abc-analysis-sku-velocity-slotting-high-sku-warehouses/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://13asrs.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://13asrs.com/blog"},{"@type":"ListItem","position":3,"name":"ABC Analysis and SKU Velocity Slotting for High-SKU Warehouses","item":"https://13asrs.com/blog/abc-analysis-sku-velocity-slotting-high-sku-warehouses/"}]}]}</script>
-    <link rel="stylesheet" href="/style.css">
+ <script async src="https://www.googletagmanager.com/gtag/js?id=G-3XYWJNXE4Z"></script>
+ <script>
+ window.dataLayer = window.dataLayer || [];
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Date());
+ gtag('config', 'G-3XYWJNXE4Z');
+ </script>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>ABC Analysis and SKU Velocity Slotting | 13ASRS</title>
+ <meta name="description" content="ABC analysis groups SKUs by their share of warehouse activity so storage and picking positions can be assigned by demand rather than habit.">
+ <meta name="keywords" content="ABC analysis warehouse, SKU velocity slotting, high-SKU warehouse slotting, Pareto pick frequency, dynamic slotting WMS, goods-to-person ABC zoning">
+ <meta property="og:type" content="article">
+ <meta property="og:title" content="ABC Analysis and SKU Velocity Slotting | 13ASRS">
+ <meta property="og:description" content="ABC analysis groups SKUs by their share of warehouse activity so storage and picking positions can be assigned by demand rather than habit.">
+ <meta property="og:url" content="https://13asrs.com/blog/abc-analysis-sku-velocity-slotting-high-sku-warehouses/">
+ <meta property="og:image" content="https://13asrs.com/images/uploads/blog-abc-velocity-slotting-cover-v2.jpg">
+ <meta property="article:published_time" content="2027-01-01">
+ <meta name="twitter:card" content="summary_large_image">
+ <link rel="canonical" href="https://13asrs.com/blog/abc-analysis-sku-velocity-slotting-high-sku-warehouses/">
+ <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","@id":"https://13asrs.com/blog/abc-analysis-sku-velocity-slotting-high-sku-warehouses/#article","headline":"ABC Analysis and SKU Velocity Slotting for High-SKU Warehouses","description":"How to calculate SKU velocity for ABC analysis, avoid unit-vs-line confusion, set re-slotting rules and apply ABC in AMR and goods-to-person warehouses.","mainEntityOfPage":{"@type":"WebPage","@id":"https://13asrs.com/blog/abc-analysis-sku-velocity-slotting-high-sku-warehouses/"},"datePublished":"2027-01-01","dateModified":"2027-01-01","author":{"@type":"Organization","name":"13ASRS"},"publisher":{"@type":"Organization","name":"13ASRS","url":"https://13asrs.com","logo":{"@type":"ImageObject","url":"https://13asrs.com/images/logo-13asrs.png"}},"articleSection":"Technology Insights","image":"https://13asrs.com/images/uploads/blog-abc-velocity-slotting-cover-v2.jpg","keywords":"ABC analysis warehouse, SKU velocity slotting, high-SKU warehouse slotting, Pareto pick frequency, dynamic slotting WMS, goods-to-person ABC zoning"},{"@type":"BreadcrumbList","@id":"https://13asrs.com/blog/abc-analysis-sku-velocity-slotting-high-sku-warehouses/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://13asrs.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://13asrs.com/blog"},{"@type":"ListItem","position":3,"name":"ABC Analysis and SKU Velocity Slotting for High-SKU Warehouses","item":"https://13asrs.com/blog/abc-analysis-sku-velocity-slotting-high-sku-warehouses/"}]}]}</script>
+ <link rel="stylesheet" href="/style.css">
 </head>
 <body class="static-post-page static-blog-page">
-    <header>
-        <div class="header-main">
-            <div class="container">
-                <div class="logo-brand">
-                    <div class="logo"><a href="/"><img src="/logo.jpg?v=20260710" alt="13ASRS" onerror="this.replaceWith(document.createTextNode('13ASRS'))"></a></div>
-                    <span class="logo-slogan">
-                        <span class="slogan-line1">Industrial Automation Solutions</span>
-                        <span class="slogan-line2">Smart warehouse and factory integration</span>
-                    </span>
-                </div>
-                <div class="header-actions">
-                    <div class="language-selector">
-                        <select id="lang-select" onchange="switchLanguage(this.value)">
-                            <option value="en">English</option>
-                            <option value="zh">Chinese</option>
-                            <option value="es">Spanish</option>
-                            <option value="fr">French</option>
-                            <option value="ja">Japanese</option>
-                            <option value="ko">Korean</option>
-                            <option value="ar">Arabic</option>
-                        </select>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <nav>
-            <div class="container">
-                <ul>
-                    <li><a href="/">Home</a></li>
-                    <li><a href="/solutions">Solutions</a></li>
-                    <li><a href="/industries">Industries</a></li>
-                    <li><a href="/case-studies">Case Studies</a></li>
-                    <li><a href="/blog">Blog</a></li>
-                    <li><a href="/about">About</a></li>
-                    <li><a href="/contact">Contact</a></li>
-                </ul>
-            </div>
-        </nav>
-    </header>
+ <header>
+ <div class="header-main">
+ <div class="container">
+ <div class="logo-brand">
+ <div class="logo"><a href="/" aria-label="13ASRS home"><img src="/images/logo-13asrs-light.png" alt="13ASRS" width="385" height="160"></a></div>
+ <span class="logo-slogan"><span class="slogan-line1">AS/RS &amp; Industrial Automation Solutions</span><span class="slogan-line2">Automated warehousing as our core</span></span>
+ </div>
+ <div class="header-actions"><a class="header-cta" href="/contact">Discuss Your Project</a>
+ <div class="language-selector"><select id="lang-select" onchange="switchLanguage(this.value)"><option value="en">English</option><option value="zh">Chinese</option><option value="es">Spanish</option><option value="fr">French</option><option value="ja">Japanese</option><option value="ko">Korean</option><option value="ar">Arabic</option></select></div>
+ </div>
+ </div>
+ </div>
+ <nav><div class="container"><ul><li><a href="/">Home</a></li><li class="nav-has-dropdown"><a href="/solutions">Solutions<svg class="nav-caret" width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2.5 4.5L6 8l3.5-3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a><ul class="nav-dropdown"><li><a href="/asrs/">AS/RS &amp; Warehouse Automation</a></li><li><a href="/factory-automation/">Factory &amp; Production Automation</a></li><li><a href="/laser-processing/">Laser Processing &amp; Metal Fabrication</a></li><li><a href="/coating-printing-converting/">Coating, Printing &amp; Converting</a></li><li><a href="/packaging-bag-making/">Packaging &amp; Bag Making Equipment</a></li><li><a href="/asrs-cost">AS/RS Cost &amp; Investment Guide</a></li><li class="nav-dropdown-all"><a href="/solutions">All solutions overview</a></li></ul></li><li><a href="/industries">Industries</a></li><li><a href="/case-studies">Case Studies</a></li><li><a href="/blog">Insights</a></li><li><a href="/about">About</a></li><li><a href="/contact">Contact</a></li></ul></div></nav>
+ </header>
 
-    <main>
-        <section class="blog-detail-upgrade">
-            <div class="container">
-                <article class="blog-shell">
-                    <div class="blog-hero-card">
-                        <div class="blog-hero-copy">
-                            <a href="/blog" class="back-link">Back to Blog</a>
-                            <div class="blog-meta-row">
-                                <span>2027-01-01</span>
-                                <span>Technology Insights</span>
-                                <span>13ASRS</span>
-                            </div>
-                            <h1 class="blog-title">ABC Analysis and SKU Velocity Slotting for High-SKU Warehouses</h1>
-                            <div class="project-fact-chips"><span><strong>Industry</strong>All Industries</span><span><strong>Function</strong>Warehouse Automation</span><span><strong>Application</strong>Warehouse &amp; Storage</span></div>
-                        </div>
-                        
-                        <figure class="blog-cover-frame">
-                            <img class="blog-cover" src="../../images/uploads/blog-abc-velocity-slotting-cover-v2.jpg" alt="ABC Analysis and SKU Velocity Slotting for High-SKU Warehouses">
-                        </figure>
-                    </div>
+ <main>
+ <section class="blog-detail-upgrade">
+ <div class="container">
+ <article class="blog-shell">
+ <div class="blog-hero-card">
+ <div class="blog-hero-copy">
+ <a href="/blog" class="back-link">Back to Blog</a>
+ <div class="blog-meta-row">
+ <span>2027-01-01</span>
+ <span>Technology Insights</span>
+ <span>13ASRS</span>
+ </div>
+ <h1 class="blog-title">ABC Analysis and SKU Velocity Slotting for High-SKU Warehouses</h1>
+ <div class="project-fact-chips"><span><strong>Industry</strong>All Industries</span><span><strong>Function</strong>Warehouse Automation</span><span><strong>Application</strong>Warehouse &amp; Storage</span></div>
+ </div>
+ 
+ <figure class="blog-cover-frame">
+ <img class="blog-cover" src="../../images/uploads/blog-abc-velocity-slotting-cover-v2.jpg" alt="ABC Analysis and SKU Velocity Slotting for High-SKU Warehouses">
+ </figure>
+ </div>
 
-                    <div class="blog-article-layout">
-                        <aside class="blog-sidebar">
-                            <section class="article-side-panel">
-                                <h2>Table of Contents</h2>
-                                <nav class="toc-list"><a href="#summary">At a Glance</a><a href="#technology">System Architecture</a><a href="#challenge">The Challenge</a><a href="#solution">Recommended Approach</a><a href="#workflow-layout">Process &amp; Layout</a><a href="#results-roi">Key Takeaways</a><a href="#equipment-list">Equipment Involved</a><a href="#why-order-lines-and-units-tell-different-stories">Why Order Lines and Units Tell Different Stories</a><a href="#applying-abc-logic-in-robot-driven-warehouses">Applying ABC Logic in Robot-Driven Warehouses</a><a href="#controlling-re-slotting-churn-and-seasonality">Controlling Re-Slotting Churn and Seasonality</a><a href="#measuring-slotting-success-beyond-labels">Measuring Slotting Success Beyond Labels</a><a href="#frequently-asked-questions">Frequently Asked Questions</a><a href="#conclusion-next-step">Conclusion</a></nav>
-                            </section>
-                            <section class="article-side-panel">
-                                <h2>Article Info</h2>
-                                <div class="article-facts">
-                                    <span>Published</span><strong>2027-01-01</strong>
-                                    <span>Author</span><strong>13ASRS</strong>
-                                    <span>Category</span><strong>Technology Insights</strong>
-                                </div>
-                            </section>
-                        </aside>
+ <div class="blog-article-layout">
+ <aside class="blog-sidebar">
+ <section class="article-side-panel">
+ <h2>Table of Contents</h2>
+ <nav class="toc-list"><a href="#summary">At a Glance</a><a href="#technology">System Architecture</a><a href="#challenge">The Challenge</a><a href="#solution">Recommended Approach</a><a href="#workflow-layout">Process &amp; Layout</a><a href="#results-roi">Key Takeaways</a><a href="#equipment-list">Equipment Involved</a><a href="#why-order-lines-and-units-tell-different-stories">Why Order Lines and Units Tell Different Stories</a><a href="#applying-abc-logic-in-robot-driven-warehouses">Applying ABC Logic in Robot-Driven Warehouses</a><a href="#controlling-re-slotting-churn-and-seasonality">Controlling Re-Slotting Churn and Seasonality</a><a href="#measuring-slotting-success-beyond-labels">Measuring Slotting Success Beyond Labels</a><a href="#frequently-asked-questions">Frequently Asked Questions</a><a href="#conclusion-next-step">Conclusion</a></nav>
+ </section>
+ <section class="article-side-panel">
+ <h2>Article Info</h2>
+ <div class="article-facts">
+ <span>Published</span><strong>2027-01-01</strong>
+ <span>Author</span><strong>13ASRS</strong>
+ <span>Category</span><strong>Technology Insights</strong>
+ </div>
+ </section>
+ </aside>
 
-                        <div class="blog-main-column">
-                            <div class="video-frame blog-video-frame"><iframe src="https://www.youtube.com/embed/S_igjH22Yd0" title="ABC Analysis and SKU Velocity Slotting for High-SKU Warehouses" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
-                            <section class="article-section" id="summary"><h2>At a Glance</h2><div class="blog-content"><p>ABC analysis groups SKUs by their share of warehouse activity so storage and picking positions can be assigned by demand rather than habit. This guide explains how to calculate item velocity from order data, when unit volume and order-line counts disagree, how to set re-slotting rules without creating constant churn, and how ABC logic changes in AMR, CTU and automated storage environments.</p><p>Methodology note: classification percentages and worked SKU numbers below are illustrative planning examples, not universal standards or performance guarantees from a specific warehouse.</p></div></section>
-                            <section class="article-section" id="technology"><h2>System Architecture</h2><ul class="static-detail-list"><li>Order-line velocity score: Number of distinct order lines containing a SKU per chosen time window, usually the cleanest measure of how many pick visits or robot trips an item causes.</li><li>Unit and cube velocity: Pieces shipped per period and volumetric handling volume, used to check tote capacity, carton size and replenishment load alongside visit frequency.</li><li>Cumulative activity curve: Ranked SKU table showing each item percentage of total activity and the running cumulative percentage, which reveals how steep or flat the Pareto curve really is.</li><li>Re-slotting hysteresis rule: Minimum class duration and minimum rank difference thresholds that prevent constant physical movement of bins between zones due to minor daily demand noise.</li><li>Goods-to-person dynamic slotting: In robot-driven bin stores, WMS can prioritize which rack locations feed workstations and replicate fast bins into multiple locations, reducing dependence on fixed shelf addresses. Our <a class="contextual-internal-link" data-internal-link="blog" href="/blog/amr-fleet-management-system-how-108-robots-are-coordinated-in-real-time/">AMR fleet management guide</a> explains how task queues respond to demand.</li><li>Seasonal override profiles: Temporary A/B class overrides for promotional or seasonal peaks such as back-to-school stationery demand, with automatic expiry dates so seasonal classes do not stay hot forever.</li></ul></section>
-                            <section class="article-section" id="challenge"><h2>The Challenge</h2><div class="blog-content"><p>In a warehouse with 2,000 SKUs, treating every item as equally important is an expensive mistake. If 250 items generate most of the daily order lines, placing all 2,000 items alphabetically or by SKU code pushes a large share of picks far away from packing benches and sorter induction points. Operators walk further, mobile robots make longer trips, and replenishment fights with picking in the same congested aisles.</p><p>Stationery and office supplies illustrate the trap clearly. Writing instruments can move in huge unit quantities packed in master cartons, while art sets or specialty refills move as single pieces on occasional orders. A velocity model based only on units shipped per month ranks a full-case pen item as an A item, even if it is picked only twice a week from pallet storage. Meanwhile a small refill moving on 300 different order lines per day needs fast piece-pick access.</p><p>Many teams also perform ABC once during go-live and never update it. Catalogs change, promotional campaigns rotate best-sellers, and seasonal products jump from C class to A class for six weeks and back again. Static classification quickly becomes an accurate description of last year rather than this month. Pairing velocity slotting with sound WMS putaway rules keeps those classifications executable on the warehouse floor.</p></div></section>
-                            <section class="article-section" id="solution"><h2>Recommended Approach</h2><div class="blog-content"><p>ABC analysis converts order history into a ranked workload curve. Start by choosing one activity metric and stating it explicitly. The three common metrics are order lines per SKU (how often pickers or robots must visit the item), units or pieces picked (how much material moves) and storage or handling cube (how much physical volume or mass travels). In piece-picking operations order lines per SKU is usually the primary slotting metric, while units or cube informs bin capacity and replenishment frequency.</p><p>Once each SKU has an activity score, rank SKUs from highest to lowest and compute cumulative share of total activity. An illustrative convention groups the top SKUs accounting for roughly 70 to 80 percent of activity as A items, the next block up to around 90 to 95 percent as B items, and the remaining long tail as C items. Those cutoffs are working conventions to be tuned to your curve, not rules fixed by the letters A, B and C.</p><p>Slotting then translates ABC classes into physical zones. A items earn the shortest travel paths, the most accessible rack levels or the highest service priority in goods-to-person queues. C items can sit higher, deeper or in less frequent service zones without hurting daily fulfillment speed. For cross-docking or replenishment placement at inbound, the physical putaway engine applies storage rules and location constraints; see our guide to <a class="contextual-internal-link" data-internal-link="blog" href="/blog/wms-putaway-dynamic-storage-location-assignment-strategies/">WMS putaway and dynamic storage location assignment</a> for that execution layer.</p></div></section>
-                            <section class="article-section" id="workflow-layout"><h2>Process &amp; Layout</h2><div class="blog-content"><p>A practical velocity slotting cycle follows six steps from clean data to controlled re-slotting on the floor.</p><p>First, extract clean order-line and inventory data over a representative period. <a class="contextual-internal-link" data-internal-link="site" href="/contact">Exclude one-off bulk project shipments</a> that distort normal picking velocity, and separate full-pallet outbound from piece-pick demand because a SKU can belong to A class in full-pallet flow and C class in piece picking.</p><p>Second, compute frequency and cumulative share per SKU. Keep units, order lines and cube in separate columns so decisions are transparent. Review multi-SKU orders as well: items that frequently appear on the same order line or shipping carton can benefit from proximity in batch or cluster picking.</p><p>Third, map classes to physical or logical zones. In fixed picking shelves A items sit in golden-zone ergonomic positions and near packing or sortation induction. In goods-to-person bin warehouses with mobile robots, ABC classes can map to dedicated hot zones, higher bin access priority or multi-bin replication for top sellers. The miniload and CTU systems shown in our <a class="contextual-internal-link" data-internal-link="case" href="/case/miniload-asrs-bin-warehouse-how-automated-tote-logistics-works/">miniload ASRS case</a> and CTU goods-to-person case illustrate how automated storage assigns bin access to a buffer-to-station flow.</p><p>Fourth, define replenishment rules per class. A items typically use smaller, more frequent replenishment or parallel bin stock to avoid starvation, while C items use deeper reserve storage and less frequent replenishment trips.</p><p>Fifth, schedule re-slotting at a controlled cadence and add a hysteresis rule so an SKU does not cross class boundaries and trigger physical moves every time daily volume fluctuates by ten percent. Sixth, measure actual travel distance per line, stockout minutes and replenishment count before and after a pilot zone change.</p></div></section>
-                            <section class="article-section" id="results-roi"><h2>Key Takeaways</h2><ul class="static-detail-list"><li>Illustrative Pareto example (assumed data): Suppose a catalog has 3,000 active SKUs generating 100,000 order lines per month. If 300 SKUs account for 74,000 lines, those 300 items (10 percent of SKUs) carry 74 percent of pick visits and are natural candidates for A-class service zones.</li><li>Illustrative travel reduction mechanism: Moving 200 high-frequency lines from far rack rows to near packing zones shortens average robot or picker travel per line. Exact percentage savings must come from your own layout distances, never assumed as a fixed industry benchmark.</li><li>Clear separation of inbound putaway and velocity slotting: ABC analysis sets class priorities from demand history; WMS putaway applies real-time placement rules during receiving. Keeping those two layers distinct avoids confused software requirements.</li><li>Cost visibility before moves: Re-slotting consumes labor, robot trips or crane cycles. Counting the physical move cost prevents frequent re-classification from erasing the travel savings it was meant to create.</li><li>Useful comparison benchmarks: For broader ASRS investment and layout planning references, see our <a class="contextual-internal-link" data-internal-link="blog" href="/blog/how-much-does-a-complete-asrs-warehouse-system-cost/">complete ASRS system cost guide</a> and ASRS warehouse design guide.</li></ul></section>
-                            <section class="article-section" id="equipment-list"><h2>Equipment Involved</h2><ul class="static-detail-list"><li>Order management or WMS historical line-level order extract with timestamps and SKU codes.</li><li>SKU master table including pick unit, case pack quantity, carton dimensions, weight and storage zone compatibility.</li><li>Slotting analysis spreadsheet or WMS slotting module capable of cumulative share ranking and zone assignment.</li><li>Physical or logical zone map covering golden-zone pick faces, reserve storage and replenishment staging.</li><li>In AMR or bin-robot systems: <a class="contextual-internal-link" data-internal-link="case" href="/case/mobile-shelf-amr-goods-to-person-picking-case-study/">fleet scheduling and WMS interfaces</a> supporting zone priorities and multi-bin replication.</li><li>Before-and-after KPI reporting for lines per picker or station hour, average travel per line and replenishment trips.</li></ul></section>
-                            <section class="article-section" id="why-order-lines-and-units-tell-different-stories"><h2>Why Order Lines and Units Tell Different Stories</h2><div class="blog-content"><p>One of the most common slotting errors is ranking SKUs only by units sold. <a class="contextual-internal-link" data-internal-link="case" href="/case/stationery-factory-smart-warehouse-upgrade-amr-robot-sorting/">Consider an illustrative stationery warehouse</a> where SKU P100 is a black gel pen packed 144 pieces per inner box and ships in 12-unit cartons. Over a month it moves 14,400 pens on 120 order lines. SKU N200 is a geometry notebook set moving 9,000 pieces on 3,000 order lines. By units, P100 is larger; by visit frequency, N200 causes 25 times as many pick stops.</p>
+ <div class="blog-main-column">
+ <div class="video-frame blog-video-frame"><iframe src="https://www.youtube.com/embed/S_igjH22Yd0" title="ABC Analysis and SKU Velocity Slotting for High-SKU Warehouses" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+ <section class="article-section" id="summary"><h2>At a Glance</h2><div class="blog-content"><p>ABC analysis groups SKUs by their share of warehouse activity so storage and picking positions can be assigned by demand rather than habit. This guide explains how to calculate item velocity from order data, when unit volume and order-line counts disagree, how to set re-slotting rules without creating constant churn, and how ABC logic changes in AMR, CTU and automated storage environments.</p><p>Methodology note: classification percentages and worked SKU numbers below are illustrative planning examples, not universal standards or performance guarantees from a specific warehouse.</p></div></section>
+ <section class="article-section" id="technology"><h2>System Architecture</h2><ul class="static-detail-list"><li>Order-line velocity score: Number of distinct order lines containing a SKU per chosen time window, usually the cleanest measure of how many pick visits or robot trips an item causes.</li><li>Unit and cube velocity: Pieces shipped per period and volumetric handling volume, used to check tote capacity, carton size and replenishment load alongside visit frequency.</li><li>Cumulative activity curve: Ranked SKU table showing each item percentage of total activity and the running cumulative percentage, which reveals how steep or flat the Pareto curve really is.</li><li>Re-slotting hysteresis rule: Minimum class duration and minimum rank difference thresholds that prevent constant physical movement of bins between zones due to minor daily demand noise.</li><li>Goods-to-person dynamic slotting: In robot-driven bin stores, WMS can prioritize which rack locations feed workstations and replicate fast bins into multiple locations, reducing dependence on fixed shelf addresses. Our <a class="contextual-internal-link" data-internal-link="blog" href="/blog/amr-fleet-management-system-how-108-robots-are-coordinated-in-real-time/">AMR fleet management guide</a> explains how task queues respond to demand.</li><li>Seasonal override profiles: Temporary A/B class overrides for promotional or seasonal peaks such as back-to-school stationery demand, with automatic expiry dates so seasonal classes do not stay hot forever.</li></ul></section>
+ <section class="article-section" id="challenge"><h2>The Challenge</h2><div class="blog-content"><p>In a warehouse with 2,000 SKUs, treating every item as equally important is an expensive mistake. If 250 items generate most of the daily order lines, placing all 2,000 items alphabetically or by SKU code pushes a large share of picks far away from packing benches and sorter induction points. Operators walk further, mobile robots make longer trips, and replenishment fights with picking in the same congested aisles.</p><p>Stationery and office supplies illustrate the trap clearly. Writing instruments can move in huge unit quantities packed in master cartons, while art sets or specialty refills move as single pieces on occasional orders. A velocity model based only on units shipped per month ranks a full-case pen item as an A item, even if it is picked only twice a week from pallet storage. Meanwhile a small refill moving on 300 different order lines per day needs fast piece-pick access.</p><p>Many teams also perform ABC once during go-live and never update it. Catalogs change, promotional campaigns rotate best-sellers, and seasonal products jump from C class to A class for six weeks and back again. Static classification quickly becomes an accurate description of last year rather than this month. Pairing velocity slotting with sound WMS putaway rules keeps those classifications executable on the warehouse floor.</p></div></section>
+ <section class="article-section" id="solution"><h2>Recommended Approach</h2><div class="blog-content"><p>ABC analysis converts order history into a ranked workload curve. Start by choosing one activity metric and stating it explicitly. The three common metrics are order lines per SKU (how often pickers or robots must visit the item), units or pieces picked (how much material moves) and storage or handling cube (how much physical volume or mass travels). In piece-picking operations order lines per SKU is usually the primary slotting metric, while units or cube informs bin capacity and replenishment frequency.</p><p>Once each SKU has an activity score, rank SKUs from highest to lowest and compute cumulative share of total activity. An illustrative convention groups the top SKUs accounting for roughly 70 to 80 percent of activity as A items, the next block up to around 90 to 95 percent as B items, and the remaining long tail as C items. Those cutoffs are working conventions to be tuned to your curve, not rules fixed by the letters A, B and C.</p><p>Slotting then translates ABC classes into physical zones. A items earn the shortest travel paths, the most accessible rack levels or the highest service priority in goods-to-person queues. C items can sit higher, deeper or in less frequent service zones without hurting daily fulfillment speed. For cross-docking or replenishment placement at inbound, the physical putaway engine applies storage rules and location constraints; see our guide to <a class="contextual-internal-link" data-internal-link="blog" href="/blog/wms-putaway-dynamic-storage-location-assignment-strategies/">WMS putaway and dynamic storage location assignment</a> for that execution layer.</p></div></section>
+ <section class="article-section" id="workflow-layout"><h2>Process &amp; Layout</h2><div class="blog-content"><p>A practical velocity slotting cycle follows six steps from clean data to controlled re-slotting on the floor.</p><p>First, extract clean order-line and inventory data over a representative period. <a class="contextual-internal-link" data-internal-link="site" href="/contact">Exclude one-off bulk project shipments</a> that distort normal picking velocity, and separate full-pallet outbound from piece-pick demand because a SKU can belong to A class in full-pallet flow and C class in piece picking.</p><p>Second, compute frequency and cumulative share per SKU. Keep units, order lines and cube in separate columns so decisions are transparent. Review multi-SKU orders as well: items that frequently appear on the same order line or shipping carton can benefit from proximity in batch or cluster picking.</p><p>Third, map classes to physical or logical zones. In fixed picking shelves A items sit in golden-zone ergonomic positions and near packing or sortation induction. In goods-to-person bin warehouses with mobile robots, ABC classes can map to dedicated hot zones, higher bin access priority or multi-bin replication for top sellers. The miniload and CTU systems shown in our <a class="contextual-internal-link" data-internal-link="case" href="/case/miniload-asrs-bin-warehouse-how-automated-tote-logistics-works/">miniload ASRS case</a> and CTU goods-to-person case illustrate how automated storage assigns bin access to a buffer-to-station flow.</p><p>Fourth, define replenishment rules per class. A items typically use smaller, more frequent replenishment or parallel bin stock to avoid starvation, while C items use deeper reserve storage and less frequent replenishment trips.</p><p>Fifth, schedule re-slotting at a controlled cadence and add a hysteresis rule so an SKU does not cross class boundaries and trigger physical moves every time daily volume fluctuates by ten percent. Sixth, measure actual travel distance per line, stockout minutes and replenishment count before and after a pilot zone change.</p></div></section>
+ <section class="article-section" id="results-roi"><h2>Key Takeaways</h2><ul class="static-detail-list"><li>Illustrative Pareto example (assumed data): Suppose a catalog has 3,000 active SKUs generating 100,000 order lines per month. If 300 SKUs account for 74,000 lines, those 300 items (10 percent of SKUs) carry 74 percent of pick visits and are natural candidates for A-class service zones.</li><li>Illustrative travel reduction mechanism: Moving 200 high-frequency lines from far rack rows to near packing zones shortens average robot or picker travel per line. Exact percentage savings must come from your own layout distances, never assumed as a fixed industry benchmark.</li><li>Clear separation of inbound putaway and velocity slotting: ABC analysis sets class priorities from demand history; WMS putaway applies real-time placement rules during receiving. Keeping those two layers distinct avoids confused software requirements.</li><li>Cost visibility before moves: Re-slotting consumes labor, robot trips or crane cycles. Counting the physical move cost prevents frequent re-classification from erasing the travel savings it was meant to create.</li><li>Useful comparison benchmarks: For broader ASRS investment and layout planning references, see our <a class="contextual-internal-link" data-internal-link="blog" href="/blog/how-much-does-a-complete-asrs-warehouse-system-cost/">complete ASRS system cost guide</a> and ASRS warehouse design guide.</li></ul></section>
+ <section class="article-section" id="equipment-list"><h2>Equipment Involved</h2><ul class="static-detail-list"><li>Order management or WMS historical line-level order extract with timestamps and SKU codes.</li><li>SKU master table including pick unit, case pack quantity, carton dimensions, weight and storage zone compatibility.</li><li>Slotting analysis spreadsheet or WMS slotting module capable of cumulative share ranking and zone assignment.</li><li>Physical or logical zone map covering golden-zone pick faces, reserve storage and replenishment staging.</li><li>In AMR or bin-robot systems: <a class="contextual-internal-link" data-internal-link="case" href="/case/mobile-shelf-amr-goods-to-person-picking-case-study/">fleet scheduling and WMS interfaces</a> supporting zone priorities and multi-bin replication.</li><li>Before-and-after KPI reporting for lines per picker or station hour, average travel per line and replenishment trips.</li></ul></section>
+ <section class="article-section" id="why-order-lines-and-units-tell-different-stories"><h2>Why Order Lines and Units Tell Different Stories</h2><div class="blog-content"><p>One of the most common slotting errors is ranking SKUs only by units sold. <a class="contextual-internal-link" data-internal-link="case" href="/case/stationery-factory-smart-warehouse-upgrade-amr-robot-sorting/">Consider an illustrative stationery warehouse</a> where SKU P100 is a black gel pen packed 144 pieces per inner box and ships in 12-unit cartons. Over a month it moves 14,400 pens on 120 order lines. SKU N200 is a geometry notebook set moving 9,000 pieces on 3,000 order lines. By units, P100 is larger; by visit frequency, N200 causes 25 times as many pick stops.</p>
 <p>For <a class="contextual-internal-link" data-internal-link="case" href="/case/goods-to-person-ctu-warehouse-replace-manual-picking-completely/">goods-to-person and piece-picking workflows</a>, each visit consumes a bin trip, a carrier move or a worker walk. Ranking by order lines catches N200 immediately, while cube and unit data make sure P100 has a carton-sized slot that will not overflow every two hours. Our stationery factory smart warehouse case shows how multi-SKU catalogs create this exact tension between variety and order frequency.</p></div></section>
-                            <section class="article-section" id="applying-abc-logic-in-robot-driven-warehouses"><h2>Applying ABC Logic in Robot-Driven Warehouses</h2><div class="blog-content"><p>In a conventional shelf warehouse, slotting means moving physical cartons to a specific shelf address. In robot-delivered bin systems, the meaning of location changes. Fast-moving bins may be stored in outer rack positions closest to workstations, replicated into two or more bins so two robots can fetch the same SKU concurrently, or placed in dedicated staging buffers during peak waves.</p>
+ <section class="article-section" id="applying-abc-logic-in-robot-driven-warehouses"><h2>Applying ABC Logic in Robot-Driven Warehouses</h2><div class="blog-content"><p>In a conventional shelf warehouse, slotting means moving physical cartons to a specific shelf address. In robot-delivered bin systems, the meaning of location changes. Fast-moving bins may be stored in outer rack positions closest to workstations, replicated into two or more bins so two robots can fetch the same SKU concurrently, or placed in dedicated staging buffers during peak waves.</p>
 <p>Even then, ABC discipline remains valuable because robots have finite aisle access and stations have finite cycle capacity. Replicating 2,000 slow SKUs across extra bins wastes storage locations and clutters the fleet with extra replenishment moves. Our <a class="contextual-internal-link" data-internal-link="blog" href="/blog/bin-pool-sizing-real-time-wms-bin-tracking-warehouse/">bin pool sizing and WMS tracking guide</a> explains how shared and dedicated bins interact with high-SKU catalogs. The AMR goods-to-person case study provides another concrete view of floor robots serving picking stations.</p></div></section>
-                            <section class="article-section" id="controlling-re-slotting-churn-and-seasonality"><h2>Controlling Re-Slotting Churn and Seasonality</h2><div class="blog-content"><p>Re-slotting is not free. Every bin moved from a C rack zone to an A rack zone consumes a putaway move, a retrieval move, rack slot reservation time and a window in which inventory must be accurately tracked. If the system re-slots daily based on yesterday's orders, a one-day social media mention can trigger hundreds of pointless internal transfers.</p>
+ <section class="article-section" id="controlling-re-slotting-churn-and-seasonality"><h2>Controlling Re-Slotting Churn and Seasonality</h2><div class="blog-content"><p>Re-slotting is not free. Every bin moved from a C rack zone to an A rack zone consumes a putaway move, a retrieval move, rack slot reservation time and a window in which inventory must be accurately tracked. If the system re-slots daily based on yesterday's orders, a one-day social media mention can trigger hundreds of pointless internal transfers.</p>
 <p>A more disciplined approach reviews fast-moving candidate lists weekly for piece-pick zones, uses a minimum <a class="contextual-internal-link" data-internal-link="blog" href="/blog/bag-making-heat-sealing-window-temperature-pressure-dwell/">dwell time</a> of several weeks before demoting an A SKU unless stock is discontinued, and runs separate seasonal class profiles for known peaks. In back-to-school stationery or holiday gift sets, seasonal override tables let managers raise expected seasonal movers two weeks before the order surge and let classes relax back after the peak passes.</p></div></section>
-                            <section class="article-section" id="measuring-slotting-success-beyond-labels"><h2>Measuring Slotting Success Beyond Labels</h2><div class="blog-content"><p>Do not judge slotting by whether the A items look neatly arranged together. Judge it by measurable operating metrics: average pick visits completed per station hour, mean robot or worker travel distance per line, number of emergency replenishments per shift, and percentage of A-class demand that was immediately available at a pick face without waiting.</p>
+ <section class="article-section" id="measuring-slotting-success-beyond-labels"><h2>Measuring Slotting Success Beyond Labels</h2><div class="blog-content"><p>Do not judge slotting by whether the A items look neatly arranged together. Judge it by measurable operating metrics: average pick visits completed per station hour, mean robot or worker travel distance per line, number of emergency replenishments per shift, and percentage of A-class demand that was immediately available at a pick face without waiting.</p>
 <p>Run an A/B pilot on a limited family of SKUs before re-slotting an entire warehouse. Comparing two comparable rack blocks over four to six weeks removes guesswork about whether layout changes or demand growth caused the improvement. For broader design methodology, review our <a class="contextual-internal-link" data-internal-link="blog" href="/blog/asrs-warehouse-design-guide-2026-how-ai-scheduling-systems-improve-1-000-operations-per-hour-efficiency/">ASRS warehouse design guide</a> and how to design a complete warehouse workflow.</p></div></section>
-                            <section class="article-section" id="frequently-asked-questions"><h2>Frequently Asked Questions</h2><div class="blog-content"><p><strong>How many ABC classes should a warehouse use?</strong> Three classes are a clear starting point because most teams can execute three zone rules consistently. Adding D or E classes makes sense only if your team can also define and enforce distinct storage or replenishment rules for them.</p>
+ <section class="article-section" id="frequently-asked-questions"><h2>Frequently Asked Questions</h2><div class="blog-content"><p><strong>How many ABC classes should a warehouse use?</strong> Three classes are a clear starting point because most teams can execute three zone rules consistently. Adding D or E classes makes sense only if your team can also define and enforce distinct storage or replenishment rules for them.</p>
 <p><strong>Is ABC analysis only for piece picking?</strong> No. Full-pallet warehouses can run ABC by pallet moves or outbound lines to decide which pallets belong near dock doors or in single-deep versus deep-lane positions. Just keep full-pallet and piece-pick velocity rankings separate.</p>
 <p><strong>Does WMS putaway replace ABC analysis?</strong> No. Putaway logic places incoming pallets or bins into valid locations right now using rules and priorities. ABC analysis supplies demand-based priorities and class structures that putaway rules can reference. Read our WMS putaway strategy guide for the inbound execution detail.</p></div></section>
-                            <section class="article-section" id="conclusion-next-step"><h2>Conclusion</h2><div class="blog-content"><p>Effective velocity slotting starts with clean line-level demand data, separates frequency from unit volume, maps classes to real travel and service advantages, and controls re-slotting churn. If you are planning a high-SKU warehouse with mobile <a class="contextual-internal-link" data-internal-link="blog" href="/blog/how-to-design-a-complete-asrs-warehouse-workflow-with-amr-rgv-stacker-cranes/">robots, shuttles or stacker cranes</a>, contact 13ASRS to align slotting rules with storage and station design.</p></div></section>
-                            <section class="article-section" id="related-projects">
-                                <h2>Related Case Studies</h2>
-                                <div class="related-grid"><a class="related-card" href="/case/mobile-shelf-amr-goods-to-person-picking-case-study/"><span class="eyebrow">Recommended</span><h3>AMR Goods-to-Person Picking Case: Mobile Robots and WMS Scheduling</h3><p>Explore a relevant 13ASRS reference before planning your project.</p></a><a class="related-card" href="/case/miniload-asrs-bin-warehouse-how-automated-tote-logistics-works/"><span class="eyebrow">Recommended</span><h3>Inside a Miniload ASRS Warehouse | How Automated Bin and Tote Logistics Works</h3><p>Explore a relevant 13ASRS reference before planning your project.</p></a><a class="related-card" href="/case/goods-to-person-ctu-warehouse-replace-manual-picking-completely/"><span class="eyebrow">Recommended</span><h3>Goods-to-Person CTU Warehouse: Replace Manual Picking Completely?</h3><p>Explore a relevant 13ASRS reference before planning your project.</p></a></div>
-                            </section>
-                            <section class="article-section">
-                                <h2>Related Blog</h2>
-                                <div class="related-grid"><a class="related-card" href="/blog/goods-to-person-picking-system-explained-how-automated-warehouses-improve-order-efficiency/"><span class="eyebrow">Recommended</span><h3>Goods-to-Person Picking System Explained</h3><p>Explore a relevant 13ASRS reference before planning your project.</p></a><a class="related-card" href="/blog/amr-fleet-management-system-how-108-robots-are-coordinated-in-real-time/"><span class="eyebrow">Recommended</span><h3>AMR Fleet Management System: How 108 Robots Are Coordinated in Real-Time</h3><p>Explore a relevant 13ASRS reference before planning your project.</p></a><a class="related-card" href="/blog/how-much-does-a-complete-asrs-warehouse-system-cost/"><span class="eyebrow">Recommended</span><h3>How Much Does a Complete ASRS Warehouse System Cost?</h3><p>Explore a relevant 13ASRS reference before planning your project.</p></a></div>
-                            </section>
-                            <div class="blog-cta">
-                                <div>
-                                    <span class="eyebrow">Business Challenge</span>
-                                    <h2>Start with Your Business Challenge</h2>
-                                    <p>Tell us about your warehouse, factory, or production requirements. We'll help you explore practical automation solutions and relevant project references.</p>
-                                </div>
-                                <a class="btn-industrial" href="/contact">Discuss Your Project</a>
-                            </div>
-                        </div>
-                    </div>
-                </article>
-            </div>
-        </section>
-    </main>
+ <section class="article-section" id="conclusion-next-step"><h2>Conclusion</h2><div class="blog-content"><p>Effective velocity slotting starts with clean line-level demand data, separates frequency from unit volume, maps classes to real travel and service advantages, and controls re-slotting churn. If you are planning a high-SKU warehouse with mobile <a class="contextual-internal-link" data-internal-link="blog" href="/blog/how-to-design-a-complete-asrs-warehouse-workflow-with-amr-rgv-stacker-cranes/">robots, shuttles or stacker cranes</a>, contact 13ASRS to align slotting rules with storage and station design.</p></div></section>
+ <section class="article-section" id="related-projects">
+ <h2>Related Case Studies</h2>
+ <div class="related-grid"><a class="related-card" href="/case/mobile-shelf-amr-goods-to-person-picking-case-study/"><span class="eyebrow">Recommended</span><h3>AMR Goods-to-Person Picking Case: Mobile Robots and WMS Scheduling</h3><p>Explore a relevant 13ASRS reference before planning your project.</p></a><a class="related-card" href="/case/miniload-asrs-bin-warehouse-how-automated-tote-logistics-works/"><span class="eyebrow">Recommended</span><h3>Inside a Miniload ASRS Warehouse | How Automated Bin and Tote Logistics Works</h3><p>Explore a relevant 13ASRS reference before planning your project.</p></a><a class="related-card" href="/case/goods-to-person-ctu-warehouse-replace-manual-picking-completely/"><span class="eyebrow">Recommended</span><h3>Goods-to-Person CTU Warehouse: Replace Manual Picking Completely?</h3><p>Explore a relevant 13ASRS reference before planning your project.</p></a></div>
+ </section>
+ <section class="article-section">
+ <h2>Related Blog</h2>
+ <div class="related-grid"><a class="related-card" href="/blog/goods-to-person-picking-system-explained-how-automated-warehouses-improve-order-efficiency/"><span class="eyebrow">Recommended</span><h3>Goods-to-Person Picking System Explained</h3><p>Explore a relevant 13ASRS reference before planning your project.</p></a><a class="related-card" href="/blog/amr-fleet-management-system-how-108-robots-are-coordinated-in-real-time/"><span class="eyebrow">Recommended</span><h3>AMR Fleet Management System: How 108 Robots Are Coordinated in Real-Time</h3><p>Explore a relevant 13ASRS reference before planning your project.</p></a><a class="related-card" href="/blog/how-much-does-a-complete-asrs-warehouse-system-cost/"><span class="eyebrow">Recommended</span><h3>How Much Does a Complete ASRS Warehouse System Cost?</h3><p>Explore a relevant 13ASRS reference before planning your project.</p></a></div>
+ </section>
+ <div class="blog-cta">
+ <div>
+ <span class="eyebrow">Business Challenge</span>
+ <h2>Start with Your Business Challenge</h2>
+ <p>Tell us about your warehouse, factory, or production requirements. We'll help you explore practical automation solutions and relevant project references.</p>
+ </div>
+ <a class="btn-industrial" href="/contact">Discuss Your Project</a>
+ </div>
+ </div>
+ </div>
+ </article>
+ </div>
+ </section>
+ </main>
 
-    <footer>
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-logo"><img src="/logo.jpg?v=20260710" alt="13ASRS" onerror="this.replaceWith(document.createTextNode('13ASRS'))"></div>
-                <div class="footer-links">
-                    <a href="/solutions">Solutions</a>
-                    <a href="/case-studies">Case Studies</a>
-                    <a href="/blog">Blog</a>
-                    <a href="/contact">Contact</a>
-                </div>
-            </div>
-            <div class="footer-bottom">
-                <p>Email: pjm@13asrs.com | Website: 13asrs.com</p>
-                <p>&copy; 2026 13ASRS. All rights reserved.</p>
-            </div>
-        </div>
-    </footer>
+ <footer>
+ <div class="container">
+ <div class="footer-content">
+ <div class="footer-grid">
+ <div class="footer-brand">
+ <div class="footer-logo"><img src="/images/logo-13asrs-light.png" alt="13ASRS" width="385" height="160" loading="lazy"></div>
+ <p class="footer-tagline">AS/RS &amp; Industrial Automation Solutions</p>
+ <p class="footer-blurb">Automated warehousing as our core. Industrial solutions beyond. We connect global manufacturers with manufacturing and engineering resources in China.</p>
+ </div>
+ <div class="footer-columns">
+ <div><h3>Solutions</h3><a href="/asrs/">AS/RS &amp; Warehouse Automation</a><a href="/factory-automation/">Factory &amp; Production Automation</a><a href="/laser-processing/">Laser Processing &amp; Metal Fabrication</a><a href="/coating-printing-converting/">Coating, Printing &amp; Converting</a><a href="/packaging-bag-making/">Packaging &amp; Bag Making Equipment</a></div>
+ <div><h3>Industries</h3><a href="/industries#ecommerce">Warehouse &amp; Logistics</a><a href="/industries#manufacturing">Manufacturing</a><a href="/industries#food">Food &amp; Beverage</a><a href="/industries#automotive">Automotive</a><a href="/industries#electronics">Electronics</a><a href="/industries#packaging">Packaging &amp; Flexible Materials</a></div>
+ <div><h3>Resources</h3><a href="/case-studies">Case Studies</a><a href="/blog">Insights</a><a href="/asrs-cost">AS/RS Cost Guide</a><a href="https://www.youtube.com/channel/UCg4UaJdHvit-Ny9QNRPD7Mw" target="_blank" rel="noopener">YouTube</a></div>
+ <div><h3>Company</h3><a href="/about">About</a><a href="/contact">Contact</a><a href="/privacy/">Privacy Policy</a><a href="/terms/">Terms</a></div>
+ </div>
+ </div>
+ </div>
+ <div class="footer-bottom">
+ <p class="footer-contact"><span>Website: 13asrs.com</span></p>
+ <p>&copy; 2027 13ASRS. All rights reserved.</p>
+ </div>
+ </div>
+ </footer>
 
-    <script src="/utils.js" defer></script>
-    <script src="/i18n.js" defer></script>
-    <script src="/site-upgrade.js" defer></script>
-    <script src="/app.js" defer></script>
+ <script src="/utils.js" defer></script>
+ <script src="/i18n.js" defer></script>
+ <script src="/site-upgrade.js" defer></script>
+ <script src="/app.js" defer></script>
 </body>
 </html>

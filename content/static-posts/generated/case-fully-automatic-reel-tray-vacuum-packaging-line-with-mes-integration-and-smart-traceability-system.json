@@ -5,22 +5,22 @@
   "title": "Fully Automatic Reel & Tray Vacuum Packaging Line | MES Integrated Aluminum Bag Packing System with Labeling & Traceability",
   "summary": "This project demonstrates a fully automated Reel & Tray packaging system designed for high-value electronics manufacturing industries such as semiconductors, LED, connectors, and precision electronic components. The system integrates MES-driven traceability, automatic labeling, desiccant insertion, humidity control, aluminum bag vacuum sealing, carton packing, and palletizing. It supports 6–15 inch reels and customized trays, achieving high compatibility and full automation from incoming traceable scanning to final boxed pallet output. The solution significantly improves packaging consistency, reduces labor dependency, and ensures moisture-proof protection for sensitive electronic materials.",
   "coverImage": "images/uploads/1781507921116-0-tray.png",
-  "industry": "all-industries",
-  "industryLabel": "All Industries",
+  "industry": "electronics-semiconductors",
+  "industryLabel": "Electronics & Semiconductors",
   "solution": "packaging-automation",
-  "solutionLabel": "Packaging Automation",
+  "solutionLabel": "Packaging & Bag Making",
   "functionCategory": "packaging-automation",
-  "functionLabel": "Packaging Automation",
+  "functionLabel": "Packaging & Bag Making Equipment",
   "application": "packaging",
-  "applicationLabel": "Packaging",
+  "applicationLabel": "Packaging & Bag Making",
   "blogCategory": "",
   "blogCategoryLabel": "Select blog category",
   "category": "Select blog category",
   "youtubeUrl": "https://www.youtube.com/watch?v=BFHUSXzRsb0",
   "author": "13ASRS",
   "date": "2026-06-14",
-  "seoTitle": "Reel & Tray Vacuum Packaging Line | Fully Automatic MES Integrated Electronics Packaging System",
-  "seoDescription": "Fully automatic Reel and Tray vacuum packaging system with MES integration, aluminum bag sealing, desiccant insertion, labeling, and traceability for semiconductor and electronics manufacturing.",
+  "seoTitle": "Fully Automatic Reel & Tray Vacuum Packaging Line | 13ASRS",
+  "seoDescription": "This project demonstrates a fully automated Reel & Tray packaging system designed for high-value electronics manufacturing industries such as.",
   "keywords": [
     "Reel packaging automation",
     "Tray packaging system",
@@ -99,5 +99,15 @@
   ],
   "contentHtml": "<h2>Project Overview</h2>\n<p>This project focuses on developing a fully automated packaging system for Reel and Tray-based electronic components used in semiconductor, LED, and precision electronics industries.</p>\n<p>With increasing demand for high-reliability electronic components, packaging is no longer a manual auxiliary process but a critical part of product quality assurance.</p>\n<p>The system integrates MES communication, vacuum sealing, moisture protection, labeling automation, and full traceability control into one unified production line.</p>\n<h2>Key Points</h2>\n<ul>\n  <li>Unified Reel &amp; Tray dual-format automation system</li>\n  <li>Full MES-driven traceability and instruction execution</li>\n  <li>Moisture-proof vacuum aluminum bag packaging</li>\n  <li>Automatic desiccant and humidity control integration</li>\n  <li>Flexible compatibility for 6–15 inch Reel sizes</li>\n  <li>Customized Tray handling fixture system</li>\n  <li>End-to-end packaging automation without manual intervention</li>\n  <li>High-speed output with stable industrial performance</li>\n</ul>\n<h2>Implementation & Workflow</h2>\n<p>The implementation is designed as a continuous flow automation system.</p>\n<p>All operations are synchronized through a central PLC and MES interface.</p>\n<p>Key engineering stages include:</p>\n<p>Mechanical integration of feeding and transfer modules<br>Electrical control system synchronization<br>MES communication protocol configuration<br>Label printing system calibration<br>Vacuum sealing pressure control optimization<br>Conveyor speed balancing and buffering system design</p>\n<p>The system ensures stable operation even under high-frequency production environments.</p>\n<h2>Customer Value & Results</h2>\n<p>The customer benefits include:</p>\n<p>Significant reduction in labor dependency<br>Higher packaging consistency and product reliability<br>Full compliance with export-level electronic packaging standards<br>Reduced failure risk from moisture and contamination<br>Improved supply chain traceability and audit readiness<br>Higher production throughput and scalability</p>\n<p>This solution transforms packaging from a manual cost center into a fully automated value-added process.</p>\n<h2>Conclusion</h2>\n<p>This Fully Automatic Reel &amp; Tray Vacuum Packaging Line represents a next-generation electronics packaging solution combining MES intelligence, vacuum protection, and full automation.</p>\n<p>It is designed for manufacturers who require:</p>\n<p>High reliability packaging<br>Full traceability control<br>Multi-format Reel/Tray compatibility<br>Industrial-grade automation scalability</p>\n<p>👉 If you are planning to upgrade your electronics packaging system, we can provide:</p>\n<p>System layout design<br>ROI calculation<br>Factory integration proposal<br>Full automation solution consultation</p>\n<p>Contact us to receive a customized packaging automation proposal for your project.</p>",
   "coverLinkTarget": "/case/aluminum-profile-extrusion-production-line-case-study-fully-automated-smart-manufacturing-system-for-industrial-aluminum-processing/",
-  "coverLinkAlt": "Reel and tray vacuum packaging line for electronics components"
+  "coverLinkAlt": "Reel and tray vacuum packaging line for electronics components",
+  "solutions": [
+    "packaging-automation"
+  ],
+  "solutionLabels": [
+    "Packaging & Bag Making"
+  ],
+  "businessLine": "packaging-bag-making",
+  "businessLineLabel": "Packaging & Bag Making Equipment",
+  "projectStatus": "application-overview",
+  "projectStatusLabel": "Application Overview"
 }

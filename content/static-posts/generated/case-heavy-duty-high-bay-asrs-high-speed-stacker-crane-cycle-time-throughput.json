@@ -8,15 +8,15 @@
   "country": "",
   "countryLabel": "",
   "industry": "manufacturing-industrial",
-  "industryLabel": "Manufacturing / Industrial",
+  "industryLabel": "Manufacturing & Industrial",
   "solution": "asrs",
-  "solutionLabel": "ASRS / Automated Storage & Retrieval Systems",
+  "solutionLabel": "AS/RS & Automated Storage",
   "category": "ASRS / Automated Storage & Retrieval Systems",
   "youtubeUrl": "https://www.youtube.com/watch?v=AogWy2MTWSU",
   "author": "13ASRS",
   "date": "2026-12-31",
-  "seoTitle": "Heavy-Duty High-Bay ASRS | Stacker Crane Cycle Time | 13ASRS",
-  "seoDescription": "How high-speed stacker crane cycle time becomes pallets per hour in a heavy-duty high-bay ASRS, with a worked example and the questions to ask before you buy.",
+  "seoTitle": "Heavy-Duty High-Bay ASRS | 13ASRS",
+  "seoDescription": "What \"High-Speed\" Actually Means in a Heavy-Duty High-Bay Store Every stacker crane quotation lists travel speed and hoist speed.",
   "keywords": [
     "heavy duty ASRS",
     "high bay automated warehouse",
@@ -100,5 +100,21 @@
   "projectImages": [],
   "contentHtml": "<h2>Project Overview</h2>\n<p>This video shows a heavy-duty high-bay ASRS warehouse served by high-speed stacker cranes. The camera looks down a long narrow aisle with very tall blue racking on both sides, using the full clear height of the building.</p>\n<p>A yellow crane mast stands in the aisle with a shrink-wrapped pallet on its carriage at height. Yellow mesh safety fencing runs along the aisle, and at the aisle end a control cabinet carries a human-machine interface displaying the rack layout, with status lights and an emergency stop.</p>\n<p>According to the publisher, the system is designed for high-load storage, high-density logistics and industrial warehouse automation, and the stated target applications are industrial manufacturing, large logistics centres and high-load warehouse operations.</p>\n<h2>How a Stacker Crane Cycle Is Built</h2>\n<p>A crane cycle is not one number. It is a sequence, and each element behaves differently when you change the design.</p>\n<p>Load handling happens twice per operation, at the station and at the location. For heavy pallets this is slower than for light bins, and it is a fixed cost you cannot remove by buying faster drives.</p>\n<p>Travel and hoist run simultaneously, so the time to reach a location is the longer of the two. In a tall store this is almost always the hoist. That single fact invalidates most speed-table comparisons.</p>\n<p>Acceleration and deceleration dominate short moves. If most of your tasks are near the station, the machine rarely reaches rated speed, and the acceleration profile matters more than the headline figure.</p>\n<p>Positioning and settling is the hidden cost. A loaded mast sways, and the control must wait for residual movement to fall within tolerance before placing or extracting. Reduce sway and you shorten every cycle.</p>\n<p>Dual command replaces the empty return with useful work: store one pallet, then retrieve another on the way back. This is the largest productivity lever available without changing hardware.</p>\n<h2>From Cycle Time to Pallets Per Hour</h2>\n<p>The method is straightforward once the components are named. Build the cycle for your geometry and load, then divide into an hour, then apply the availability and task-mix reality of your operation.</p>\n<p>The worked illustration in the workflow section above uses assumed inputs and shows the arithmetic: about 60 operations per hour on single command, about 83 on dual command with the same machine. Those figures are illustrative only and are not a performance claim for the installation in this video.</p>\n<p>For a real project, ask for a recognised cycle-time method such as the FEM 9.851 approach, with defined reference points, your actual load, your station positions and a stated duty mix. Ask every supplier for the same method and the same inputs.</p>\n<p>Then apply the operational reality: availability, fault recovery time, inbound and outbound imbalance, and the share of tasks that can actually be paired. A theoretical crane rate is not a system rate, and the gap between them is where projects disappoint.</p>\n<h2>What Heavy Duty Changes in the Design</h2>\n<p>Heavier loads increase inertia, which changes acceleration, sway and stopping distance. A heavy-duty crane needs a stiffer mast and a control tuned for the load, not just a larger hoist motor.</p>\n<p>Racking deflection under heavy load affects positioning. The location a crane aims at moves slightly when neighbouring positions are loaded, so tolerance and fine-positioning strategy must account for it.</p>\n<p>Pallet quality becomes critical. A heavy load on a weak or deformed pallet deflects, and deflection is what causes fork engagement faults and, at worst, a dropped load. Pallet specification belongs in the contract.</p>\n<p>Safety design carries more consequence. Guarding, interlocks, presence detection and load-integrity checks are not optional extras in a store where a single pallet is heavy enough to cause serious damage.</p>\n<h2>What to Check Before You Buy</h2>\n<p>Ask for the cycle model, not the speed table: method, reference points, load, station positions and duty mix.</p>\n<p>Ask which axis governs the combined move in your geometry. If the answer is the hoist, ask what hoist options exist and what they cost.</p>\n<p>Ask for the settling time at rated load at the top of the rack, and how anti-sway is implemented.</p>\n<p>Ask what share of tasks can be dual-commanded with your real inbound and outbound profile, not with a balanced demo.</p>\n<p>Ask for the pallet specification the design assumes, including maximum deflection under load.</p>\n<p>Ask for sustained system rate at peak, including availability and recovery assumptions, rather than a theoretical crane figure.</p>\n<h2>Frequently Asked Questions</h2>\n<p>Is a taller warehouse always better?<br>Up to a point. Height adds locations cheaply, but it lengthens the hoist leg, which is usually the governing axis. Beyond some height you pay for capacity with throughput unless you add cranes or improve hoist performance.</p>\n<p>How many cranes do I need?<br>One per aisle as a rule, so aisle count is a throughput decision. Calculate the required system rate first, then choose aisle count and geometry together rather than maximising locations per aisle.</p>\n<p>Can I add throughput later without rebuilding?<br>Partly. Task pairing, station repositioning and control tuning can help. Adding aisles later is expensive and disruptive, so peak growth should be part of the initial geometry decision.</p>\n<p>Is dual command always available?<br>It requires a control system that can pair stores with retrieves and a task stream that contains both. If your operation is purely inbound in the morning and purely outbound in the afternoon, the benefit shrinks, and that should be reflected in the calculation.</p>\n<h2>Conclusion / Next Step</h2>\n<p>A heavy-duty high-bay store is a predictable machine, and that predictability is its main advantage over forklift operation. But the prediction is only as good as the cycle model behind it, and the model must be built with your load and your geometry.</p>\n<p>When you compare proposals, insist on the same cycle method, the same reference points and the same load. The difference between two quotations then becomes a real engineering difference instead of a difference in optimism.</p>\n<p>Send your pallet dimensions and weights, pallets per SKU, inbound and outbound peak rates, clear building height and available floor plan, and 13ASRS can prepare an aisle layout with a cycle model and an investment estimate for your site.</p>",
   "coverLinkTarget": "/case-studies?solution=asrs#caseGrid",
-  "coverLinkAlt": "Browse more ASRS and automated warehouse case studies"
+  "coverLinkAlt": "Browse more ASRS and automated warehouse case studies",
+  "functionCategory": "warehouse-automation",
+  "functionLabel": "AS/RS & Warehouse Automation",
+  "application": "warehouse-storage",
+  "applicationLabel": "Warehouse Storage & Retrieval",
+  "solutions": [
+    "asrs",
+    "material-pallet-handling"
+  ],
+  "solutionLabels": [
+    "AS/RS & Automated Storage",
+    "Material & Pallet Handling"
+  ],
+  "businessLine": "asrs-warehouse-automation",
+  "businessLineLabel": "AS/RS & Warehouse Automation",
+  "projectStatus": "application-overview",
+  "projectStatusLabel": "Application Overview"
 }

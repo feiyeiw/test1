@@ -22,8 +22,8 @@
   "blogCategory": "buyer-guides",
   "blogCategoryLabel": "Buyer Guides",
   "coverImage": "images/uploads/pallet-shuttle-cross-layer-lift-cover.jpg",
-  "seoTitle": "How to Write an ASRS RFQ and Compare Quotes | 13ASRS",
-  "seoDescription": "The data and structure an ASRS request for quotation needs, why warehouse quotes are not comparable by default, and how to build a fair comparison sheet.",
+  "seoTitle": "How to Write an ASRS RFQ and Compare Warehouse | 13ASRS",
+  "seoDescription": "Why Two ASRS Quotes Are Never Comparable by Default Buyers routinely receive two quotations for an automated warehouse that differ by a large margin.",
   "summary": "Why Two ASRS Quotes Are Never Comparable by Default\n\nBuyers routinely receive two quotations for an automated warehouse that differ by a large margin and conclude that one supplier is cheaper. Usually the two offers are answering different questions.\n\nOne may have sized for average daily volume while the other sized for the peak hour. One may have assumed a standard pallet while the other priced custom load handling. One may include the interface conveyors, guarding and software integration while the other treats them as options.\n\nNone of that is visible in a total price. It is visible only in the assumptions, and assumptions are only comparable if the buyer supplied them.\n\nThis guide sets out what a request for quotation must contain, how to structure it so that offers can be compared line by line, and how to build a comparison sheet that exposes scope differences instead of hiding them behind a single number.",
   "technology": [
     "The Inputs That Determine an ASRS Design",

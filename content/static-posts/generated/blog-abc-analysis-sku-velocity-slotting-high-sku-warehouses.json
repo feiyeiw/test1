@@ -22,8 +22,8 @@
   "author": "13ASRS",
   "date": "2027-01-01",
   "tocEnabled": true,
-  "seoTitle": "ABC Analysis and SKU Velocity Slotting Guide | 13ASRS",
-  "seoDescription": "How to calculate SKU velocity for ABC analysis, avoid unit-vs-line confusion, set re-slotting rules and apply ABC in AMR and goods-to-person warehouses.",
+  "seoTitle": "ABC Analysis and SKU Velocity Slotting | 13ASRS",
+  "seoDescription": "ABC analysis groups SKUs by their share of warehouse activity so storage and picking positions can be assigned by demand rather than habit.",
   "keywords": [
     "ABC analysis warehouse",
     "SKU velocity slotting",

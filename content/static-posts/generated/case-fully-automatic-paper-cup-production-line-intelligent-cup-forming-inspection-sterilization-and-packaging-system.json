@@ -7,22 +7,22 @@
   "coverImage": "images/uploads/1781871694580-0.png",
   "country": "",
   "countryLabel": "",
-  "industry": "all-industries",
-  "industryLabel": "All Industries",
-  "solution": "production-line",
-  "solutionLabel": "Production Line Automation",
-  "functionCategory": "production-automation",
-  "functionLabel": "Production Automation",
-  "application": "production-lines",
-  "applicationLabel": "Production Lines",
+  "industry": "packaging-printing",
+  "industryLabel": "Packaging & Printing",
+  "solution": "packaging-automation",
+  "solutionLabel": "Packaging & Bag Making",
+  "functionCategory": "packaging-automation",
+  "functionLabel": "Packaging & Bag Making Equipment",
+  "application": "packaging",
+  "applicationLabel": "Packaging & Bag Making",
   "blogCategory": "case-insights",
   "blogCategoryLabel": "Case Insights",
   "category": "Case Insights",
   "youtubeUrl": "https://www.youtube.com/watch?v=dWsaniOJ2iU",
   "author": "13ASRS",
   "date": "2026-06-16",
-  "seoTitle": "Fully Automatic Paper Cup Production Line | Intelligent Cup Manufacturing and Packaging System",
-  "seoDescription": "Discover a fully automated paper cup production line integrating cup forming, inspection, UV sterilization, counting, stacking, and packaging for high-volume food packaging manufacturing.",
+  "seoTitle": "Fully Automatic Paper Cup Production Line | 13ASRS",
+  "seoDescription": "This fully automatic paper cup production line integrates cup forming, bottom sealing, inspection, sterilization, counting, stacking, and packaging into.",
   "keywords": [
     "paper cup production line",
     "paper cup machine",
@@ -115,5 +115,15 @@
   ],
   "contentHtml": "<h2>Project Overview</h2>\n<p>How are millions of disposable paper cups produced every month with stable quality and minimal labor?</p>\n<p>As global demand for takeaway beverages, coffee products, food delivery, and hygienic packaging continues growing, traditional paper cup manufacturing methods increasingly struggle to meet productivity and quality requirements.</p>\n<p>Modern manufacturers need intelligent production systems capable of maintaining quality, improving hygiene standards, and reducing operating costs.</p>\n<p>This fully automated paper cup production line demonstrates how smart manufacturing technologies can transform conventional production into an efficient and scalable operation.</p>\n<h2>Key Points</h2>\n<ul>\n  <li>High-speed production capacity reaching 80–120 cups per minute</li>\n  <li>Full automation from raw materials to packaging</li>\n  <li>Integrated quality inspection system</li>\n  <li>UV sterilization process for hygiene compliance</li>\n  <li>Intelligent counting and stacking</li>\n  <li>Flexible cup size changeover</li>\n  <li>Real-time equipment monitoring</li>\n  <li>Remote access capability</li>\n  <li>Reduced labor requirements</li>\n  <li>Smart factory readiness</li>\n</ul>\n<h2>Implementation & Workflow</h2>\n<p>Project implementation process:</p>\n<p>Product requirement analysisCup specification evaluationProduction capacity planningLayout designEquipment manufacturingAutomation programmingInstallation and commissioningSystem testingOperator trainingProduction launch</p>\n<h2>Customer Value & Results</h2>\n<p>Customer benefits achieved:</p>\n<p>Higher manufacturing productivityReduced labor costsImproved product quality consistencyBetter hygiene and food safety complianceLower contamination risksReduced operational errorsFaster product changeoversImproved production visibilityReduced manufacturing costsIncreased competitiveness</p>\n<h2>Conclusion</h2>\n<p>The future of packaging manufacturing is intelligent, automated, and data-driven.</p>\n<p>This fully automated paper cup production line demonstrates how integrating forming, inspection, sterilization, handling, and packaging into one unified system can significantly improve production efficiency while maintaining high product quality.</p>\n<p>As global demand for hygienic and sustainable packaging products continues to increase, manufacturers investing in automation technologies will gain stronger competitive advantages and improved long-term profitability.</p>\n<p>If you are planning a paper cup manufacturing facility, upgrading an existing production line, or evaluating smart factory automation projects, our engineering team can help design a customized production solution and estimate project investment requirements.</p>",
   "coverLinkTarget": "/case/cold-storage-asrs-upgrade-case-study-7-000-pallet-positions-at-25-c-automated-warehouse/",
-  "coverLinkAlt": "Fully automatic paper cup production line"
+  "coverLinkAlt": "Fully automatic paper cup production line",
+  "solutions": [
+    "packaging-automation"
+  ],
+  "solutionLabels": [
+    "Packaging & Bag Making"
+  ],
+  "businessLine": "packaging-bag-making",
+  "businessLineLabel": "Packaging & Bag Making Equipment",
+  "projectStatus": "application-overview",
+  "projectStatusLabel": "Application Overview"
 }

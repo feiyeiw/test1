@@ -757,6 +757,11 @@ async function hydrateCaseLibrary() {
     const caseGrid = document.getElementById('caseGrid');
     if (!industry || !solution || !caseGrid) return;
 
+    // The case library ships its own controller (solution, industry, application
+    // and project status filters with result counts and an empty state) in the
+    // page markup. Binding a second controller here would fight it.
+    if (document.getElementById('applicationFilter') || document.getElementById('statusFilter')) return;
+
     function filterCases() {
         document.querySelectorAll('.case-card-filter').forEach(card => {
             const industryMatch = industry.value === 'all' || card.dataset.industry === industry.value;

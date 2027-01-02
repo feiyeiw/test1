@@ -22,8 +22,8 @@
   "blogCategory": "design-guides",
   "blogCategoryLabel": "Design Guides",
   "coverImage": "images/uploads/automated-cold-storage-shuttle-lift-cover.jpg",
-  "seoTitle": "Cold Storage Automation: Envelope and Energy | 13ASRS",
-  "seoDescription": "Why freezer automation succeeds or fails on the building envelope, door discipline and cold-soak commissioning, and how density changes refrigeration load.",
+  "seoTitle": "Cold Storage Automation | 13ASRS",
+  "seoDescription": "The Room Decides More Than the Robots When a cold storage automation project goes wrong, the fault is usually attributed to the equipment.",
   "summary": "The Room Decides More Than the Robots\n\nWhen a cold storage automation project goes wrong, the fault is usually attributed to the equipment. Frost on sensors, ice on floors, condensation in cabinets, cars that lose range on long shifts. In most cases the root cause is the building envelope and the traffic through its doors, not the machines.\n\nA freezer is a continuously running thermal system with an automated warehouse inside it. The warehouse designer controls storage geometry and material flow. The envelope designer controls insulation, vapour barrier, floor frost protection and doors. When those two designs are made separately, the failures appear in the gap between them.\n\nThis guide covers the parts of a cold automation project that sit outside the storage block: how density changes refrigeration load, why door and airlock discipline dominates energy and frost, what the envelope must provide, and why commissioning must include a cold-soak run rather than only a warm alignment check.",
   "technology": [
     "The Systems That Interact in a Cold Store",

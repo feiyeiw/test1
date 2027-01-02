@@ -22,8 +22,8 @@
   "author": "13MACHINE",
   "date": "2027-01-01",
   "tocEnabled": true,
-  "seoTitle": "TEKLA to Steel Laser Cutting Workflow | 13ASRS",
-  "seoDescription": "How TEKLA 3D structural steel model import reduces programming preparation for 5-axis laser cutting machines and minimizes manual drawing-to-machine errors.",
+  "seoTitle": "From TEKLA Model to Steel Cutting Machine | 13ASRS",
+  "seoDescription": "An engineering workflow guide to transferring TEKLA 3D structural steel models into five-axis laser cutting machines, covering model export standards.",
   "keywords": [
     "TEKLA laser cutting machine integration",
     "steel model import cutting programming",

@@ -7,22 +7,22 @@
   "coverImage": "images/uploads/1782047148726-0-case.png",
   "country": "",
   "countryLabel": "",
-  "industry": "all-industries",
-  "industryLabel": "All Industries",
+  "industry": "logistics-distribution",
+  "industryLabel": "Logistics & Distribution",
   "solution": "asrs",
-  "solutionLabel": "ASRS / Automated Storage & Retrieval Systems",
+  "solutionLabel": "AS/RS & Automated Storage",
   "functionCategory": "warehouse-automation",
-  "functionLabel": "Warehouse Automation",
+  "functionLabel": "AS/RS & Warehouse Automation",
   "application": "warehouse-storage",
-  "applicationLabel": "Warehouse & Storage",
+  "applicationLabel": "Warehouse Storage & Retrieval",
   "blogCategory": "case-insights",
   "blogCategoryLabel": "Case Insights",
   "category": "Case Insights",
   "youtubeUrl": "https://www.youtube.com/watch?v=RBJXyjhO5aU",
   "author": "13ASRS",
   "date": "2026-06-21",
-  "seoTitle": "Mega ASRS Warehouse Design | 12,000㎡ Automated System with 50,000 Locations & AI Logistics Optimization",
-  "seoDescription": "Explore a mega-scale ASRS warehouse project featuring 12,000㎡ storage space, over 50,000 storage locations, and 1,000+ tasks per hour throughput. This system integrates AI-driven scheduling, distributed storage logic, and full warehouse automation to achieve high-efficiency logistics operations for manufacturing and e-commerce supply chains.",
+  "seoTitle": "Mega ASRS Warehouse Case Study | 13ASRS",
+  "seoDescription": "This project is a large-scale automated warehouse system designed for ultra-high-density storage and high-throughput logistics operations.",
   "keywords": [
     "ASRS warehouse",
     "automated warehouse system",
@@ -103,5 +103,17 @@
   ],
   "contentHtml": "<h2>Project Overview</h2>\n<p>This project is designed as a next-generation mega-scale automated warehouse system for high-SKU, high-throughput logistics environments.</p>\n<p>With increasing demand for fast fulfillment and zero-delay logistics, this system enables factories and distribution centers to transition from manual or semi-automated operations into fully intelligent warehouse ecosystems.</p>\n<h2>Key Points</h2>\n<ul>\n  <li>Ultra-large SKU handling capability (45,000+)</li>\n  <li>High-density ASRS storage architecture</li>\n  <li>AI-driven multi-algorithm scheduling system</li>\n  <li>Fully automated inbound and outbound workflow</li>\n  <li>Zero-wait logistics operation design</li>\n  <li>Scalable architecture for future expansion</li>\n  <li>Seamless ERP/WMS/WES integration</li>\n</ul>\n<h2>Implementation & Workflow</h2>\n<p>The implementation process includes:</p>\n<p>System requirement analysis &amp; SKU mappingWarehouse layout design (vertical + zone optimization)ASRS mechanical system installationAI scheduling system deploymentWMS/WES integration and testingFull system simulation and optimizationLive operation commissioningPerformance tuning and throughput calibration</p>\n<h2>Customer Value & Results</h2>\n<p>This system delivers strong business value:</p>\n<p>Dramatically improves warehouse efficiencyEnables ultra-large SKU management without chaosReduces labor dependency and operational costImproves order fulfillment speed and accuracySupports scalable logistics growth for future expansionEnhances supply chain control and visibility</p>\n<h2>Conclusion</h2>\n<p>This mega ASRS warehouse system represents the next generation of intelligent logistics infrastructure, combining AI scheduling, automation hardware, and real-time data systems into one unified platform.</p>\n<p>If you are planning a similar ASRS or large-scale automation warehouse project, we can support you with:</p>\n<p>System designLayout planningCost estimationFull project execution</p>",
   "coverLinkTarget": "/case/how-does-a-42-stacker-crane-asrs-warehouse-work-large-scale-automated-storage-and-retrieva/",
-  "coverLinkAlt": "High-density mega ASRS warehouse with high-bay racking"
+  "coverLinkAlt": "High-density mega ASRS warehouse with high-bay racking",
+  "solutions": [
+    "asrs",
+    "material-pallet-handling"
+  ],
+  "solutionLabels": [
+    "AS/RS & Automated Storage",
+    "Material & Pallet Handling"
+  ],
+  "businessLine": "asrs-warehouse-automation",
+  "businessLineLabel": "AS/RS & Warehouse Automation",
+  "projectStatus": "application-overview",
+  "projectStatusLabel": "Application Overview"
 }

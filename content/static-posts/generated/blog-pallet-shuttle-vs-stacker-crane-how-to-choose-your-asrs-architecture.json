@@ -22,8 +22,8 @@
   "blogCategory": "buyer-guides",
   "blogCategoryLabel": "Buyer Guides",
   "coverImage": "images/uploads/pallet-shuttle-cross-layer-lift-cover.jpg",
-  "seoTitle": "Pallet Shuttle vs Stacker Crane: How to Choose | 13ASRS",
-  "seoDescription": "Compare pallet shuttle plus lift against stacker crane ASRS on density, access, throughput steps and cost, and decide from your pallets-per-SKU data.",
+  "seoTitle": "Pallet Shuttle vs Stacker Crane | 13ASRS",
+  "seoDescription": "The Choice Most Buyers Make Too Early Pallet shuttle systems and stacker crane systems are often presented as competing products.",
   "summary": "The Choice Most Buyers Make Too Early\n\nPallet shuttle systems and stacker crane systems are often presented as competing products. They are better understood as answers to two different questions about your inventory.\n\nA stacker crane aisle gives direct access to every pallet position and predictable cycle behaviour, but each row needs an aisle and a crane. A shuttle block gives very deep lanes and excellent density, but a pallet at the back of a lane waits behind the pallets in front of it.\n\nNeither is universally better. The decision variable is not technology preference; it is how many identical pallets you hold per SKU, how often each pallet moves, and how you expect volume to grow.\n\nThis guide compares the two architectures on the four dimensions that actually decide the outcome: density, accessibility, throughput scaling and failure behaviour. It also explains when the honest answer is a hybrid rather than a choice between them.",
   "technology": [
     "How the Two Architectures Differ Mechanically",

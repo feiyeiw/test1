@@ -10,18 +10,18 @@
   "industry": "logistics-distribution",
   "industryLabel": "Logistics & Distribution",
   "functionCategory": "warehouse-automation",
-  "functionLabel": "Wall Rail Bin Handling",
+  "functionLabel": "AS/RS & Warehouse Automation",
   "application": "warehouse-storage",
-  "applicationLabel": "Hybrid Tote Logistics",
+  "applicationLabel": "Warehouse Storage & Retrieval",
   "solution": "asrs",
-  "solutionLabel": "ASRS / Automated Storage & Retrieval Systems",
+  "solutionLabel": "AS/RS & Automated Storage",
   "category": "ASRS / Automated Storage & Retrieval Systems",
   "youtubeUrl": "https://youtu.be/kxJt4hH5mNM",
   "author": "13ASRS",
   "date": "2027-01-01",
   "tocEnabled": true,
-  "seoTitle": "WALLBOT Flying Bin ASRS Case | 24/7 Power | 13ASRS",
-  "seoDescription": "WALLBOT flying bin case with 180 bins/h, 50 kg per bin, double-deep picking, sliding contact power and tandem AGVs, as reported.",
+  "seoTitle": "Wall-Mounted Flying Bin ASRS Case | 13ASRS",
+  "seoDescription": "A bin-handling automation case built around the WALLBOT wall-mounted flying bin system with bi-directional travel, double-deep bin picking, sliding.",
   "keywords": [
     "WALLBOT flying bin system",
     "wall-mounted flying bin ASRS",
@@ -92,5 +92,15 @@
     }
   ],
   "coverLinkTarget": "",
-  "coverLinkAlt": "Wall-Mounted Flying Bin ASRS Case: 24/7 Sliding Contact Power and AGV Tandem"
+  "coverLinkAlt": "Wall-Mounted Flying Bin ASRS Case: 24/7 Sliding Contact Power and AGV Tandem",
+  "solutions": [
+    "asrs"
+  ],
+  "solutionLabels": [
+    "AS/RS & Automated Storage"
+  ],
+  "businessLine": "asrs-warehouse-automation",
+  "businessLineLabel": "AS/RS & Warehouse Automation",
+  "projectStatus": "application-overview",
+  "projectStatusLabel": "Application Overview"
 }

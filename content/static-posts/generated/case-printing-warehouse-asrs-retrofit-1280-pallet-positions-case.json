@@ -10,18 +10,18 @@
   "industry": "packaging-printing",
   "industryLabel": "Packaging & Printing",
   "functionCategory": "warehouse-automation",
-  "functionLabel": "Old Warehouse Retrofit",
+  "functionLabel": "AS/RS & Warehouse Automation",
   "application": "warehouse-storage",
-  "applicationLabel": "Pallet ASRS Retrofit",
+  "applicationLabel": "Warehouse Storage & Retrieval",
   "solution": "asrs",
-  "solutionLabel": "ASRS / Automated Storage & Retrieval Systems",
+  "solutionLabel": "AS/RS & Automated Storage",
   "category": "ASRS / Automated Storage & Retrieval Systems",
   "youtubeUrl": "https://youtu.be/a71siTrKxJk",
   "author": "13ASRS",
   "date": "2027-01-01",
   "tocEnabled": true,
-  "seoTitle": "Printing Warehouse ASRS Retrofit Case | 1,280 Pallets | 13ASRS",
-  "seoDescription": "Printing warehouse retrofit with 2 single-deep stacker cranes and 1,280 new pallet locations in a 55m by 11.5m building, as reported.",
+  "seoTitle": "Printing Warehouse ASRS Retrofit | 13ASRS",
+  "seoDescription": "An existing printing warehouse upgraded into an automated high-bay storage system inside a building 55 meters long and 11.5 meters high.",
   "keywords": [
     "printing warehouse automation",
     "old warehouse ASRS retrofit",
@@ -91,5 +91,17 @@
     }
   ],
   "coverLinkTarget": "",
-  "coverLinkAlt": "Printing Warehouse ASRS Retrofit: 1,280 New Pallet Locations in a 55m Building"
+  "coverLinkAlt": "Printing Warehouse ASRS Retrofit: 1,280 New Pallet Locations in a 55m Building",
+  "solutions": [
+    "asrs",
+    "material-pallet-handling"
+  ],
+  "solutionLabels": [
+    "AS/RS & Automated Storage",
+    "Material & Pallet Handling"
+  ],
+  "businessLine": "asrs-warehouse-automation",
+  "businessLineLabel": "AS/RS & Warehouse Automation",
+  "projectStatus": "application-overview",
+  "projectStatusLabel": "Application Overview"
 }

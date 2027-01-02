@@ -279,6 +279,21 @@ function translateHtml(html, context) {
   return output.join('');
 }
 
+function untranslatedShare(englishHtml, dictionary, lang) {
+  const withoutScripts = englishHtml
+    .replace(/<script[\s\S]*?<\/script>/gi, "")
+    .replace(/<style[\s\S]*?<\/style>/gi, "");
+  const nodes = [...withoutScripts.matchAll(/>([^<]+)</g)].map(match => normalize(decodeEntities(match[1])));
+  let total = 0;
+  let missing = 0;
+  for (const node of nodes) {
+    if (!node || !/[A-Za-z]{2,}/.test(node)) continue;
+    total += node.length;
+    if (!lookup(dictionary, node, lang)) missing += node.length;
+  }
+  return total === 0 ? 0 : missing / total;
+}
+
 function buildHreflangBlock(url) {
   const entries = [['en', url], ...LANGUAGES.map(lang => [lang, `/${lang}${url}`])];
   const links = entries
@@ -346,6 +361,17 @@ function main() {
 
       let html = translateHtml(englishWithHreflang, context);
       html = injectHreflang(html, page.url);
+
+      // A page whose copy has no reviewed translation must say so instead of
+      // pretending to be a localized page.
+      if (untranslatedShare(englishWithHreflang, dictionary, lang) > 0.25) {
+        const notice = lookup(dictionary, "This page is being updated. The content below is shown in English until the translation has been reviewed.", lang)
+          || "This page is being updated. The content below is shown in English until the translation has been reviewed.";
+        const linkLabel = lookup(dictionary, "View the English version", lang) || "View the English version";
+        const englishUrl = page.url === "/" ? "/" : page.url;
+        const noticeMarkup = `<p class="i18n-note"><span>${escapeText(notice)}</span> <a href="${englishUrl}">${escapeText(linkLabel)}</a></p>\n`;
+        html = html.replace(/<main([^>]*)>/i, (match, attrs) => `${match}\n${noticeMarkup}`);
+      }
 
       const note = lookup(dictionary, 'Article titles and summaries are shown in English.', lang)
         || 'Article titles and summaries are shown in English.';

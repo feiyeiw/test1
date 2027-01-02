@@ -21,8 +21,8 @@
   "youtubeUrl": "https://www.youtube.com/watch?v=r3FvRpvXAyc",
   "author": "13ASRS",
   "date": "2026-06-24",
-  "seoTitle": "How to Design a High-Throughput ASRS Warehouse with ACR and AMR Robots",
-  "seoDescription": "Designing a high-throughput automated warehouse is not simply about adding more robots.\n\nA true high-performance ASRS system requires careful coordination between warehouse layout design, robot role separation, zoning strategy, and throughput modeling.\n\nThis guide explains how to design a scalable ASRS warehouse using ACR (Autonomous Case/Rack Robots) and AMR (Autonomous Mobile Robots) to achieve high efficiency, flexible expansion, and stable throughput performance.",
+  "seoTitle": "How to Design a High-Throughput ASRS Warehouse | 13ASRS",
+  "seoDescription": "Designing a high-throughput automated warehouse is not simply about adding more robots.",
   "keywords": [],
   "technology": [
     "A modern ASRS warehouse design typically includes:",

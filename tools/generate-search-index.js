@@ -25,6 +25,14 @@ const MAIN_PAGES = [
   { url: '/about', file: 'about.html', title: 'About 13ASRS' },
   { url: '/contact', file: 'contact.html', title: 'Contact 13ASRS | Request Project Consultation' },
   { url: '/asrs-cost', file: 'asrs-cost.html', title: 'ASRS Project Cost Consultation' },
+  // Standalone business and legal pages added in the 2027-01-02 revision.
+  { url: '/asrs/', file: 'asrs/index.html', title: 'AS/RS & Warehouse Automation Systems' },
+  { url: '/factory-automation/', file: 'factory-automation/index.html', title: 'Factory & Production Automation' },
+  { url: '/laser-processing/', file: 'laser-processing/index.html', title: 'Laser Processing & Metal Fabrication' },
+  { url: '/coating-printing-converting/', file: 'coating-printing-converting/index.html', title: 'Coating, Printing & Converting Equipment' },
+  { url: '/packaging-bag-making/', file: 'packaging-bag-making/index.html', title: 'Packaging & Bag Making Equipment' },
+  { url: '/privacy/', file: 'privacy/index.html', title: 'Privacy Policy' },
+  { url: '/terms/', file: 'terms/index.html', title: 'Terms of Use' },
 ];
 
 function stripHtml(value) {

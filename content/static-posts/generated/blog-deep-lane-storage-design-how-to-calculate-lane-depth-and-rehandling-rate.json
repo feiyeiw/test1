@@ -22,8 +22,8 @@
   "blogCategory": "design-guides",
   "blogCategoryLabel": "Design Guides",
   "coverImage": "images/uploads/stacker-crane-four-way-shuttle-asrs-cover.jpg",
-  "seoTitle": "Deep Lane Storage: Lane Depth and Rehandling | 13ASRS",
-  "seoDescription": "How to size lane depth in a shuttle ASRS from pallets per SKU and order profile, estimate rehandling, and avoid quoting density that your operation cannot use.",
+  "seoTitle": "Deep Lane Storage Design | 13ASRS",
+  "seoDescription": "The Number That Decides Whether Deep Lanes Pay A shuttle warehouse quotation usually leads with pallet positions.",
   "summary": "The Number That Decides Whether Deep Lanes Pay\n\nA shuttle warehouse quotation usually leads with pallet positions. That number is easy to inflate and, on its own, almost meaningless. The parameter that decides whether the design works is lane depth, and the consequence of getting it wrong is rehandling.\n\nRehandling is the extra work of moving pallets that are not wanted in order to reach the one that is. In a deep lane it is unavoidable whenever the pallet you need sits behind a different SKU. Do it often enough and the density saving on paper is consumed by extra moves in practice.\n\nThis guide explains how lane depth should be derived from pallets per SKU and your order profile, how to estimate the rehandling penalty before you buy, and why different SKU groups in the same warehouse usually deserve different depths.\n\nIt applies to four-way shuttle blocks, to shuttle lanes inside hybrid warehouses, and to cold stores where density also saves refrigeration energy.",
   "technology": [
     "The Parameters That Control Deep-Lane Behaviour",

@@ -8,20 +8,20 @@
   "country": "",
   "countryLabel": "",
   "industry": "manufacturing-industrial",
-  "industryLabel": "Manufacturing / Industrial",
+  "industryLabel": "Manufacturing & Industrial",
   "functionCategory": "warehouse-automation",
-  "functionLabel": "Intralogistics & Sorting",
+  "functionLabel": "AS/RS & Warehouse Automation",
   "application": "warehouse-storage",
-  "applicationLabel": "Warehouse & Storage",
+  "applicationLabel": "Warehouse Storage & Retrieval",
   "solution": "asrs",
-  "solutionLabel": "ASRS / Automated Storage & Retrieval Systems",
+  "solutionLabel": "AS/RS & Automated Storage",
   "category": "ASRS / Automated Storage & Retrieval Systems",
   "youtubeUrl": "https://youtu.be/S_igjH22Yd0",
   "author": "13ASRS",
   "date": "2027-01-01",
   "tocEnabled": true,
-  "seoTitle": "Stationery Factory Smart Warehouse Case | 13ASRS",
-  "seoDescription": "Smart warehouse upgrade for a stationery factory using mobile robot handling, robot arm carton sorting and WMS scheduling across inbound, storage and outbound.",
+  "seoTitle": "Stationery Factory Smart Warehouse Upgrade | 13ASRS",
+  "seoDescription": "A smart warehouse upgrade for an office stationery and school supplies factory that links mobile robot material handling, robotic sorting, automated.",
   "keywords": [
     "stationery warehouse automation",
     "smart warehouse upgrade factory",
@@ -92,5 +92,17 @@
     }
   ],
   "coverLinkTarget": "",
-  "coverLinkAlt": "Stationery Factory Smart Warehouse Upgrade: AMR Transport and Robot Sorting"
+  "coverLinkAlt": "Stationery Factory Smart Warehouse Upgrade: AMR Transport and Robot Sorting",
+  "solutions": [
+    "asrs",
+    "robotics-integration"
+  ],
+  "solutionLabels": [
+    "AS/RS & Automated Storage",
+    "Robotics Integration"
+  ],
+  "businessLine": "asrs-warehouse-automation",
+  "businessLineLabel": "AS/RS & Warehouse Automation",
+  "projectStatus": "application-overview",
+  "projectStatusLabel": "Application Overview"
 }

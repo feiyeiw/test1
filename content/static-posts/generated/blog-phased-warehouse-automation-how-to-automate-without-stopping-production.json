@@ -22,8 +22,8 @@
   "blogCategory": "project-planning",
   "blogCategoryLabel": "Project Planning",
   "coverImage": "images/uploads/solar-industry-smart-warehouse-4-projects-cover.jpg",
-  "seoTitle": "Phased Warehouse Automation Without Downtime | 13ASRS",
-  "seoDescription": "How to sequence warehouse automation in stages while production runs: what to automate first, interface work per stage and designing for the final phase.",
+  "seoTitle": "Phased Warehouse Automation | 13ASRS",
+  "seoDescription": "Most Automation Projects Are Upgrades, Not New Builds Greenfield automated warehouses get most of the attention, but most projects happen inside.",
   "summary": "Most Automation Projects Are Upgrades, Not New Builds\n\nGreenfield automated warehouses get most of the attention, but most projects happen inside a running operation. Production cannot stop, dispatch cannot pause, and the space available for installation is whatever can be freed this quarter.\n\nThat changes the engineering problem. The question is no longer only what the final system should look like, but what sequence of stages gets there without breaking the operation, and what must be built in stage one so that stage three is expansion rather than reconstruction.\n\nThis guide covers how to choose the first stage, how to sequence the rest, what interface and control decisions must be made up front, and how to keep the operation running while the installation happens around it.",
   "technology": [
     "What Makes a Project Phaseable",

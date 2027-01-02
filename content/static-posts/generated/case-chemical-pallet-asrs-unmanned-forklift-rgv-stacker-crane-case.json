@@ -10,18 +10,18 @@
   "industry": "chemical-petrochemical",
   "industryLabel": "Chemical & Petrochemical",
   "functionCategory": "warehouse-automation",
-  "functionLabel": "Pallet ASRS Integration",
+  "functionLabel": "AS/RS & Warehouse Automation",
   "application": "warehouse-storage",
-  "applicationLabel": "High-Bay Pallet Storage",
+  "applicationLabel": "Warehouse Storage & Retrieval",
   "solution": "asrs",
-  "solutionLabel": "ASRS / Automated Storage & Retrieval Systems",
+  "solutionLabel": "AS/RS & Automated Storage",
   "category": "ASRS / Automated Storage & Retrieval Systems",
   "youtubeUrl": "https://youtu.be/-EmRxWw9C0k",
   "author": "13ASRS",
   "date": "2027-01-01",
   "tocEnabled": true,
-  "seoTitle": "Chemical Pallet ASRS Case | Forklift, RGV & Crane | 13ASRS",
-  "seoDescription": "Chemical pallet ASRS case linking robot palletizing, unmanned forklifts, RGV transfer and stacker cranes, with reported density gains explained.",
+  "seoTitle": "Chemical Pallet ASRS Case | 13ASRS",
+  "seoDescription": "A chemical industry pallet ASRS case study combining robotic palletizing, unmanned forklift transportation, rail-guided logistics robots (RGVs).",
   "keywords": [
     "chemical pallet ASRS",
     "bagged pallet warehouse automation",
@@ -92,5 +92,17 @@
     }
   ],
   "coverLinkTarget": "",
-  "coverLinkAlt": "Chemical Pallet ASRS Case: Unmanned Forklifts, RGV Transfer and Stacker Cranes"
+  "coverLinkAlt": "Chemical Pallet ASRS Case: Unmanned Forklifts, RGV Transfer and Stacker Cranes",
+  "solutions": [
+    "asrs",
+    "material-pallet-handling"
+  ],
+  "solutionLabels": [
+    "AS/RS & Automated Storage",
+    "Material & Pallet Handling"
+  ],
+  "businessLine": "asrs-warehouse-automation",
+  "businessLineLabel": "AS/RS & Warehouse Automation",
+  "projectStatus": "application-overview",
+  "projectStatusLabel": "Application Overview"
 }

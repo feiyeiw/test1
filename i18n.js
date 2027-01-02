@@ -256,6 +256,12 @@ function staticLanguageHref(lang) {
     return target + (window.location.search || '') + (window.location.hash || '');
 }
 
+// Pages without a static version in the target language must never be machine
+// translated at runtime: the switcher sends the visitor to that language home page.
+function languageHomeHref(lang) {
+    return lang === "en" ? "/" : "/" + lang + "/";
+}
+
 const URL_LANGUAGE = getUrlLanguage();
 // Every main page ships a static version per language, English included. On those
 // pages the URL decides the language, so a remembered preference must never
@@ -265,12 +271,14 @@ const IS_STATIC_LANGUAGE_PAGE = Boolean(URL_LANGUAGE) || HAS_STATIC_LANGUAGE_PAG
 if (URL_LANGUAGE) {
     currentLanguage = URL_LANGUAGE;
     try { localStorage.setItem(LANGUAGE_KEY, URL_LANGUAGE); } catch (e) {}
-} else if (HAS_STATIC_LANGUAGE_PAGE) {
+} else {
+    // No URL language means the published English page: static pages are already
+    // translated at build time, and every other page stays English on purpose.
     currentLanguage = 'en';
 }
-// Other scripts (app.js) must follow the URL on static language pages too.
-// null means "no static version here, follow the remembered preference".
-window.__pageLanguage = IS_STATIC_LANGUAGE_PAGE ? (URL_LANGUAGE || 'en') : null;
+// Other scripts (app.js) must follow the language the page is really written in:
+// the URL language, or English for every page without a language prefix.
+window.__pageLanguage = URL_LANGUAGE || 'en';
 
 const PREWARM_URL = '/translations-runtime.json';
 let PREWARM_MAP = {};       // lang -> Map(en -> translated)
@@ -919,6 +927,15 @@ async function switchLanguage(lang) {
     lang = String(lang || 'en').toLowerCase();
     if (!SUPPORTED_LANGS.includes(lang)) lang = 'en';
 
+    // This page has no static version in the target language. Machine translating
+    // it would publish unverified content, so go to the language home page instead.
+    if (!hasStaticLanguagePage(getBasePath())) {
+        try { localStorage.setItem(LANGUAGE_KEY, lang); } catch (e) {}
+        if (lang === 'en') return;
+        window.location.href = languageHomeHref(lang);
+        return;
+    }
+
     // Main pages exist as static language URLs: navigate instead of translating.
     if (hasStaticLanguagePage(getBasePath())) {
         // Remember the explicit choice so pages without a static language version follow it.
@@ -1026,20 +1043,7 @@ applyCurrentLanguageToDom(currentLanguage);
 document.documentElement.classList.remove('i18n-pending');
 if (IS_STATIC_LANGUAGE_PAGE) {
     // Already translated at build time — nothing to do.
-} else if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', () => {
-        startTranslationObserver();
-        if (currentLanguage !== 'en') {
-            ensurePrewarmLoaded().then(() => {
-                if (currentLanguage !== 'en') runTranslationPass(currentLanguage);
-            });
-        }
-    });
-} else {
-    startTranslationObserver();
-    if (currentLanguage !== 'en') {
-        ensurePrewarmLoaded().then(() => {
-            if (currentLanguage !== 'en') runTranslationPass(currentLanguage);
-        });
-    }
 }
+// Pages without a static language version stay in English: no observer, no
+// runtime translation pass. The language switcher takes the visitor to the
+// language home page when a translation does not exist.

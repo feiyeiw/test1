@@ -9,20 +9,20 @@
   "countryLabel": "",
   "industry": "all-industries",
   "industryLabel": "All Industries",
-  "solution": "all-solutions",
-  "solutionLabel": "All Solutions",
+  "solution": "asrs",
+  "solutionLabel": "AS/RS & Automated Storage",
   "functionCategory": "warehouse-automation",
-  "functionLabel": "Warehouse Automation",
+  "functionLabel": "AS/RS & Warehouse Automation",
   "application": "warehouse-storage",
-  "applicationLabel": "Warehouse & Storage",
+  "applicationLabel": "Warehouse Storage & Retrieval",
   "blogCategory": "case-insights",
   "blogCategoryLabel": "Case Insights",
   "category": "Case Insights",
   "youtubeUrl": "https://www.youtube.com/watch?v=BoHIrhbTc80",
   "author": "13ASRS",
   "date": "2026-07-07",
-  "seoTitle": "Complete ASRS Workflow Case Study | AMR + RGV + Stacker Crane Integrated Warehouse Automation System",
-  "seoDescription": "Modern manufacturing and logistics operations require more than automated storage—they require a fully integrated intralogistics workflow that seamlessly connects production, transportation, buffering, storage, and outbound fulfillment.\n\nThis project showcases a complete Automated Storage and Retrieval System (ASRS) integrating AMR (Autonomous Mobile Robots), RGV (Rail Guided Vehicles), and Stacker Crane technology into one intelligent warehouse automation solution.\n\nThe system automatically transports finished products from production lines, transfers materials between warehouse zones, and performs high-density automated storage and retrieval without manual intervention.\n\nDesigned for manufacturers, e-commerce fulfillment centers, third-party logistics providers, and high-throughput distribution facilities, this integrated ASRS solution significantly improves warehouse efficiency, inventory accuracy, labor productivity, and operational scalability while supporting continuous 24/7 production.",
+  "seoTitle": "Complete ASRS Workflow Case Study | 13ASRS",
+  "seoDescription": "Modern manufacturing and logistics operations require more than automated storage—they require a fully integrated intralogistics workflow that seamlessly.",
   "keywords": [],
   "technology": [
     "This project combines multiple intelligent warehouse technologies into one coordinated automation platform.",
@@ -122,5 +122,19 @@
   ],
   "contentHtml": "<h2>Project Overview</h2>\n<p>Warehouse automation is no longer about installing a single robot or storage system.</p>\n<p>The highest-performing facilities integrate transportation, storage, and software into one coordinated logistics platform.</p>\n<p>This project demonstrates how AMR robots, RGV systems, and stacker cranes work together under unified WMS and WCS control to create a fully automated warehouse capable of supporting modern manufacturing and high-volume logistics operations.</p>\n<p>The result is an intelligent warehouse that delivers continuous material flow, high storage density, reduced labor dependency, and exceptional operational efficiency.</p>\n<h2>Key Points</h2>\n<ul>\n  <li>1、Fully Integrated Automation Architecture</li>\n  <li>Instead of isolated automation equipment, this project combines transportation, storage, and software into one intelligent warehouse ecosystem.</li>\n  <li>2、Role-Based Automation</li>\n  <li>Each automation technology performs the task it does best:</li>\n  <li>• AMR — Flexible transportation</li>\n  <li>• RGV — High-speed zone transfer</li>\n  <li>• Stacker Crane — High-density storage and retrieval</li>\n  <li>3、Intelligent Software Coordination</li>\n  <li>WMS, WCS, and SCADA coordinate every movement in real time, ensuring synchronized warehouse operations.</li>\n  <li>4、High Scalability</li>\n  <li>The modular system allows future expansion without interrupting ongoing operations.</li>\n  <li>5、Suitable for Multiple Industries</li>\n  <li>This solution is ideal for:</li>\n  <li>① Manufacturing</li>\n  <li>② Automotive</li>\n  <li>③ Electronics</li>\n  <li>④ Pharmaceutical</li>\n  <li>⑤ Food &amp; Beverage</li>\n  <li>⑥ E-commerce Fulfillment</li>\n  <li>⑦ Third-Party Logistics</li>\n</ul>\n<h2>Implementation & Workflow</h2>\n<p>Phase ① Warehouse Analysis<br>Current logistics processes, SKU characteristics, production rhythm, and throughput requirements were evaluated.</p>\n<p>Phase ② System Engineering<br>Engineers designed warehouse layout, transportation routes, storage capacity, and equipment allocation.</p>\n<p>Phase ③ Software Integration<br>WMS, WCS, ERP, and production systems were integrated into one unified automation platform.</p>\n<p>Phase ④ Equipment Installation<br>AMRs, RGV systems, stacker cranes, conveyors, and storage racks were installed and commissioned.</p>\n<p>Phase ⑤ System Optimization<br>Operational data was analyzed to optimize robot scheduling, storage allocation, and transportation efficiency for maximum throughput.</p>\n<h2>Customer Value & Results</h2>\n<p>Customers receive measurable business benefits across multiple dimensions.</p>\n<p>Operational Benefits：<br>① Faster warehouse throughput<br>② Continuous material flow<br>③ Reduced logistics bottlenecks<br>④ Higher storage density<br>⑤ Improved inventory visibility</p>\n<p>Financial Benefits：<br>① Lower labor costs<br>② Reduced forklift fleet investment<br>③ Lower operating expenses<br>④ Faster project ROI</p>\n<p>Strategic Benefits：<br>① Scalable warehouse architecture<br>② Smart factory integration<br>③ Future-ready digital logistics platform<br>④ Enhanced competitiveness through automation</p>\n<h2>Conclusion</h2>\n<p>A modern warehouse achieves maximum performance when every stage of material handling operates as one coordinated system.</p>\n<p>By integrating AMR robots, RGV transportation, stacker crane ASRS, WMS, and WCS, this project creates a seamless end-to-end warehouse workflow that eliminates manual handling, improves throughput, and enables intelligent inventory management.</p>\n<p>Whether supporting manufacturing, e-commerce fulfillment, or industrial distribution, this integrated ASRS solution provides a scalable foundation for long-term operational excellence.</p>\n<p>Planning a fully automated warehouse project? Our engineering team can help you analyze warehouse workflows, design the optimal AMR + RGV + ASRS architecture, estimate project costs and ROI, and deliver a complete turnkey warehouse automation solution tailored to your operational goals.</p>",
   "coverLinkTarget": "/case/536-bins-hour-mega-warehouse-automation-case-33-acr-18-amr-intelligent-asrs-system/",
-  "coverLinkAlt": "Integrated ASRS warehouse with AMR, RGV and stacker cranes"
+  "coverLinkAlt": "Integrated ASRS warehouse with AMR, RGV and stacker cranes",
+  "solutions": [
+    "asrs",
+    "robotics-integration",
+    "conveyor-transport"
+  ],
+  "solutionLabels": [
+    "AS/RS & Automated Storage",
+    "Robotics Integration",
+    "Conveyors & Automated Transport"
+  ],
+  "businessLine": "asrs-warehouse-automation",
+  "businessLineLabel": "AS/RS & Warehouse Automation",
+  "projectStatus": "application-overview",
+  "projectStatusLabel": "Application Overview"
 }

@@ -22,8 +22,8 @@
   "blogCategory": "design-guides",
   "blogCategoryLabel": "Design Guides",
   "coverImage": "images/uploads/heavy-duty-high-bay-stacker-crane-cover.jpg",
-  "seoTitle": "How to Calculate ASRS Throughput and Cycle Time | 13ASRS",
-  "seoDescription": "Turn crane travel and hoist speeds into pallets per hour: cycle components, the governing axis, dual command gains and a worked example with assumed inputs.",
+  "seoTitle": "How to Calculate ASRS Throughput | 13ASRS",
+  "seoDescription": "Speed Tables Do Not Tell You Pallets Per Hour Every stacker crane quotation lists travel speed and hoist speed.",
   "summary": "Speed Tables Do Not Tell You Pallets Per Hour\n\nEvery stacker crane quotation lists travel speed and hoist speed. Very few explain how those numbers become pallets per hour at your dispatch station, which is the only figure your operation actually feels.\n\nThe conversion is not complicated, but it has four traps. Travel and hoist run simultaneously, so the slower axis governs. Acceleration dominates short moves, so rated speed is often never reached. Settling time is paid on every cycle and is invisible in a speed table. And load handling with a heavy pallet takes real seconds that no drive upgrade can remove.\n\nThis guide names the components of a crane cycle, shows how single-command and dual-command operation differ, and works through an illustrative calculation so you can ask a supplier to populate the same model with your geometry and your load.\n\nThe arithmetic here uses assumed inputs and is a method demonstration, not a performance claim for any project. Real figures come from a recognised cycle-time method applied to your building, your load and your duty mix.",
   "technology": [
     "The Components of a Crane Cycle",

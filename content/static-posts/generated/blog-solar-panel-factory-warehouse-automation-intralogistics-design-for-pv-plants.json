@@ -22,8 +22,8 @@
   "blogCategory": "industry-applications",
   "blogCategoryLabel": "Industry Applications",
   "coverImage": "images/uploads/solar-industry-smart-warehouse-4-projects-cover.jpg",
-  "seoTitle": "Solar Panel Factory Warehouse Automation Guide | 13ASRS",
-  "seoDescription": "How to design warehouse and intralogistics automation for photovoltaic plants: fragile loads, framed modules, outdoor legs, buffers and mixed-fleet scheduling.",
+  "seoTitle": "Solar Panel Factory Warehouse Automation | 13ASRS",
+  "seoDescription": "Why a PV Plant Is Not One Warehouse Solar manufacturing looks like a single factory from outside.",
   "summary": "Why a PV Plant Is Not One Warehouse\n\nSolar manufacturing looks like a single factory from outside. Inside, it is several different material flow problems sharing a site, and each pulls the automation design in a different direction.\n\nGlass and cells move inside clean production areas where a shock is scrap. Framed module stacks are long and awkward and do not sit on standard pallets. Consumables arrive in batches while the line runs continuously. Finished goods often have to cross a yard to reach another building or a packing hall.\n\nNo single handling technology serves all of those well. That is why photovoltaic plants tend to end up with mixed fleets: rail transport for the heavy fixed leg, cranes or shuttles for storage, AGV forklifts for variable indoor routes, robots where something must be manipulated, and outdoor vehicles for the inter-building leg.\n\nThis guide sets out how to design that combination: how to map the flow legs, how to choose equipment per leg, where buffers belong, and what the scheduling layer above a mixed fleet has to do.",
   "technology": [
     "Equipment Roles in a PV Logistics Chain",

@@ -2966,5 +2966,253 @@
     "ja": "連絡先",
     "ko": "연락처",
     "ar": "التواصل"
+  },
+  "AS/RS & Industrial Automation Solutions": {
+    "zh": "AS/RS 与工业自动化解决方案",
+    "es": "Soluciones de AS/RS y automatización industrial",
+    "fr": "Solutions AS/RS et automatisation industrielle",
+    "ja": "AS/RS・産業オートメーションソリューション",
+    "ko": "AS/RS 및 산업 자동화 솔루션",
+    "ar": "حلول AS/RS والأتمتة الصناعية"
+  },
+  "Automated warehousing as our core": {
+    "zh": "自动化仓储是我们的核心业务",
+    "es": "El almacén automatizado es nuestro núcleo",
+    "fr": "L'entreposage automatisé est notre cœur de métier",
+    "ja": "自動倉庫を中核事業としています",
+    "ko": "자동화 창고가 핵심 사업입니다",
+    "ar": "التخزين الآلي هو جوهر أعمالنا"
+  },
+  "Discuss Your Project": {
+    "zh": "洽谈您的项目",
+    "es": "Hablemos de su proyecto",
+    "fr": "Parlons de votre projet",
+    "ja": "プロジェクトのご相談",
+    "ko": "프로젝트 상담",
+    "ar": "ناقش مشروعك معنا"
+  },
+  "AS/RS & Warehouse Automation": {
+    "zh": "AS/RS 与仓储自动化",
+    "es": "AS/RS y automatización de almacenes",
+    "fr": "AS/RS et automatisation d'entrepôt",
+    "ja": "AS/RS・倉庫オートメーション",
+    "ko": "AS/RS 및 창고 자동화",
+    "ar": "أنظمة AS/RS وأتمتة المستودعات"
+  },
+  "Factory & Production Automation": {
+    "zh": "工厂与生产自动化",
+    "es": "Automatización de fábrica y producción",
+    "fr": "Automatisation d'usine et de production",
+    "ja": "工場・生産オートメーション",
+    "ko": "공장 및 생산 자동화",
+    "ar": "أتمتة المصانع والإنتاج"
+  },
+  "Laser Processing & Metal Fabrication": {
+    "zh": "激光加工与金属制造",
+    "es": "Procesamiento láser y fabricación metálica",
+    "fr": "Traitement laser et fabrication métallique",
+    "ja": "レーザー加工・金属加工",
+    "ko": "레이저 가공 및 금속 제작",
+    "ar": "معالجة الليزر وتشكيل المعادن"
+  },
+  "Coating, Printing & Converting": {
+    "zh": "涂布、印刷与复合",
+    "es": "Recubrimiento, impresión y conversión",
+    "fr": "Enduction, impression et transformation",
+    "ja": "塗工・印刷・加工",
+    "ko": "코팅, 인쇄 및 가공",
+    "ar": "الطلاء والطباعة والتحويل"
+  },
+  "Packaging & Bag Making Equipment": {
+    "zh": "包装与制袋设备",
+    "es": "Equipos de envasado y fabricación de bolsas",
+    "fr": "Équipements d'emballage et de fabrication de sacs",
+    "ja": "包装・製袋装置",
+    "ko": "포장 및 제대 설비",
+    "ar": "معدات التعبئة وصناعة الأكياس"
+  },
+  "AS/RS Cost & Investment Guide": {
+    "zh": "AS/RS 成本与投资指南",
+    "es": "Guía de costes e inversión en AS/RS",
+    "fr": "Guide des coûts et de l'investissement AS/RS",
+    "ja": "AS/RS コスト・投資ガイド",
+    "ko": "AS/RS 비용 및 투자 가이드",
+    "ar": "دليل تكلفة واستثمار AS/RS"
+  },
+  "All solutions overview": {
+    "zh": "全部解决方案总览",
+    "es": "Resumen de todas las soluciones",
+    "fr": "Aperçu de toutes les solutions",
+    "ja": "ソリューション一覧",
+    "ko": "전체 솔루션 개요",
+    "ar": "نظرة عامة على جميع الحلول"
+  },
+  "Insights": {
+    "zh": "洞察",
+    "es": "Ideas",
+    "fr": "Analyses",
+    "ja": "インサイト",
+    "ko": "인사이트",
+    "ar": "رؤى"
+  },
+  "Automated warehousing as our core. Industrial solutions beyond. We connect global manufacturers with manufacturing and engineering resources in China.": {
+    "zh": "自动化仓储是我们的核心业务，工业解决方案不止于此。我们为全球制造商对接中国的制造与工程资源。",
+    "es": "El almacén automatizado es nuestro núcleo, con soluciones industriales más allá. Conectamos a fabricantes globales con recursos de fabricación e ingeniería en China.",
+    "fr": "L'entreposage automatisé est notre cœur de métier, avec des solutions industrielles au-delà. Nous relions les fabricants mondiaux aux ressources de fabrication et d'ingénierie en Chine.",
+    "ja": "自動倉庫を中核事業とし、それ以外の産業ソリューションも扱います。世界のメーカーと中国の製造・エンジニアリング資源をつなぎます。",
+    "ko": "자동화 창고를 핵심 사업으로 하며 그 밖의 산업 솔루션도 제공합니다. 글로벌 제조사와 중국의 제조·엔지니어링 자원을 연결합니다.",
+    "ar": "التخزين الآلي هو جوهر أعمالنا، مع حلول صناعية أوسع. نربط المصنّعين العالميين بموارد التصنيع والهندسة في الصين."
+  },
+  "Warehouse & Logistics": {
+    "zh": "仓储与物流",
+    "es": "Almacén y logística",
+    "fr": "Entrepôt et logistique",
+    "ja": "倉庫・物流",
+    "ko": "창고 및 물류",
+    "ar": "المستودعات والخدمات اللوجستية"
+  },
+  "Manufacturing": {
+    "zh": "制造业",
+    "es": "Manufactura",
+    "fr": "Industrie manufacturière",
+    "ja": "製造業",
+    "ko": "제조업",
+    "ar": "التصنيع"
+  },
+  "Food & Beverage": {
+    "zh": "食品饮料",
+    "es": "Alimentos y bebidas",
+    "fr": "Alimentation et boissons",
+    "ja": "食品・飲料",
+    "ko": "식음료",
+    "ar": "الأغذية والمشروبات"
+  },
+  "Automotive": {
+    "zh": "汽车",
+    "es": "Automoción",
+    "fr": "Automobile",
+    "ja": "自動車",
+    "ko": "자동차",
+    "ar": "السيارات"
+  },
+  "Electronics": {
+    "zh": "电子",
+    "es": "Electrónica",
+    "fr": "Électronique",
+    "ja": "電子",
+    "ko": "전자",
+    "ar": "الإلكترونيات"
+  },
+  "Packaging & Flexible Materials": {
+    "zh": "包装与柔性材料",
+    "es": "Envases y materiales flexibles",
+    "fr": "Emballage et matériaux souples",
+    "ja": "包装・軟包装材料",
+    "ko": "포장 및 연성 소재",
+    "ar": "التعبئة والمواد المرنة"
+  },
+  "Resources": {
+    "zh": "资源",
+    "es": "Recursos",
+    "fr": "Ressources",
+    "ja": "リソース",
+    "ko": "자료",
+    "ar": "الموارد"
+  },
+  "AS/RS Cost Guide": {
+    "zh": "AS/RS 成本指南",
+    "es": "Guía de costes de AS/RS",
+    "fr": "Guide des coûts AS/RS",
+    "ja": "AS/RS コストガイド",
+    "ko": "AS/RS 비용 가이드",
+    "ar": "دليل تكلفة AS/RS"
+  },
+  "Privacy Policy": {
+    "zh": "隐私政策",
+    "es": "Política de privacidad",
+    "fr": "Politique de confidentialité",
+    "ja": "プライバシーポリシー",
+    "ko": "개인정보 처리방침",
+    "ar": "سياسة الخصوصية"
+  },
+  "Terms": {
+    "zh": "条款",
+    "es": "Términos",
+    "fr": "Conditions",
+    "ja": "利用規約",
+    "ko": "이용약관",
+    "ar": "الشروط"
+  },
+  "Website: 13asrs.com": {
+    "zh": "网站：13asrs.com",
+    "es": "Sitio web: 13asrs.com",
+    "fr": "Site web : 13asrs.com",
+    "ja": "ウェブサイト：13asrs.com",
+    "ko": "웹사이트: 13asrs.com",
+    "ar": "الموقع الإلكتروني: 13asrs.com"
+  },
+  "© 2027 13ASRS. All rights reserved.": {
+    "zh": "© 2027 13ASRS. 保留所有权利。",
+    "es": "© 2027 13ASRS. Todos los derechos reservados.",
+    "fr": "© 2027 13ASRS. Tous droits réservés.",
+    "ja": "© 2027 13ASRS. 無断複写・転載を禁じます。",
+    "ko": "© 2027 13ASRS. 모든 권리 보유.",
+    "ar": "© 2027 13ASRS. جميع الحقوق محفوظة."
+  },
+  "This page is being updated. The content below is shown in English until the translation has been reviewed.": {
+    "zh": "本页正在更新。在翻译完成审核之前，以下内容以英文显示。",
+    "es": "Esta página se está actualizando. El contenido se muestra en inglés hasta que la traducción haya sido revisada.",
+    "fr": "Cette page est en cours de mise à jour. Le contenu est affiché en anglais jusqu'à ce que la traduction soit validée.",
+    "ja": "このページは更新中です。翻訳の確認が終わるまで、内容は英語で表示されます。",
+    "ko": "이 페이지는 업데이트 중입니다. 번역 검토가 끝날 때까지 내용은 영어로 표시됩니다.",
+    "ar": "هذه الصفحة قيد التحديث. يُعرض المحتوى بالإنجليزية حتى تتم مراجعة الترجمة."
+  },
+  "View the English version": {
+    "zh": "查看英文版",
+    "es": "Ver la versión en inglés",
+    "fr": "Voir la version anglaise",
+    "ja": "英語版を見る",
+    "ko": "영문 버전 보기",
+    "ar": "عرض النسخة الإنجليزية"
+  },
+  "Home": {
+    "zh": "首页",
+    "es": "Inicio",
+    "fr": "Accueil",
+    "ja": "ホーム",
+    "ko": "홈",
+    "ar": "الرئيسية"
+  },
+  "Solutions": {
+    "zh": "解决方案",
+    "es": "Soluciones",
+    "fr": "Solutions",
+    "ja": "ソリューション",
+    "ko": "솔루션",
+    "ar": "الحلول"
+  },
+  "Industries": {
+    "zh": "行业",
+    "es": "Industrias",
+    "fr": "Industries",
+    "ja": "産業",
+    "ko": "산업",
+    "ar": "الصناعات"
+  },
+  "Case Studies": {
+    "zh": "案例",
+    "es": "Casos de estudio",
+    "fr": "Études de cas",
+    "ja": "導入事例",
+    "ko": "사례",
+    "ar": "دراسات الحالة"
+  },
+  "About": {
+    "zh": "关于我们",
+    "es": "Sobre nosotros",
+    "fr": "À propos",
+    "ja": "会社案内",
+    "ko": "회사 소개",
+    "ar": "من نحن"
   }
 }

@@ -9,17 +9,17 @@
   "countryLabel": "",
   "industry": "ecommerce-fulfillment",
   "industryLabel": "E-commerce Fulfillment",
-  "functionLabel": "AMR Picking & Transport",
-  "applicationLabel": "High-SKU Order Fulfillment",
+  "functionLabel": "AS/RS & Warehouse Automation",
+  "applicationLabel": "Warehouse Storage & Retrieval",
   "solution": "asrs",
-  "solutionLabel": "ASRS / Automated Storage & Retrieval Systems",
+  "solutionLabel": "AS/RS & Automated Storage",
   "category": "ASRS / Automated Storage & Retrieval Systems",
   "youtubeUrl": "https://www.youtube.com/watch?v=tcCoaJVqSAM",
   "author": "13ASRS",
   "date": "2027-01-01",
   "tocEnabled": true,
-  "seoTitle": "AMR Goods-to-Person Picking Case Study | Mobile AMR Robots",
-  "seoDescription": "AMR goods-to-person picking with mobile robots, WMS scheduling and sorting integration. Video reports +35% picking efficiency and 99.95% sorting accuracy.",
+  "seoTitle": "AMR Goods-to-Person Picking Case | 13ASRS",
+  "seoDescription": "Can mobile robots bring goods-to-person order fulfilment into an existing factory warehouse without building a high-bay crane store?",
   "keywords": [
     "AMR goods to person picking",
     "mobile shelf AMR warehouse",
@@ -96,5 +96,19 @@
     }
   ],
   "coverLinkTarget": "/case-studies?solution=asrs#caseGrid",
-  "coverLinkAlt": "Browse more ASRS and automated warehouse case studies"
+  "coverLinkAlt": "Browse more ASRS and automated warehouse case studies",
+  "functionCategory": "warehouse-automation",
+  "application": "warehouse-storage",
+  "solutions": [
+    "asrs",
+    "robotics-integration"
+  ],
+  "solutionLabels": [
+    "AS/RS & Automated Storage",
+    "Robotics Integration"
+  ],
+  "businessLine": "asrs-warehouse-automation",
+  "businessLineLabel": "AS/RS & Warehouse Automation",
+  "projectStatus": "application-overview",
+  "projectStatusLabel": "Application Overview"
 }
