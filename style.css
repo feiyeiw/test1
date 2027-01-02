@@ -3976,22 +3976,50 @@ nav.mobile-nav-open ul li a.active {
     .blog-row-excerpt span {
         -webkit-line-clamp: 2;
     }
+
+    /* the text column is narrower here: two chips fit, the second one truncates */
+    .card-keywords li:nth-child(n+3) {
+        display: none;
+    }
+
+    .card-keywords li:nth-child(2) {
+        flex: 0 1 auto;
+        min-width: 0;
+    }
 }
 
 @media (max-width: 640px) {
+    /* A 16:9 cover cropped into a narrow portrait column turned into an unreadable
+       sliver, so on phones the image sits on top at full width instead. */
     .blog-row-card {
-        grid-template-columns: 132px minmax(0, 1fr);
+        grid-template-columns: minmax(0, 1fr);
         height: auto;
-        min-height: 120px;
     }
 
     .blog-row-media {
-        aspect-ratio: auto;
+        width: 100%;
+        height: auto;
+        aspect-ratio: 16 / 9;
     }
 
     .blog-row-body {
         gap: 5px;
-        padding: 12px 14px;
+        padding: 12px 14px 14px;
+    }
+
+    .blog-row-meta {
+        flex-wrap: nowrap;
+    }
+
+    .blog-row-date {
+        flex: 0 0 auto;
+    }
+
+    .blog-row-category {
+        min-width: 0;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
     }
 
     .blog-row-body h3 {
