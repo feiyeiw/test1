@@ -159,12 +159,12 @@ function upgradeFooter() {
                         <div><h3>Solutions</h3><a href="/solutions#machinery">Industrial Machinery &amp; Equipment</a><a href="/solutions#asrs">Automation Systems &amp; Smart Warehousing</a><a href="/solutions#factory">Production Lines &amp; Factory Automation</a><a href="/solutions#integration">Engineering &amp; Project Integration</a></div>
                         <div><h3>Industries</h3><a href="/industries#food">Food &amp; Beverage</a><a href="/industries#packaging">Packaging &amp; Printing</a><a href="/industries#automotive">Automotive</a><a href="/industries#pharmaceutical">Pharmaceutical &amp; Chemical</a><a href="/industries#electronics">Electronics</a><a href="/industries#manufacturing">General Manufacturing</a><a href="/industries#ecommerce">Logistics &amp; Warehousing</a></div>
                         <div><h3>Resources</h3><a href="/case-studies">Case Studies</a><a href="/blog">Knowledge Center</a><a href="/blog">Blog</a><a href="https://www.youtube.com/channel/UCg4UaJdHvit-Ny9QNRPD7Mw" target="_blank" rel="noopener">YouTube Channel</a></div>
-                        <div><h3>Company</h3><a href="/about">About Us</a><a href="/contact">Contact Us</a><a href="/contact#contactInquiryForm">Discuss Your Project</a></div>
+                        <div><h3>Contact</h3><a href="/about">About Us</a><a href="/contact">Contact Us</a><a href="/contact#contactInquiryForm">Discuss Your Project</a><span class="footer-location">Location: China</span></div>
                     </div>
                 </div>
             </div>
             <div class="footer-bottom">
-                <p class="footer-contact"><span>Website: 13asrs.com</span><span>Email: pjm@13asrs.com</span><span>Location: China</span></p>
+                <p class="footer-contact"><span>Website: 13asrs.com</span></p>
                 <p>&copy; 2026 13ASRS. All rights reserved.</p>
             </div>
         </div>
@@ -1042,6 +1042,52 @@ function fitRowExcerpts() {
     });
 }
 
+function countTextLines(el) {
+    const range = document.createRange();
+    range.selectNodeContents(el);
+    const rects = range.getClientRects();
+    const seen = {};
+    let lines = 0;
+    for (let i = 0; i < rects.length; i++) {
+        const key = Math.round(rects[i].top);
+        if (!seen[key]) {
+            seen[key] = true;
+            lines++;
+        }
+    }
+    return lines;
+}
+
+const DISPLAY_HEADING_SELECTOR = '.page-hero h1, .industrial-hero h1, .section-header h2, .cta-panel h2, .final-cta h2, .cms-hero-module h2, .cms-module-copy h2';
+
+// Display headings stay within two lines on desktop/tablet. The stylesheet already sizes
+// them for the common cases; this only steps the font down for unusually long headlines
+// (long translations in particular). Phones keep their natural wrapping.
+function fitDisplayHeadings() {
+    const headings = document.querySelectorAll(DISPLAY_HEADING_SELECTOR);
+    if (!headings.length) return;
+    const wide = window.innerWidth > 980;
+    headings.forEach(function (el) {
+        el.style.fontSize = '';
+        if (!wide) return;
+        const base = parseFloat(window.getComputedStyle(el).fontSize);
+        if (!base || base < 26) return;
+        if (countTextLines(el) <= 2) return;
+        const floor = Math.max(el.tagName === 'H1' ? 34 : 28, Math.round(base * 0.6));
+        let size = base;
+        while (size > floor && countTextLines(el) > 2) {
+            size -= 1;
+            el.style.fontSize = size + 'px';
+        }
+    });
+}
+
+let fitHeadingsTimer = null;
+function scheduleFitDisplayHeadings() {
+    if (fitHeadingsTimer) window.clearTimeout(fitHeadingsTimer);
+    fitHeadingsTimer = window.setTimeout(fitDisplayHeadings, 200);
+}
+
 let fitExcerptsTimer = null;
 function scheduleFitRowExcerpts() {
     if (fitExcerptsTimer) window.clearTimeout(fitExcerptsTimer);
@@ -1056,9 +1102,14 @@ document.addEventListener('DOMContentLoaded', function() {
     setActiveNavigation();
     upgradeFooter();
     fitRowExcerpts();
+    fitDisplayHeadings();
     if (document.fonts && document.fonts.ready && typeof document.fonts.ready.then === 'function') {
         document.fonts.ready.then(fitRowExcerpts);
+        document.fonts.ready.then(fitDisplayHeadings);
     }
     window.addEventListener('resize', scheduleFitRowExcerpts);
-    window.pageModulesReady = renderPageModules().then(() => renderLatestCases('latestBlogGrid', 6));
+    window.addEventListener('resize', scheduleFitDisplayHeadings);
+    window.pageModulesReady = renderPageModules()
+        .then(() => renderLatestCases('latestBlogGrid', 6))
+        .then(fitDisplayHeadings);
 });
