@@ -120,6 +120,7 @@ node -e "console.log(require('crypto').randomBytes(32).toString('hex'))"
    - `npm run deploy`（Linux/macOS/Git Bash）
    - Windows PowerShell 用 `ops/redeploy.ps1`
 4. 线上打开页面回读确认后：`git add -A && git commit -m "..." && git push`
+   （如果这台机器没有 GitHub 登录、push 被拒，见**第 10 节**的借道推送办法）
 
 ### 重要纪律：不要只在后台点「发布」就以为上线了
 在 `https://13asrs.com/admin` 后台直接新建/修改文章，**只写进 KV**：
@@ -233,3 +234,75 @@ node ops/notify-search.mjs --dry
 1. **联网答案池（RAG 检索）≠ 模型长期记忆**：ChatGPT 搜索、Perplexity、Copilot、Gemini 是实时去 Bing/Google 索引或自己爬虫那里查资料再生成答案。所以“发新页 → IndexNow 推给 Bing → AI 爬虫能正常抓取 → 内容被答案引用”这条链路，快则几天内就能看到引用；**Google AI Overviews 取决于 Google 收录**。
 2. **训练进模型权重**是另一回事：取决于 GPTBot / ClaudeBot / CCBot 等是否放行以及下一轮模型训练周期（通常数月），无法“今天发文今天就让模型背下来”。
 3. **大模型最爱引用的内容特征**：直接回答问题的 H2 小标题、首段先给结论、对比表格、明确标准引用（如 FEM 9.851）、清晰品牌实体名（统一写 13ASRS / 1³ASRS），以及站外（YouTube、LinkedIn、行业目录）出现同一品牌和链接——这些比任何“推送工具”都更能提升 AI 引用率。
+
+---
+
+## 10. 把改动同步到 GitHub（云主机没登录时，借道自己的电脑推送）
+
+### 10.1 为什么会出现「推不上去」
+改站的工作有时在**云主机（Linux）**上做，而那台机器**没有任何 GitHub 登录**：
+- 环境变量 `GITHUB_TOKEN` 是空的，也没有配置 `credential.helper`；
+- 直接 `git push` 会被 GitHub 以鉴权失败拒绝。
+
+GitHub 的登录状态保存在**你自己的电脑**上（Windows + Git Credential Manager，仓库在 `C:\Users\86181\Documents\GitHub\test1`）。两台机器互相看不到对方的凭据，所以要么把提交搬到你的电脑再推（10.3–10.4，默认做法），要么在云主机上放令牌（10.7，不推荐）。
+
+### 10.2 推送前先看真实差距（别信旧记录）
+本地 `origin/main` 可能是过期的，**必须先 fetch 再看**，否则会高估落后的提交数（曾误报落后 17 个，实际只有 5 个）：
+```bash
+git fetch origin
+git status -sb                          # 看 ahead N
+git log --oneline origin/main..HEAD     # 这次要推的提交
+```
+> 提交前确认身份：`git config user.name` / `user.email`。本仓库用 `13ASRS <pjm@13asrs.com>`（仓库级设置；全局未配置时 commit 会直接失败）。
+
+### 10.3 在云主机上打包待推送的提交
+```bash
+mkdir -p /tmp/sync
+git bundle create /tmp/sync/13asrs.bundle origin/main..main
+git bundle verify /tmp/sync/13asrs.bundle   # 会提示需要对方仓库已有 base 提交
+```
+> 这是「薄 bundle」，只含 `origin/main..main` 这一段，体积小；要求对方仓库里已经有 `origin/main` 那个提交（正常 clone 过就满足）。
+
+### 10.4 传到你的电脑并推送（Windows PowerShell）
+1. 把 bundle 传到你电脑（云主机上传成下载链接，本机下载）：
+```powershell
+$ProgressPreference = 'SilentlyContinue'
+Invoke-WebRequest -Uri "<bundle 下载链接>" -OutFile "$env:TEMP\13asrs.bundle"
+```
+
+2. 导入 → 推送 → 本机同步。**必须用命名 ref，不要用 `FETCH_HEAD`**：中途一旦执行过 `git fetch origin`，`FETCH_HEAD` 会被覆盖，push 会假报 `Everything up-to-date`（这次踩过）。
+```powershell
+$repo   = "C:\Users\86181\Documents\GitHub\test1"
+$bundle = "$env:TEMP\13asrs.bundle"
+$git    = @('-c','maintenance.auto=false','-c','gc.auto=0','-C',$repo)
+
+git -C $repo status --porcelain          # 先确认本机工作区是干净的
+& git @git fetch $bundle "main:refs/sync/vm-main"          # 只导入对象，不动工作区
+& git @git push  origin "refs/sync/vm-main:refs/heads/main" # 推到 GitHub main
+& git @git merge --ff-only refs/sync/vm-main                # 本机 main 快进到同一版本
+& git @git update-ref -d refs/sync/vm-main                  # 删掉临时 ref
+Remove-Item -LiteralPath $bundle -Force                     # 删掉临时文件
+```
+- `merge --ff-only` **只在能快进时才更新本机工作区**，不会覆盖你本机未提交的改动；推之前务必确认 `status --porcelain` 是空的。
+- 只推 `main`，不要动 `codex/1` 等其他分支。
+- `-c maintenance.auto=false -c gc.auto=0` 是为了避开后台 repack 报 `could not write multi-pack-index: Permission denied`（权限受限导致，对象已正常写入，非致命）。
+
+### 10.5 校验两边一致
+```bash
+# 云主机
+git fetch origin && git rev-parse HEAD origin/main
+# 你的电脑
+git -C C:\Users\86181\Documents\GitHub\test1 ls-remote origin main
+```
+三处哈希一致即同步完成。
+
+### 10.6 两个必须记住的边界
+1. **push 不会触发线上重新构建**：Cloudflare Pages 项目 `13asrs` 是**直传模式**（没有连接 GitHub 仓库），线上版本只由 `ops/redeploy.sh` / `ops/redeploy.ps1` 决定。push 只是把源码历史存回 GitHub。
+2. **不要把 bundle / patch 临时文件提交进仓库**，也别把任何 Token 写进仓库或本手册。
+
+### 10.7 备选：让云主机直接能推（不推荐，除非你愿意在云上存密钥）
+在云主机上放一个 GitHub Personal Access Token（`repo` 权限）到环境变量后推送：
+```bash
+git -c credential.helper='!f() { echo username=x-access-token; echo password=$GITHUB_TOKEN; }; f' push origin main
+```
+Token 只放环境变量，**不要写进仓库**。默认仍走 10.3–10.4 的借道方式，云上不存任何密钥。
